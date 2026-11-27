@@ -4,6 +4,10 @@
 
 ## 请审核这一批（2026-11-11）
 
+**2026-11-27接续成果：**当前入口改为[整套美术审核](preview/review-current.html)，包含当前全部采用素材、60界面/223状态双比例直达、三角色/六服装动作和12FX。修复高清Canvas、停帧换装、异步切页回写与缓存问题，补齐详情/资料面板、准备/保座/回放/赛事按钮、总分表、记牌器及单机三人牌桌等状态对应，并提供[纹理装载清单](assets/game/loading-plan.json)及[字体需求](assets/game/font-requirements.json)。当前验收边界见[最新交接](docs/CURRENT_ART_STATUS.json)。以下2026-11-11批次保留历史来源意义，不代表最新显示已通过。
+
+本地审核可运行 `powershell -ExecutionPolicy Bypass -File tools/start_preview.ps1 -View review`，再由用户打开 <http://127.0.0.1:8771/preview/review-current.html>。没有自动操作浏览器或桌面。
+
 当前候选版已修复面板/角色卡裁切、键盘适配、特效切页残留及部分状态显示绑定。[审核总入口](preview/review-20261111/index.html)按7批列出60界面、223状态，提供两种比例的逐态直达链接；[动作与FX审核](preview/review-20261111/motion/index.html)保留停止自动操作前的58段实速录像及固定来源说明。
 
 用户要求“不要用 computer use”“告诉我审核就行”，因此不再自动操作浏览器或桌面。当前新修改、界面显示和实速效果均**待用户审核**，历史录像和代理观察不能作为最终版本用户PASS。离线合同仍另行核验；整款美术终验尚未完成。最新交接见[候选版交接](docs/BROWSER_REVIEW_HANDOFF_20261111.json)。
@@ -93,4 +97,4 @@
 功能核验与设计推导边界见 [REFERENCE_RESEARCH.md](docs/REFERENCE_RESEARCH.md)。制作规则见 [AGENTS.md](AGENTS.md) 和 [ART_DIRECTION.md](docs/ART_DIRECTION.md)。
 公开仓库发布目标：[lhl-java/doudizhu-image](https://github.com/lhl-java/doudizhu-image)。用户于2026-10-26指定公开发布；实际创建和推送状态以远端回执为准。当前本地制作目录为 E:/work/doudizhu-image，原 image 项目的远端与上传批次独立管理。
 
-Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮增量见[审核批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)。
+Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮增量见[2026-11-27审核批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261127.json)，[2026-11-11批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)保持原批次含义。

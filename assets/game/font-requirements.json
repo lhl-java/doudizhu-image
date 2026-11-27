@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "status": "exported_requirements_pending_target_font_review",
+  "source": "assets/ui/runtime-kit/font-contract.json",
+  "stacks": {
+    "body": [
+      "Microsoft YaHei",
+      "PingFang SC",
+      "Noto Sans CJK SC",
+      "sans-serif"
+    ],
+    "heading": [
+      "KaiTi",
+      "STKaiti",
+      "Noto Serif CJK SC",
+      "serif"
+    ],
+    "numeric": [
+      "Microsoft YaHei",
+      "Noto Sans",
+      "sans-serif"
+    ]
+  },
+  "bundledFontFiles": [],
+  "downloadedFonts": false,
+  "css": {
+    "file": "runtime/font-contract.css",
+    "sha256": "c20112573ebe1851f4d309f290ce74ede55345cef1c213bd5755b97d59863a55"
+  },
+  "characterSet": {
+    "file": "assets/game/font-characters.txt",
+    "sha256": "4a944fb8fa4d8130ef09ee8ade83fe28d90f2c1e0c98a341529d43fe2c738adb",
+    "uniqueCodepoints": 878,
+    "method": "Superset of UTF-8 JSON and source text codepoints, including source punctuation. Not a font glyph-coverage pass."
+  },
+  "inputEvidence": [
+    {
+      "file": "assets/ui/runtime-kit/font-contract.json",
+      "sha256": "800299bee935008fff0de8e5f9e3eaed0426768f47523f9565ec6261ff4ed33e"
+    },
+    {
+      "file": "runtime/screens.json",
+      "sha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595"
+    },
+    {
+      "file": "runtime/copy.zh-CN.json",
+      "sha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2"
+    },
+    {
+      "file": "runtime/state-art.json",
+      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e"
+    },
+    {
+      "file": "runtime/art-preview.js",
+      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c"
+    },
+    {
+      "file": "runtime/state-art.mjs",
+      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c"
+    },
+    {
+      "file": "runtime/table-art.mjs",
+      "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4"
+    }
+  ],
+  "targetOperatingSystem": null,
+  "installedTargetFontResolved": false,
+  "targetGlyphCoverageVerified": false,
+  "userArtApproval": false,
+  "validationRequired": [
+    "Installed font resolution per target OS",
+    "CJK/Latin/numeral glyph coverage",
+    "No overflow at 2560x1080 and minimum supported viewport",
+    "Contrast of ivory on jade and jade on ivory"
+  ],
+  "limits": [
+    "Actual Android/iOS font availability, glyph shapes and line breaking require target-client review.",
+    "No native font files are bundled or downloaded.",
+    "Font sizes retain current preview layout; font-contract logical sizes remain client-integration guidance."
+  ]
+}

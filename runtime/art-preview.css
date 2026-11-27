@@ -91,3 +91,11 @@
 .content{grid-template-rows:minmax(0,1fr)}
 .character-cards{min-height:0;grid-template-rows:minmax(0,1fr)}
 .panel .rows,.panel>.grid,.panel>.form{scrollbar-width:thin;scrollbar-color:#917c47 #efe5cd}
+.panel>.panel-split{display:grid;flex:1;min-width:0;min-height:0;grid-template-rows:minmax(0,1fr);gap:4%;overflow:hidden}
+.panel-split>img{display:block;min-width:0;min-height:0;width:100%;height:100%;object-fit:contain}
+.panel-split>.panel-detail{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:auto}
+.panel-detail>h2,.panel-detail>p{flex-shrink:0;margin:.3em 0 .6em;overflow-wrap:anywhere}
+.panel-detail>.rows{flex:1;min-height:3.6em;overflow:auto}
+.character-card{overflow:hidden;gap:.2em}
+.character-card>b,.character-card>span{flex-shrink:0;line-height:1.3}
+.character-card canvas{min-height:0;flex:1;max-height:80%;object-fit:contain}

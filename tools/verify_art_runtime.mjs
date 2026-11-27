@@ -10,14 +10,14 @@ const runtimeFile=path.join(root,'runtime/art-preview.js');
 const source=await readFile(runtimeFile,'utf8');
 const sourceHash=crypto.createHash('sha256').update(source).digest('hex');
 await writeFile(path.join(logRoot,'runtime-snapshot.txt'),source);
-const failures=[],notes=[],rows=[],fetches=new Set(),imageSources=new Set(),allDraws=[],inflightFetches=new Set();
-let clock=0,rafId=0,raf=new Map(),lastReplaced=null;
+const failures=[],notes=[],rows=[],fetches=new Set(),imageSources=new Set(),allDraws=[],inflightFetches=new Set(),inflightImages=new Set();
+let clock=0,rafId=0,raf=new Map(),lastReplaced=null,fxDecodePromise=null;
 globalThis.performance={now:()=>clock};
 globalThis.requestAnimationFrame=fn=>{raf.set(++rafId,fn);return rafId;};
 globalThis.cancelAnimationFrame=id=>raf.delete(id);
 const runtimeURL=pathToFileURL(path.join(root,'runtime/art-preview.html'));
 globalThis.fetch=value=>{const request=(async()=>{const u=value instanceof URL?value:new URL(value,runtimeURL);const p=fileURLToPath(u);fetches.add(p);const body=await readFile(p,'utf8');return {ok:true,status:200,json:async()=>JSON.parse(body.replace(/^\uFEFF/,''))};})();inflightFetches.add(request);request.finally(()=>inflightFetches.delete(request));return request;};
-globalThis.Image=class{set src(v){this.file=v;imageSources.add(fileURLToPath(v));access(fileURLToPath(v)).then(()=>queueMicrotask(()=>this.onload())).catch(e=>this.onerror(e));}};
+globalThis.Image=class{set src(v){this.file=v;imageSources.add(fileURLToPath(v));const pending=access(fileURLToPath(v)).then(()=>this.onload()).catch(e=>this.onerror(e));inflightImages.add(pending);pending.finally(()=>inflightImages.delete(pending));}};
 const decode=s=>s.replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 class Node {
  constructor(tag='div',attrs={}){this.tagName=tag.toUpperCase();this.attrs=attrs;this.id=attrs.id;this.className=attrs.class||'';this.dataset={};for(const [k,v] of Object.entries(attrs))if(k.startsWith('data-'))this.dataset[k.slice(5).replace(/-([a-z])/g,(_,a)=>a.toUpperCase())]=v;this.value=attrs.value||'';this.checked=false;this.textContent='';this.children=[];this.style={setProperty(k,v){this[k]=v;}};this.classList={toggle:(c,v)=>{const set=new Set(this.className.split(' '));(v??!set.has(c))?set.add(c):set.delete(c);this.className=[...set].join(' ');},contains:c=>this.className.split(' ').includes(c)};this.draws=[];}
@@ -30,6 +30,7 @@ class Node {
  replaceChildren(...nodes){this.children=nodes;for(const n of nodes)n.parent=this;}
  remove(){if(this.parent)this.parent.children=this.parent.children.filter(n=>n!==this);}
  animate(keys,opts){this.animation={keys,opts};return {cancel(){},onfinish:null};}
+ decode(){return fxDecodePromise||Promise.resolve();}
  closest(){return this;}
  getContext(){const self=this;return {clearRect(){self.draws=[];},save(){},restore(){},translate(){},rotate(){},scale(){},drawImage(im){self.draws.push(im.file);allDraws.push(im.file);}};}
 }
@@ -45,7 +46,7 @@ globalThis.TABLE_ART_MODULE=await import(pathToFileURL(path.join(root,'runtime/t
 const rewritten=source.replace(/^import \{createActorPlayer\} from [^;]+;/,'const {createActorPlayer}=globalThis.PLAYER;').replace(/^import \{renderStateArt\} from [^;]+;/m,'const {renderStateArt}=globalThis.STATE_ART_MODULE;').replace(/^import \{renderTableArt\} from [^;]+;/m,'const {renderTableArt}=globalThis.TABLE_ART_MODULE;');
 const AsyncFunction=Object.getPrototypeOf(async function(){}).constructor;
 await new AsyncFunction(rewritten+'\nglobalThis.API={render,state,action,animateActor,playFx,pages,setPage:id=>{page=pages.find(p=>p.id===id);},player:()=>actorPlayer,skin:()=>activeSkin};')();
-const settle=async()=>{for(let i=0;i<3;i++){if(inflightFetches.size)await Promise.all([...inflightFetches]);await new Promise(resolve=>setImmediate(resolve));}};
+const settle=async()=>{let stable=0;for(let i=0;i<80&&stable<3;i++){const pending=[...inflightFetches,...inflightImages];if(pending.length){stable=0;await Promise.all(pending);}else stable++;await new Promise(resolve=>setImmediate(resolve));}if(stable<3)throw new Error('Local JSON/image mock did not settle');};
 await settle();
 const click=(nodeId,dataset)=>ids.get(nodeId).onclick({target:new Node('button',Object.fromEntries(Object.entries(dataset).map(([k,v])=>['data-'+k,v])))});
 for(const p of API.pages){
@@ -132,6 +133,36 @@ for(const fx of fxIndex){await API.playFx(fx.id);const el=ids.get('effectLayer')
  for(let i=0;i<keys.length;i++){const row=timeline.keyframes[i],x=(row.x??row.translateX??0)*unit,y=(row.y??row.translateY??0)*unit;if(!keys[i].transform.startsWith(`translate(${x}px,${y}px)`))passed=false;}
  notes.push({kind:'fx-timeline',id:fx.id,keys:keys.length,unit,passed});if(!passed)failures.push({kind:'fx-timeline-invalid',id:fx.id});
 }
+// A first-use texture must decode before its one-shot/loop clock starts, and a
+// page transition during decode still invalidates the pending effect.
+let releaseDecode;fxDecodePromise=new Promise(resolve=>{releaseDecode=resolve;});
+const pendingFx=API.playFx('turn-ring');await settle();
+const waitsForPixels=ids.get('effectLayer').children.length===0;
+API.setPage('03-classic-select');API.render();releaseDecode();await pendingFx;fxDecodePromise=null;await settle();
+const decodeSafe=waitsForPixels&&ids.get('effectLayer').children.length===0;
+notes.push({kind:'fx-decode-before-play-and-cancel',passed:decodeSafe});if(!decodeSafe)failures.push({kind:'fx-decode-before-play-and-cancel'});
+// Navigate while a real player callback is already dequeued. The detached actor
+// must not revive a page effect or enqueue another frame after destroy().
+ids.get('actor').value='daotong';API.setPage('02-lobby');API.render();await settle();
+ids.get('action').value='play';await API.animateActor();await settle();
+const staleCallbacks=[...raf.values()];
+API.setPage('03-classic-select');API.render();await settle();
+clock+=300;for(const fn of staleCallbacks)fn(clock);await settle();
+const noStaleEffect=ids.get('effectLayer').children.length===0;
+notes.push({kind:'detached-actor-no-fx',passed:noStaleEffect});if(!noStaleEffect)failures.push({kind:'detached-actor-no-fx'});
+// A costume click during creation must replace the pending request rather than
+// write an unused src attribute on its new canvas.
+API.setPage('35-wardrobe');API.render();
+click('canvas',{'costume':'daotong_spring'});await settle();
+const loadingCostumePassed=API.player()?.skin==='daotong_spring'&&API.skin()==='daotong_spring';
+notes.push({kind:'costume-during-player-load',passed:loadingCostumePassed});if(!loadingCostumePassed)failures.push({kind:'costume-during-player-load'});
+// Updating an explicitly stopped pose must draw the current costume immediately.
+API.player().play('lose');API.player().seek(480);
+const pausedPlayer=API.player(),setSkin=pausedPlayer.setSkin;let skinReady;
+pausedPlayer.setSkin=id=>(skinReady=setSkin(id));
+click('canvas',{'costume':'daotong_snow'});await skinReady;await settle();
+const pausedCostumePassed=allDraws.at(-1)?.endsWith('assets/characters/daotong/costumes/snow-poses/lose.png');
+notes.push({kind:'paused-costume-redraw',passed:pausedCostumePassed});if(!pausedCostumePassed)failures.push({kind:'paused-costume-redraw'});
 for(const p of fetches)await access(p);
 API.player()?.destroy();
 const pathChecks=[];

@@ -19,3 +19,11 @@
 .state-quick-phrases>.selected{border:2px solid #2f785b;background:#e4efdc}
 .state-voice-muted{color:#6d776b;border:1px solid #a8b09f;border-radius:.5em;padding:.5em;margin:.8em auto;max-width:14em}
 .state-vote-timer{color:#71643e;margin:.4em}
+.state-summary{max-height:12em;overflow:auto;margin:.6em 0}
+.state-summary table,.state-counter table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.state-summary th,.state-summary td,.state-counter th,.state-counter td{padding:.25em .5em;border-bottom:1px solid #d5c18f;text-align:center}
+.state-counter{max-height:12em;overflow:auto;margin:.7em 0}
+.state-counter thead{position:sticky;top:0;background:#f8efd9}
+.state-example-label{display:block;color:#766746;margin:.4em}
+.offline-art-board{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.counter-unavailable #canvas>.panel{visibility:hidden}

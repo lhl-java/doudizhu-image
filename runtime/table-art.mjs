@@ -17,6 +17,7 @@ const tablePhases = {
   '17-reconnect': { label: '正在重连', detail: '本局座位保留' },
   '22-replay-history': { label: '回放 · 第 4 手', detail: '底分 100　倍数 ×4', previous: ['clubs-10', 'spades-10'] },
   '31-puzzle-play': { label: '残局挑战', detail: '练习关 · 击败两位牌友', interactive: true, puzzle: true },
+  '56-offline-playing': { label: '单机练习 · 入门', detail: '无需网络 · 本地对局美术示例' },
 };
 const ordinary = { label: '经典牌局', detail: '底分 100　倍数 ×4' };
 const labels = { spades: '黑桃', hearts: '红桃', clubs: '梅花', diamonds: '方块' };

@@ -1,0 +1,9 @@
+/* Derived from assets/ui/runtime-kit/font-contract.json. No font bytes bundled. */
+:root{
+--art-font-body:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
+--art-font-heading:"KaiTi","STKaiti","Noto Serif CJK SC",serif;
+--art-font-numeric:"Microsoft YaHei","Noto Sans",sans-serif;
+}
+body{font-family:var(--art-font-body)}
+.title,.big-result,.state-art h2{font-family:var(--art-font-heading)}
+.badge,.table-clock,.round-timer,.state-rank-loss{font-family:var(--art-font-numeric);font-variant-numeric:tabular-nums}

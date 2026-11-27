@@ -1,8 +1,8 @@
 {
   "status": "passed_static_and_mock_execution",
-  "validatedAt": "2026-11-12T04:46:03.193Z",
+  "validatedAt": "2026-11-27T17:47:17.567Z",
   "sourceFile": "runtime/art-preview.js",
-  "sourceSha256": "adbf03998a7b9432eddc2e4fbcc910cd7289bbf867a428c0cb66bd2c6f05999f",
+  "sourceSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
   "rootSourceUnchangedDuringTest": true,
   "pages": 60,
   "states": 223,
@@ -294,6 +294,22 @@
       "keys": 2,
       "unit": 384,
       "passed": true
+    },
+    {
+      "kind": "fx-decode-before-play-and-cancel",
+      "passed": true
+    },
+    {
+      "kind": "detached-actor-no-fx",
+      "passed": true
+    },
+    {
+      "kind": "costume-during-player-load",
+      "passed": true
+    },
+    {
+      "kind": "paused-costume-redraw",
+      "passed": true
     }
   ],
   "limits": [
@@ -305,31 +321,31 @@
   "evidence": [
     {
       "file": "runtime/art-preview.js",
-      "sha256": "adbf03998a7b9432eddc2e4fbcc910cd7289bbf867a428c0cb66bd2c6f05999f"
+      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c"
     },
     {
       "file": "runtime/art-preview.html",
-      "sha256": "25b8cdf2b90f9effebd6503f2a408c84a40639828b50f801865359ac5f584e6d"
+      "sha256": "678b8f1c314b5a239d911c267a84058d82060b2ebde306a7057a6193911fbfa9"
     },
     {
       "file": "runtime/art-preview.css",
-      "sha256": "ff455753093992af212afce6069540e19d44644fe9787ff9219b9a1d23c85df8"
+      "sha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78"
     },
     {
       "file": "runtime/table-art.mjs",
-      "sha256": "7470e3065d3b2399e146f597b0585da6c2a38017778d33d1f79fb4a2493ad7bc"
+      "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4"
     },
     {
       "file": "runtime/state-art.mjs",
-      "sha256": "ca151ccffa0fc5dfcbf84705a0d9506a972d20ae993269f7ee81f6fd9f1692dc"
+      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c"
     },
     {
       "file": "runtime/state-art.css",
-      "sha256": "5f878865ff5f93a1a56dc4c1742d83affca58425941f2ca362d543b36aa6f165"
+      "sha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95"
     },
     {
       "file": "runtime/state-art.json",
-      "sha256": "1481579aa6cddfcfd29a5ff2a880ba1ef7db4d08eed276298dd97fd0ae615713"
+      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e"
     },
     {
       "file": "runtime/screens.json",
@@ -341,7 +357,7 @@
     },
     {
       "file": "assets/animations/characters/player.mjs",
-      "sha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e"
+      "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
     },
     {
       "file": "assets/characters/daotong/character.json",
@@ -354,5 +370,5 @@
     "claim": "No browser screenshot, CSS layout or visual animation playback is asserted by this report. CSS source is hashed as evidence only; this tool does not measure layout."
   },
   "reproduction": "node --check runtime/art-preview.js; node tools/verify_art_runtime.mjs",
-  "scriptSha256": "149cc865b838e6619d28ba3e97cea387836d9df2fcec54e4d8ed81376f02e92c"
+  "scriptSha256": "c5466d2c3eed9466a3131399578e4dd8facfed37823d113033468c120fa217a3"
 }

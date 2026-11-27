@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-27T17:47:47.508064+00:00",
+  "userFacingDate": "2026-11-27",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "wholeGameArtCompletion": false,
+  "repository": "https://github.com/lhl-java/doudizhu-image",
+  "baseCommit": "ed8c598f0f537e6add5fe9eb58979b04383b41e2",
+  "method": "Exact current increment only; this manifest excludes itself to avoid a self-hash cycle. Original historical publication snapshots retain their fixed meaning.",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 5272,
+      "sha256": "e75ed925a8f13bc7e9fea2b0735d15c52c3146028d5d5ef11b81d054e2254652",
+      "gitBlob": "7aa975ff51d5e4f972425e1e5c9662eff210eeb9"
+    },
+    {
+      "file": "README.md",
+      "bytes": 11550,
+      "sha256": "1f4cd2f93c0660fcf52919abd4167b92e98d166464fb59fe96a96e03a22d8d0c",
+      "gitBlob": "2c8574f6be4c050778cf7135c99cc88c63d27617"
+    },
+    {
+      "file": "assets/animations/characters/README.md",
+      "bytes": 4113,
+      "sha256": "09c32f78cadcf9c8092dd0e5bd23d49097aab194384771722d25b5f57b671f89",
+      "gitBlob": "a245998e4923130b70d6c65065de864fee1ee541"
+    },
+    {
+      "file": "assets/animations/characters/player.mjs",
+      "bytes": 7582,
+      "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+      "gitBlob": "085a888feac9e3b66c51bbdb3921d3b05156a704"
+    },
+    {
+      "file": "assets/game/README.md",
+      "bytes": 7790,
+      "sha256": "aeac1e2b80861a94b3e80d4db01ad46733048cc1b2ed9470b1233789bf92ebb3",
+      "gitBlob": "d6cb58741fb9df8c248fc78db120413f22b7391e"
+    },
+    {
+      "file": "assets/game/font-characters.txt",
+      "bytes": 2452,
+      "sha256": "4a944fb8fa4d8130ef09ee8ade83fe28d90f2c1e0c98a341529d43fe2c738adb",
+      "gitBlob": "7d10f97067f139d85e5a2a22ed9b38eae8e53590"
+    },
+    {
+      "file": "assets/game/font-requirements.json",
+      "bytes": 2700,
+      "sha256": "4dcecf413080eee5cbe19e71fabdc182c32a7b9deade4dce6a49710caf2d8392",
+      "gitBlob": "bdec5c345148c11f85b78a7cc92468bf2da84327"
+    },
+    {
+      "file": "assets/game/loading-plan.json",
+      "bytes": 324004,
+      "sha256": "0a69317ea703b3da4275a288b26c1c7046fc9109aa64e85fde8b0f3d401baf04",
+      "gitBlob": "b4aff6a7ebd539834bb2504ae877e7faf61bc1ab"
+    },
+    {
+      "file": "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
+      "bytes": 10409,
+      "sha256": "fbe782f3f1794011b3798443b2013296dea61ec2de5a1e751dabc35da62078af",
+      "gitBlob": "9679b9bd47d2a9fea86caa325644c220cd0e5433"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATIC_VALIDATION.json",
+      "bytes": 1176,
+      "sha256": "59be84ac1c9cf74ef4e70f86b82a735ccd7784b256c8d15428056b573f67ad81",
+      "gitBlob": "309c8814ff4d9de343c04dd4caa49a41a28f9607"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATUS.json",
+      "bytes": 10553,
+      "sha256": "d74aaad461b084a1ae3d07f75e9e54d7db848d9e207e2dd8d8b57f584fac4ff1",
+      "gitBlob": "dd41ccc7a83f8c20bbf02f2a1089548b5e42f851"
+    },
+    {
+      "file": "docs/FULL_GAME_ART_VALIDATION.json",
+      "bytes": 58695,
+      "sha256": "0f0b7711dd8bbea1204682d5ea4fdca3bfb78bfb2641954ef4dbd009e5675f90",
+      "gitBlob": "441ccc2d817ae3a38377cbdff4780d605ae6434b"
+    },
+    {
+      "file": "docs/PUBLISH_WORKFLOW.md",
+      "bytes": 1680,
+      "sha256": "4c734a5d8ee46239ca00a1c216f24c868ce897842306022a5dc8f2091d9eff03",
+      "gitBlob": "4e7eeb0c3db0cf5ca02b2ea79f1317d2cdbf064a"
+    },
+    {
+      "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
+      "bytes": 8860,
+      "sha256": "d9d6219fa56adec64108eb646b34c322b6bbb269c3c44f2d0f4fc56de8ffaf57",
+      "gitBlob": "40dad97dac89c4ab9ba03382ddee25866ce5e37c"
+    },
+    {
+      "file": "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
+      "bytes": 3016,
+      "sha256": "41f16dffd047552d59f50bdef2dae338214e5991fc411e699ecb0c2d8c01298a",
+      "gitBlob": "170e43e14f6bee9579a97b4d4703fc32d4a497dc"
+    },
+    {
+      "file": "preview/review-20261127/index.html",
+      "bytes": 198840,
+      "sha256": "5d1e20366d93ecadab65026f91c9ef75f4b6cc51b2d662bff9651235428e4cdd",
+      "gitBlob": "6fdc1d56621e0370119b7538ff1028b8b52cdfe2"
+    },
+    {
+      "file": "preview/review-current.html",
+      "bytes": 269,
+      "sha256": "8fda1b3391e0011815aaed4f77f36b4d78f346b3a4203981533ce31aa835732f",
+      "gitBlob": "4ebe067f207cb170a9d818e7798af03d5d3681a3"
+    },
+    {
+      "file": "runtime/art-preview.css",
+      "bytes": 15645,
+      "sha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+      "gitBlob": "a2c805a38717f3186fd51f0c1a1ae434a8408be0"
+    },
+    {
+      "file": "runtime/art-preview.html",
+      "bytes": 2228,
+      "sha256": "678b8f1c314b5a239d911c267a84058d82060b2ebde306a7057a6193911fbfa9",
+      "gitBlob": "003dbac254a06c5b632a36c3ec5113d7fbade788"
+    },
+    {
+      "file": "runtime/art-preview.js",
+      "bytes": 22402,
+      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+      "gitBlob": "2001d4b9b4308dc40be579fc8e4ca3de0dda7f9b"
+    },
+    {
+      "file": "runtime/font-contract.css",
+      "bytes": 536,
+      "sha256": "c20112573ebe1851f4d309f290ce74ede55345cef1c213bd5755b97d59863a55",
+      "gitBlob": "23d63c54a180dfe86e900a017815be67a8e9242f"
+    },
+    {
+      "file": "runtime/state-art.css",
+      "bytes": 5890,
+      "sha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+      "gitBlob": "580a76dad07801c6e336f8a771cd1632226117f0"
+    },
+    {
+      "file": "runtime/state-art.json",
+      "bytes": 150938,
+      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e",
+      "gitBlob": "43525de81ae93b5f574e6f57f7a3e1c7e8e8c700"
+    },
+    {
+      "file": "runtime/state-art.mjs",
+      "bytes": 11674,
+      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+      "gitBlob": "828bf27d0c6e9a56d6d08b6f0896d228e7710aea"
+    },
+    {
+      "file": "runtime/table-art.mjs",
+      "bytes": 4819,
+      "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4",
+      "gitBlob": "39f3ea5786be551e9d1b6ef0bdc6799d12952f80"
+    },
+    {
+      "file": "tools/build_current_art_review.py",
+      "bytes": 8397,
+      "sha256": "e08c08ac7b9cb230102784b6c3b382bcd20bfe7aeab39b91e4867ba249187cbe",
+      "gitBlob": "c8a99cde787d1caff084b078c6b82deb47853b38"
+    },
+    {
+      "file": "tools/build_loading_plan.py",
+      "bytes": 15302,
+      "sha256": "d96c59ed93800dc2bcb37e49bb1982d412aae64db8c8846176b97818637b4594",
+      "gitBlob": "e47cbc94f1dda9d2f220c3cf3ef50f2f03e01c05"
+    },
+    {
+      "file": "tools/build_state_art.py",
+      "bytes": 10477,
+      "sha256": "13962702f6b3bcef121496b02750faf1eee5e91173e3d06850b1f59e03183e23",
+      "gitBlob": "0df7bbe788eac3ba19d8b696b74164937a385040"
+    },
+    {
+      "file": "tools/character_animations/check_player.mjs",
+      "bytes": 399,
+      "sha256": "d4c8200e8bbea7d5f31453a6488202ee32d9e8199764dc283431b582a49f0905",
+      "gitBlob": "fa477481de74ff11d223476e00f1c58ffba923bf"
+    },
+    {
+      "file": "tools/character_animations/check_player_lifecycle.mjs",
+      "bytes": 11800,
+      "sha256": "f5e67601fd82318c293e91445fddb6d9cbfb3d2d4f54948114b7d6c482f5eaf8",
+      "gitBlob": "38b194c52766b08fad717d6b87c8f8b75b503de6"
+    },
+    {
+      "file": "tools/export_font_requirements.py",
+      "bytes": 2679,
+      "sha256": "124897dc6f341afacf6649c2c4a7dfd9d54e7799a94583f692f58c7090145bc3",
+      "gitBlob": "3f6ab23267eb6e053ca6d3c5c8618133b1b428c5"
+    },
+    {
+      "file": "tools/freeze_review_manifest.py",
+      "bytes": 2164,
+      "sha256": "9c7b9f152090dae33b2892ebe57fc4c4ca9569f5b0a24459fe6c52905887efc8",
+      "gitBlob": "00dc1c841bfaa808a69925debd8664e24e8dc85e"
+    },
+    {
+      "file": "tools/prepare_current_art_delivery.py",
+      "bytes": 5265,
+      "sha256": "a22c9a21396c2d76593d086bade26c8a4e6746e31e35d42121d03e2f6ab7a615",
+      "gitBlob": "e929565b1f156209cb0a928f0713ba5c1b336b54"
+    },
+    {
+      "file": "tools/start_preview.ps1",
+      "bytes": 2074,
+      "sha256": "0f5cc588da18b2c2a8aac719af929ace853d0648e0e7125fe4b61bb43e2f5bee",
+      "gitBlob": "c3e6eb1acb862572df0d2b178ce90fcf5f67b9bb"
+    },
+    {
+      "file": "tools/validate_full_art.py",
+      "bytes": 21750,
+      "sha256": "3899e1a6a37b8d70e52c025e91d1c315c8a6892c7562c1a42440341d26557791",
+      "gitBlob": "323c0323eaf71553bd9b7e3c7b857f01f9808f75"
+    },
+    {
+      "file": "tools/verify_art_runtime.mjs",
+      "bytes": 20298,
+      "sha256": "c5466d2c3eed9466a3131399578e4dd8facfed37823d113033468c120fa217a3",
+      "gitBlob": "b91de6e4dcfae2d0fc283e7fe32220109382d805"
+    },
+    {
+      "file": "tools/verify_current_art_delivery.py",
+      "bytes": 4844,
+      "sha256": "f22093d5c1bb6d82c614a256a0aba03f1148d764c3c0ddc1a1c79a38610fd083",
+      "gitBlob": "770fe9667e4585af34b785bd55643af980f9289c"
+    },
+    {
+      "file": "tools/verify_state_semantics.mjs",
+      "bytes": 7581,
+      "sha256": "12ce6d0258ee7cad2a24c058bbdee47e14d1b897d92aa30ed739b93c7ed2e66e",
+      "gitBlob": "b32d23966ddcbe6ceff90f92288fdb3cc14cfb62"
+    }
+  ],
+  "fileCountExcludingManifest": 38,
+  "totalBytesExcludingManifest": 986123,
+  "pushMode": "normal commit and ordinary push; never force or rewrite history"
+}

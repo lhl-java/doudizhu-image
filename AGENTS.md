@@ -2,11 +2,23 @@
 
 ## 当前接续约束（2026-11-11）
 
+2026-11-27继续执行：视觉审核仍由用户完成，不能把“继续做完”解释为撤销禁止界面自动化的要求。当前完整审核入口为 `preview/review-current.html`，当前交接见 `docs/CURRENT_ART_STATUS.json`。2026-11-11历史审核批次保留其固定版本意义。
+
 - 当前唯一工作目录是 `E:/work/doudizhu-image`；每条命令显式指定此 workdir，文件、来源记录和 Git 操作仅限本项目。
 - 用户明确要求“不要用 computer use”“告诉我审核就行”。停止 Computer Use、CUA、sky、浏览器/桌面自动操控；也不以 Playwright/headless 或其他 GUI 自动化代替。历史浏览器取证脚本只作为已有证据的来源，当前不得自动执行。文件、JSON、尺寸、Alpha、引用和哈希检查可继续。
 - 需人工判断画风、动作实速、布局和游戏效果时，完整准备审核批次和现成预览入口，直接告知“请审核这一批”。本次新修改均待用户审核；自动检查和代理历史观察不等于用户批准。保留原有有效历史离线通过项。
 - 用户于2026-11-12明确将“QQ斗地主”澄清为手机端《欢乐斗地主》。最新参照源记录见 `docs/REFERENCE_CLIENT.json`；手机系统、版本号、构建号和可信下载来源尚未锁定，不能套用历史网页版本。不运行来历不明客户端，不新开付费 API。
 - 用户授权安全提交和普通 push；不得 force、reset/clean 或改写历史。旧发布文档的无父提交/force 流程已被本次要求替代。待审核候选如提交必须明确标候选，不宣称整款终验通过。
+
+2026-11-27用户补充的参考选取规则：每次生图或AI修图前实际查看用途匹配的参考，并在调用中附图，优先本项目已采用同类资源。新增交付图片逐张列明实际使用的绝对路径和用途；拼图还须列拼图及所含原图，没有参考须明说。公共参考可按用途读取：
+
+- 界面层级/颜色/材质：`F:/work/image/designs/mail-ui-v1/01-mail-event.png`
+- 面板/控件：`F:/work/image/designs/team-ui-v2/team-ui-v2.png`
+- 提示框纸质：`F:/work/image/designs/equipment-ui-20261009/tooltip-paper-source.png`
+- 地图/环境色：`F:/work/image/designs/world-map-original-20260925/world-map-original.png`
+- Q版比例/服饰：`E:/work/image/Forge_道家卡牌美术_20261029_021828/references/art/character-calligrapher-style.png`
+
+该清单是用途指引，不是已实际使用的来源证明；仅记录本次真正查看并附入调用的图片。其他项目仍只读，不操作其Git或成果。
 
 用户于 2026-10-26 指定本项目用于斗地主 UI 与角色制作，沿用相邻 `image` 项目已确认的道家 Q 版高清手绘风格。所有工作文件放在本项目内；当前本地目录为 `D:/work/doudizhu-image`。新窗口开始工作及每次生图／AI 修图前重读本文件。
 

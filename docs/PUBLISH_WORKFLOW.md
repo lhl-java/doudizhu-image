@@ -6,7 +6,7 @@
 
 发布前核对远端地址、当前账号、仓库所有者与公开可见性、实际远端 SHA 和本地差异，只纳入本项目亲自核实的成果、来源、验收和交接。候选版可以保存，但必须标“待用户审核”，不得将静态检查、旧版本浏览器观察或候选提交说成整款美术终验通过。
 
-公开新增批次清单在 `docs/REVIEW_PUBLICATION_MANIFEST_20261111.json`，列出本批除自身外文件的大小与 SHA256。原 `docs/PUBLISH_SNAPSHOT.json` 是旧固定发布批次，不代表当前增量。图片和来源保真，不使用 Git LFS。
+当前新增批次清单在 `docs/REVIEW_PUBLICATION_MANIFEST_20261127.json`，列出本批除自身外文件的大小、SHA256与Git blob；由 `python tools/freeze_review_manifest.py --date 20261127` 生成。旧 `docs/REVIEW_PUBLICATION_MANIFEST_20261111.json` 和 `docs/PUBLISH_SNAPSHOT.json` 保留原固定批次意义，不代表当前增量。图片和来源保真，不使用 Git LFS。
 
 普通 push 后重新读取远端 SHA，确认与本地提交相同，核对远端提交树及本批文件 blob。只有获得真实回执才报告推送成功；权限不足或网络失败如实记录，不切换账号、覆盖远端或宣称已推送。
 

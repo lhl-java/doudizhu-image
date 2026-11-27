@@ -14,7 +14,7 @@
 
 事件均为 `visualOnly` 展示提示。牌背飞行不会选牌、扣手牌、提交回合或决定胜负；这些由游戏控制器处理。循环每轮触发一次，seek 默认不触发。`clip_complete` 建议转回 idle，直接图集播放也可停在最后的 master 帧。
 
-每个 PNG 为 640×800 的 4×4 图集，单帧 160×200，预览 pivot `[80,180]`，保留真实 RGBA。为控制本批在 10 MiB 内，烘焙预览使用小尺寸；高清运行使用原有 1024 PNG 加 JSON 时序。`player.mjs` 提供这种 Canvas 播放方式，320×400 画布中直接缩小原图，没有放大预览帧。`index.html` 可切换三人五动作及道童换装，需以项目根为静态站点访问。
+每个 PNG 为 640×800 的 4×4 图集，单帧 160×200，预览 pivot `[80,180]`，保留真实 RGBA。为控制本批在 10 MiB 内，烘焙预览使用小尺寸；高清运行使用原有 1024 PNG 加 JSON 时序。`player.mjs` 保持320×400逻辑坐标，实际Canvas像素随显示尺寸和DPR调整，并以原图采样上限限制密度，不放大低清预览帧。`index.html` 可切换三人五动作及道童换装，需以项目根为静态站点访问。
 
 ```js
 import { createActorPlayer } from './assets/animations/characters/player.mjs';
@@ -28,4 +28,8 @@ player.play('win');
 
 每人 `*-all-actions.webp` 为五动作串接的 7840ms 动画预览，WebP 质量 65、有 alpha，编码器可能合并相邻相同帧但保留时间。透明 PNG 图集与 JSON 是帧和时序依据。所有 PNG/WebP/验收图都有 `.derivation.json` 来源记录。图集制作先在不超过原图分辨率的中间画布做仿射，再以预乘 alpha 的 LANCZOS 缩小，避免小尺寸直接采样锯齿。
 
-`validation.json` 包含 240 帧透明边界、六段循环首尾逐字节一致、来源哈希、120/1440ms 姿态、无放大与三份 WebP 全帧解码/时长检查。15 张完整图集和 3 张浅底时序检查图已实际查看。`player-validation.json` 是 Node mock Canvas 的来源选择与时序检查；本 worker 的浏览器入口返回“Local browser use is disabled in Work settings”，因此浏览器实播验收由根协调者完成，未把 mock 检查当作浏览器截图证据。
+`validation.json` 保留240帧透明边界、六段循环首尾逐字节一致、来源哈希、120/1440ms姿态、无放大与三份WebP解码/时长的历史检查。2026-11-27播放器补正了暂停或结束后换装不重绘、异步销毁后回写及高清画布不足；最新纯Node时序/来源/生命周期检查见 `docs/CHARACTER_PLAYER_VALIDATION_20261127.json`。共享图像缓存有8项LRU上限，活动播放器直接持有的图片不受缓存淘汰影响；这是缓存策略，非实机内存测量。
+
+用户要求不进行浏览器/桌面自动化，当前视觉与实速结果由用户通过 `preview/review-current.html` 审核。历史截图和录像保留原固定版本范围，不作为最新播放器或目标客户端已批准的证明。
+
+纯Node复核可运行 `node tools/character_animations/check_player_lifecycle.mjs`，默认结果写入本项目忽略的`.work/character-player-lifecycle/result.json`；旧`check_player.mjs`兼容入口转到该检查，不再用旧规则覆盖历史`player-validation.json`。

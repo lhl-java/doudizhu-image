@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-27T17:47:17.909337+00:00",
+  "userFacingDate": "2026-11-27",
+  "status": "candidate_pending_user_review",
+  "repository": "https://github.com/lhl-java/doudizhu-image",
+  "baseCommit": "ed8c598f0f537e6add5fe9eb58979b04383b41e2",
+  "contract": "docs/FULL_GAME_ART_CONTRACT.md",
+  "entry": "preview/review-current.html",
+  "reviewPage": "preview/review-20261127/index.html",
+  "runtimeEntry": "runtime/art-preview.html",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "wholeGameArtCompletion": false,
+  "browserValidation": {
+    "performed": false,
+    "scope": "Current 2026-11-27 candidate: no browser/GUI automation or visual acceptance performed.",
+    "historicalEvidenceExists": true,
+    "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
+    "currentRevisionVisualApproved": false,
+    "reason": "User requested no computer use and to receive prepared review batches; all current checks are files, pixel metadata or pure Node simulation."
+  },
+  "referenceClient": {
+    "schemaVersion": 1,
+    "updatedOn": "2026-11-12",
+    "source": "Direct user clarification in this project chat",
+    "originalUserName": "QQ斗地主",
+    "userClarification": "手机端《欢乐斗地主》",
+    "confirmedTitle": "欢乐斗地主",
+    "clientType": "mobile",
+    "operatingSystem": null,
+    "version": null,
+    "build": null,
+    "trustedDownloadSource": null,
+    "exactClientVersionLocked": false,
+    "historicalResearch": "docs/REFERENCE_RESEARCH.md",
+    "historicalHandoff": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
+    "boundary": "The user has confirmed the mobile game identity only. Historical webpage version information is not the version of the user's reference client.",
+    "userArtApproval": false,
+    "productionRuntimeVerified": false,
+    "computerUseAllowed": false
+  },
+  "scope": {
+    "adoptedPngFiles": 243,
+    "screens": 60,
+    "states": 223,
+    "actors": 3,
+    "baseActorActions": 15,
+    "costumesIncludingBase": 6,
+    "costumeActionCases": 30,
+    "fx": 12,
+    "newGeneratedImagesThisBatch": 0,
+    "existingArtImageBytesChanged": false
+  },
+  "changes": [
+    "Adaptive original-source character rendering with native sampling cap, paused/finished costume redraw, disposed-player cancellation and bounded shared image cache.",
+    "Keep loading-time costume selection, reject detached actor FX callbacks, constrain character cards and explicit split panels for profile/detail content.",
+    "Repair additional state-to-art semantics using existing adopted textures and original state copy.",
+    "Export exact font stacks/character set and measured RGBA8 loading costs with source-versus-atlas policies.",
+    "Prepare complete current source-art gallery, 60-screen/223-state deep links and current motion/FX links for user review."
+  ],
+  "staticReports": [
+    "docs/RUNTIME_INTEGRATION_VALIDATION.json",
+    "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
+    "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
+    "docs/CURRENT_ART_STATIC_VALIDATION.json"
+  ],
+  "remaining": [
+    "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency.",
+    "Target-client project/platform for import, real fonts, device safe-area and performance acceptance; no target game client is present in this repository.",
+    "Exact mobile 欢乐斗地主 system/version/build and trusted source for any source-client comparison; the title/mobile identity is confirmed."
+  ],
+  "automationConstraints": {
+    "computerUseAllowed": false,
+    "browserOrAlternateGuiAutomationAllowed": false,
+    "fileDataChecksAllowed": true
+  },
+  "imageReferenceUse": {
+    "newImageGenerationOrEditing": false,
+    "newImageReferenceInputs": [],
+    "existingArtProvenance": "Original adopted PNGs and their source/generation records retained unchanged. Shared-reference instructions apply to any future generation; none are claimed as used in this batch."
+  },
+  "candidateSourceEvidence": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 5272,
+      "sha256": "e75ed925a8f13bc7e9fea2b0735d15c52c3146028d5d5ef11b81d054e2254652"
+    },
+    {
+      "file": "runtime/art-preview.js",
+      "bytes": 22402,
+      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c"
+    },
+    {
+      "file": "runtime/art-preview.css",
+      "bytes": 15645,
+      "sha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78"
+    },
+    {
+      "file": "runtime/art-preview.html",
+      "bytes": 2228,
+      "sha256": "678b8f1c314b5a239d911c267a84058d82060b2ebde306a7057a6193911fbfa9"
+    },
+    {
+      "file": "runtime/table-art.mjs",
+      "bytes": 4819,
+      "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4"
+    },
+    {
+      "file": "runtime/state-art.mjs",
+      "bytes": 11674,
+      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c"
+    },
+    {
+      "file": "runtime/state-art.css",
+      "bytes": 5890,
+      "sha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95"
+    },
+    {
+      "file": "runtime/state-art.json",
+      "bytes": 150938,
+      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e"
+    },
+    {
+      "file": "runtime/screens.json",
+      "bytes": 263994,
+      "sha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595"
+    },
+    {
+      "file": "runtime/font-contract.css",
+      "bytes": 536,
+      "sha256": "c20112573ebe1851f4d309f290ce74ede55345cef1c213bd5755b97d59863a55"
+    },
+    {
+      "file": "assets/animations/characters/player.mjs",
+      "bytes": 7582,
+      "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+    },
+    {
+      "file": "assets/animations/characters/README.md",
+      "bytes": 4113,
+      "sha256": "09c32f78cadcf9c8092dd0e5bd23d49097aab194384771722d25b5f57b671f89"
+    },
+    {
+      "file": "assets/game/README.md",
+      "bytes": 7790,
+      "sha256": "aeac1e2b80861a94b3e80d4db01ad46733048cc1b2ed9470b1233789bf92ebb3"
+    },
+    {
+      "file": "assets/game/manifest.json",
+      "bytes": 107968,
+      "sha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb"
+    },
+    {
+      "file": "assets/game/loading-plan.json",
+      "bytes": 324004,
+      "sha256": "0a69317ea703b3da4275a288b26c1c7046fc9109aa64e85fde8b0f3d401baf04"
+    },
+    {
+      "file": "assets/game/font-requirements.json",
+      "bytes": 2700,
+      "sha256": "4dcecf413080eee5cbe19e71fabdc182c32a7b9deade4dce6a49710caf2d8392"
+    },
+    {
+      "file": "assets/game/font-characters.txt",
+      "bytes": 2452,
+      "sha256": "4a944fb8fa4d8130ef09ee8ade83fe28d90f2c1e0c98a341529d43fe2c738adb"
+    },
+    {
+      "file": "docs/REFERENCE_CLIENT.json",
+      "bytes": 788,
+      "sha256": "ccf00e75eaa40cbdad2784206330573a991b78a13728a1155f9aa67004ffa697"
+    },
+    {
+      "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
+      "bytes": 8860,
+      "sha256": "d9d6219fa56adec64108eb646b34c322b6bbb269c3c44f2d0f4fc56de8ffaf57"
+    },
+    {
+      "file": "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
+      "bytes": 10409,
+      "sha256": "fbe782f3f1794011b3798443b2013296dea61ec2de5a1e751dabc35da62078af"
+    },
+    {
+      "file": "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
+      "bytes": 3016,
+      "sha256": "41f16dffd047552d59f50bdef2dae338214e5991fc411e699ecb0c2d8c01298a"
+    },
+    {
+      "file": "preview/review-current.html",
+      "bytes": 269,
+      "sha256": "8fda1b3391e0011815aaed4f77f36b4d78f346b3a4203981533ce31aa835732f"
+    },
+    {
+      "file": "preview/review-20261127/index.html",
+      "bytes": 198840,
+      "sha256": "5d1e20366d93ecadab65026f91c9ef75f4b6cc51b2d662bff9651235428e4cdd"
+    },
+    {
+      "file": "tools/verify_art_runtime.mjs",
+      "bytes": 20298,
+      "sha256": "c5466d2c3eed9466a3131399578e4dd8facfed37823d113033468c120fa217a3"
+    },
+    {
+      "file": "tools/character_animations/check_player_lifecycle.mjs",
+      "bytes": 11800,
+      "sha256": "f5e67601fd82318c293e91445fddb6d9cbfb3d2d4f54948114b7d6c482f5eaf8"
+    },
+    {
+      "file": "tools/verify_state_semantics.mjs",
+      "bytes": 7581,
+      "sha256": "12ce6d0258ee7cad2a24c058bbdee47e14d1b897d92aa30ed739b93c7ed2e66e"
+    },
+    {
+      "file": "tools/build_current_art_review.py",
+      "bytes": 8397,
+      "sha256": "e08c08ac7b9cb230102784b6c3b382bcd20bfe7aeab39b91e4867ba249187cbe"
+    },
+    {
+      "file": "tools/build_loading_plan.py",
+      "bytes": 15302,
+      "sha256": "d96c59ed93800dc2bcb37e49bb1982d412aae64db8c8846176b97818637b4594"
+    },
+    {
+      "file": "tools/export_font_requirements.py",
+      "bytes": 2679,
+      "sha256": "124897dc6f341afacf6649c2c4a7dfd9d54e7799a94583f692f58c7090145bc3"
+    },
+    {
+      "file": "tools/prepare_current_art_delivery.py",
+      "bytes": 5265,
+      "sha256": "a22c9a21396c2d76593d086bade26c8a4e6746e31e35d42121d03e2f6ab7a615"
+    },
+    {
+      "file": "tools/verify_current_art_delivery.py",
+      "bytes": 4844,
+      "sha256": "f22093d5c1bb6d82c614a256a0aba03f1148d764c3c0ddc1a1c79a38610fd083"
+    },
+    {
+      "file": "tools/validate_full_art.py",
+      "bytes": 21750,
+      "sha256": "3899e1a6a37b8d70e52c025e91d1c315c8a6892c7562c1a42440341d26557791"
+    },
+    {
+      "file": "tools/start_preview.ps1",
+      "bytes": 2074,
+      "sha256": "0f5cc588da18b2c2a8aac719af929ace853d0648e0e7125fe4b61bb43e2f5bee"
+    }
+  ],
+  "historicalEvidence": [
+    {
+      "file": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
+      "bytes": 7490,
+      "sha256": "3364bf310c090a568dd7a68d5678f2c27788059318d1c2829889f4737810831f"
+    },
+    {
+      "file": "docs/REVIEW_STATIC_VALIDATION_20261111.json",
+      "bytes": 6732,
+      "sha256": "9c91f936e383399abca38b6eebacc3b9163b22b322deefb6107be9dd4c651019"
+    },
+    {
+      "file": "preview/review-20261111/motion/manifest.json",
+      "bytes": 603932,
+      "sha256": "e0af37680e6a74d320676b81bd7e0723f5d5b22185f2c8cd4028e76e6c9aa310"
+    },
+    {
+      "file": "preview/review-20261111/motion/export-validation.json",
+      "bytes": 527,
+      "sha256": "fda7f426930a0e3b5ffaa856ac4f12e77368e503d806c7974d0594c64071b3d8"
+    }
+  ]
+}

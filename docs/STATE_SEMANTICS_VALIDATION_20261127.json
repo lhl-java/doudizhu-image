@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-11-27T17:47:16.794Z",
+  "status": "passed_node_state_semantics",
+  "browserOrGUIUsed": false,
+  "visualPass": false,
+  "userArtApproval": false,
+  "states": 223,
+  "renderedActorCostumeStates": 1784,
+  "actualAssetReferences": 74,
+  "tests": [
+    {
+      "name": "original_state_title_body_and_spec_preserved",
+      "passed": true
+    },
+    {
+      "name": "three_actors_six_costumes_state_matrix_has_real_assets",
+      "passed": true
+    },
+    {
+      "name": "room_seats_and_actions_match_readiness",
+      "passed": true
+    },
+    {
+      "name": "reserved_seat_is_not_friend_room_preparation",
+      "passed": true
+    },
+    {
+      "name": "replay_pause_and_end_controls",
+      "passed": true
+    },
+    {
+      "name": "tournament_outcomes_have_appropriate_actions",
+      "passed": true
+    },
+    {
+      "name": "room_summary_contains_three_player_sample_totals",
+      "passed": true
+    },
+    {
+      "name": "named_character_and_costume_assets_match_copy",
+      "passed": true
+    },
+    {
+      "name": "incomplete_progress_is_not_full_reward_state",
+      "passed": true
+    },
+    {
+      "name": "counter_and_multiplier_use_data_panels",
+      "passed": true
+    },
+    {
+      "name": "offline_play_pause_result_use_board_and_examples",
+      "passed": true
+    },
+    {
+      "name": "components_card_samples_and_mute_are_distinct",
+      "passed": true
+    },
+    {
+      "name": "volume_controls_expose_current_percentage",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "runtime/state-art.json",
+      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e"
+    },
+    {
+      "file": "runtime/state-art.mjs",
+      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c"
+    },
+    {
+      "file": "runtime/state-art.css",
+      "sha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95"
+    },
+    {
+      "file": "runtime/screens.json",
+      "sha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595"
+    },
+    {
+      "file": "assets/game/runtime-index.json",
+      "sha256": "84675e7ec67391789597231b89630a31b9809ea164545f28e52d9b55a245fc81"
+    },
+    {
+      "file": "tools/build_state_art.py",
+      "sha256": "13962702f6b3bcef121496b02750faf1eee5e91173e3d06850b1f59e03183e23"
+    },
+    {
+      "file": "tools/verify_state_semantics.mjs",
+      "sha256": "12ce6d0258ee7cad2a24c058bbdee47e14d1b897d92aa30ed739b93c7ed2e66e"
+    }
+  ],
+  "method": "Actual native-state renderer string output, exact source copy/spec equality and real filesystem references. No browser, layout engine, rasterization, production state machine or user approval.",
+  "limits": [
+    "Sample totals, roles, difficulty and percentages demonstrate art states only.",
+    "State buttons provide local visual feedback, not production gameplay/account actions.",
+    "Current appearance and target-client fonts/performance remain pending user review."
+  ]
+}

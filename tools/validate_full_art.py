@@ -257,7 +257,7 @@ for a in platform_exports:
     record(a['file'],a['record'])
 
 browser_review=dict(performed=False,reason='No browser or target-client approval is asserted by this offline validator.')
-review_file='docs/BROWSER_REVIEW_HANDOFF_20261111.json'
+review_file='docs/CURRENT_ART_STATUS.json' if exists('docs/CURRENT_ART_STATUS.json') else 'docs/BROWSER_REVIEW_HANDOFF_20261111.json'
 if exists(review_file):
     review=read(review_file)
     for e in review['candidateSourceEvidence']+review['historicalEvidence']:

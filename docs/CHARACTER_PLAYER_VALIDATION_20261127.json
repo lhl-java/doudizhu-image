@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-11-27T17:34:25.909Z",
+  "status": "passed_node_lifecycle_checks",
+  "browserOrGUIUsed": false,
+  "visualPass": false,
+  "userArtApproval": false,
+  "method": "Actual player module and actual project JSON, with controlled Node clock, RAF queue, Image completion and mock Canvas draw-call recording. No browser, rasterization, real-speed playback or human layout approval.",
+  "cachePolicy": {
+    "sharedEntryLimit": 8,
+    "countsPendingAndResolved": true,
+    "eviction": "Least recently used shared promise entry only. Live players keep their direct image references.",
+    "failedRequest": "Rejected promise is evicted to permit retry.",
+    "destroy": "Invalidates pending work, clears player source/skin/HUD image references and disconnects resize observer.",
+    "memoryMeasured": false
+  },
+  "results": [
+    {
+      "name": "paused_pose_repaints_after_skin_change",
+      "status": "passed"
+    },
+    {
+      "name": "completed_one_shot_repaints_without_restart",
+      "status": "passed"
+    },
+    {
+      "name": "latest_async_skin_wins",
+      "status": "passed"
+    },
+    {
+      "name": "destroy_invalidates_pending_skin_load",
+      "status": "passed"
+    },
+    {
+      "name": "destroy_rejects_already_dequeued_frame",
+      "status": "passed"
+    },
+    {
+      "name": "destroy_during_event_does_not_draw_or_reschedule",
+      "status": "passed"
+    },
+    {
+      "name": "destroy_disconnects_resize_and_blocks_public_mutation",
+      "status": "passed"
+    },
+    {
+      "name": "hd_backing_tracks_css_size_and_device_pixel_ratio",
+      "status": "passed"
+    },
+    {
+      "name": "paused_resize_repaints_and_caps_native_sampling",
+      "status": "passed"
+    },
+    {
+      "name": "all_three_actors_and_six_costumes_keep_pose_matrix",
+      "status": "passed"
+    },
+    {
+      "name": "shared_cache_evicts_old_entries_without_losing_active_sources",
+      "status": "passed"
+    },
+    {
+      "name": "failed_image_promise_is_removed_and_can_be_retried",
+      "status": "passed"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "assets/animations/characters/player.mjs",
+      "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+    },
+    {
+      "file": "tools/character_animations/check_player_lifecycle.mjs",
+      "sha256": "f5e67601fd82318c293e91445fddb6d9cbfb3d2d4f54948114b7d6c482f5eaf8"
+    },
+    {
+      "file": "assets/animations/characters/manifest.json",
+      "sha256": "1e69859128c3b850c698280995ff44e0331093ee3b9fa740b2281b13e051540d"
+    },
+    {
+      "file": "assets/characters/daotong/character.json",
+      "sha256": "bd39e31fd64ab0d93eb67109b3b467f9456ab5ec52d87571f8a3fe98bb5976d5"
+    },
+    {
+      "file": "assets/animations/characters/daotong_idle.json",
+      "sha256": "fd7d10ff002f85156b60ee55657b7099ef7f09d633a19aab360b9ed6a674f88f"
+    },
+    {
+      "file": "assets/animations/characters/daotong_think.json",
+      "sha256": "b2fe025127ffde18bf8835116aecd3df43c4e567efbd84ce90e30ce2b988403a"
+    },
+    {
+      "file": "assets/animations/characters/daotong_play.json",
+      "sha256": "7dcf171c9823e9598201928426fa01a459dba7a953309c1f23765b61e9561dcf"
+    },
+    {
+      "file": "assets/animations/characters/daotong_win.json",
+      "sha256": "daf93621ff1c85659c9196df94d0ca5d475b9b4cd28b4de59e1cf6d056f88472"
+    },
+    {
+      "file": "assets/animations/characters/daotong_lose.json",
+      "sha256": "ed38fbc487299089da0916a4f601c0204af44ca5aa8d2597b362aace931e92ae"
+    },
+    {
+      "file": "assets/characters/taohua/character.json",
+      "sha256": "5680cd5d49cd6794438ab0df2891f4ffefe0eec25e7ac912ece4854ada10d03e"
+    },
+    {
+      "file": "assets/animations/characters/taohua_idle.json",
+      "sha256": "0ca6068f710beb7ee0c6145f1c6b8143ae65c6151fa0cec537319c4dbf0b26f5"
+    },
+    {
+      "file": "assets/animations/characters/taohua_think.json",
+      "sha256": "0b52ed03c4c279ab508d66290806272e0527791ce7021581acfba392c1f6d417"
+    },
+    {
+      "file": "assets/animations/characters/taohua_play.json",
+      "sha256": "140b1dae9d9bab78e66ca45157cf3801e97a711dc91271ae00e266f522c95530"
+    },
+    {
+      "file": "assets/animations/characters/taohua_win.json",
+      "sha256": "f13d37cbc40e75a06791287e532b287a958189805cda7542f3f2a82cc917b8a5"
+    },
+    {
+      "file": "assets/animations/characters/taohua_lose.json",
+      "sha256": "9f589e7ae9cc220061c09f7a9dc2f05ec9560e8958a41ad9c53833f8c3237d5b"
+    },
+    {
+      "file": "assets/characters/hulu/character.json",
+      "sha256": "e4c1b09a8f3c158ede9d89d6b5449933c0f6295613d4c7f95a06452713b187af"
+    },
+    {
+      "file": "assets/animations/characters/hulu_idle.json",
+      "sha256": "0ff61d9292d43c382cd96eaad6622ade652919e71f1e5980918cf52f707101d1"
+    },
+    {
+      "file": "assets/animations/characters/hulu_think.json",
+      "sha256": "b8d32758321c4c37570b311b4dc320fd7d33c60f59fa932a9f141fa30c34f1fc"
+    },
+    {
+      "file": "assets/animations/characters/hulu_play.json",
+      "sha256": "490178b460dfa8ce28af23c9d1e768010d8c9d2dee1dcd4be373a36e190129a6"
+    },
+    {
+      "file": "assets/animations/characters/hulu_win.json",
+      "sha256": "9167cf50e60dcf9e3bb9f67d7d079008d0a110bf7116a8851ac51f49c8b60748"
+    },
+    {
+      "file": "assets/animations/characters/hulu_lose.json",
+      "sha256": "9aed39e066e0fe50200b411167059e4f0c71498dc7ac626ea2aaa4a6c0c3e4ad"
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "sha256": "38ba45b8c3dac51539dd72cef264867c2636670341995ab42f71aecdfc42cb7e"
+    },
+    {
+      "file": "assets/characters/daotong/win.png",
+      "sha256": "43c5d7885ff60d7189961d0f4325e48c7a4a3d6ee7711ff2e552c2256cdad179"
+    },
+    {
+      "file": "assets/characters/daotong/lose.png",
+      "sha256": "318a223caf574a327a54a834deb2f535f31d91c55c9fa61c44ca2a3dc550dbc0"
+    },
+    {
+      "file": "assets/characters/daotong/expressions/thinking.png",
+      "sha256": "395a20f37bc59a61c6090dc4ebfa1bdfdaae8e86ef96c1bb2d47d794df62a8f1"
+    },
+    {
+      "file": "assets/ui/controls/avatar-frame.png",
+      "sha256": "14dca6eb2f735d820480ffb2c1dc17c6e4b19356a45d0b90940afb452cfdcdb3"
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/spring.png",
+      "sha256": "1308758543c2395e8e62dc006f4d9cdfb456acecba7a53b591d44769a75eb67b"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/spring-poses/win.png",
+      "sha256": "a3522ff28f498746c31f38b3b3efe6d5c6c6711e86c55be1effd4cce4cb55ab4"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/spring-poses/lose.png",
+      "sha256": "2daae8f4ece668d4b10fb4ade70bbe86f4af423f8f4b564d73dcbeda271c4874"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/ink.png",
+      "sha256": "565a45196d14860bfcf5112f1c86550538a4faae511576cfb72481a214686ab3"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/ink-poses/win.png",
+      "sha256": "a7e26616615c9c6ccc50abc6587abae5983143c0bc4a257a2ff77647ae918823"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/ink-poses/lose.png",
+      "sha256": "15dcb261972807c0b05cdfd7ad0acb202f371a96eec3171b147b26b59956137c"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/moon.png",
+      "sha256": "422d2320b6d2c4420a098c1f99efe51d5ff0456adf059b7c5b2052dc8f50fd27"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/moon-poses/win.png",
+      "sha256": "d5732ebd514bf5c52071eaa1522c0891908de5a081f39f97d0ce296b68ad6503"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/moon-poses/lose.png",
+      "sha256": "91904040ed7452f5ea3ee7b2749bfa8a9d15d0d4f5ebe3d8486204adf3d2ff21"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/snow.png",
+      "sha256": "eefdaa25dacfa6028768b2e64d259047b65a6f643898ab3dd98048b5cbe7c49a"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/snow-poses/win.png",
+      "sha256": "a60b085659fc5fb127e24d36d65f117e96b594ee7a3cebfbb2ae16814341e6a6"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/snow-poses/lose.png",
+      "sha256": "bab87bc6880ce89d39ddc3eabc24fe6dca8aac947978f518f5d31d37c73e1d48"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival.png",
+      "sha256": "702667837115c219c4e24c5679ed741546cb8ea03c87ecf3020ebb737f985e19"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival-poses/win.png",
+      "sha256": "bb23de87650487d143cc2d3641cc13b54afa01a2cbf8bc825ea8df442457c636"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival-poses/lose.png",
+      "sha256": "709656d0bcdeb796db88fe3937b1e63197871683b7b2f950ec75f1dadf5996bb"
+    },
+    {
+      "file": "assets/characters/taohua/master.png",
+      "sha256": "06bec073cdcec9d47c9da586168e229c74f2d3c72deb5ae91e1509db378cace3"
+    },
+    {
+      "file": "assets/characters/taohua/win.png",
+      "sha256": "da228752e7004f98ea44861eeddc93dd840ce259af12b88217ffec1f714ea487"
+    },
+    {
+      "file": "assets/characters/taohua/lose.png",
+      "sha256": "eb52785b8f2c1fb0e5b5b736d0bc3fecbe352f65c4d371ed9d95bedec9d1bf73"
+    },
+    {
+      "file": "assets/characters/taohua/expressions/thinking.png",
+      "sha256": "2276475395e7693f8eee3dff882d1984a6a66b0405dcfb6652f5d1e5ae84f009"
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe"
+    },
+    {
+      "file": "assets/characters/hulu/win.png",
+      "sha256": "5217dd726280ea1539fb0daa1f10ca449ad0df68807f8d3ecaef7493a322d059"
+    },
+    {
+      "file": "assets/characters/hulu/lose.png",
+      "sha256": "35850b8b42fb029b3fb57e985a7b71009b302e9ff05303cf65eda75f118f555d"
+    },
+    {
+      "file": "assets/characters/hulu/expressions/thinking.png",
+      "sha256": "c794dc94fa693ef529a6e0489b4d893d1572b9996c4e754d0f9b71dee03c289e"
+    }
+  ],
+  "limits": [
+    "Draw-call source/transform and lifecycle behavior only.",
+    "Adaptive resolution policy is verified mathematically; final visual appearance remains pending user review.",
+    "Image request counts and object identity prove cache eviction/retry and active-source continuity, not actual decoded memory usage.",
+    "Animation remains rigid still-pose UI transforms, not skeleton or AI video."
+  ]
+}

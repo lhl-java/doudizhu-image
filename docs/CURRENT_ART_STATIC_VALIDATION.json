@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-11-27T17:47:18.853823+00:00",
+  "status": "passed_static_checks_pending_user_visual_review",
+  "browserOrGuiUsed": false,
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "checks": {
+    "source_hash": 37,
+    "local_review_link": 1364,
+    "deep_link_page": 632,
+    "deep_link_state": 446,
+    "deep_link_motion": 45,
+    "deep_link_skin": 30,
+    "deep_link_fx": 12,
+    "full_state_review_links": 1,
+    "full_screen_review_links": 1,
+    "motion_review_links": 1,
+    "fx_review_links": 1,
+    "complete_adopted_art_gallery": 1,
+    "font_requirement_hash": 9,
+    "font_acceptance_boundary": 1,
+    "current_simulation_report": 3,
+    "approval_boundary": 1
+  },
+  "errors": [],
+  "reviewCoverage": {
+    "screens": 120,
+    "states": 446,
+    "motionLinks": 45,
+    "fxLinks": 12,
+    "adoptedArtFiles": 243
+  },
+  "method": "Current source SHA256, local HTML links and exact query targets, adopted asset set equality, font requirement hashes and existing deterministic Node reports. No browser/layout/rasterization/real-time or client approval."
+}

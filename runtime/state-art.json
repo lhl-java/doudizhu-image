@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-12T04:44:38.360958+00:00",
+  "updatedAt": "2026-11-27T17:47:16.604249+00:00",
   "source": "runtime/screens.json",
   "sourceSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
   "scope": "223 native art-state layouts with exact source copy and disabled reasons; local visual feedback only",
@@ -569,15 +569,22 @@
           "disabled": false
         },
         {
-          "label": "准备",
-          "disabled": false
+          "label": "开始游戏",
+          "disabled": true
         }
       ],
       "disabledReasons": [
         "未满3人时房主开始按钮禁用。"
       ],
       "interactionSpec": "三座席中保留一空位，以邀请入口承接好友页。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "seatStatuses": [
+          "房主",
+          "已准备",
+          "空座"
+        ]
+      }
     },
     {
       "id": "09-room-waiting.state.1",
@@ -591,10 +598,6 @@
       "icon": "friends",
       "actions": [
         {
-          "label": "邀请好友",
-          "disabled": false
-        },
-        {
           "label": "准备",
           "disabled": false
         }
@@ -603,7 +606,14 @@
         "尚有玩家未准备时不能开始。"
       ],
       "interactionSpec": "已入座但未准备的玩家显示未准备，本人可点击准备。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "seatStatuses": [
+          "未准备",
+          "已准备",
+          "已准备"
+        ]
+      }
     },
     {
       "id": "09-room-waiting.state.2",
@@ -617,17 +627,20 @@
       "icon": "friends",
       "actions": [
         {
-          "label": "邀请好友",
-          "disabled": false
-        },
-        {
-          "label": "准备",
+          "label": "取消准备",
           "disabled": false
         }
       ],
       "disabledReasons": [],
       "interactionSpec": "已准备玩家显示状态；是否允许取消准备由房间规则确定。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "seatStatuses": [
+          "已准备",
+          "已准备",
+          "已准备"
+        ]
+      }
     },
     {
       "id": "09-room-waiting.state.3",
@@ -641,19 +654,26 @@
       "icon": "friends",
       "actions": [
         {
-          "label": "邀请好友",
+          "label": "离开房间",
           "disabled": false
         },
         {
-          "label": "准备",
-          "disabled": false
+          "label": "开始游戏",
+          "disabled": true
         }
       ],
       "disabledReasons": [
         "人数不足或尚有人未准备时开始按钮禁用；非房主没有开始权限。"
       ],
       "interactionSpec": "房主身份与对局地主身份区分；只有房主可操作开始，且需满足人数和准备条件。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "seatStatuses": [
+          "房主",
+          "未准备",
+          "已准备"
+        ]
+      }
     },
     {
       "id": "10-invite-friends.state.0",
@@ -1379,17 +1399,25 @@
       "icon": "friends",
       "actions": [
         {
-          "label": "邀请好友",
+          "label": "重连",
           "disabled": false
         },
         {
-          "label": "准备",
+          "label": "返回大厅",
           "disabled": false
         }
       ],
       "disabledReasons": [],
       "interactionSpec": "清楚显示你的座位已保留提示。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "seatVariant": "reserved",
+        "seatStatuses": [
+          "你的座位已保留",
+          "牌友已入座",
+          "牌友已入座"
+        ]
+      }
     },
     {
       "id": "18-round-win.state.0",
@@ -1583,7 +1611,11 @@
       ],
       "disabledReasons": [],
       "interactionSpec": "显示当前已结束局数，继续房间与退出入口；未结算局不计入总分。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "pose": "master",
+        "summaryRounds": "3 / 8"
+      }
     },
     {
       "id": "20-room-summary.state.1",
@@ -1607,7 +1639,11 @@
       ],
       "disabledReasons": [],
       "interactionSpec": "显示8/8局、三人总分与本场最佳。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "pose": "master",
+        "summaryRounds": "8 / 8"
+      }
     },
     {
       "id": "20-room-summary.state.2",
@@ -1621,11 +1657,7 @@
       "icon": "help",
       "actions": [
         {
-          "label": "取消",
-          "disabled": false
-        },
-        {
-          "label": "确认",
+          "label": "返回大厅",
           "disabled": false
         }
       ],
@@ -1753,7 +1785,7 @@
       "icon": "help",
       "actions": [
         {
-          "label": "暂停",
+          "label": "继续播放",
           "disabled": false
         },
         {
@@ -1777,17 +1809,21 @@
       "icon": "trophy",
       "actions": [
         {
-          "label": "暂停",
+          "label": "重新播放",
           "disabled": false
         },
         {
-          "label": "下一手",
+          "label": "返回列表",
           "disabled": false
         }
       ],
       "disabledReasons": [],
       "interactionSpec": "进度到末尾，提供重新播放与返回列表。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "pose": "master",
+        "replayEnded": true
+      }
     },
     {
       "id": "23-ranked-lobby.state.0",
@@ -2199,11 +2235,17 @@
       "icon": "trophy",
       "actions": [
         {
-          "label": "取消报名",
+          "label": "进入下一轮",
+          "disabled": true
+        },
+        {
+          "label": "查看赛程",
           "disabled": false
         }
       ],
-      "disabledReasons": [],
+      "disabledReasons": [
+        "等待下一轮就绪；美术示例不代表服务器已允许进入。"
+      ],
       "interactionSpec": "倒计时切换至下一轮；入口仅在服务端允许时启用。",
       "visualReview": "pending_browser_visual_review"
     },
@@ -2219,7 +2261,11 @@
       "icon": "trophy",
       "actions": [
         {
-          "label": "取消报名",
+          "label": "查看赛事结算",
+          "disabled": false
+        },
+        {
+          "label": "返回赛事",
           "disabled": false
         }
       ],
@@ -4540,7 +4586,10 @@
       ],
       "disabledReasons": [],
       "interactionSpec": "记牌器可见并列出剩余点数数量，设计示意不是牌局合法性证明。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "cardsVariant": "counter"
+      }
     },
     {
       "id": "55-card-counter.state.1",
@@ -4554,7 +4603,11 @@
       "icon": "lock",
       "actions": [
         {
-          "label": "返回",
+          "label": "启用记牌器",
+          "disabled": false
+        },
+        {
+          "label": "关闭",
           "disabled": false
         }
       ],
@@ -4562,7 +4615,10 @@
         "未启用"
       ],
       "interactionSpec": "收起记牌器并显示启用入口。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "hideBaseCounter": true
+      }
     },
     {
       "id": "55-card-counter.state.2",
@@ -4576,6 +4632,10 @@
       "icon": "coin",
       "actions": [
         {
+          "label": "启用记牌器",
+          "disabled": true
+        },
+        {
           "label": "关闭",
           "disabled": false
         }
@@ -4584,7 +4644,10 @@
         "用尽"
       ],
       "interactionSpec": "入口禁用且解释次数已用尽，不能残留旧计数。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "hideBaseCounter": true
+      }
     },
     {
       "id": "55-card-counter.state.3",
@@ -4604,7 +4667,10 @@
       ],
       "disabledReasons": [],
       "interactionSpec": "显示底分、叫抢与加倍来源以及当前倍数。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "multiplierDetails": true
+      }
     },
     {
       "id": "56-offline.state.0",
@@ -4640,7 +4706,15 @@
       "icon": "help",
       "actions": [
         {
-          "label": "开始练习",
+          "label": "提示",
+          "disabled": false
+        },
+        {
+          "label": "出牌",
+          "disabled": true
+        },
+        {
+          "label": "暂停",
           "disabled": false
         }
       ],
@@ -4648,7 +4722,15 @@
         "非本方回合或选择无效牌型时出牌不可用；无可压过牌时保留不出选择，不能虚假提交。"
       ],
       "interactionSpec": "复用14已绘制的三人牌桌布局与52牌面皮肤，两个对手绑定本地电脑；按真实牌型和回合更新手牌、底牌及身份。\n顶端模式栏原生文字改为单机练习及所选难度；保留无需网络标识，联网余额和排位数据不进入本局。\n右上设置位置使用51次按钮皮肤和原生文字暂停；点击进入暂停层，手牌与选中牌保留。\n提示/出牌沿用14的点击/选牌反馈，未选择合法牌时出牌禁用；电脑操作与计时由本地回合驱动。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "actorId": "daotong",
+        "skinId": "daotong_base",
+        "stageMode": "offline-table",
+        "exampleValues": {
+          "{入门/进阶/挑战}": "入门"
+        }
+      }
     },
     {
       "id": "56-offline.state.2",
@@ -4662,11 +4744,15 @@
       "icon": "help",
       "actions": [
         {
-          "label": "取消",
+          "label": "继续练习",
           "disabled": false
         },
         {
-          "label": "确认",
+          "label": "重新开始",
+          "disabled": false
+        },
+        {
+          "label": "退出练习",
           "disabled": false
         }
       ],
@@ -4674,7 +4760,12 @@
         "暂停遮罩期间手牌、提示、出牌和电脑轮次操作禁用，必须继续或明确退出。"
       ],
       "interactionSpec": "在进行中的牌桌上显示50-D01同款中央米白弹窗，标题为练习已暂停；遮罩拦截牌桌点击。\n继续练习为玉绿主按钮；重新开始为米白次按钮；退出练习为弹窗底部原生文字操作。\n关闭和继续均恢复原本地手牌/轮次/计时；暂停期间电脑决策和本地计时停住。\n重新开始触发D01二次确认：重新开始练习？/本局进度将被重置。/取消/重新开始；确认后同难度重开。\n退出触发D01二次确认：退出本次练习？/本局进度将不会保存。/取消/退出；确认回到难度页。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "actorId": "daotong",
+        "skinId": "daotong_base",
+        "stageMode": "offline-table"
+      }
     },
     {
       "id": "56-offline.state.3",
@@ -4688,7 +4779,11 @@
       "icon": "trophy",
       "actions": [
         {
-          "label": "开始练习",
+          "label": "再练一局",
+          "disabled": false
+        },
+        {
+          "label": "返回",
           "disabled": false
         }
       ],
@@ -4696,7 +4791,18 @@
         "结算层显示时手牌、提示、出牌不可操作；重开处理中主按钮暂禁用并显示正在开始。"
       ],
       "interactionSpec": "结束时冻结已完成牌桌，以50-D01同款双按钮结果面板显示原生结果、所选难度及本局身份。\n主按钮再练一局按相同难度创建新本地牌局；次按钮返回与关闭均回单机难度选择页。\n本地结果仅写练习记录；不显示联网货币增减、充值入口或伪造排位奖励。",
-      "visualReview": "pending_browser_visual_review"
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "actorId": "daotong",
+        "skinId": "daotong_base",
+        "stageMode": "offline-table",
+        "pose": "master",
+        "exampleValues": {
+          "{练习胜利 / 再接再厉}": "练习胜利",
+          "{难度}": "入门",
+          "{地主/农民}": "地主"
+        }
+      }
     },
     {
       "id": "57-hero-skills.state.0",

@@ -1,0 +1,80 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/master.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\master.png",
+      "sha256": "38ba45b8c3dac51539dd72cef264867c2636670341995ab42f71aecdfc42cb7e",
+      "record": "assets/characters/daotong/master.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "46ef8d742386d3c2d017af108332af7c53428a77b155dd8679184eacf5751453"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/start.png",
+  "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/daotong-daotong_base-lose/start.png",
+    "atMs": 0,
+    "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+    "pose": "master",
+    "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+    "visiblePixelsAbove16": 77340,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      73,
+      132,
+      407,
+      540
+    ]
+  },
+  "atMs": 0,
+  "exactDrawSourceCheck": {
+    "atMs": 0,
+    "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/daotong/master.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

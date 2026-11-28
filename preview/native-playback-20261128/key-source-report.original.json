@@ -1,0 +1,1194 @@
+{
+  "schemaVersion": 1,
+  "status": "passed_exact_key_source_checks_pending_user_review",
+  "browserOrGuiUsed": false,
+  "visualPass": false,
+  "userArtApproval": false,
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "script": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  },
+  "keysChecked": 120,
+  "cases": [
+    {
+      "id": "daotong-daotong_base-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "c4f10c4a37aed62da96e4b353eb1d509a283c7f4620a2b668bd41b3830f32f89",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_base-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "985c0482b72ebe9a20c3e7907a7060093742b07b0c1d9d79b21ff6c51e52c047",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/expressions/thinking.png",
+            "assets/characters/daotong/master.png",
+            "assets/ui/controls/avatar-frame.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_base-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "fbf1058580abcb8ec267fc63d96ccee8b79d61ed7b0f676a1e500a6bea1d735e",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_base-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "531335a33577301c024a85394122d70be7e39f7b6fe96bd089461101c9c516f9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_base-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "21255863851cd893dd37721c6d3dbfcc8dccdacf0cfd6a0d32e31ca22a62240e",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "5fbeaa67c8bf0ab0399237dd444bfa057c78d3795c21ca416b1eb68de5e7c487",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "taohua-taohua-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "f1fe9c7b85a8dcc55532fde21a618f6eec7a5155c62f628b35bea9a6f043bda6",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "taohua-taohua-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "b7058f3d76d19cccb07c8366992a3722f2f81341063bcce30504cfb5c6e164bf",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/expressions/thinking.png",
+            "assets/characters/taohua/master.png",
+            "assets/ui/controls/avatar-frame.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "taohua-taohua-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "cd8a602db79e3ed8f63d482859759eee5ecbd50036024f54b3806026f59fbff8",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "taohua-taohua-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "41c354a3a4cfb78a965a8e39fb7783a8d1e28e565f9728fd23ed21115b08a338",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "taohua-taohua-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "99806719d669b2d985037c5acd22e83650f4773eab41739e7c458f4b6589f798",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/taohua/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hulu-hulu-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "c66ae622d300994ed560358cb95aa8fa676332201735e284d982d5b361ac17d7",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hulu-hulu-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "b368c7a205a70cdc0af32e1940d5674816a94b4c6a89c40106f3c15effd454c2",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/expressions/thinking.png",
+            "assets/characters/hulu/master.png",
+            "assets/ui/controls/avatar-frame.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hulu-hulu-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "1c080a99c350207bc5c9674aab6e5c9e6618455d35513f2671e660139084c618",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hulu-hulu-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "848c86e6dbc9f20b3b2eceecd37d83fcfcdfcd9e084aa0e745c2e98cf97203d3",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hulu-hulu-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "c254d350defccc2f589bd0c4751a81e2bc8e6b479e0517e3a7c8fc5daa1b7407",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/hulu/master.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_spring-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "ac41683b56332e7e9e118597309f7479de13a0f1dd363f9b78dd320a2f73139d",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_spring-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "972894ba706bc05084b3cdb2c5a50441f2a1c31718da3f6de63222bc25e31098",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_spring-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "8346ec3aec9b335c87336a0ba85dc300ad3a1da62ddd9b46a265b2c03d0a7637",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_spring-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "9906ddf5f7632ed68ca384bf960f853c0d44358ea60c5797878bae12856d882c",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring-poses/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_spring-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "a5157a35e0db36496fc5b6d035337b7a6b8b69dab58187aea2f558e228587928",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring-poses/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "a0571a61832d4f0d2831f5ff978d4915170c028ad51957c2e44ec5cfbe6eddb9",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/spring.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_ink-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "a222129c8e542a360e29b699fec994803b558fe26a7310e9df769c14587a2b5b",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_ink-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "3167126cedecaf1b18beb52ad653583eddfa7316f75eb6f33afa78c1570c8b5c",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_ink-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "473c475c560cbf74b96121aeee5dc5ffe53f2c9f3f9078dd0472b8edd391abc0",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_ink-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "f8a31c6914c735b254a5f814a76c6d0b7899e16e077ac19471790474678c4f3c",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink-poses/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_ink-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "55dd9998c12942e5bda8c770d43ac008513128ec55232ce4904030d6c6d8ff36",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink-poses/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "b55ed4eb9b81cdad719874f4837d29ae924095f3a879f18f9bdb3db4d088f9aa",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/ink.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_moon-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "421bd8bccdddef14a4c929d5f859d35c92e329603259e57ca191325a657a0684",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_moon-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "89d02c5bc7240552b7cc4ab75b1869b627307dc7c4f795cbd62fa196ee0a09be",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_moon-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "a5cd47f2ee88e61ab90fde186e61c81d2c7c3bab15582bf7b236dcedb38b0350",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_moon-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "d4dd22fb1ad6d600eb64d316bd8cb4daf0014e748ed61c5fec1c892f05397a99",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon-poses/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_moon-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "a49e67740cee7d1abc291141e078ff06943a2d0f26514bc0a986dad8219757ca",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon-poses/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/moon.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_snow-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "7d090b915f6c96e9ea7a4bfa9e81cf53219517f32fbaece0135a223e7e656111",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_snow-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "a9d759eb5f7dc162fa89fc9412ea101ff80a1756d1b676852368eb80f80833d0",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_snow-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "6e49c8992868d1d835819f32d4a38ea2456d6d40ba79b98662b2f8623862c735",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_snow-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "35833b80b9fef1522f576363e7708f0a9925ecce59499250bde1f20f76da6cb7",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow-poses/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_snow-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "25c1d644000a66197e5dab74b86be81e2f5f8c647329b1f6e0a6f89cb5c0fd4d",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow-poses/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/snow.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_festival-idle",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "middle": {
+          "atMs": 800,
+          "pixelSha256": "4db58e70770f81e2da81c69819b6d9363d9c83d1db8dcceb521fc8c95cd3f79d",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "end": {
+          "atMs": 1600,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_festival-think",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "middle": {
+          "atMs": 960,
+          "pixelSha256": "8fc86dd023a2d66794f4e94d0f7395a1ed0092ee7cbc808b636630026c23ab8b",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "end": {
+          "atMs": 1920,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_festival-play",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "e457e922965b515e5c4462457f6aa064979be41431b0867a0ca4837b74d86071",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png",
+            "assets/ui/cards-source/back-jade.png"
+          ]
+        },
+        "end": {
+          "atMs": 960,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_festival-win",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "1a54ecf7e39f406ea17572957b436083d48ab821645016591ffa5854b7c049fb",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival-poses/win.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daotong-daotong_festival-lose",
+      "keyframes": {
+        "start": {
+          "atMs": 0,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        },
+        "middle": {
+          "atMs": 480,
+          "pixelSha256": "a97053567e6efd9d16c37b764b9ded89951cef39b3c6aabc8069673c37971aa0",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival-poses/lose.png"
+          ]
+        },
+        "end": {
+          "atMs": 1680,
+          "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+          "pixelsMatchOriginalExport": true,
+          "rasterInputFiles": [
+            "assets/characters/daotong/costumes/festival.png"
+          ]
+        }
+      }
+    }
+  ],
+  "method": "Actual current player re-rendered at each exact PNG key timestamp; RGBA pixel hashes matched the original native export and drawImage inputs were recorded for that single image."
+}

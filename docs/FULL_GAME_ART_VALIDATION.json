@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "validatedAt": "2026-11-27T17:47:24.606797+00:00",
+  "validatedAt": "2026-11-28T10:56:59.508973+00:00",
   "status": "passed_offline_art_contract",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "artFilesReady": true,
@@ -54,8 +54,8 @@
     "runtime_art_count": 1,
     "unique_runtime_ids": 1,
     "art_kind_count": 16,
-    "file_exists": 1311,
-    "sha256_matches": 1311,
+    "file_exists": 1318,
+    "sha256_matches": 1318,
     "manifest_dimensions_match": 243,
     "runtime_png_format": 243,
     "record_exists": 255,
@@ -148,7 +148,7 @@
   "method": "Real local file SHA256, PNG decoding, alpha-edge inspection, atlas pixel comparison, JSON timing and reference validation; existing mock execution report checked by evidence hash.",
   "browserValidation": {
     "performed": false,
-    "scope": "Current 2026-11-27 candidate: no browser/GUI automation or visual acceptance performed.",
+    "scope": "Current 2026-11-28 evidence package: no browser/GUI automation or visual acceptance performed.",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -1408,7 +1408,7 @@
     },
     {
       "file": "docs/CURRENT_ART_STATUS.json",
-      "sha256": "d74aaad461b084a1ae3d07f75e9e54d7db848d9e207e2dd8d8b57f584fac4ff1"
+      "sha256": "d4d4942b0cb1d51f17941e1b499f39b294072e81efed35ebb9cb95d9ecaa9ab0"
     },
     {
       "file": "docs/FINAL_VALIDATION.json",

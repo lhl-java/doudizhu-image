@@ -1,0 +1,748 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/taohua/master.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\taohua\\master.png",
+      "sha256": "06bec073cdcec9d47c9da586168e229c74f2d3c72deb5ae91e1509db378cace3",
+      "record": "assets/characters/taohua/master.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "7478a1cbf4c67598eee603c5e540f98dda95627edf44c767955e165eb4ccb67e"
+    },
+    {
+      "file": "assets/characters/taohua/lose.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\taohua\\lose.png",
+      "sha256": "eb52785b8f2c1fb0e5b5b736d0bc3fecbe352f65c4d371ed9d95bedec9d1bf73",
+      "record": "assets/characters/taohua/lose.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "295dab2e13b328bfe4eb95d971da9249ea9ff61b54b2b99253e36536e1d96b73"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/animation.webp",
+  "sha256": "3f06fa9e82d5f5c29cdfc88a87e0cb74b4c4461b99eede918e2e025049189e09",
+  "width": 480,
+  "height": 600,
+  "format": "WEBP",
+  "encoding": {
+    "library": "Pillow",
+    "version": "12.2.0",
+    "quality": 88,
+    "method": 4,
+    "lossless": false,
+    "exact": true,
+    "minimize_size": true,
+    "resize": false
+  },
+  "operation": "Native Canvas actual player PNG samples encoded as an animated WebP; lossy preview, not a source-art replacement.",
+  "sourceFrameMetadata": [
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/000.png",
+      "atMs": 0,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/001.png",
+      "atMs": 40,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/002.png",
+      "atMs": 80,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/003.png",
+      "atMs": 120,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/004.png",
+      "atMs": 160,
+      "sha256": "bad89b218d60bfe9dcfa27a12a3ce429cf009e7cf688974e90f533f8bd41552a",
+      "pose": "lose",
+      "pixelSha256": "f1a02dee5b83aa537e26d4679f53d6cf76a8cfe421327b04361c550e36655448",
+      "visiblePixelsAbove16": 75571,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/005.png",
+      "atMs": 200,
+      "sha256": "cbe8f983c7a6b77742280c5a11fd3576d63c818c2b9711374e14665753180760",
+      "pose": "lose",
+      "pixelSha256": "328f1ea3f974591b0ac77c99516f7b73b165e66ab1f8f42a4aedbfb0c0b228c5",
+      "visiblePixelsAbove16": 75502,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        143,
+        404,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/006.png",
+      "atMs": 240,
+      "sha256": "880c0b3b3518ae0f8de5c1ee3c4ec55336315a350a283497c6f74e528a3ce565",
+      "pose": "lose",
+      "pixelSha256": "cd31ebefb92b1bd3995239c03f2b35e86809db1403277310a995e099c50ecd6d",
+      "visiblePixelsAbove16": 75424,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        143,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/007.png",
+      "atMs": 280,
+      "sha256": "613da17383d20652964db2c317a4ea9f69f2b753feaa28f518db35815827d492",
+      "pose": "lose",
+      "pixelSha256": "a671988676f866d7dcba285b56e2b10db428ff9db18bdb4f3c0a375070bce9e2",
+      "visiblePixelsAbove16": 75323,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        144,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/008.png",
+      "atMs": 320,
+      "sha256": "589faa11b1ce31ee59db7929e1afbf2961f841c8bde94edf3a84d012e94574ff",
+      "pose": "lose",
+      "pixelSha256": "affe4a43a0ea7ee14840ffe224eeb75e9c9ba9d2cc8020248a7f4149eb5ca535",
+      "visiblePixelsAbove16": 75221,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        145,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/009.png",
+      "atMs": 360,
+      "sha256": "9f9684ece3b25d19b48b430b8e47a9f23115c7fa40be8e0090b2e2bf6a11c58e",
+      "pose": "lose",
+      "pixelSha256": "ced4b8684e90a48b4d846f92b2911a81de392649a51b0ece6028bf0c47d14b84",
+      "visiblePixelsAbove16": 75079,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        146,
+        405,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/010.png",
+      "atMs": 400,
+      "sha256": "e17e0a04ea39dc866bede8df875706109381c7f84de4841291ec3bd2dfcf36b0",
+      "pose": "lose",
+      "pixelSha256": "c280a10de0ab60e86171b7184af597bb10442db2d8ff924c97ae874e28651e32",
+      "visiblePixelsAbove16": 75010,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        147,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/011.png",
+      "atMs": 440,
+      "sha256": "e3617bedf505e7873abf8d70306b4290225bae4f11e44d405ba54789064b9f43",
+      "pose": "lose",
+      "pixelSha256": "03d2e7ad1432f106b15738a6a36b9c6fe7f23cf60110cd08916fc21b445e2bcb",
+      "visiblePixelsAbove16": 74944,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/012.png",
+      "atMs": 480,
+      "sha256": "84332ab9721fd5e53ed87ff23546babf50546511090b2f996b9d6aff05266d80",
+      "pose": "lose",
+      "pixelSha256": "99806719d669b2d985037c5acd22e83650f4773eab41739e7c458f4b6589f798",
+      "visiblePixelsAbove16": 74872,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        79,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/013.png",
+      "atMs": 520,
+      "sha256": "b0ba7f048a82cee6cd1c3a074614bbe0771f141bab8f1890c9e104b684a37935",
+      "pose": "lose",
+      "pixelSha256": "547b8e44f8adcf2f609c8c1a71866f5e45f3578c8167857b1349b60890e5fec3",
+      "visiblePixelsAbove16": 74835,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        79,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/014.png",
+      "atMs": 560,
+      "sha256": "f5340a1f5af4ebe44a11986a57e4179caf01308e2031c6326840d94bf543626b",
+      "pose": "lose",
+      "pixelSha256": "94b5ebfaa739066d5f6141458fafea27d2ebaee785fbed59f2b37240c0f3b75d",
+      "visiblePixelsAbove16": 74852,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        79,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/015.png",
+      "atMs": 600,
+      "sha256": "02de7a7f553d6016a4acd9fa78ba37061c435a70fddc8b75752e1fb824e58493",
+      "pose": "lose",
+      "pixelSha256": "efbcecbe04c4f4a25534a10a7a64ca7ab9cc6db47963d836ecec43614d885c70",
+      "visiblePixelsAbove16": 74890,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/016.png",
+      "atMs": 640,
+      "sha256": "71dae14108e0785ef561011119fae787c464cc4420c0442c19290be0cdd31cec",
+      "pose": "lose",
+      "pixelSha256": "71038df8ac9cec5e376e19dffa42ba06dbcdf83f027da18bc0cf8e2058befd2b",
+      "visiblePixelsAbove16": 74942,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        148,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/017.png",
+      "atMs": 680,
+      "sha256": "624502b489614e144c4ac5d147d4e9fee66dbc9e8ea1c223fedc74b10bee95de",
+      "pose": "lose",
+      "pixelSha256": "001ddc83ac6a8cf6a73949c526a5f81a3dfdc4998a8809d16d5d90bf7fa5e0db",
+      "visiblePixelsAbove16": 74972,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        147,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/018.png",
+      "atMs": 720,
+      "sha256": "93c1790c985e5069555f6c88859c97092c241bad1ad04e58ca0ec7fd645ed329",
+      "pose": "lose",
+      "pixelSha256": "d54e2b5b00bfc0daf54cd47379db85261f976bb25c79afaf3a28f7d622f5f318",
+      "visiblePixelsAbove16": 75014,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        147,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/019.png",
+      "atMs": 760,
+      "sha256": "22d120ec349d60402ef25948cf516594118dcb3e534e2036b9a8650b4fe03cbd",
+      "pose": "lose",
+      "pixelSha256": "38b977f312c9e2d6e16d11a9b3b71c77d822edacc7beb505572f06d3ad161ee1",
+      "visiblePixelsAbove16": 75081,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        146,
+        405,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/020.png",
+      "atMs": 800,
+      "sha256": "96527071b66d94deeabf150eb9c149cd675bf13267af75ebc9e908a8c079cc23",
+      "pose": "lose",
+      "pixelSha256": "b101f1d01010fb5e5db0b127614cbc1ea030251c2a0f75f1270bce0cbf5976d6",
+      "visiblePixelsAbove16": 75127,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        146,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/021.png",
+      "atMs": 840,
+      "sha256": "0a284f4eace96244e1b407405e80199965bdad6f0ee6c079dd723a691b16b8dd",
+      "pose": "lose",
+      "pixelSha256": "633c2bcb6ed1698edd9647fcd67c1b0e446a1cc3552baec502a628eee693d5c8",
+      "visiblePixelsAbove16": 75212,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        145,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/022.png",
+      "atMs": 880,
+      "sha256": "09ebf8784f176e13f98e23e542ab2fa33ecd321facb5bb46698b18aae82cd3e7",
+      "pose": "lose",
+      "pixelSha256": "d6c7c96c91f9f01fa80934cb85eff2074ff36ccd6fd1c2af04ebac016da3e840",
+      "visiblePixelsAbove16": 75311,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        144,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/023.png",
+      "atMs": 920,
+      "sha256": "5639e234f6f64c1298e08fa6b6388442c350217c00fda3f673cb3b0d2c87f817",
+      "pose": "lose",
+      "pixelSha256": "ea340ac8d49c5e0d49439e388a3ca14db8127900763a053316afcdf24f628292",
+      "visiblePixelsAbove16": 75376,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        144,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/024.png",
+      "atMs": 960,
+      "sha256": "d10117eba67726a56239fe0365bf3c9ab672ffafec5aab6011a583facf049ff1",
+      "pose": "lose",
+      "pixelSha256": "1b3469250e9a8ae4bab8af7622744edeb1e04d4ae048787e768fd73165892e85",
+      "visiblePixelsAbove16": 75434,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        143,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/025.png",
+      "atMs": 1000,
+      "sha256": "ebbf752d4c6dd9b9cda2cf5a45db8fabadc4ee58a1db8370d771019e6d11ecfd",
+      "pose": "lose",
+      "pixelSha256": "5c9e8a39a76a8d4e14b5e55fc507fd86451301d0fea838c0c5d50552e45e25d4",
+      "visiblePixelsAbove16": 75502,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        143,
+        404,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/026.png",
+      "atMs": 1040,
+      "sha256": "a66441fdea4aa009677721c6f3b13d6634254d9e8a7a0101fb0c7f56368bb1e4",
+      "pose": "lose",
+      "pixelSha256": "fbdb216f1e45444451148a9b92a0068397e3d2c66b33461e17f7b69e31520564",
+      "visiblePixelsAbove16": 75549,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/027.png",
+      "atMs": 1080,
+      "sha256": "27576f692d919eb4661799e7022045af4fcad8bd548c043d8953bcc6597a1a97",
+      "pose": "lose",
+      "pixelSha256": "33d46de3358b5b6b9f703d5ee3af2de3e7370cf11b311db438be9855727472cb",
+      "visiblePixelsAbove16": 75574,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/028.png",
+      "atMs": 1120,
+      "sha256": "43b4e26fda1bc2801f7583a78f611e80b234fa06df314fade8dd9d54f5901336",
+      "pose": "lose",
+      "pixelSha256": "6a5370ef4603da1a7fa40003af125d0f93aa273b8e5955fb78ec861383e73f8c",
+      "visiblePixelsAbove16": 75576,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/029.png",
+      "atMs": 1160,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/030.png",
+      "atMs": 1200,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/031.png",
+      "atMs": 1240,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/032.png",
+      "atMs": 1280,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/033.png",
+      "atMs": 1320,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/034.png",
+      "atMs": 1360,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/035.png",
+      "atMs": 1400,
+      "sha256": "fa67d8f5eb7cb50556c7e7224e2d478a3ef3d235002d0635b7d393b5c67d355c",
+      "pose": "lose",
+      "pixelSha256": "27d59150c99da761ea7fa61e611965d24d2539ae5652e17adacf662f3cbb50b9",
+      "visiblePixelsAbove16": 75567,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        142,
+        403,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/036.png",
+      "atMs": 1440,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/037.png",
+      "atMs": 1480,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/038.png",
+      "atMs": 1520,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/039.png",
+      "atMs": 1560,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/040.png",
+      "atMs": 1600,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/taohua-taohua-lose/frames/041.png",
+      "atMs": 1640,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "pose": "master",
+      "pixelSha256": "c49d0e7671ee0b0f35db4041c3ac053331e72b0ec737324f8f3cc1630dc9c626",
+      "visiblePixelsAbove16": 80995,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        132,
+        405,
+        540
+      ],
+      "durationMs": 40
+    }
+  ],
+  "durationMs": 1680,
+  "loop": false,
+  "decodedFrames": 29,
+  "decodedDurationMs": 1680,
+  "timingBoundary": "25fps sample timestamps and decoded animation duration; no wall-clock playback measurement."
+}

@@ -1,0 +1,80 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/costumes/moon-poses/lose.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\moon-poses\\lose.png",
+      "sha256": "91904040ed7452f5ea3ee7b2749bfa8a9d15d0d4f5ebe3d8486204adf3d2ff21",
+      "record": "assets/characters/daotong/costumes/moon-poses/lose.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "c0361506bd907f340020a3b8de6d63e2af4a1259b30099625d73b9b3d23301f1"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/middle.png",
+  "sha256": "f56dbd664b841da4c46f72da459dfbade53d555b12a3f19cca981f44e2f5e75f",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-lose/middle.png",
+    "atMs": 480,
+    "sha256": "f56dbd664b841da4c46f72da459dfbade53d555b12a3f19cca981f44e2f5e75f",
+    "pose": "lose",
+    "pixelSha256": "a49e67740cee7d1abc291141e078ff06943a2d0f26514bc0a986dad8219757ca",
+    "visiblePixelsAbove16": 77631,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      71,
+      137,
+      417,
+      543
+    ]
+  },
+  "atMs": 480,
+  "exactDrawSourceCheck": {
+    "atMs": 480,
+    "pixelSha256": "a49e67740cee7d1abc291141e078ff06943a2d0f26514bc0a986dad8219757ca",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/daotong/costumes/moon-poses/lose.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

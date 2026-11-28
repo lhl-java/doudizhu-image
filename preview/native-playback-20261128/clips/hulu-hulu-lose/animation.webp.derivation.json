@@ -1,0 +1,748 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\hulu\\master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "record": "assets/characters/hulu/master.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "8df2fe94888c382618c08a4c7d3bc3b35c1b6744a64bc99ea8bf3c5e71b24706"
+    },
+    {
+      "file": "assets/characters/hulu/lose.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\hulu\\lose.png",
+      "sha256": "35850b8b42fb029b3fb57e985a7b71009b302e9ff05303cf65eda75f118f555d",
+      "record": "assets/characters/hulu/lose.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "70997f9c618cd809aaff6357cdf9e372074e876a9edeb2a6fa7af12db0b05b58"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/animation.webp",
+  "sha256": "b380ae31d6ad62a2a340f29fad507842b8feb8ca60b87192e86df33d5dd0e399",
+  "width": 480,
+  "height": 600,
+  "format": "WEBP",
+  "encoding": {
+    "library": "Pillow",
+    "version": "12.2.0",
+    "quality": 88,
+    "method": 4,
+    "lossless": false,
+    "exact": true,
+    "minimize_size": true,
+    "resize": false
+  },
+  "operation": "Native Canvas actual player PNG samples encoded as an animated WebP; lossy preview, not a source-art replacement.",
+  "sourceFrameMetadata": [
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/000.png",
+      "atMs": 0,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/001.png",
+      "atMs": 40,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/002.png",
+      "atMs": 80,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/003.png",
+      "atMs": 120,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/004.png",
+      "atMs": 160,
+      "sha256": "daac3261019a84f88f2813719d5590a7a1bdf49a1b1dd69f38c5e3e298ad2037",
+      "pose": "lose",
+      "pixelSha256": "de4c668594312bd54af0b21a566efebcec9968dcbc5bab340cda65046154d8e3",
+      "visiblePixelsAbove16": 86044,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        136,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/005.png",
+      "atMs": 200,
+      "sha256": "69fd8a1f946e1ec7a1a583b24d2fd9a73296adff17063dbda705897864c5e821",
+      "pose": "lose",
+      "pixelSha256": "346bb4f726e9669b286e505dfa5b0e7a9ad4b4bd78d209066655e45ce343bfd3",
+      "visiblePixelsAbove16": 85993,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        136,
+        406,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/006.png",
+      "atMs": 240,
+      "sha256": "56a81ee5b843d776a43f369a7d10703e7284a3434470b744b12f7c7b7cadf4d4",
+      "pose": "lose",
+      "pixelSha256": "3319dbad0cd02bb2a7603744f08fdf63df0f5aa330ce23e6539f7aba19bcdb96",
+      "visiblePixelsAbove16": 85884,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        137,
+        406,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/007.png",
+      "atMs": 280,
+      "sha256": "dba5a383581b8954ce25862daf59ba701199d3012bfb416a1c3cc28392e712fe",
+      "pose": "lose",
+      "pixelSha256": "406ac4f28fb9644841b8aeb4755639fcd8546ed8c9bf8eb97c56228ce3e2f40b",
+      "visiblePixelsAbove16": 85776,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        138,
+        406,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/008.png",
+      "atMs": 320,
+      "sha256": "d8ec811350b8279f56280202fe1b79dbf4246ba67f7a089ca7f3436ee0c1a768",
+      "pose": "lose",
+      "pixelSha256": "7ed69af9bd7fc52991bc727e76f62707ae5f9bb74d7f5e0334dffe311793a23d",
+      "visiblePixelsAbove16": 85669,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        138,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/009.png",
+      "atMs": 360,
+      "sha256": "c4d5cd05a79f39d8b4f833d69e3bf962c12ff4fae8eb198268bcfc502e0db535",
+      "pose": "lose",
+      "pixelSha256": "b382fd321510dbc1f0c2199e2efd7676aa76f37ca79a597aca5788e7409559e2",
+      "visiblePixelsAbove16": 85530,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        139,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/010.png",
+      "atMs": 400,
+      "sha256": "5d4eac5819df8aba936670fb92b0b7c6766ce9c2a6955f7270c9cf0441986573",
+      "pose": "lose",
+      "pixelSha256": "052e9590f2a245b1d7890f9c53faa6d93f00e4d1db4b116580ebb3956fae9a0e",
+      "visiblePixelsAbove16": 85395,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        79,
+        140,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/011.png",
+      "atMs": 440,
+      "sha256": "bd928925ff1ae173b12d9f1582d3796c5e1b06318fb70f2bdfa4154182a50d54",
+      "pose": "lose",
+      "pixelSha256": "756595009eebcf7d056a3f1bda8c6c48ce4b5bf4e1a81b631cffcd241266ce4b",
+      "visiblePixelsAbove16": 85293,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        80,
+        141,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/012.png",
+      "atMs": 480,
+      "sha256": "753e347511624d2ed160001961768feb882a44a69a409a05edcf31695f423cfd",
+      "pose": "lose",
+      "pixelSha256": "c254d350defccc2f589bd0c4751a81e2bc8e6b479e0517e3a7c8fc5daa1b7407",
+      "visiblePixelsAbove16": 85264,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        80,
+        141,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/013.png",
+      "atMs": 520,
+      "sha256": "8e8b0983652b5277cb9aa76d9fcb129112f43df4738a64df3f826e3962f2c9f0",
+      "pose": "lose",
+      "pixelSha256": "f9059247e5dfd4c5f055b3e2ca8b4745b36e9581d821b0d670a7b33c47cb0b1e",
+      "visiblePixelsAbove16": 85232,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        81,
+        142,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/014.png",
+      "atMs": 560,
+      "sha256": "482972eae642ee8cf260058c4fe868893c5ee4d3c503c714199fd539c441f8db",
+      "pose": "lose",
+      "pixelSha256": "bc44226f1d9d0f2bf1547a1d1698900cd575afd2fc7d4e3efaa74d8846bddcf4",
+      "visiblePixelsAbove16": 85250,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        81,
+        141,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/015.png",
+      "atMs": 600,
+      "sha256": "5654b8305e9901a542155083d6c52db28124d1cc5f4c2ba91ce6235f9e040522",
+      "pose": "lose",
+      "pixelSha256": "bda3827d9b16a56d9a2a0d9dad26b4e8fcd57650507eb59872703168f60edfd2",
+      "visiblePixelsAbove16": 85281,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        80,
+        141,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/016.png",
+      "atMs": 640,
+      "sha256": "ab5066ac8ed598eb15c6a33229623f20e3c45f237debbd1d35173a888833ce64",
+      "pose": "lose",
+      "pixelSha256": "cbcfcc84c01e7c5419155ebe0a4b777a93a8a68dabc5175a7f69495e79e8a064",
+      "visiblePixelsAbove16": 85297,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        80,
+        141,
+        408,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/017.png",
+      "atMs": 680,
+      "sha256": "509bc6c4813e1454d90494e2670bec7739d1df86d773519ebc2c133384fe8ce2",
+      "pose": "lose",
+      "pixelSha256": "fa9673164f05530d76e1c80af150ff6bd40e0a5ec84cd9f228181b8257197dd4",
+      "visiblePixelsAbove16": 85354,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        80,
+        141,
+        407,
+        542
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/018.png",
+      "atMs": 720,
+      "sha256": "af059a8ea7676b1fefd20f9695eb35467ee50fd1a5c335a247e0c5b3ee5eae87",
+      "pose": "lose",
+      "pixelSha256": "0fbde2e59c196bfc8f8671f3514392052a65b53f0923083201dd11e253c3e1f5",
+      "visiblePixelsAbove16": 85405,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        79,
+        140,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/019.png",
+      "atMs": 760,
+      "sha256": "3f3fda4f743ed8f7185ebc66f908d2ba3730f95d71a15db54db3b84296326c74",
+      "pose": "lose",
+      "pixelSha256": "0dc5b6f0b9bae8eadca95a63cbd9b6ea1f3b5e210279bfa4c5e2ad0a261fbc35",
+      "visiblePixelsAbove16": 85515,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        139,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/020.png",
+      "atMs": 800,
+      "sha256": "a8e58f038176135e65c115dcba90dfb08c1a4bb7cf2cba4b5022f8bd5eb324a3",
+      "pose": "lose",
+      "pixelSha256": "898676e3221d67c6b600dab9f5894df250bb2c6ef3e8718b01c8e8bd81606c35",
+      "visiblePixelsAbove16": 85582,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        78,
+        139,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/021.png",
+      "atMs": 840,
+      "sha256": "d74ed13a1910c9fcf5cfdc896a05e7c3655c385935bfe29cdfa9c98d9eaeef0f",
+      "pose": "lose",
+      "pixelSha256": "aaea13ab6349fe44bacddfdb58cc80731e6c4555bc36ea9f12e75e3f847ec432",
+      "visiblePixelsAbove16": 85665,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        138,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/022.png",
+      "atMs": 880,
+      "sha256": "3c63504506add2442b6a7e8e20704b12674925d89dbf660d824f9d02822ffbf5",
+      "pose": "lose",
+      "pixelSha256": "414cbb558620ae8687cecb4b5ba7dcfce498a5caa854254f8f7f93f4a8c813d7",
+      "visiblePixelsAbove16": 85750,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        77,
+        138,
+        406,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/023.png",
+      "atMs": 920,
+      "sha256": "e4765ae5a74e5310523b64962752d9723ef2d1f54a6cdabe33ea5690c1918f84",
+      "pose": "lose",
+      "pixelSha256": "09b238e9a20f580fb72c0a7d8232f3b6ef3819fbec04f348fa47b486c752158f",
+      "visiblePixelsAbove16": 85835,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        76,
+        137,
+        406,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/024.png",
+      "atMs": 960,
+      "sha256": "968da2ee94c6107e74d810b04e6cc108495414939e020c772a37e7963ae80058",
+      "pose": "lose",
+      "pixelSha256": "2f4716dd749e97965001b57c597ea5d2d11ad9500fd579ed979b38b01725c3dc",
+      "visiblePixelsAbove16": 85881,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        137,
+        406,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/025.png",
+      "atMs": 1000,
+      "sha256": "e2236c47f3d230023ce8d892999f5394388cbc36eac73bebb086a7a44f7e3762",
+      "pose": "lose",
+      "pixelSha256": "65fac4b56835f7f3c00b67673eb7829233364c0706d9ca5c0142675126662c0d",
+      "visiblePixelsAbove16": 85934,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        136,
+        406,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/026.png",
+      "atMs": 1040,
+      "sha256": "9617835e0fbfbc55884b4af9d3014263c2c279a44d57e46477e677a058b7fd8a",
+      "pose": "lose",
+      "pixelSha256": "b562caa32908df8b79a02ffb3591e21a1a752a469d293216b0f30b962ad3df13",
+      "visiblePixelsAbove16": 86028,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        75,
+        136,
+        406,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/027.png",
+      "atMs": 1080,
+      "sha256": "022e4415e6429a6dce126226c713d7f7646a50cbb17a48eecaa4f4373ec04b14",
+      "pose": "lose",
+      "pixelSha256": "fbc9279b19045658cef7300eae025c460a1a3ff2a14dc9c5f8c41a5c2b918ea4",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        136,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/028.png",
+      "atMs": 1120,
+      "sha256": "d2f3f56e196f62f0df278831bd29562aeceafb2f12119ad6fcb5de037483992c",
+      "pose": "lose",
+      "pixelSha256": "9fd2787e0c328f4ac68fe39a74d6a9cf314356f0059553e3afba83ebcf814aa7",
+      "visiblePixelsAbove16": 86043,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/029.png",
+      "atMs": 1160,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/030.png",
+      "atMs": 1200,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/031.png",
+      "atMs": 1240,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/032.png",
+      "atMs": 1280,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/033.png",
+      "atMs": 1320,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/034.png",
+      "atMs": 1360,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/035.png",
+      "atMs": 1400,
+      "sha256": "8c93637f64a9af9822399544cdecced28edf965f49b3209aefbb40ed383d53e0",
+      "pose": "lose",
+      "pixelSha256": "21b2ab95557afc3cdf6c9b6852e36b92789b8e46e79f025e3a7c881311b0c5a3",
+      "visiblePixelsAbove16": 86050,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        74,
+        135,
+        405,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/036.png",
+      "atMs": 1440,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/037.png",
+      "atMs": 1480,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/038.png",
+      "atMs": 1520,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/039.png",
+      "atMs": 1560,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/040.png",
+      "atMs": 1600,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/hulu-hulu-lose/frames/041.png",
+      "atMs": 1640,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "pose": "master",
+      "pixelSha256": "df59d49ec20f0b989ddee16c2f5a87dde14e74b64c7b06f9f9a152712760b348",
+      "visiblePixelsAbove16": 91798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        132,
+        419,
+        540
+      ],
+      "durationMs": 40
+    }
+  ],
+  "durationMs": 1680,
+  "loop": false,
+  "decodedFrames": 29,
+  "decodedDurationMs": 1680,
+  "timingBoundary": "25fps sample timestamps and decoded animation duration; no wall-clock playback measurement."
+}

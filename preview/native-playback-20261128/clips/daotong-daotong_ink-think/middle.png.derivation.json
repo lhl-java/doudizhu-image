@@ -1,0 +1,80 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/costumes/ink.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\ink.png",
+      "sha256": "565a45196d14860bfcf5112f1c86550538a4faae511576cfb72481a214686ab3",
+      "record": "assets/characters/daotong/costumes/ink.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "8d0cd8e0da32b3255ec9af0b7bc8ba41d54354ed8c72fccc476a317e4f6c40ae"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 48,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/middle.png",
+  "sha256": "e14731331f716c57d8dfa09406697c216e8a51bbdc79517e0bfe060060a2334e",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/daotong-daotong_ink-think/middle.png",
+    "atMs": 960,
+    "sha256": "e14731331f716c57d8dfa09406697c216e8a51bbdc79517e0bfe060060a2334e",
+    "pose": "master",
+    "pixelSha256": "3167126cedecaf1b18beb52ad653583eddfa7316f75eb6f33afa78c1570c8b5c",
+    "visiblePixelsAbove16": 78711,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      65,
+      132,
+      397,
+      541
+    ]
+  },
+  "atMs": 960,
+  "exactDrawSourceCheck": {
+    "atMs": 960,
+    "pixelSha256": "3167126cedecaf1b18beb52ad653583eddfa7316f75eb6f33afa78c1570c8b5c",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/daotong/costumes/ink.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

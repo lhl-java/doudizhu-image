@@ -1,0 +1,748 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/costumes/festival.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\festival.png",
+      "sha256": "702667837115c219c4e24c5679ed741546cb8ea03c87ecf3020ebb737f985e19",
+      "record": "assets/characters/daotong/costumes/festival.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "0aee38a5ba1f8d82e9160440e20b8f299f016937828268c756c29ce7fc09ad85"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival-poses/win.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\festival-poses\\win.png",
+      "sha256": "bb23de87650487d143cc2d3641cc13b54afa01a2cbf8bc825ea8df442457c636",
+      "record": "assets/characters/daotong/costumes/festival-poses/win.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "1a12ee934ce482ebd02e33ece31ce9cc50696586d37295085dde910fa9e1428c"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/animation.webp",
+  "sha256": "7a1e0ba1c800db2f9927e1bbb1d15f7ab7beff10db035c7c25573a4c3eac401c",
+  "width": 480,
+  "height": 600,
+  "format": "WEBP",
+  "encoding": {
+    "library": "Pillow",
+    "version": "12.2.0",
+    "quality": 88,
+    "method": 4,
+    "lossless": false,
+    "exact": true,
+    "minimize_size": true,
+    "resize": false
+  },
+  "operation": "Native Canvas actual player PNG samples encoded as an animated WebP; lossy preview, not a source-art replacement.",
+  "sourceFrameMetadata": [
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/000.png",
+      "atMs": 0,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/001.png",
+      "atMs": 40,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/002.png",
+      "atMs": 80,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/003.png",
+      "atMs": 120,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/004.png",
+      "atMs": 160,
+      "sha256": "44da5bcfc533521c7de4aaa1f90b6c8f282b0eabb2aabf972294ec33f2218fa8",
+      "pose": "win",
+      "pixelSha256": "d0547088f836703cf14f97f69fb85967794a431613e4291ebe383a621bc93b98",
+      "visiblePixelsAbove16": 85589,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/005.png",
+      "atMs": 200,
+      "sha256": "41014f8f8398279924368841c36cee2aa5ffe1fc12c5db0d9737737ade06ff51",
+      "pose": "win",
+      "pixelSha256": "efd170c6dec155b0c332393e886714a3be2e0421b0ce0d9113ab2d41c561ad66",
+      "visiblePixelsAbove16": 85895,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        63,
+        130,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/006.png",
+      "atMs": 240,
+      "sha256": "e62bafbc0f8c00c6070385140eec4ace80c9cf9fffb9a13fd96e699bc7783f12",
+      "pose": "win",
+      "pixelSha256": "6e0d7780fbbdf85f34997ae75e91549864f918ba37c3fbb6b540688da25d09e4",
+      "visiblePixelsAbove16": 86250,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        63,
+        128,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/007.png",
+      "atMs": 280,
+      "sha256": "a0e11947225288ec3b97fe84ecd08f0e2210a052542e839990fe3583da9ff2f0",
+      "pose": "win",
+      "pixelSha256": "f8298a1dd7e4e78aaa8dbbc583d482c132d34964a7c23ee6783e1465918b9c47",
+      "visiblePixelsAbove16": 86704,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        126,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/008.png",
+      "atMs": 320,
+      "sha256": "5667bc2ee076aef2d29c75d1cd98dbd983006825f00641841ea856143e9c5505",
+      "pose": "win",
+      "pixelSha256": "8b4ae779e149d913356451811ec00f552286bd5859356ef78169d928ab8fa21e",
+      "visiblePixelsAbove16": 87098,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        61,
+        125,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/009.png",
+      "atMs": 360,
+      "sha256": "f7afa9149ffe131c0f22033c4a9118f7c9dc8248aef216c16cee7462ea8d84d7",
+      "pose": "win",
+      "pixelSha256": "5a02d761cc7d73c9a441b81d442a60ad39b8e31e86f4cd91193f3e0bd34f0709",
+      "visiblePixelsAbove16": 87385,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        123,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/010.png",
+      "atMs": 400,
+      "sha256": "9e85cfc8e6163d151798e53f58a516de08c86222c6a9f1fc272338dae49546a3",
+      "pose": "win",
+      "pixelSha256": "bf076edc2cfee96ddfb53c197b5f8779ecf0cffc325070da90e0e3deaecddc7d",
+      "visiblePixelsAbove16": 87503,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        122,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/011.png",
+      "atMs": 440,
+      "sha256": "5952792413b30ce0e5fee27e6bc24973c9c813614598652b97b879538135a8a5",
+      "pose": "win",
+      "pixelSha256": "090414b95602e803084f1efd4af2fb08beca4e4bea051a55e2c8f0c7410a8b3f",
+      "visiblePixelsAbove16": 87485,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        123,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/012.png",
+      "atMs": 480,
+      "sha256": "20c101c30d577e3ce39753ea26439517b7560e739b7281af3ad579cc2ccb0574",
+      "pose": "win",
+      "pixelSha256": "1a54ecf7e39f406ea17572957b436083d48ab821645016591ffa5854b7c049fb",
+      "visiblePixelsAbove16": 87410,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        123,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/013.png",
+      "atMs": 520,
+      "sha256": "dca9b5c7f6fbf3fd11189733e5ba4f5f11416eefff41fc84d74c0b967c5dc8e2",
+      "pose": "win",
+      "pixelSha256": "c2df4a48bdc572bcf9d466da709e7bd6a04404d63198819403ba36453f17c208",
+      "visiblePixelsAbove16": 87331,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        124,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/014.png",
+      "atMs": 560,
+      "sha256": "b2d4c5c62bb1fb6fa60286e9d6d6ac87debd8c71cf784fc9d85cfc64a6cf4feb",
+      "pose": "win",
+      "pixelSha256": "3fae03645e0a0f283f4f7c196eb716658d296b7d5990e99dc36385b49ff290a6",
+      "visiblePixelsAbove16": 87173,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        60,
+        124,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/015.png",
+      "atMs": 600,
+      "sha256": "173ebeab2c73e53337e645611d6d5347ea73e194597a8651ef801fe7b3999ab2",
+      "pose": "win",
+      "pixelSha256": "593fe8c89dce2185c1b71fbdfa130828dcf500dc56b755d2ffbb1c11cab9c0d8",
+      "visiblePixelsAbove16": 87078,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        61,
+        125,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/016.png",
+      "atMs": 640,
+      "sha256": "c22e24bd65acb450379e791fa016b7f70abb3d23a674a7bedb1f00e608057e6c",
+      "pose": "win",
+      "pixelSha256": "7e43232ff7ced3a40473f9bd801b6e063f885d3a6ceebd4ba610aa641cc96789",
+      "visiblePixelsAbove16": 86913,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        61,
+        125,
+        413,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/017.png",
+      "atMs": 680,
+      "sha256": "a89692a08f5920fd5c7be48b09843f35bcb679e5346ea9bd563b94c53e5f1038",
+      "pose": "win",
+      "pixelSha256": "91bc5110f55d397d1239cdec546c615a0e9a0140a1a5ece1ffe636a5cee1988e",
+      "visiblePixelsAbove16": 86767,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        61,
+        126,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/018.png",
+      "atMs": 720,
+      "sha256": "f229fbf6f1d0b0de145d68a94ca72f959e8ba1989dfd309d0a9e0867d61fdfaa",
+      "pose": "win",
+      "pixelSha256": "a5808648e4d3a77f2c2f330da99df6ec786021dd4988d18440684f816d4cb5e8",
+      "visiblePixelsAbove16": 86554,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        127,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/019.png",
+      "atMs": 760,
+      "sha256": "3c41557982aaac7f715078240761b884ad9909209059a59a60366b43ab51d775",
+      "pose": "win",
+      "pixelSha256": "7f98603561bce767b49edaa2a82889eada3052bfc0ff477150c8365421750d33",
+      "visiblePixelsAbove16": 86432,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        62,
+        128,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/020.png",
+      "atMs": 800,
+      "sha256": "d0428f1e8add268ee23518d5790eaff78d114c9e1a2ee395be32fb5f5b5acdb6",
+      "pose": "win",
+      "pixelSha256": "517444ce88d709957ce240c6dbbbf8594061b836f608b36f41a3417020e36eed",
+      "visiblePixelsAbove16": 86228,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        63,
+        129,
+        414,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/021.png",
+      "atMs": 840,
+      "sha256": "bb06f8cb61d968f1ab346bb1002e670d962dd5e68abad3bd36aa9dbeac2a8e79",
+      "pose": "win",
+      "pixelSha256": "fe5cbe93d0c0d8fb7822b7ebd8bbc3e2da9fe6d8bba07ff5874d6f3390689a78",
+      "visiblePixelsAbove16": 86064,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        63,
+        129,
+        415,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/022.png",
+      "atMs": 880,
+      "sha256": "27ed45f7fab61355bfa58dd13a31f5ce29a29a8d72545edb538a17ae04dcd29d",
+      "pose": "win",
+      "pixelSha256": "f26ddca3c5933c36d5411c3fab6a0376cff2124507a07bfaa2bd8d7b3dfb95a0",
+      "visiblePixelsAbove16": 85914,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        63,
+        130,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/023.png",
+      "atMs": 920,
+      "sha256": "d1a832c059d3adeea6fc0941be8009b05467f0f8a0c0d4a9be6a2efe2014bf5d",
+      "pose": "win",
+      "pixelSha256": "99ed53aba2c0025813df10d480084748b6b3ed8540f87d183e802e619a11aa3b",
+      "visiblePixelsAbove16": 85820,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/024.png",
+      "atMs": 960,
+      "sha256": "e5fa5bdb11bb5ffb9cb9e02107833fb9de7da6b80b4779ecf5051e053e6ab51f",
+      "pose": "win",
+      "pixelSha256": "24eb6a5c6e4d209454cda57768b715e03b9e6cf7e760abe6881f72e9967e5434",
+      "visiblePixelsAbove16": 85664,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/025.png",
+      "atMs": 1000,
+      "sha256": "4e25174bbcffdcf7bb4a7394fbd5eb8c7d62e0f389639488cd8d4d04aee5eeb6",
+      "pose": "win",
+      "pixelSha256": "1c3a07a26019771c8e24a32ff3a6e3a0ba3af4b673775ec74c6a6ef9025f0328",
+      "visiblePixelsAbove16": 85543,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        415,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/026.png",
+      "atMs": 1040,
+      "sha256": "43e117dbd2211433b8b4c9c5cd54392464f71fde9015d66f83c8853603029833",
+      "pose": "win",
+      "pixelSha256": "7ffd835e3f8ad1574c8ad25d596994d6ae7ac727aa417dd948632e625f0c10d0",
+      "visiblePixelsAbove16": 85516,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/027.png",
+      "atMs": 1080,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/028.png",
+      "atMs": 1120,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/029.png",
+      "atMs": 1160,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/030.png",
+      "atMs": 1200,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/031.png",
+      "atMs": 1240,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/032.png",
+      "atMs": 1280,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/033.png",
+      "atMs": 1320,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/034.png",
+      "atMs": 1360,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/035.png",
+      "atMs": 1400,
+      "sha256": "f09771ead71246375e77149e210b8c43b53de2274fb3c3856d1d3d4ae5a37947",
+      "pose": "win",
+      "pixelSha256": "c57308067fd4be3138e1f677b7c876ca589535aad9b851a018295d1a79b955fb",
+      "visiblePixelsAbove16": 85519,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        132,
+        416,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/036.png",
+      "atMs": 1440,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/037.png",
+      "atMs": 1480,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/038.png",
+      "atMs": 1520,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/039.png",
+      "atMs": 1560,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/040.png",
+      "atMs": 1600,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_festival-win/frames/041.png",
+      "atMs": 1640,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "pose": "master",
+      "pixelSha256": "47023774829679c7e106de51564d6e50c223f6770b7d169008c999c53e919356",
+      "visiblePixelsAbove16": 79100,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    }
+  ],
+  "durationMs": 1680,
+  "loop": false,
+  "decodedFrames": 27,
+  "decodedDurationMs": 1680,
+  "timingBoundary": "25fps sample timestamps and decoded animation duration; no wall-clock playback measurement."
+}

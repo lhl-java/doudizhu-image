@@ -56,6 +56,23 @@ check(not font['targetGlyphCoverageVerified'] and not font['downloadedFonts'],'f
 for file,key,value in [('docs/RUNTIME_INTEGRATION_VALIDATION.json','status','passed_static_and_mock_execution'),('docs/CHARACTER_PLAYER_VALIDATION_20261127.json','status','passed_node_lifecycle_checks'),('docs/STATE_SEMANTICS_VALIDATION_20261127.json','status','passed_node_state_semantics')]:
     r=read(file);check(r[key]==value,'current_simulation_report',file)
 check(status['userArtApproval'] is False and status['productionRuntimeVerified'] is False and status['wholeGameArtCompletion'] is False,'approval_boundary','no synthetic visual/client approval')
+native=read('preview/native-playback-20261128/manifest.json')
+check(native['counts']=={'uniqueClips':40,'reviewCases':45,'rawFrames':1568,'nativePngKeys':120},'native_offline_coverage',native['counts'])
+for e in native['inputEvidence']+native['artifacts']+[native['player'],native['renderScript'],native['packScript'],native['keySourceAuditScript']]:check(digest(e['file'])==e['sha256'],'native_evidence_hash',e['file'])
+key_sources=read(native['keySourceReport']['file']);key_cases={c['id']:c for c in key_sources['cases']}
+check(key_sources['keysChecked']==120 and key_sources['status']=='passed_exact_key_source_checks_pending_user_review','native_key_source_audit',key_sources['status'])
+for c in native['cases']:
+    for name,key in c['keyframes'].items():
+        derived=read(key['derivation']);expected=key_cases[c['id']]['keyframes'][name]['rasterInputFiles']
+        check(sorted(x['file'] for x in derived['rasterInputs'])==sorted(expected),'per_image_actual_sources',key['file'])
+check(native['userArtApproval'] is False and native['browserOrGuiUsed'] is False and native['wallClockPlaybackMeasured'] is False,'native_acceptance_boundary','offline pixels are not browser/real-speed/user acceptance')
+native_page=ROOT/'preview/native-playback-20261128/index.html';native_links=Links();native_links.refs=[];native_links.feed(native_page.read_text(encoding='utf-8'))
+for tag,href in native_links.refs:
+    u=urlsplit(href)
+    if u.scheme or u.netloc or not u.path:continue
+    p=(native_page.parent/unquote(u.path)).resolve();check(p.is_relative_to(ROOT) and p.is_file(),'native_gallery_link',href)
+applicability=read('docs/EVIDENCE_APPLICABILITY_20261128.json')
+check(not applicability['historicalMotion']['artifactErrors'] and applicability['userArtApproval'] is False,'historical_evidence_boundary','original versions only, no current display approval')
 report={'schemaVersion':1,'validatedAt':datetime.now(timezone.utc).isoformat(),'status':'passed_static_checks_pending_user_visual_review' if not errors else 'failed_static_checks','browserOrGuiUsed':False,'visualPass':False,'userArtApproval':False,'targetClientVerified':False,'checks':counts,'errors':errors,'reviewCoverage':{'screens':len(deep_bases),'states':len(deep_states),'motionLinks':len(actions),'fxLinks':len(fx),'adoptedArtFiles':len(gallery)},'method':'Current source SHA256, local HTML links and exact query targets, adopted asset set equality, font requirement hashes and existing deterministic Node reports. No browser/layout/rasterization/real-time or client approval.'}
 (ROOT/'docs/CURRENT_ART_STATIC_VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(report,ensure_ascii=False,indent=2))

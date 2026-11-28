@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "passed_offline_package_checks_pending_user_review",
+  "browserOrGuiUsed": false,
+  "visualPass": false,
+  "userArtApproval": false,
+  "uniqueClips": 40,
+  "reviewCases": 45,
+  "rawFrames": 1568,
+  "nativePngKeys": 120,
+  "artifactHashesChecked": 323,
+  "timingAndDecodeChecks": 40,
+  "errors": [],
+  "totalBytes": 109650162
+}

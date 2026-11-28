@@ -1,0 +1,98 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\hulu\\master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "record": "assets/characters/hulu/master.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "8df2fe94888c382618c08a4c7d3bc3b35c1b6744a64bc99ea8bf3c5e71b24706"
+    },
+    {
+      "file": "assets/characters/hulu/expressions/thinking.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\hulu\\expressions\\thinking.png",
+      "sha256": "c794dc94fa693ef529a6e0489b4d893d1572b9996c4e754d0f9b71dee03c289e",
+      "record": "assets/characters/hulu/expressions/thinking.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "25a272d097e67df6e4f4acbfb0199f2a93f2d5e3deb9c17f736b966e3967839d"
+    },
+    {
+      "file": "assets/ui/controls/avatar-frame.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\ui\\controls\\avatar-frame.png",
+      "sha256": "14dca6eb2f735d820480ffb2c1dc17c6e4b19356a45d0b90940afb452cfdcdb3",
+      "record": "assets/ui/controls/avatar-frame.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "bca6d83aef54c94ba250bca2cad79bbc3e0284e0f2bd22b21ba6e5d187c16127"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 48,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/hulu-hulu-think/middle.png",
+  "sha256": "a10cfeb49622ba1851d4accb942d1e2d64beef9b283b094f234cc822a6da4ba6",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/hulu-hulu-think/middle.png",
+    "atMs": 960,
+    "sha256": "a10cfeb49622ba1851d4accb942d1e2d64beef9b283b094f234cc822a6da4ba6",
+    "pose": "master",
+    "pixelSha256": "b368c7a205a70cdc0af32e1940d5674816a94b4c6a89c40106f3c15effd454c2",
+    "visiblePixelsAbove16": 98871,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      52,
+      30,
+      452,
+      541
+    ]
+  },
+  "atMs": 960,
+  "exactDrawSourceCheck": {
+    "atMs": 960,
+    "pixelSha256": "b368c7a205a70cdc0af32e1940d5674816a94b4c6a89c40106f3c15effd454c2",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/hulu/expressions/thinking.png",
+      "assets/characters/hulu/master.png",
+      "assets/ui/controls/avatar-frame.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

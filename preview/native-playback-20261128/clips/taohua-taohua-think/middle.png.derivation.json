@@ -1,0 +1,98 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/taohua/master.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\taohua\\master.png",
+      "sha256": "06bec073cdcec9d47c9da586168e229c74f2d3c72deb5ae91e1509db378cace3",
+      "record": "assets/characters/taohua/master.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "7478a1cbf4c67598eee603c5e540f98dda95627edf44c767955e165eb4ccb67e"
+    },
+    {
+      "file": "assets/characters/taohua/expressions/thinking.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\taohua\\expressions\\thinking.png",
+      "sha256": "2276475395e7693f8eee3dff882d1984a6a66b0405dcfb6652f5d1e5ae84f009",
+      "record": "assets/characters/taohua/expressions/thinking.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "e850f0659d8367da0d4fdade093760d16a5815465b664328c7df1e4477506f3d"
+    },
+    {
+      "file": "assets/ui/controls/avatar-frame.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\ui\\controls\\avatar-frame.png",
+      "sha256": "14dca6eb2f735d820480ffb2c1dc17c6e4b19356a45d0b90940afb452cfdcdb3",
+      "record": "assets/ui/controls/avatar-frame.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "bca6d83aef54c94ba250bca2cad79bbc3e0284e0f2bd22b21ba6e5d187c16127"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 48,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/taohua-taohua-think/middle.png",
+  "sha256": "d4af0fbabbe90f445f9a32bd1d25f276e7617eb5b1513a7121a7c002683b610a",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/taohua-taohua-think/middle.png",
+    "atMs": 960,
+    "sha256": "d4af0fbabbe90f445f9a32bd1d25f276e7617eb5b1513a7121a7c002683b610a",
+    "pose": "master",
+    "pixelSha256": "b7058f3d76d19cccb07c8366992a3722f2f81341063bcce30504cfb5c6e164bf",
+    "visiblePixelsAbove16": 87187,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      70,
+      30,
+      445,
+      540
+    ]
+  },
+  "atMs": 960,
+  "exactDrawSourceCheck": {
+    "atMs": 960,
+    "pixelSha256": "b7058f3d76d19cccb07c8366992a3722f2f81341063bcce30504cfb5c6e164bf",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/taohua/expressions/thinking.png",
+      "assets/characters/taohua/master.png",
+      "assets/ui/controls/avatar-frame.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

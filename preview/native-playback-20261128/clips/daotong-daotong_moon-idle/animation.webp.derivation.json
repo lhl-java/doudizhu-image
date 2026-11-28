@@ -1,0 +1,708 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/costumes/moon.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\moon.png",
+      "sha256": "422d2320b6d2c4420a098c1f99efe51d5ff0456adf059b7c5b2052dc8f50fd27",
+      "record": "assets/characters/daotong/costumes/moon.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "286104387e7326090111f67e979f424ffd77181c9d7d09d07e77611bcb84f849"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 40,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/animation.webp",
+  "sha256": "2fcddc6d49ef8aecbdb827bd054189fa54ec6c44ba140acfebf33bc3194d8bad",
+  "width": 480,
+  "height": 600,
+  "format": "WEBP",
+  "encoding": {
+    "library": "Pillow",
+    "version": "12.2.0",
+    "quality": 88,
+    "method": 4,
+    "lossless": false,
+    "exact": true,
+    "minimize_size": true,
+    "resize": false
+  },
+  "operation": "Native Canvas actual player PNG samples encoded as an animated WebP; lossy preview, not a source-art replacement.",
+  "sourceFrameMetadata": [
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/000.png",
+      "atMs": 0,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "pose": "master",
+      "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+      "visiblePixelsAbove16": 78661,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/001.png",
+      "atMs": 40,
+      "sha256": "43bdee2ddf1d335c1d0db1396fd2b0618e4492a7557040dc21bb37aa9b9f94cb",
+      "pose": "master",
+      "pixelSha256": "b46b3f135a71a284babfb2492a0bcffa6f9a3636e4a4de636f0b7f47751ba93e",
+      "visiblePixelsAbove16": 78677,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/002.png",
+      "atMs": 80,
+      "sha256": "7eb7ff778b4a7478b30cc2c864e018e3cd426bfe7f50dd2700cc3f068327cc2f",
+      "pose": "master",
+      "pixelSha256": "7c0f56bbb8ae8b9934794128e8e0958219f81c5d8742b4cdf7c0a6928c914077",
+      "visiblePixelsAbove16": 78702,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/003.png",
+      "atMs": 120,
+      "sha256": "309d9bd00cb6b9adf0c3c0d6b57dbfe6cc7be17d84e1e70305476bd056ea6796",
+      "pose": "master",
+      "pixelSha256": "005f056edbe6a327ebcc87053f22ad98f8bd4ce37b0f83a939add4052c8029bb",
+      "visiblePixelsAbove16": 78751,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/004.png",
+      "atMs": 160,
+      "sha256": "d25b494cfdf1a86830d9b2196d67e52122b4f80400e3567d2c6f4ca9ca645028",
+      "pose": "master",
+      "pixelSha256": "2be31e7f52fb26d6e6a05183d307b541f4e4799cc1876ed38b67f2b3e73085d0",
+      "visiblePixelsAbove16": 78798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/005.png",
+      "atMs": 200,
+      "sha256": "c400c565c59b9e858a086f6f89b8172b4ab58dc58b408c4173ec38ec90c2beb7",
+      "pose": "master",
+      "pixelSha256": "3843bea25a6eb1241ec529913d80e62b8a88f00a0bd69f9cae0a9002e4a25ba3",
+      "visiblePixelsAbove16": 78898,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        130,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/006.png",
+      "atMs": 240,
+      "sha256": "de1a9030ac0d6c7839d82ba32b3540fe2ee519a9ccfc39b5baf272c8b90473ee",
+      "pose": "master",
+      "pixelSha256": "86ddb2173f5a5b77b3cb1401c8a1bfc19412972a8a2beba1de1f3e4a3d3230bf",
+      "visiblePixelsAbove16": 78933,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        130,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/007.png",
+      "atMs": 280,
+      "sha256": "a28ca2ce59755c44ad007ff2122e70b893a730760f1e8ea67a32ae10b091c9a1",
+      "pose": "master",
+      "pixelSha256": "ab668ed2f868ac6ce10c598efea219bc0bc87380385f1b03c21c7e2dc8fa7bfb",
+      "visiblePixelsAbove16": 79021,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        129,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/008.png",
+      "atMs": 320,
+      "sha256": "6e567f3a9f552fbaeafc9332440b78caacc075ad236685e153a2a5923d0bd69a",
+      "pose": "master",
+      "pixelSha256": "f4003f7ca2aa7035b936c493984771f6d9f23c0d53a5c651175990165cdd0460",
+      "visiblePixelsAbove16": 79088,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        129,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/009.png",
+      "atMs": 360,
+      "sha256": "143026958397eebd7fe70c44ec0eb2d231e3fee8b1cd429fb6b2d7775876a5ff",
+      "pose": "master",
+      "pixelSha256": "cb2b83846545a6fa0ebb589611dcb4d6d1a3c0c242d3f1ec4e7d406d78f00794",
+      "visiblePixelsAbove16": 79246,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        128,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/010.png",
+      "atMs": 400,
+      "sha256": "9c645a41ed3bf36e6641f642c833588ab87c67c3c7c40f4cf420e1e5d7107520",
+      "pose": "master",
+      "pixelSha256": "f6892d76fed991c51ee99d8270b03e3365703d4aeff09a18fbbc19a7cb6ff78a",
+      "visiblePixelsAbove16": 79293,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        128,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/011.png",
+      "atMs": 440,
+      "sha256": "9be9bbc6d99f3ff9475f3b7bc41dce0ccd56405d0853a469e690e6d69c5fd747",
+      "pose": "master",
+      "pixelSha256": "bdfb9f4a50bee3fca94d113ce7cebfcde4cbcbf3d941cc117e566531afe08545",
+      "visiblePixelsAbove16": 79411,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        127,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/012.png",
+      "atMs": 480,
+      "sha256": "a29207e7e4fb5f087ba61bc260b3f0301ba65e7e64c03bb9b3ea3758cd04d674",
+      "pose": "master",
+      "pixelSha256": "8ae73e704d87c15f1a8697b70cf9107558704599faf9621e414fbd5c36dcba93",
+      "visiblePixelsAbove16": 79469,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        127,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/013.png",
+      "atMs": 520,
+      "sha256": "1243fc5d1140e5782524183e7f9512d7b7c3ead7a05d08afa07a4e9e53838255",
+      "pose": "master",
+      "pixelSha256": "257912f8e45f5633c63d4ee6e403ce7e90d3c29474e4155830ea77ed38da9de2",
+      "visiblePixelsAbove16": 79564,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        126,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/014.png",
+      "atMs": 560,
+      "sha256": "0aed25ca371793dc2e21d0dfc34010c8b4721b593ab88d55f772fd7c07c76e9d",
+      "pose": "master",
+      "pixelSha256": "3b5b0c16b0133771f2f6d2177a31f6c9e2e61e8ae1999c171a161bfc58a9f6e0",
+      "visiblePixelsAbove16": 79660,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        126,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/015.png",
+      "atMs": 600,
+      "sha256": "e0068862fce78cc5243a305c979576e855f9633d0e7b4b56b6b16a55bd72af14",
+      "pose": "master",
+      "pixelSha256": "f0f8d0c3a809553a8950159a2f829c9889075668bec282544b27426183058856",
+      "visiblePixelsAbove16": 79723,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        125,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/016.png",
+      "atMs": 640,
+      "sha256": "ec3d7dcfa212f3c04f242d2d937869ef9b57f1c77031b3913c13abb7a8d15c26",
+      "pose": "master",
+      "pixelSha256": "6a8fa1fd254af643958bb916e9c5757fc2f7f59c52555d08418f2385f668e15b",
+      "visiblePixelsAbove16": 79788,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        125,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/017.png",
+      "atMs": 680,
+      "sha256": "9b4e7b002507cb26b256cfc98a961b89c2d1ecdde436857348ffd59c336dc72e",
+      "pose": "master",
+      "pixelSha256": "db31f7b1cf5af7e372b971fad490a6ba7dcaf9a29b8151f44b50fb5b1caba367",
+      "visiblePixelsAbove16": 79853,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/018.png",
+      "atMs": 720,
+      "sha256": "9ac308e638bca28e77ef1a80529923ab16018be5262a28295e6f8e1f289b4d35",
+      "pose": "master",
+      "pixelSha256": "60f420dd6404911b226e77d5f780a28371ebc641a14d96d1eac4d96daba8dc54",
+      "visiblePixelsAbove16": 79874,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/019.png",
+      "atMs": 760,
+      "sha256": "81cf5da60b5ce49e9ec8034fb69d60d38f5772f40226a9353dd11f1689c7cb81",
+      "pose": "master",
+      "pixelSha256": "7bd98871267dd92df34c6e719d9dfd050d8cea09444d4b4db40b08cf6222e66c",
+      "visiblePixelsAbove16": 79909,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/020.png",
+      "atMs": 800,
+      "sha256": "04638feb9eae0b139dfd28223b2de44dbed1c5f3b2281551039d457d5465922e",
+      "pose": "master",
+      "pixelSha256": "421bd8bccdddef14a4c929d5f859d35c92e329603259e57ca191325a657a0684",
+      "visiblePixelsAbove16": 79917,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        537
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/021.png",
+      "atMs": 840,
+      "sha256": "ddb493c90dbab652558e842e77199db50acc219f57a385215dd67bb7c3149021",
+      "pose": "master",
+      "pixelSha256": "fe2eec63101e948210f60dd8160aeaff6bf6af8dc9ab1cbb85b93cfbbe0fad66",
+      "visiblePixelsAbove16": 79912,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/022.png",
+      "atMs": 880,
+      "sha256": "12c5fac2e44025f1b0f71d766597d89c994103fcc6a2d557e2eeecfcc5c3de50",
+      "pose": "master",
+      "pixelSha256": "a384e1df43ee22d8b589288e9b5222ed517f02de5bda7f8c0f2411572642c988",
+      "visiblePixelsAbove16": 79856,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        124,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/023.png",
+      "atMs": 920,
+      "sha256": "31ba38d9aa33d04e48667ec3079abdba9e5ae3c0f7c11131b97ce41e4010cf38",
+      "pose": "master",
+      "pixelSha256": "ab7adcc3dff0d4fec016d20ed1ee2805b09c0053b923cd58ea44260f44b7c2b7",
+      "visiblePixelsAbove16": 79831,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        125,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/024.png",
+      "atMs": 960,
+      "sha256": "32b444d52f1d995fc43b5b06ecdd030622cd080762f3bf18605be8b55ff2000e",
+      "pose": "master",
+      "pixelSha256": "f7000d18eac18844539d6d30b12671f8227ed715ce17af016843e879ac9aee9d",
+      "visiblePixelsAbove16": 79735,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        125,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/025.png",
+      "atMs": 1000,
+      "sha256": "ccf474b5ae88b8c4e5695eadc4031e3efdfbee6367a3d270daa6d281196417d9",
+      "pose": "master",
+      "pixelSha256": "48d47a6c500aa252cd25f53114699fa24d91285a6565ca7a9aeb4570cc9c16f9",
+      "visiblePixelsAbove16": 79692,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        125,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/026.png",
+      "atMs": 1040,
+      "sha256": "d1d6d92282256699449ee65da162b54df28ce84e5764b03b98dfc1a2017b402f",
+      "pose": "master",
+      "pixelSha256": "ae5fe81ce1f86aa239bc21a8916b106a36fc8895b87f86bbae4178e8d6f1050d",
+      "visiblePixelsAbove16": 79571,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        126,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/027.png",
+      "atMs": 1080,
+      "sha256": "a29207e7e4fb5f087ba61bc260b3f0301ba65e7e64c03bb9b3ea3758cd04d674",
+      "pose": "master",
+      "pixelSha256": "8ae73e704d87c15f1a8697b70cf9107558704599faf9621e414fbd5c36dcba93",
+      "visiblePixelsAbove16": 79469,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        127,
+        408,
+        538
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/028.png",
+      "atMs": 1120,
+      "sha256": "868153ecc2aaebdf70f484e3b8fdacf83b26170a94998c8b75d1325a7168dcc5",
+      "pose": "master",
+      "pixelSha256": "38bd984258b5fd59b678a2f25ca19d3f9cd58749701f98dccab471aa39528985",
+      "visiblePixelsAbove16": 79389,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        127,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/029.png",
+      "atMs": 1160,
+      "sha256": "713b9fa0db3804e58c751ca0ccbf461cbe9c38fd843f8c79e10aba1f8916e3c2",
+      "pose": "master",
+      "pixelSha256": "9899b42ffacafe5060dc63c01783f7545eb073e0fdfa8c0d3e0a9bf5fb462a96",
+      "visiblePixelsAbove16": 79261,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        128,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/030.png",
+      "atMs": 1200,
+      "sha256": "a94aa15a514dd94d4cf5005526a2c636a471c940521ce4c737d408af2d6594de",
+      "pose": "master",
+      "pixelSha256": "2662427816a4978515ce3d01e4bedd84ddf94cfdfb1e83596549df3403722f13",
+      "visiblePixelsAbove16": 79188,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        129,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/031.png",
+      "atMs": 1240,
+      "sha256": "671b4485eb1b27d5dbe6d929159dc74187e9af2cbd2a391a3a42e8aa6904f8ea",
+      "pose": "master",
+      "pixelSha256": "a47a3c0bb0ece64c2d8be15614efd0cf5f4ccfea822e1b683b712286124a409f",
+      "visiblePixelsAbove16": 79067,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        72,
+        129,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/032.png",
+      "atMs": 1280,
+      "sha256": "51140ed0c10f72b7b2293655adbf38e401519d1e1dadab28faf89555b5635022",
+      "pose": "master",
+      "pixelSha256": "001546b0289019c2957d07b02733935bcbd5905e864e604ae3f5aa5553554523",
+      "visiblePixelsAbove16": 78960,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        130,
+        408,
+        539
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/033.png",
+      "atMs": 1320,
+      "sha256": "b40f587f7bec929f528fc7d28553ee54e71253f7e6edbda0905d431b66871149",
+      "pose": "master",
+      "pixelSha256": "1170571b4e1e50dbdb2146a40810772659d51877892705827b8570df89ed8447",
+      "visiblePixelsAbove16": 78903,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        130,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/034.png",
+      "atMs": 1360,
+      "sha256": "d25b494cfdf1a86830d9b2196d67e52122b4f80400e3567d2c6f4ca9ca645028",
+      "pose": "master",
+      "pixelSha256": "2be31e7f52fb26d6e6a05183d307b541f4e4799cc1876ed38b67f2b3e73085d0",
+      "visiblePixelsAbove16": 78798,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/035.png",
+      "atMs": 1400,
+      "sha256": "d7cff1d12d9d19eeef0905083c9fecb9838bf16237c72d47257212a0f30ad807",
+      "pose": "master",
+      "pixelSha256": "56f4fb513c2e38b4541028eb24a9a57ee91f479fc4602496e6400a7663a51fc4",
+      "visiblePixelsAbove16": 78740,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/036.png",
+      "atMs": 1440,
+      "sha256": "4bb1717735c64cc09c892fdd28defcecc65955d402cc19566747e757d1c8c7d5",
+      "pose": "master",
+      "pixelSha256": "eafb94f38adb3a53c7a63e6486da9ad787e457551bddc6b00a0ce209b6f52852",
+      "visiblePixelsAbove16": 78689,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/037.png",
+      "atMs": 1480,
+      "sha256": "65ac71726b8e60fd94a32d8bb40e4edab9e3af89a61712d2ffe6253ab8eb08a6",
+      "pose": "master",
+      "pixelSha256": "e33f4d57b6d4a3ea12e1bb9172824e436545b37705769adb49133bdc57d42f7d",
+      "visiblePixelsAbove16": 78670,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/038.png",
+      "atMs": 1520,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "pose": "master",
+      "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+      "visiblePixelsAbove16": 78661,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_moon-idle/frames/039.png",
+      "atMs": 1560,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "pose": "master",
+      "pixelSha256": "92a72297a54b9f08b94a6fbb3b1de338d715718c4d6ca826e232d8eff690b799",
+      "visiblePixelsAbove16": 78661,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        73,
+        131,
+        407,
+        540
+      ],
+      "durationMs": 40
+    }
+  ],
+  "durationMs": 1600,
+  "loop": true,
+  "decodedFrames": 39,
+  "decodedDurationMs": 1600,
+  "timingBoundary": "25fps sample timestamps and decoded animation duration; no wall-clock playback measurement."
+}

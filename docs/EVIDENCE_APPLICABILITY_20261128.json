@@ -1,0 +1,2590 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-28T10:49:39.786233+00:00",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "status": "historical_versions_audited_current_visual_review_pending",
+  "browserOrGuiUsed": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "wholeGameArtCompletion": false,
+  "historicalBrowserBaseline": {
+    "file": "preview/review-20261111/evidence/browser-baseline.json",
+    "captureConditions": 566,
+    "sourceChangedDuringOriginalRun": true,
+    "initialSourceComparison": [
+      {
+        "file": "docs/FULL_GAME_ART_CONTRACT.md",
+        "recordedSha256": "ccfefaf0fca26c2329d071a5e1f98a73dd8e84272eaf7409d5f078508f6f020f",
+        "currentSha256": "ccfefaf0fca26c2329d071a5e1f98a73dd8e84272eaf7409d5f078508f6f020f",
+        "matchesCurrent": true
+      },
+      {
+        "file": "runtime/art-preview.html",
+        "recordedSha256": "25b8cdf2b90f9effebd6503f2a408c84a40639828b50f801865359ac5f584e6d",
+        "currentSha256": "678b8f1c314b5a239d911c267a84058d82060b2ebde306a7057a6193911fbfa9",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/art-preview.js",
+        "recordedSha256": "3939679540a684615588c389545da9641f2b74db740e89685bb0dfbe1969a4da",
+        "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/art-preview.css",
+        "recordedSha256": "802d555d6ecf8a0ce574794edbfd143f959b51b47bd8410100dfe315e2792eac",
+        "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/state-art.css",
+        "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+        "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/state-art.mjs",
+        "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+        "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/table-art.mjs",
+        "recordedSha256": "7470e3065d3b2399e146f597b0585da6c2a38017778d33d1f79fb4a2493ad7bc",
+        "currentSha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/screens.json",
+        "recordedSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
+        "currentSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
+        "matchesCurrent": true
+      },
+      {
+        "file": "runtime/state-art.json",
+        "recordedSha256": "83dd191b974d4e73931c4628e5cd3cc40a7532b8372a72194f00331695b1ad5d",
+        "currentSha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/copy.zh-CN.json",
+        "recordedSha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2",
+        "currentSha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/game/manifest.json",
+        "recordedSha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb",
+        "currentSha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/game/runtime-index.json",
+        "recordedSha256": "84675e7ec67391789597231b89630a31b9809ea164545f28e52d9b55a245fc81",
+        "currentSha256": "84675e7ec67391789597231b89630a31b9809ea164545f28e52d9b55a245fc81",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/animations/characters/player.mjs",
+        "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+        "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+        "matchesCurrent": false
+      },
+      {
+        "file": "assets/animations/characters/manifest.json",
+        "recordedSha256": "1e69859128c3b850c698280995ff44e0331093ee3b9fa740b2281b13e051540d",
+        "currentSha256": "1e69859128c3b850c698280995ff44e0331093ee3b9fa740b2281b13e051540d",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/daotong/character.json",
+        "recordedSha256": "bd39e31fd64ab0d93eb67109b3b467f9456ab5ec52d87571f8a3fe98bb5976d5",
+        "currentSha256": "bd39e31fd64ab0d93eb67109b3b467f9456ab5ec52d87571f8a3fe98bb5976d5",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/taohua/character.json",
+        "recordedSha256": "5680cd5d49cd6794438ab0df2891f4ffefe0eec25e7ac912ece4854ada10d03e",
+        "currentSha256": "5680cd5d49cd6794438ab0df2891f4ffefe0eec25e7ac912ece4854ada10d03e",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/hulu/character.json",
+        "recordedSha256": "e4c1b09a8f3c158ede9d89d6b5449933c0f6295613d4c7f95a06452713b187af",
+        "currentSha256": "e4c1b09a8f3c158ede9d89d6b5449933c0f6295613d4c7f95a06452713b187af",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/fx/manifest.json",
+        "recordedSha256": "4ee4badbe4e3611dc21cb9d47b16820ce7b35c56847ada129768c022c99dec78",
+        "currentSha256": "4ee4badbe4e3611dc21cb9d47b16820ce7b35c56847ada129768c022c99dec78",
+        "matchesCurrent": true
+      },
+      {
+        "file": "tools/browser_art_audit.cjs",
+        "recordedSha256": "3b9246d9b67dd565850f25c97f1e90df9935e2f12813c023f5f515c03c6ccb44",
+        "currentSha256": "67d435ba34cf57dfcf6972a63cac4186bdeddba65274eeb2177eb9cf88c43738",
+        "matchesCurrent": false
+      }
+    ],
+    "finalSourceComparison": [
+      {
+        "file": "docs/FULL_GAME_ART_CONTRACT.md",
+        "recordedSha256": "ccfefaf0fca26c2329d071a5e1f98a73dd8e84272eaf7409d5f078508f6f020f",
+        "currentSha256": "ccfefaf0fca26c2329d071a5e1f98a73dd8e84272eaf7409d5f078508f6f020f",
+        "matchesCurrent": true
+      },
+      {
+        "file": "runtime/art-preview.html",
+        "recordedSha256": "25b8cdf2b90f9effebd6503f2a408c84a40639828b50f801865359ac5f584e6d",
+        "currentSha256": "678b8f1c314b5a239d911c267a84058d82060b2ebde306a7057a6193911fbfa9",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/art-preview.js",
+        "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+        "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/art-preview.css",
+        "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+        "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/state-art.css",
+        "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+        "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/state-art.mjs",
+        "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+        "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/table-art.mjs",
+        "recordedSha256": "7470e3065d3b2399e146f597b0585da6c2a38017778d33d1f79fb4a2493ad7bc",
+        "currentSha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/screens.json",
+        "recordedSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
+        "currentSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
+        "matchesCurrent": true
+      },
+      {
+        "file": "runtime/state-art.json",
+        "recordedSha256": "83dd191b974d4e73931c4628e5cd3cc40a7532b8372a72194f00331695b1ad5d",
+        "currentSha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e",
+        "matchesCurrent": false
+      },
+      {
+        "file": "runtime/copy.zh-CN.json",
+        "recordedSha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2",
+        "currentSha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/game/manifest.json",
+        "recordedSha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb",
+        "currentSha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/game/runtime-index.json",
+        "recordedSha256": "84675e7ec67391789597231b89630a31b9809ea164545f28e52d9b55a245fc81",
+        "currentSha256": "84675e7ec67391789597231b89630a31b9809ea164545f28e52d9b55a245fc81",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/animations/characters/player.mjs",
+        "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+        "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+        "matchesCurrent": false
+      },
+      {
+        "file": "assets/animations/characters/manifest.json",
+        "recordedSha256": "1e69859128c3b850c698280995ff44e0331093ee3b9fa740b2281b13e051540d",
+        "currentSha256": "1e69859128c3b850c698280995ff44e0331093ee3b9fa740b2281b13e051540d",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/daotong/character.json",
+        "recordedSha256": "bd39e31fd64ab0d93eb67109b3b467f9456ab5ec52d87571f8a3fe98bb5976d5",
+        "currentSha256": "bd39e31fd64ab0d93eb67109b3b467f9456ab5ec52d87571f8a3fe98bb5976d5",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/taohua/character.json",
+        "recordedSha256": "5680cd5d49cd6794438ab0df2891f4ffefe0eec25e7ac912ece4854ada10d03e",
+        "currentSha256": "5680cd5d49cd6794438ab0df2891f4ffefe0eec25e7ac912ece4854ada10d03e",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/characters/hulu/character.json",
+        "recordedSha256": "e4c1b09a8f3c158ede9d89d6b5449933c0f6295613d4c7f95a06452713b187af",
+        "currentSha256": "e4c1b09a8f3c158ede9d89d6b5449933c0f6295613d4c7f95a06452713b187af",
+        "matchesCurrent": true
+      },
+      {
+        "file": "assets/fx/manifest.json",
+        "recordedSha256": "4ee4badbe4e3611dc21cb9d47b16820ce7b35c56847ada129768c022c99dec78",
+        "currentSha256": "4ee4badbe4e3611dc21cb9d47b16820ce7b35c56847ada129768c022c99dec78",
+        "matchesCurrent": true
+      },
+      {
+        "file": "tools/browser_art_audit.cjs",
+        "recordedSha256": "3b9246d9b67dd565850f25c97f1e90df9935e2f12813c023f5f515c03c6ccb44",
+        "currentSha256": "67d435ba34cf57dfcf6972a63cac4186bdeddba65274eeb2177eb9cf88c43738",
+        "matchesCurrent": false
+      }
+    ],
+    "applicability": "Frozen historical conditions only. A mixed-source baseline is not a current-version browser display pass."
+  },
+  "historicalMotion": {
+    "manifest": "preview/review-20261111/motion/manifest.json",
+    "cases": 58,
+    "fullyMatchingCurrentRuntimeCases": 0,
+    "publishedArtifactsChecked": 309,
+    "artifactErrors": [],
+    "caseComparison": [
+      {
+        "id": "fx-navigation-regression",
+        "group": "regression",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "0f526c9e4828dba98f8f862ea010fc56823f14d68a6b9de997df9acbabdc05ce",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "d2a81904112d41ffb98e565bd021b0ff2bdac977c356b7fb8829a9daf403d599",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5f878865ff5f93a1a56dc4c1742d83affca58425941f2ca362d543b36aa6f165",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "80603f9eb1c0ef6dff4d5505f5e13bc2fc5fd1ce312d09017d114782630dcd81",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-daotong-base-idle",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "bdee23387fe4d80a4a2c8d487f553fe660bbb6dcde5247f8388f5fb42bbc15a4",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-daotong-base-think",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "bdee23387fe4d80a4a2c8d487f553fe660bbb6dcde5247f8388f5fb42bbc15a4",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-daotong-base-play",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-daotong-base-win",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-daotong-base-lose",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-taohua-base-idle",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-taohua-base-think",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-taohua-base-play",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-taohua-base-win",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-taohua-base-lose",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-hulu-base-idle",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-hulu-base-think",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-hulu-base-play",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-hulu-base-win",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "actor-hulu-base-lose",
+        "group": "actor",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_base-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_base-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_base-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_base-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_base-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_spring-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_spring-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_spring-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_spring-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_spring-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_ink-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_ink-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_ink-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_ink-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_ink-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_moon-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_moon-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_moon-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_moon-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_moon-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_snow-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_snow-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_snow-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_snow-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_snow-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_festival-idle",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_festival-think",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_festival-play",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_festival-win",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "costume-daotong-daotong_festival-lose",
+        "group": "costume",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-deal-trail",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-play-glow",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-bomb-burst",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-rocket-trail",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-spring-petals",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-counter-spring-leaves",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-win-gold",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-lose-cloud",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-rank-up",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-reward-sparkle",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-turn-ring",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      },
+      {
+        "id": "fx-loading-ring",
+        "group": "fx",
+        "recordedSources": 5,
+        "sameCurrentSources": 0,
+        "changedSources": [
+          {
+            "file": "assets/animations/characters/player.mjs",
+            "recordedSha256": "2221b284ef29305f9b995c0bcefdab90e5d298c052f05c0fa877fbf30561f28e",
+            "currentSha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.css",
+            "recordedSha256": "674e818d7638495c899dbd5f4cfef9c32207889c427d8e8b8fe1be117927bb53",
+            "currentSha256": "b425cd8d3d9f50ce76c86c54b1014839f040b596708a5e1a9a6acaa25c710d78",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/art-preview.js",
+            "recordedSha256": "543bcf5ca7482391a6b2021e1c90293321845f8927c9fff97b421940d06d2ef6",
+            "currentSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.css",
+            "recordedSha256": "5bfe28c5127190ce0cda22464cce3caea4d080155b3a27474f694b81a194d5a7",
+            "currentSha256": "df0ddac056ede4e051d5d446137dfbde8b99065721c885f464e8b1454e8d2b95",
+            "matchesCurrent": false
+          },
+          {
+            "file": "runtime/state-art.mjs",
+            "recordedSha256": "c4cb392ac78078aeb118a9cccbc728c1f0d290a9900ee65e8e614551c35caf13",
+            "currentSha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c",
+            "matchesCurrent": false
+          }
+        ],
+        "canRepresentWholeCurrentRuntime": false,
+        "visualApproval": false
+      }
+    ],
+    "applicability": "Original WebM/WebP/keyframes remain historical, byte-verified evidence for their recorded inputs. Changed JS/player/CSS prevents treating them as current-runtime acceptance."
+  },
+  "currentEvidence": {
+    "staticReferences": "docs/CURRENT_ART_STATIC_VALIDATION.json",
+    "nodeLifecycle": "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
+    "nodeStateSemantics": "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
+    "nativePixelExport": "preview/native-playback-20261128/manifest.json",
+    "nativePixelBoundary": "Offline actual player pixels only. Native Canvas is not browser CSS or target-engine rendering; encoded frame times are not wall-clock playback measurements."
+  },
+  "remaining": [
+    "User visual/animation review of current complete batch.",
+    "Actual target-client project/platform, fonts, safe area, import and performance acceptance.",
+    "Exact mobile source-client version/build if source comparison is required."
+  ]
+}

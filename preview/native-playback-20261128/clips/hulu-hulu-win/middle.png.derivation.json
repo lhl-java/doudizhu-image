@@ -1,0 +1,80 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/hulu/win.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\hulu\\win.png",
+      "sha256": "5217dd726280ea1539fb0daa1f10ca449ad0df68807f8d3ecaef7493a322d059",
+      "record": "assets/characters/hulu/win.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "ad0d891f3c23e2728380ed044e72ba3a97a6d81f1a8e930e4324e0a1b6dd21a0"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 42,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/hulu-hulu-win/middle.png",
+  "sha256": "d4b9a8b61c812f498516e53f19232725bcd1b9a8d44afa6b3ce432207738a2f0",
+  "width": 480,
+  "height": 600,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "operation": "Byte-identical copy of actual native-Canvas output; no crop, resize or AI edit.",
+  "sourceFrame": {
+    "file": ".work/native-playback-20261128/cases/hulu-hulu-win/middle.png",
+    "atMs": 480,
+    "sha256": "d4b9a8b61c812f498516e53f19232725bcd1b9a8d44afa6b3ce432207738a2f0",
+    "pose": "win",
+    "pixelSha256": "848c86e6dbc9f20b3b2eceecd37d83fcfcdfcd9e084aa0e745c2e98cf97203d3",
+    "visiblePixelsAbove16": 106069,
+    "edgePixelsAbove16": 0,
+    "boundsAbove16": [
+      33,
+      116,
+      441,
+      538
+    ]
+  },
+  "atMs": 480,
+  "exactDrawSourceCheck": {
+    "atMs": 480,
+    "pixelSha256": "848c86e6dbc9f20b3b2eceecd37d83fcfcdfcd9e084aa0e745c2e98cf97203d3",
+    "pixelsMatchOriginalExport": true,
+    "rasterInputFiles": [
+      "assets/characters/hulu/win.png"
+    ]
+  },
+  "sourceAuditScript": {
+    "file": "tools/check_native_key_sources.cjs",
+    "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+  }
+}

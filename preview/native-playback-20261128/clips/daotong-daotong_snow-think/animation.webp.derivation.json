@@ -1,0 +1,836 @@
+{
+  "route": "derived-offline-native-canvas",
+  "newGeneratedArtwork": false,
+  "newImageModelCall": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityBoundary": "No image model used for this derived preview. Original model/quality evidence remains in original source records.",
+  "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "backend": {
+    "name": "@napi-rs/canvas",
+    "version": "0.1.100"
+  },
+  "player": {
+    "file": "assets/animations/characters/player.mjs",
+    "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+  },
+  "renderScript": {
+    "file": "tools/render_current_actor_pixels.cjs",
+    "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+  },
+  "rasterInputs": [
+    {
+      "file": "assets/characters/daotong/costumes/snow.png",
+      "absolutePath": "E:\\work\\doudizhu-image\\assets\\characters\\daotong\\costumes\\snow.png",
+      "sha256": "eefdaa25dacfa6028768b2e64d259047b65a6f643898ab3dd98048b5cbe7c49a",
+      "record": "assets/characters/daotong/costumes/snow.derivation.json",
+      "purpose": "Actually drawn source PNG in the current player; not a new image-generation reference input.",
+      "sourceRecordSha256": "182cb220df8fbb00b37846b67993e6207f9eac367aded4126b5ead88cd52f87b"
+    }
+  ],
+  "newSharedStyleReferencesUsed": [],
+  "imageReferenceBoundary": "Original adopted artwork only. Shared reference candidates were not used for generation in this batch. Raster input absolute paths and source records are listed per output.",
+  "alphaChecks": {
+    "frameCount": 48,
+    "noSignificantEdgeClipping": true,
+    "edgePixelsAbove16": 0,
+    "allFramesVisible": true,
+    "loopEndpointMatchesStart": true
+  },
+  "visualPass": false,
+  "userArtApproval": false,
+  "targetClientVerified": false,
+  "realSpeedPlaybackVerified": false,
+  "browserOrGuiUsed": false,
+  "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/animation.webp",
+  "sha256": "1d0927c91d489275f1a815f7c099257c867438a6f9cbf13ac1689baff8891081",
+  "width": 480,
+  "height": 600,
+  "format": "WEBP",
+  "encoding": {
+    "library": "Pillow",
+    "version": "12.2.0",
+    "quality": 88,
+    "method": 4,
+    "lossless": false,
+    "exact": true,
+    "minimize_size": true,
+    "resize": false
+  },
+  "operation": "Native Canvas actual player PNG samples encoded as an animated WebP; lossy preview, not a source-art replacement.",
+  "sourceFrameMetadata": [
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/000.png",
+      "atMs": 0,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "pose": "master",
+      "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+      "visiblePixelsAbove16": 79622,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        71,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/001.png",
+      "atMs": 40,
+      "sha256": "a7fb1e89ed487bc8c613d2539c66645f979ab72d7ea67e4660f6e2f597c0c349",
+      "pose": "master",
+      "pixelSha256": "6a264d19b824b4658d79aa0aa7c43327fb6e6df087c0c53de1fbcf617d79fc0a",
+      "visiblePixelsAbove16": 79587,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        70,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/002.png",
+      "atMs": 80,
+      "sha256": "811c1020d2472e45b834590c26ee9790a2331fc5cabe6c4338c9e7bf185f1456",
+      "pose": "master",
+      "pixelSha256": "202a97f6a681ceb65ad25eb4fa9ac605671ece8e0cc2f54507420fade750e507",
+      "visiblePixelsAbove16": 79599,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        70,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/003.png",
+      "atMs": 120,
+      "sha256": "647d8a4696f7306c115dbfe6253f694d316941427ed255c582dc0cd905bec5fa",
+      "pose": "master",
+      "pixelSha256": "fabbdd18f2cf275f7ecbf6ab45d4e54625aa196325a8e50a0759f64117224c9d",
+      "visiblePixelsAbove16": 79604,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        69,
+        132,
+        406,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/004.png",
+      "atMs": 160,
+      "sha256": "3bb737f9307d690eed06850fb7e5128baa6ceba66f522d6d78093cc7279f7c5b",
+      "pose": "master",
+      "pixelSha256": "0965fed324ff6964533e6d95238909c424708101ea88fc86231bfefd8bda426a",
+      "visiblePixelsAbove16": 79583,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        68,
+        132,
+        405,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/005.png",
+      "atMs": 200,
+      "sha256": "d8dd71b420034b42f79b342c7fc29e06cebc1b7ef18ef148594d9bf1e45773fe",
+      "pose": "master",
+      "pixelSha256": "187138b37303509b90389c828bcd63fad8dbb8565f15c1dfd1738f79a6923294",
+      "visiblePixelsAbove16": 79596,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/006.png",
+      "atMs": 240,
+      "sha256": "7c4d2e56bc0c0fb41d776a16409d6ed5d228fac9d67e228d9e0a17d266c8e7be",
+      "pose": "master",
+      "pixelSha256": "d388082fb782dbb9c7dcebc6ace88d7c0d624bf3202b906aeea23f84c163330a",
+      "visiblePixelsAbove16": 79603,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/007.png",
+      "atMs": 280,
+      "sha256": "5d177d05ac2e46da4a7df18e373b70e2f998283a4d691da219de4639c54fed51",
+      "pose": "master",
+      "pixelSha256": "2270569ab9f41aaefd06c08cba66ad07e0932cd45ddf4ac559ced940438e4652",
+      "visiblePixelsAbove16": 79616,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/008.png",
+      "atMs": 320,
+      "sha256": "d1745c69e0d462807a86fdff3b73fb9c9e051158c70caca7865bf4e958a484e5",
+      "pose": "master",
+      "pixelSha256": "1a54c3695d0811f0ccab192ed4ccf57491b9911fec1ef25ae595c5388ce16183",
+      "visiblePixelsAbove16": 79613,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/009.png",
+      "atMs": 360,
+      "sha256": "0a0fefe071dd0595a6eb314011b7acf6cf645535cfaf3b1abdfcc37f42eb665a",
+      "pose": "master",
+      "pixelSha256": "5b1c61e9791f0f3bbc3bebe6327f65d83552a73c95e9b2a65345d83d663b8fde",
+      "visiblePixelsAbove16": 79569,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/010.png",
+      "atMs": 400,
+      "sha256": "38eb958e9bbff3f394004cee2ecbc5bb1461ef19d3fc17833dccb3739d00c09f",
+      "pose": "master",
+      "pixelSha256": "d99b7c0bd8a407b1dd524a4a1ca4e1c1defb32b7a9e284ada8576df0420b08ef",
+      "visiblePixelsAbove16": 79595,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        402,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/011.png",
+      "atMs": 440,
+      "sha256": "248bec6236b419a890ac54daa35992840f73116a77e43be61e94e83896968f0f",
+      "pose": "master",
+      "pixelSha256": "91bf154a346ff9ab0bbbb776860edd3acbe209c8a4cbe1c636720be13ea6e9e1",
+      "visiblePixelsAbove16": 79591,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        402,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/012.png",
+      "atMs": 480,
+      "sha256": "4bb0a919dcb28c57a2e0d0de6e94595f461692cdef366640b1d6d115cd80fc63",
+      "pose": "master",
+      "pixelSha256": "bbd8c4fda8803f65eece376671848eb37edf8b7349dcefe6921a43a2fa9f33d0",
+      "visiblePixelsAbove16": 79608,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        401,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/013.png",
+      "atMs": 520,
+      "sha256": "5732c1ca2be502a1128efe02bb3716a3a1bb73c893f5cf51992c3016db330d45",
+      "pose": "master",
+      "pixelSha256": "d6ffa1710508e80e27d3b5e88be7227b08b9c11a9a28f3db22f74b629bcc558c",
+      "visiblePixelsAbove16": 79590,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        401,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/014.png",
+      "atMs": 560,
+      "sha256": "78117f054a7c2d142578fd07080ace90b65332ac15a7b8f159b49dc8b924e5de",
+      "pose": "master",
+      "pixelSha256": "30339382b47a092dbde5a40415768e095389f5e166f55c222976fa73ee439126",
+      "visiblePixelsAbove16": 79575,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        401,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/015.png",
+      "atMs": 600,
+      "sha256": "d1072de19d51fa5fd28ca05a74b5063c694b09103402ad01adfc2c6704362f0e",
+      "pose": "master",
+      "pixelSha256": "7ce90221e1ec3992ead467d8badce1e725872a0d0e3de530a86920d1148317b8",
+      "visiblePixelsAbove16": 79599,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        132,
+        400,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/016.png",
+      "atMs": 640,
+      "sha256": "edd3d9a7cae0307c0da1fd3119c08e800df67e63b0e30781aeaad010872da457",
+      "pose": "master",
+      "pixelSha256": "8aec865768073bf50928e39d5c4a9236677defb95a9320e6b0d345e1a6d27324",
+      "visiblePixelsAbove16": 79639,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        400,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/017.png",
+      "atMs": 680,
+      "sha256": "bbb84fbc726f59d6f0d2add4a5a1e1844147f9ca8c24e9e2e36fb19be03fc392",
+      "pose": "master",
+      "pixelSha256": "20a618c74e5c83244d25091b84d31096c4cdf26df1cc9c1bf5a1de676d20d6ac",
+      "visiblePixelsAbove16": 79644,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/018.png",
+      "atMs": 720,
+      "sha256": "65441f30df90b5b8abc37d79ed8f0b60818f1d42f3d8ab40296a7f819afe089c",
+      "pose": "master",
+      "pixelSha256": "780b435ec319eacd3cb04b26125cc8a85aa3b520b04dd5537afe6c5f99929ce3",
+      "visiblePixelsAbove16": 79631,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/019.png",
+      "atMs": 760,
+      "sha256": "4b8357d22de81ea2329f567404fa8bc9a3b87202daf522cc6df808c19c9178a2",
+      "pose": "master",
+      "pixelSha256": "1da79ea1d91e43ffabceb81eb2fd32db549d0f1002918184684a9a6ecc61e6fc",
+      "visiblePixelsAbove16": 79609,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/020.png",
+      "atMs": 800,
+      "sha256": "99b4dd5cbef425b9314a23dd6834f7210914268efbf3d67f0c03a22db68d2cdb",
+      "pose": "master",
+      "pixelSha256": "aecd3b0621e7deb287e0732d252a529340d2993081184e0c6fc24c0d8e954a79",
+      "visiblePixelsAbove16": 79616,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/021.png",
+      "atMs": 840,
+      "sha256": "d280dfd2569791274b0c2c512c05c3348693408511c0b996a2ebc8a296dadca5",
+      "pose": "master",
+      "pixelSha256": "14ea637a6c3195ca1381d2ffc7b2e658bcad57a8d1cf8e3bb8578596f94e512b",
+      "visiblePixelsAbove16": 79614,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/022.png",
+      "atMs": 880,
+      "sha256": "3b73e1e0ddb5693301cc1ebfc7e395dec7d6553db0d3e753cfe5dd864a5f2b54",
+      "pose": "master",
+      "pixelSha256": "dcdc40fcb1b44d2419ebed0fec06c12d810980c9e4633b4f6d4c8885a8fd2330",
+      "visiblePixelsAbove16": 79622,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/023.png",
+      "atMs": 920,
+      "sha256": "bb507cb9875230ec7514067c02b5ca482cfe6b34f3689ff2f3d10b8217f0c6de",
+      "pose": "master",
+      "pixelSha256": "c5f2a13e9b6805ce49d286de308d586716b7f3b518ba1bf13665a920d6af070f",
+      "visiblePixelsAbove16": 79615,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/024.png",
+      "atMs": 960,
+      "sha256": "858e3d061b20fbc46423d790c5396e3df6332cb6f3a2c767923513dffe9d09f4",
+      "pose": "master",
+      "pixelSha256": "a9d759eb5f7dc162fa89fc9412ea101ff80a1756d1b676852368eb80f80833d0",
+      "visiblePixelsAbove16": 79643,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        64,
+        131,
+        399,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/025.png",
+      "atMs": 1000,
+      "sha256": "f65f60ecc3d524c6e610e084a00dc2d41f0cd290a0837137b3a6eb0a680b75a3",
+      "pose": "master",
+      "pixelSha256": "66bdcf0ab5369aecfbac975078702bc83ab9af3cfff5d81db39e0a16b6dc791d",
+      "visiblePixelsAbove16": 79639,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        400,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/026.png",
+      "atMs": 1040,
+      "sha256": "fce3483caf4b2a20447c9f961d557d3656297038609d8e0541dbeb5869d92a05",
+      "pose": "master",
+      "pixelSha256": "fb6d38c326fbdd5cef3d4976023d7d279672f1dc7b3df046cd0e9bc3e9ed139f",
+      "visiblePixelsAbove16": 79618,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        400,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/027.png",
+      "atMs": 1080,
+      "sha256": "718ee75167217a6d827dbb730e5d01afa08e47d4859a4c43744ff532a2537d02",
+      "pose": "master",
+      "pixelSha256": "3925e97992a7e6cd2aaaaa8a14c58abd89d7ae9777f7eea848a22181c13b4f18",
+      "visiblePixelsAbove16": 79593,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        400,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/028.png",
+      "atMs": 1120,
+      "sha256": "8bf4789f4902566be9e8d3ef8e4ce433e0b7fb508638ee92d9253b2c347a6760",
+      "pose": "master",
+      "pixelSha256": "c252848517ed6aa47d7dae1c73287358bca66b41dcfc5791fc313063c3ed88a2",
+      "visiblePixelsAbove16": 79592,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        65,
+        131,
+        401,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/029.png",
+      "atMs": 1160,
+      "sha256": "86eb0de2419a7b127f287bd40b24f1761f61da7853f91f7b9b537b09b26d0129",
+      "pose": "master",
+      "pixelSha256": "766eca4127c3f7d18679b32f640993e903e3636212d9ede52b4149488563e1be",
+      "visiblePixelsAbove16": 79605,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        401,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/030.png",
+      "atMs": 1200,
+      "sha256": "8e5ad92c9aef12bd3911af9cb8694ae30cbcb41cf53f0ab71df22063427c4dcb",
+      "pose": "master",
+      "pixelSha256": "3b4237c0f5d806304d05037e1dcb8a984ccac810cd5b896509abbeb4b26aea3d",
+      "visiblePixelsAbove16": 79582,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        402,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/031.png",
+      "atMs": 1240,
+      "sha256": "5af64f7d5732431f242e1b94495d828f48ecf5af27b28f3a509da29a581c1d17",
+      "pose": "master",
+      "pixelSha256": "10d294d7dad319441db5bc5a6be6b6c80bd4431b31ea72eb421926e16e775ea9",
+      "visiblePixelsAbove16": 79576,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        66,
+        132,
+        402,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/032.png",
+      "atMs": 1280,
+      "sha256": "16b2a5aebe5f75da703ceac2f0b849307786688064325603b0d2ef7bfb2a1a37",
+      "pose": "master",
+      "pixelSha256": "d5da54652df8a4f2f587b4bb24c6422e9338f17e5fcda430d94b7001edc56ab5",
+      "visiblePixelsAbove16": 79632,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/033.png",
+      "atMs": 1320,
+      "sha256": "8866f0b84f46e0ee0effd38f27632a7347c21d4eda0be456ffce5568a1605d42",
+      "pose": "master",
+      "pixelSha256": "305ab61ee69cc7813bfc1c90de5c19ae24d8bc7c3900dd52d49efe4af5989594",
+      "visiblePixelsAbove16": 79620,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        403,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/034.png",
+      "atMs": 1360,
+      "sha256": "ec57c27a07eeb542f3eeac9f76e00f16472712d0a492e2400991b778f4750e1b",
+      "pose": "master",
+      "pixelSha256": "320727bb533287c39b461a827128053d857136305ca7f7a8510f73abed279c0a",
+      "visiblePixelsAbove16": 79633,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/035.png",
+      "atMs": 1400,
+      "sha256": "dcefbf08212cbd89ca17f5ec80a12aad4fc0a2cc81f72178ee11f61cab908f90",
+      "pose": "master",
+      "pixelSha256": "da3e10df3a7231e0fbc0be5d6b8d9ba1cc53d4ddbef5dde3263d550bd01c74cd",
+      "visiblePixelsAbove16": 79631,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/036.png",
+      "atMs": 1440,
+      "sha256": "ef0698e48ae32ccfd794c5317d3df402e448c52876038b8c1dcb2ea89b8d7795",
+      "pose": "master",
+      "pixelSha256": "856b7af5feeefc8d2179346eaeff69ee876f485349a688c1eb09d5ea8624d8e7",
+      "visiblePixelsAbove16": 79609,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/037.png",
+      "atMs": 1480,
+      "sha256": "75405343b65672f5d4eec326a800a92e32ba61701bf8b767ce24adc6a40ac8df",
+      "pose": "master",
+      "pixelSha256": "84160eeac459d708e2bda66cf001dc4f34689631c875d1d0ab45f6d932e036f6",
+      "visiblePixelsAbove16": 79593,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        67,
+        132,
+        404,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/038.png",
+      "atMs": 1520,
+      "sha256": "01b10f15cd118a8223f7da5a5009be9dc7ba98d1ddc08bc72ff2831ab4ec3dc6",
+      "pose": "master",
+      "pixelSha256": "b5683de75af8124d307db1880adc08f757e466e46e8c815fb0937a250fd0bb44",
+      "visiblePixelsAbove16": 79576,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        68,
+        132,
+        405,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/039.png",
+      "atMs": 1560,
+      "sha256": "c595ffa51c1f6a31d6539cab6acf41a294e10438315ea84922639cc807d87f40",
+      "pose": "master",
+      "pixelSha256": "e71cd5fac77703fb581a9bd138d311225d4dfb9004f9fb32956df5e19c7b316e",
+      "visiblePixelsAbove16": 79603,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        68,
+        132,
+        405,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/040.png",
+      "atMs": 1600,
+      "sha256": "30639b7122c38ba7c5d8ebdc8af6b37518cfd503c3be3f258bf881678c198da9",
+      "pose": "master",
+      "pixelSha256": "14ab1c7a1b5cc7f3913e83e73cb898b7866b7d7ea4b26b38e25cc53d9c326b89",
+      "visiblePixelsAbove16": 79590,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        69,
+        132,
+        406,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/041.png",
+      "atMs": 1640,
+      "sha256": "a7d625e8ba2e0d5ea68dd6d94a1389e501040b60016d40c40ec05d406f43f408",
+      "pose": "master",
+      "pixelSha256": "5d23339456c82792143b154015181596583669a39a849f3bca3eb6e8a3fa9315",
+      "visiblePixelsAbove16": 79628,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        69,
+        132,
+        407,
+        541
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/042.png",
+      "atMs": 1680,
+      "sha256": "c0144cf0a86ea7724a868d77dc24f8193612fb81b92b92898a527eac8326ac2e",
+      "pose": "master",
+      "pixelSha256": "f274ca48342ce59b61089405afd6802dd7a64509a133a7bfe1f60999adeb510c",
+      "visiblePixelsAbove16": 79574,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        70,
+        132,
+        408,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/043.png",
+      "atMs": 1720,
+      "sha256": "13b01e7f64d3eee97055805cdf4f0a3c08304dc49f06e22422527a9473e0acde",
+      "pose": "master",
+      "pixelSha256": "21b0e5a2ca21cf86e64e6112e5581959955365682c8c3fab160f57f5e2a207e9",
+      "visiblePixelsAbove16": 79587,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        70,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/044.png",
+      "atMs": 1760,
+      "sha256": "8aae2f070f4c2643e06a5e526c8b4d90fa4e7704b4a0d877f1c18b456f33b411",
+      "pose": "master",
+      "pixelSha256": "fce7114f87b4a5e06227378457aef11fdd08982c1d68689b5cbb8238cc7e5b36",
+      "visiblePixelsAbove16": 79614,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        70,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/045.png",
+      "atMs": 1800,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "pose": "master",
+      "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+      "visiblePixelsAbove16": 79622,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        71,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/046.png",
+      "atMs": 1840,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "pose": "master",
+      "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+      "visiblePixelsAbove16": 79622,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        71,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    },
+    {
+      "file": ".work/native-playback-20261128/cases/daotong-daotong_snow-think/frames/047.png",
+      "atMs": 1880,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "pose": "master",
+      "pixelSha256": "34909e10ebea348c1fe38e43ec89ff6bf15758df69425060bf91ddb093d6deed",
+      "visiblePixelsAbove16": 79622,
+      "edgePixelsAbove16": 0,
+      "boundsAbove16": [
+        71,
+        132,
+        409,
+        540
+      ],
+      "durationMs": 40
+    }
+  ],
+  "durationMs": 1920,
+  "loop": true,
+  "decodedFrames": 46,
+  "decodedDurationMs": 1920,
+  "timingBoundary": "25fps sample timestamps and decoded animation duration; no wall-clock playback measurement."
+}

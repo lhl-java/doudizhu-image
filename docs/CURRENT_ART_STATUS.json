@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T17:47:17.909337+00:00",
-  "userFacingDate": "2026-11-27",
+  "updatedAt": "2026-11-28T10:56:55.923887+00:00",
+  "userFacingDate": "2026-11-28",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "ed8c598f0f537e6add5fe9eb58979b04383b41e2",
+  "baseCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/review-20261127/index.html",
+  "reviewPage": "preview/review-20261128/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "Current 2026-11-27 candidate: no browser/GUI automation or visual acceptance performed.",
+    "scope": "Current 2026-11-28 evidence package: no browser/GUI automation or visual acceptance performed.",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -50,20 +50,22 @@
     "costumeActionCases": 30,
     "fx": 12,
     "newGeneratedImagesThisBatch": 0,
-    "existingArtImageBytesChanged": false
+    "existingArtImageBytesChanged": false,
+    "newDerivedMotionPreviews": 40,
+    "nativePngKeys": 120
   },
   "changes": [
-    "Adaptive original-source character rendering with native sampling cap, paused/finished costume redraw, disposed-player cancellation and bounded shared image cache.",
-    "Keep loading-time costume selection, reject detached actor FX callbacks, constrain character cards and explicit split panels for profile/detail content.",
-    "Repair additional state-to-art semantics using existing adopted textures and original state copy.",
-    "Export exact font stacks/character set and measured RGBA8 loading costs with source-versus-atlas policies.",
-    "Prepare complete current source-art gallery, 60-screen/223-state deep links and current motion/FX links for user review."
+    "Audit exact applicability of 566 historical display conditions and 58 historical motion cases; all 309 published historical media artifacts remain byte-identical.",
+    "Export the unchanged actual player through native Canvas at 480x600: 40 unique clips / 45 review cases / 1568 source frames; preserve 120 exact PNG keyframes and timed WebP previews with per-image source paths.",
+    "Prepare a directly openable offline animation gallery and retain the complete 60-screen/223-state live preview for user review."
   ],
   "staticReports": [
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
     "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
     "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
-    "docs/CURRENT_ART_STATIC_VALIDATION.json"
+    "docs/CURRENT_ART_STATIC_VALIDATION.json",
+    "docs/EVIDENCE_APPLICABILITY_20261128.json",
+    "preview/native-playback-20261128/validation.json"
   ],
   "remaining": [
     "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency.",
@@ -78,13 +80,14 @@
   "imageReferenceUse": {
     "newImageGenerationOrEditing": false,
     "newImageReferenceInputs": [],
-    "existingArtProvenance": "Original adopted PNGs and their source/generation records retained unchanged. Shared-reference instructions apply to any future generation; none are claimed as used in this batch."
+    "existingArtProvenance": "Original adopted PNGs and their source/generation records retained unchanged. Shared-reference instructions apply to any future generation; none are claimed as used in this batch.",
+    "derivedPreviewSources": "Each animation and exact key PNG has a derivation record listing actually drawn source PNG absolute paths, hashes, original generation records and technical checks. No new shared-style reference or image model was used."
   },
   "candidateSourceEvidence": [
     {
       "file": "AGENTS.md",
-      "bytes": 5272,
-      "sha256": "e75ed925a8f13bc7e9fea2b0735d15c52c3146028d5d5ef11b81d054e2254652"
+      "bytes": 5705,
+      "sha256": "967f1149e2a8094e05c078720888db99ab17fe88222b0fe27381eac034f0d2ea"
     },
     {
       "file": "runtime/art-preview.js",
@@ -188,13 +191,13 @@
     },
     {
       "file": "preview/review-current.html",
-      "bytes": 269,
-      "sha256": "8fda1b3391e0011815aaed4f77f36b4d78f346b3a4203981533ce31aa835732f"
+      "bytes": 272,
+      "sha256": "dfeb013def2dd1a2b9430de6fc2c99ae2d45041d215cc4a31aeb0dbeb317e73e"
     },
     {
-      "file": "preview/review-20261127/index.html",
-      "bytes": 198840,
-      "sha256": "5d1e20366d93ecadab65026f91c9ef75f4b6cc51b2d662bff9651235428e4cdd"
+      "file": "preview/review-20261128/index.html",
+      "bytes": 199060,
+      "sha256": "1a5453b8ca3d89efd491c48483a6a553ac37b6c2239943ad1bb48e28c381ae14"
     },
     {
       "file": "tools/verify_art_runtime.mjs",
@@ -213,8 +216,8 @@
     },
     {
       "file": "tools/build_current_art_review.py",
-      "bytes": 8397,
-      "sha256": "e08c08ac7b9cb230102784b6c3b382bcd20bfe7aeab39b91e4867ba249187cbe"
+      "bytes": 8620,
+      "sha256": "74f82171b8dd66101d81111e68383e0c4e9bb160651eaadf2e2faba45c25dbf8"
     },
     {
       "file": "tools/build_loading_plan.py",
@@ -228,13 +231,13 @@
     },
     {
       "file": "tools/prepare_current_art_delivery.py",
-      "bytes": 5265,
-      "sha256": "a22c9a21396c2d76593d086bade26c8a4e6746e31e35d42121d03e2f6ab7a615"
+      "bytes": 7617,
+      "sha256": "d14a84253105e01b51a184c1a32b33f48ba3f118250a9d49a1bfefa64f2cf7ea"
     },
     {
       "file": "tools/verify_current_art_delivery.py",
-      "bytes": 4844,
-      "sha256": "f22093d5c1bb6d82c614a256a0aba03f1148d764c3c0ddc1a1c79a38610fd083"
+      "bytes": 6711,
+      "sha256": "956ae298db19d9fde8fcc82c9c342f3aaf2a24263f847dbc75073b1b982f4db6"
     },
     {
       "file": "tools/validate_full_art.py",
@@ -245,6 +248,41 @@
       "file": "tools/start_preview.ps1",
       "bytes": 2074,
       "sha256": "0f5cc588da18b2c2a8aac719af929ace853d0648e0e7125fe4b61bb43e2f5bee"
+    },
+    {
+      "file": "docs/EVIDENCE_APPLICABILITY_20261128.json",
+      "bytes": 119515,
+      "sha256": "7c3f9babc8074de5148ad9d2d8bc9ed94978da7814d1deeb7f458e5c05eb7753"
+    },
+    {
+      "file": "preview/native-playback-20261128/manifest.json",
+      "bytes": 216496,
+      "sha256": "075d023103e903e9ef4a8326f142c87be87d0ae7c8400f0d86c8a7855d63f743"
+    },
+    {
+      "file": "preview/native-playback-20261128/validation.json",
+      "bytes": 378,
+      "sha256": "e19821810cd6c63ec7561010b8b2e209ebc776f5758f6f81de2eb04b29958958"
+    },
+    {
+      "file": "tools/render_current_actor_pixels.cjs",
+      "bytes": 8485,
+      "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3"
+    },
+    {
+      "file": "tools/check_native_key_sources.cjs",
+      "bytes": 3269,
+      "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf"
+    },
+    {
+      "file": "tools/package_native_art_review.py",
+      "bytes": 13080,
+      "sha256": "f1eec476dcd6de1e2de3755d70aebca4818f62368787fdbcc3993d9827e3a498"
+    },
+    {
+      "file": "tools/audit_art_evidence_versions.py",
+      "bytes": 4212,
+      "sha256": "0f479918d4d7e09bb23f5fd27d320aa2ed1634bc3048618aa7b1234ecb600a24"
     }
   ],
   "historicalEvidence": [
@@ -268,5 +306,29 @@
       "bytes": 527,
       "sha256": "fda7f426930a0e3b5ffaa856ac4f12e77368e503d806c7974d0594c64071b3d8"
     }
-  ]
+  ],
+  "nativePixelEvidence": {
+    "entry": "preview/native-playback-20261128/index.html",
+    "manifest": "preview/native-playback-20261128/manifest.json",
+    "validation": "preview/native-playback-20261128/validation.json",
+    "counts": {
+      "uniqueClips": 40,
+      "reviewCases": 45,
+      "rawFrames": 1568,
+      "nativePngKeys": 120
+    },
+    "sourceCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+    "backend": {
+      "name": "@napi-rs/canvas",
+      "version": "0.1.100"
+    },
+    "player": {
+      "file": "assets/animations/characters/player.mjs",
+      "sha256": "7addff28a0dcdbd5b2b641e5e357cb7a1a907e37e00334fc29ba7f0baa60cf37"
+    },
+    "browserOrGuiUsed": false,
+    "realSpeedPlaybackVerified": false,
+    "userArtApproval": false,
+    "boundary": "Actual unchanged player pixels on native Canvas, not browser/CSS/target-client rendering or measured real-speed playback. Derived rigid-pose previews, not new original artwork."
+  }
 }

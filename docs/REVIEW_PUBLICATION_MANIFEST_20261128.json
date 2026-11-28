@@ -1,0 +1,2063 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-28T10:57:54.143644+00:00",
+  "userFacingDate": "2026-11-28",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "wholeGameArtCompletion": false,
+  "repository": "https://github.com/lhl-java/doudizhu-image",
+  "baseCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "method": "Exact current increment only; this manifest excludes itself to avoid a self-hash cycle. Original historical publication snapshots retain their fixed meaning.",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 5705,
+      "sha256": "967f1149e2a8094e05c078720888db99ab17fe88222b0fe27381eac034f0d2ea",
+      "gitBlob": "59e19d2971fb3f3b46ae1cd40c3e7aa9a0edc38b"
+    },
+    {
+      "file": "README.md",
+      "bytes": 12313,
+      "sha256": "caaa591639464a8c57864e7a8e9adb39f6c61bdc9719d83051a80c3e6da869df",
+      "gitBlob": "17c23f151c4017fcc919852c49ffbca04b3c6a87"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATIC_VALIDATION.json",
+      "bytes": 1429,
+      "sha256": "59c71dd7a94e6c8ab3c4c8f9567f9548e1bdb0166643fa7e256ba671031fe0dc",
+      "gitBlob": "24e0290748ac7e2713e6045903453f4b2a985c32"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATUS.json",
+      "bytes": 13071,
+      "sha256": "d4d4942b0cb1d51f17941e1b499f39b294072e81efed35ebb9cb95d9ecaa9ab0",
+      "gitBlob": "2847e671d3820e0707e946451c8e5667fcb2a7c8"
+    },
+    {
+      "file": "docs/EVIDENCE_APPLICABILITY_20261128.json",
+      "bytes": 119515,
+      "sha256": "7c3f9babc8074de5148ad9d2d8bc9ed94978da7814d1deeb7f458e5c05eb7753",
+      "gitBlob": "66e6e646b81176f940a624d29eb044049ca8855b"
+    },
+    {
+      "file": "docs/FULL_GAME_ART_VALIDATION.json",
+      "bytes": 58702,
+      "sha256": "57a44563012ec8b75615a452850a24f33f93540e7a357ca0b365eb708e4b80bc",
+      "gitBlob": "ff64c230925ba854a87c4849f3067021a391ed9c"
+    },
+    {
+      "file": "docs/PUBLISH_WORKFLOW.md",
+      "bytes": 1829,
+      "sha256": "88feed0ec89b0741ec8a989da72ca19c4443f8494bc2faa39f95f783c70b7ae4",
+      "gitBlob": "0336f3551b53cabd42dee6f875b8cbbaf99c3aa7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/animation.webp",
+      "bytes": 2366704,
+      "sha256": "1358fef92b2d03730fd03b72bcf3abeba9808645728a5a7e06d4daea77484c17",
+      "gitBlob": "1aeed4c8c63d6129a4dcf29cbe7d9ec895c08fbe"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/animation.webp.derivation.json",
+      "bytes": 23296,
+      "sha256": "6cc4feb649e4277d10d0d2918e8b72c4428ae15884b9c09a46773da2b46ce1b1",
+      "gitBlob": "511b5b5377b7befa29ccef4bcf853589a3189663"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/end.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/end.png.derivation.json",
+      "bytes": 3170,
+      "sha256": "2e63f331b0942d000890d97248a0f53b55bfffdc66defe2a2c6d1d9282a7b1a5",
+      "gitBlob": "6e53a9e8cb5facc9a4b40114229f9bf3a9c3e8f7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/middle.png",
+      "bytes": 231835,
+      "sha256": "c3781e65891eeb13a95145f252dc14c99fd4c4a37b29f0cb246753b9c3204441",
+      "gitBlob": "b40db2783213425c31e3cdc0791a3ebf39c2a098"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/middle.png.derivation.json",
+      "bytes": 3173,
+      "sha256": "fdda9a4d2b02134d8f5626faa8f374e2357b1d9ff903251da04851629e0f5e32",
+      "gitBlob": "76bbf7bf16903c72828b17f02fe5a64f76a8f9d0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/start.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-idle/start.png.derivation.json",
+      "bytes": 3165,
+      "sha256": "86c7a51d4562966dbd3bb773c7a4b31d1b03b9f70d7b284448fed69abd618843",
+      "gitBlob": "79ee1325b274aff41be366aa40da90817b41cf50"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/animation.webp",
+      "bytes": 1553366,
+      "sha256": "535ea00ca5df2bccbcab1af911da5da868024f8734e93c5e29cf27c6ce453500",
+      "gitBlob": "6331d497f1549b8ab24fca8a25daf7453e79de5e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/animation.webp.derivation.json",
+      "bytes": 24781,
+      "sha256": "303a4e76c00d9a2b405a9729d2fe9b31529c8006eb8995268648c8b2fe843d45",
+      "gitBlob": "3975106e67e5435f0c8898bfb5088f9fe3f2d2bf"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/end.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/end.png.derivation.json",
+      "bytes": 3170,
+      "sha256": "418ab7415d31e3cc5ed73073e476e140bb1196bf8749b65372e9e3ed9e54b457",
+      "gitBlob": "741c68aa6e1a582c21a32b5b7afbf18d1f7cc172"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/middle.png",
+      "bytes": 209003,
+      "sha256": "717b0c3ca0da7912612d7d0f1527d3aae7584feed98a9032e6f2c093f425d17b",
+      "gitBlob": "26ce3cc1e9394118f10f5247393b73db16790840"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/middle.png.derivation.json",
+      "bytes": 3163,
+      "sha256": "216bf5e627835ebe435068246965568e94634e3be06b59ab15caa24af43f3029",
+      "gitBlob": "d4fe34e60e787826210da4f7625f980420b76a9b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/start.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-lose/start.png.derivation.json",
+      "bytes": 3165,
+      "sha256": "cb864b8e79612a33a3752e7371ee3fcffd3e6d2b3136c12467731ead82bc5500",
+      "gitBlob": "6a0e9652bfa6be1ebf23f9888e52e77cbb48c88d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/animation.webp",
+      "bytes": 1172168,
+      "sha256": "b7b60d292f01ff7d1017143fe90b440773fb30d087a726f91653deefe5670adf",
+      "gitBlob": "3b673debe9d1ad263ab1421f20d8c8da751275c7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/animation.webp.derivation.json",
+      "bytes": 15582,
+      "sha256": "7d57ceb8c012ef56ff0a841afc4231803f036f954c952233e6662b7960106952",
+      "gitBlob": "fee609b4968e636230fb23a1455dfddc3e539dbc"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/end.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/end.png.derivation.json",
+      "bytes": 3167,
+      "sha256": "db13c6d1eaf304d8f38e4a9c9d88991dfa00ce4bcc403eeafd2e4cf8d6444fae",
+      "gitBlob": "ada906b7cdbf713c175aa6e6fd8a487ce9ea8f80"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/middle.png",
+      "bytes": 235045,
+      "sha256": "4ebb37b87bc845c934c82c151e211f465f22aa6b0c784c58756bc018127805bc",
+      "gitBlob": "695bb996a90c92f0c87f34b5b66c44438e62b56b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/middle.png.derivation.json",
+      "bytes": 3746,
+      "sha256": "b2ae090cd504e5db19e1833602a7c4d62c2ef7205e3ce75976675838dbed9546",
+      "gitBlob": "fbf7134293b9f8c01a4e1f97d60af545cf4242b9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/start.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-play/start.png.derivation.json",
+      "bytes": 3165,
+      "sha256": "358f8e149a7a936830ef071173b4c9806d2d337b06e7996885c3cdcd1dc38e1c",
+      "gitBlob": "1c08caac4c1a0ee6ce883eecb6aa38a9afb3a8c9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/animation.webp",
+      "bytes": 2912522,
+      "sha256": "70c03ad89e0420f3f5a7f23739666ea501ea555aa8b4d4241da031b9ccd24f90",
+      "gitBlob": "8b99cb36ceebff8852e3c8118f08f1786f4dcb9f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/animation.webp.derivation.json",
+      "bytes": 28513,
+      "sha256": "37774948018d22a5bf30c3b7141fb8ca850347d8f48e22501207ee1118f4d8c7",
+      "gitBlob": "5ca75d561bf97fcddfc1e7dfa6639763eebce56b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/end.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/end.png.derivation.json",
+      "bytes": 3172,
+      "sha256": "8f8a3be08643d0008016a1bfcc593f892252f7e16d000917b1585a211726ea82",
+      "gitBlob": "8fc3466f7051fb0c04cfc196d32d1fc6e37fe3a1"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/middle.png",
+      "bytes": 254286,
+      "sha256": "8e139a38c1ad1f47111f26abcede2d457a34b6e21b81b8f75286b471bd172d6b",
+      "gitBlob": "a682e19e790dfeef85d5bf1614196975fcf45d8c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/middle.png.derivation.json",
+      "bytes": 4373,
+      "sha256": "61dac1a8439317d38e01694b2667201c12f7ba07c7606d951884d51d7e3f8e48",
+      "gitBlob": "1e443216865d611408f907194476532adacdf8e9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/start.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-think/start.png.derivation.json",
+      "bytes": 3167,
+      "sha256": "65faefb68eca3f99885b7a9d16be2db4cb8a63fe7e7b239ca2ae02f2bc27b440",
+      "gitBlob": "b9df4c4ef265f6870ec6f3b2bf539351452e3a85"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/animation.webp",
+      "bytes": 1711554,
+      "sha256": "8717040f74abcb0e18c476b1474e5be1b967e5b0c5d07b3eb2fcef198946d189",
+      "gitBlob": "746b7a19e4b383c3594a1c5e06c1cefa30ea7ac3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/animation.webp.derivation.json",
+      "bytes": 24702,
+      "sha256": "7101caea00fc166115187c15d4f38f5ed7c9a029fd2a55c87549d39c5abbe61b",
+      "gitBlob": "0e46b4b27fe4418fdd0844681863462676e55f63"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/end.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/end.png.derivation.json",
+      "bytes": 3168,
+      "sha256": "218b9d9c4b6bd47de939a850bd64a819aa7779aa75fb4928b9266c94a0dd529b",
+      "gitBlob": "e64d7aca8c2f908e5117caaca01e0a44f7807ff7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/middle.png",
+      "bytes": 241201,
+      "sha256": "6bf2a1b43ae54de021e2f09b9c8827cade277bce17969b0bf1b968e5470adb61",
+      "gitBlob": "30e065902991c57063a04e0d4dabc1f4e6d8dcfb"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/middle.png.derivation.json",
+      "bytes": 3156,
+      "sha256": "650cb60787745ca81de36a6a1b24cb0feafa183e9bd2add5cdfaab1557367758",
+      "gitBlob": "078a36cf1fea3740856c3243cf2cd3236a4a8473"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/start.png",
+      "bytes": 227855,
+      "sha256": "571ec045c119c7db31d46b0d0d7b6e4d4a55f047ed774167aa88604cff534697",
+      "gitBlob": "21af73db54dc479a4cde2048eb93d18daade3967"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_base-win/start.png.derivation.json",
+      "bytes": 3163,
+      "sha256": "390607de5e3cd38afbe553587d1918f539831885c775675bff97bd17c145d842",
+      "gitBlob": "5721627539c471e7def2d6d6dc2c67d7cc731f07"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/animation.webp",
+      "bytes": 2341954,
+      "sha256": "d6d3c079c3da2aecdc195595db0e9ccee6ecf09621d283a45b5192e74680fd7e",
+      "gitBlob": "9224865fb658006a4a3948cca5097af59a641524"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/animation.webp.derivation.json",
+      "bytes": 23494,
+      "sha256": "254ec22fce4d0288392386cdf4b7aab2a10ccc577339a53ec8027cf6ad9c3cb3",
+      "gitBlob": "b93b57e81eb0601ee3861a688abb7c78820839b0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/end.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/end.png.derivation.json",
+      "bytes": 3223,
+      "sha256": "b71fd058bce9240746d5bb3120dc6922f190a26f974759504e525e39b00bb203",
+      "gitBlob": "a4fa3009f22bfe9d7e6350d0989bf7b14d382fac"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/middle.png",
+      "bytes": 238637,
+      "sha256": "d7df146cbc2706eff0e5af95ca33383628995666c7c33cb127ecea916be4ef9b",
+      "gitBlob": "f2207352103324ec7eb2ad4132de351f4f950a0e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/middle.png.derivation.json",
+      "bytes": 3226,
+      "sha256": "057a2a119d26b3413531c97131328a37772efe555f56d89d4b29b79cca1bbfc2",
+      "gitBlob": "36d35b12d7773f38c839229e0488ba8aa4455003"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/start.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-idle/start.png.derivation.json",
+      "bytes": 3218,
+      "sha256": "31387212ad15289a19c445003945515d7b1a6f6988890c820f2199605ac2e516",
+      "gitBlob": "11c319b6b90192ec0f9aa3421deb9adfa673340a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/animation.webp",
+      "bytes": 1759064,
+      "sha256": "2f15eb024a6b6f855178fa75de4544a45bb62feed287fdcb5372065303a2fe0f",
+      "gitBlob": "0107c790f00e4df3a057d089a462a91715274ac5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/animation.webp.derivation.json",
+      "bytes": 25061,
+      "sha256": "7d3763c7ab879caebe4f7f631d1d53b8e40fbf8e133f50d71d747ae2314daa1f",
+      "gitBlob": "39461f74dbcf8b4f2a7c2ce0127fee56e82d7691"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/end.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/end.png.derivation.json",
+      "bytes": 3223,
+      "sha256": "c50f29c3d5ff1d1d908243421e3f55860f5aa6d927875462af97342b478394a2",
+      "gitBlob": "12da0420f586959e5b73ca66a790b803f9057167"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/middle.png",
+      "bytes": 237986,
+      "sha256": "851d17ef50b52e877e549f7327925e52a7ba00b5be5ba1f1cdd2059e17746c36",
+      "gitBlob": "14e37ccaac31bfbeee6c24d250983605b478686a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/middle.png.derivation.json",
+      "bytes": 3269,
+      "sha256": "b95a62cef7f246b3a1e14cbd0945f9acb42bf155729281658034aad167a3dd2e",
+      "gitBlob": "4d119a7b2308d7adcb4e1cf220f681c7f37a7aea"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/start.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-lose/start.png.derivation.json",
+      "bytes": 3218,
+      "sha256": "861d5534261dd0e9f7f55e10ba349cfb36aec9cab248d17d6b7f5a29a6e6d79d",
+      "gitBlob": "297905237f4ab4767dc1449ddc808afe0f753e5d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/animation.webp",
+      "bytes": 1157626,
+      "sha256": "92b6ff36ac8c66da0a00d94487d42b17fb04fec972696726048b7aeabda14037",
+      "gitBlob": "f59c78df6d1c1df9ce0eb25988c6c0f03b77b69c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/animation.webp.derivation.json",
+      "bytes": 15716,
+      "sha256": "72aba2ad616f05bbd1834da40a17ddeadb8e7b54ad733fd7e47d5d7fb39072c8",
+      "gitBlob": "f76d824f83c1ebae3b0c0e91ae0ad0cfa757dc9b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/end.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/end.png.derivation.json",
+      "bytes": 3220,
+      "sha256": "ecd1e1b17d4274446c6ce3cf11111ba9e2cf02b474c7fc728da4f55f3769ce0a",
+      "gitBlob": "7334b6ad3f7e95e1e8a691f79ed2e08b6d21f9a0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/middle.png",
+      "bytes": 240787,
+      "sha256": "4b021be197a5a461dfcdc3bbd799e440dc186ff37cde840251bcb7228d2fa452",
+      "gitBlob": "ea6020443dca7910af54261bd243c3037814be0b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/middle.png.derivation.json",
+      "bytes": 3799,
+      "sha256": "745c0335371dd270be4f3e399bdf68bd69f9842f25843bc85c18adfa05926601",
+      "gitBlob": "8a73907e5f8cb397107e145e66c880baf831f76a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/start.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-play/start.png.derivation.json",
+      "bytes": 3218,
+      "sha256": "6f88ef670839f131674ed10f6ada5820e9866d7eb7749c380d9af65a28cba212",
+      "gitBlob": "3810436bc9802fbf29b324c99a2e4407476c24f4"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/animation.webp",
+      "bytes": 2740726,
+      "sha256": "d16529322d2afeeb174985f2d9116a2310e28e9565cbfb2ef98569b93d6ce9e6",
+      "gitBlob": "1fcf6e53e48d792b097817177cf4ed8756b16cef"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/animation.webp.derivation.json",
+      "bytes": 27695,
+      "sha256": "80a59d298af1e814d91f5e19533aa8d649db8cc9ba3233c385d17997f5fcee55",
+      "gitBlob": "1443752659087d549718cd26bdd1f2d3d2c83389"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/end.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/end.png.derivation.json",
+      "bytes": 3225,
+      "sha256": "21329e2f28a598bdab2fb681d9f271f6e5421f7e6e1c145a04fb5661ce38abc2",
+      "gitBlob": "5fa5569391ac8710cd1045ce5d94b0c6da0901d0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/middle.png",
+      "bytes": 234976,
+      "sha256": "9e0d86981b95de1c891aeceb64ad8ab41dcb38928426b945d9e2ae63550067ec",
+      "gitBlob": "f429dae9cb68090378ed3c84270cd63cb2629399"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/middle.png.derivation.json",
+      "bytes": 3228,
+      "sha256": "3ac4ea9e406f3d78b8fa23885a4029e241268c9c554ea0c81cbdfb8ea90f0e07",
+      "gitBlob": "949f524e0674158c9090f87fd996965fae171e6e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/start.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-think/start.png.derivation.json",
+      "bytes": 3220,
+      "sha256": "0d3148b3c4cbbd5e2b3da7343a60bba07b43c14a8b55c77565b9dac3f657cbdb",
+      "gitBlob": "b9d38737fb2233d2fd95dfc68c2331c37056005d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/animation.webp",
+      "bytes": 1752160,
+      "sha256": "7a1e0ba1c800db2f9927e1bbb1d15f7ab7beff10db035c7c25573a4c3eac401c",
+      "gitBlob": "80b01ff91ce304c4e5a520014183eb2e73f9566a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/animation.webp.derivation.json",
+      "bytes": 24982,
+      "sha256": "1ed00dc470c46d729c2615f34cb2b57fd2da83c1ea2ce0b07c91b1f39d344586",
+      "gitBlob": "0b27f21cf605f94157564b3a78903da86ef6f697"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/end.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/end.png.derivation.json",
+      "bytes": 3221,
+      "sha256": "4753d038ef443d8f70f118b1630bbcb1388f7dfd228cd0787c412557ece9a772",
+      "gitBlob": "7096b9136d270b01b243415866b491d964ad8612"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/middle.png",
+      "bytes": 255689,
+      "sha256": "20c101c30d577e3ce39753ea26439517b7560e739b7281af3ad579cc2ccb0574",
+      "gitBlob": "ba07593a9fe4d8c9c92ce7d2af5c8f65f92bbee0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/middle.png.derivation.json",
+      "bytes": 3262,
+      "sha256": "805cb8d0f7120c3226ce95f95a269d1cedbfb4f1fe9caa0934728fb9cabe45a6",
+      "gitBlob": "7ce0a1f0b5ede0ed2ca730dfd159264238ed324c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/start.png",
+      "bytes": 234803,
+      "sha256": "a229a2a9fc87fed67215a24eddf6b7bd79a286af1b845d24d22bd80e7e1bc3c2",
+      "gitBlob": "860752deffa6c010346d8819ad5ffeb019c60af5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_festival-win/start.png.derivation.json",
+      "bytes": 3216,
+      "sha256": "ee3905d1dd00a3ef9df8e7eb455a174836914f2286b80f404e589dd6ca6df827",
+      "gitBlob": "ffe4c4ce4f3796fbc33c597c4056468c2b81a93c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/animation.webp",
+      "bytes": 2306864,
+      "sha256": "acca25769d97fc44f7b24d12e356087a893ce77eb605df521a7615e3098a255f",
+      "gitBlob": "b9166cc64af397e0ce1da163572a594e2234254f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/animation.webp.derivation.json",
+      "bytes": 23274,
+      "sha256": "aa322cc3daa4adbcde01a9516aeb4f981d0f7b65d1387c9f75ade36be4d4f9c9",
+      "gitBlob": "3cb5f1141b39fe005b4e52f62c57ad538672a94c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/end.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/end.png.derivation.json",
+      "bytes": 3193,
+      "sha256": "47fffaadb159cb80f6fee9093297626738efd376f845e2260d348d7b22e050d3",
+      "gitBlob": "e7852ce19bd2dd91c21b8de9f2af757126ffb541"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/middle.png",
+      "bytes": 237857,
+      "sha256": "f805026d20654087b4f551b281de0df68b73ad7507cd990507d8bdc056646f78",
+      "gitBlob": "e9fbfe3a4b52a6ae67c78bed9fa54c316e08a1e1"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/middle.png.derivation.json",
+      "bytes": 3196,
+      "sha256": "3ec4c618ab8e5e96d6b2091f0473a17464fc0f73ac21e58d77e37d26e30d14c1",
+      "gitBlob": "4f6ccedebaa72ed33a3665995ace35c77466e5d2"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/start.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-idle/start.png.derivation.json",
+      "bytes": 3188,
+      "sha256": "2377ed49ef12c6efd237dee51cc1cbbbaf4561b3b950abf435db97d01efda995",
+      "gitBlob": "441f9feeaa9515bb8101477fc9a72d0afd058c1b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/animation.webp",
+      "bytes": 1667566,
+      "sha256": "81e66642c5d7d0ff216f30c6fafd8d0285f11e6acc24fda21cd3f8496d24c623",
+      "gitBlob": "bb6978ce303b4b875613c7fce8fc328e0a900b62"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/animation.webp.derivation.json",
+      "bytes": 24816,
+      "sha256": "6117ff45b49d982b6990ec82b5309746127fdb115956d483f64c55bd809ec140",
+      "gitBlob": "3265f0bb57e49081193357c02821772df21617e9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/end.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/end.png.derivation.json",
+      "bytes": 3193,
+      "sha256": "3f87fd5a947fed43b6b73ca02ab2f12651ba2fc5e0e3e17e2059f5e5a8377c93",
+      "gitBlob": "c48a47bf0d720f36b1e7f8c28d561b483fb9a5f3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/middle.png",
+      "bytes": 232052,
+      "sha256": "c6d4f6ed15b3346df4dbcda42fef51adb6247081782b4e76351aa03cfcb6ae56",
+      "gitBlob": "ee3f35de76518352bfc6df958658171e3e008720"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/middle.png.derivation.json",
+      "bytes": 3239,
+      "sha256": "a2692da731589d83a1d2e8b5f1043e68d9c22a9c8a440711e821666264434346",
+      "gitBlob": "dd03cae6ca1ffb1729fe099a95893991ea7370a5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/start.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-lose/start.png.derivation.json",
+      "bytes": 3188,
+      "sha256": "ba9711a2b972d507aa50ed69caa9380fdef1fc1a2657277c0f81c855e693f7a8",
+      "gitBlob": "449d34ace4a86a7376293519e6d0ae568a5af2a3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/animation.webp",
+      "bytes": 1138654,
+      "sha256": "d5cb2506da8a467681f23711a8c726751d4fc0a20508e8a59f264ab13902a97e",
+      "gitBlob": "398234dc638d888b088872c329ebe59e58567bf5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/animation.webp.derivation.json",
+      "bytes": 15576,
+      "sha256": "94aca9b908b8f8d238e11c180646b3aa016c0420ebfe755a361278f664f414d4",
+      "gitBlob": "4e40a062da1733bf00de3e1745ba692850416b2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/end.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/end.png.derivation.json",
+      "bytes": 3190,
+      "sha256": "dee668739a7afc5c4357939145d55603ef3ec6fda52308a7795ab7fcaeeca452",
+      "gitBlob": "d919f87f3d91402338983452764d28adbb1882ea"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/middle.png",
+      "bytes": 240556,
+      "sha256": "aa8b4c9e612f4f0d88cd14661bcabd70eaaf55518a510bf48d364cd0728b9666",
+      "gitBlob": "09e64de7e72544742a8909ed242abd7f9c2f17ad"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/middle.png.derivation.json",
+      "bytes": 3769,
+      "sha256": "d6f12b6b850ae6dbe064e6a5dc8e85deb9a5c09f84f90bd8ecad6e91e0b431e1",
+      "gitBlob": "418a5755b3aa5f96bfcbf5c415540bd375392164"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/start.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-play/start.png.derivation.json",
+      "bytes": 3188,
+      "sha256": "76adf8e9573014157c6d1768d00882a6835a21995e76161ffde321a6568414d4",
+      "gitBlob": "355cbe9a96e63aea564a7a773e7763fa4fd20739"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/animation.webp",
+      "bytes": 2698684,
+      "sha256": "7c6f6bc07cc58b9f79b147cad8f0cdc7ed8e0fe5f2897a5900f0dbe3632ca5fc",
+      "gitBlob": "ede3b7fd79aadb39d9cac84deb51300a31ca760d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/animation.webp.derivation.json",
+      "bytes": 27435,
+      "sha256": "0f6aa8c7e5e75c37a33ac83e093e059b1760aaa77bd02a98e782731b6f054caf",
+      "gitBlob": "0e03f8a063ed065fe8145f0a57d0d9c438684a2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/end.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/end.png.derivation.json",
+      "bytes": 3195,
+      "sha256": "73f363bd84c713081b6f53259b3bd8a715009b00de1f4da0a96150dc9a278fc3",
+      "gitBlob": "f2d8d70acea4fc23b91095d2bc65cf8df39c4217"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/middle.png",
+      "bytes": 234605,
+      "sha256": "e14731331f716c57d8dfa09406697c216e8a51bbdc79517e0bfe060060a2334e",
+      "gitBlob": "b2307b282e9b7c09ab3d1cf12d2d2a52ac0973f8"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/middle.png.derivation.json",
+      "bytes": 3198,
+      "sha256": "e1f9b2d2c61540c7cb551d9f45b74b29f759d41ee2c4b6499367d09d4d32753c",
+      "gitBlob": "5b9765d14e3d975df0b8d4f05f3231cf61d11284"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/start.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-think/start.png.derivation.json",
+      "bytes": 3190,
+      "sha256": "031e6d40fe9669fa8c05bb6782bd09e3df39cda38916e9fc89f3c42b64f1552f",
+      "gitBlob": "d6b77aeca0ef3e65486bf4d2e8515a6f512a0a7b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/animation.webp",
+      "bytes": 1700004,
+      "sha256": "666546ab0b231f609c0c033e1d9fc19de289b766e63438d0e4cc8469161a3d31",
+      "gitBlob": "fbc628446705629f52662a0689448e5375532fd6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/animation.webp.derivation.json",
+      "bytes": 24737,
+      "sha256": "084d0a7f899a2a00e7a3031e8d366d7b56424c837ad2349d85456ed4c028467b",
+      "gitBlob": "6cca312ed6b44ed7718b53cb32ebf15853b9a7ae"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/end.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/end.png.derivation.json",
+      "bytes": 3191,
+      "sha256": "21dfa812140460282bdab8564d26e3bd2cd07ff326c5f1b06173c049d7827389",
+      "gitBlob": "758adae2b93fd94ad724dac6e0ac71f8529a68b1"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/middle.png",
+      "bytes": 256367,
+      "sha256": "3ac589eb6a5d99677b636d79128446febb4056587561ebefd2255ec88c7f0988",
+      "gitBlob": "0e61a71b599f55bca793a43b6f250943e57f04a0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/middle.png.derivation.json",
+      "bytes": 3232,
+      "sha256": "7bf20e62007d75fa5ca25988b52e3bb2eaea35ee14f923892e0434688b3481fd",
+      "gitBlob": "b61282da1ee0a4abaf1204182490813a57d8380c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/start.png",
+      "bytes": 234335,
+      "sha256": "ab55b2f6535986ce11d8e4af0022f1118f540ca69acd722bf072990ded32f3c8",
+      "gitBlob": "72ea6886acb824206fbe910a4dfb711d381c548b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_ink-win/start.png.derivation.json",
+      "bytes": 3186,
+      "sha256": "d48ffaa9c7deb371733cf978633d8b933f9635d08ab6d2e235852fd70f9ff391",
+      "gitBlob": "e9759a47f6b496bff3bab96d117590253d923ddf"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/animation.webp",
+      "bytes": 2376936,
+      "sha256": "2fcddc6d49ef8aecbdb827bd054189fa54ec6c44ba140acfebf33bc3194d8bad",
+      "gitBlob": "18217300d257d3d69d33905a46c6836e291ccf8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/animation.webp.derivation.json",
+      "bytes": 23318,
+      "sha256": "f1ec8351a9c5d14411faeeeaa9823446ec8aae66d2f2daff0d19afdc1a56a2fc",
+      "gitBlob": "b6cef14fb4d6e03009455cc056f5baddbbe02158"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/end.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/end.png.derivation.json",
+      "bytes": 3199,
+      "sha256": "db63c9367fc710804305be052567941016da290b0ed633390a8f1ed97df78adc",
+      "gitBlob": "118e7fff53bdc00cb94e73534b62bcc76ceabc00"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/middle.png",
+      "bytes": 240926,
+      "sha256": "04638feb9eae0b139dfd28223b2de44dbed1c5f3b2281551039d457d5465922e",
+      "gitBlob": "b6f0c1d7e4612785bf269d01d11cd91bb7a1f57f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/middle.png.derivation.json",
+      "bytes": 3202,
+      "sha256": "2e4aca8e1c2bf8510a2faea1b7b476bd8ac919a7faacc0b89ebefb49c9973484",
+      "gitBlob": "d5012ea6c3192e64ae11b0027e15feafb81bc172"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/start.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-idle/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "847ad6e101515838cd8cf56d0b694d3ecd049d014eecf1b3ef23da3044f2126c",
+      "gitBlob": "ae0748d3408eae8ba8c88f48b2ee30826d954e19"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/animation.webp",
+      "bytes": 1725274,
+      "sha256": "44758f784c7fb0d5fe0d4a0e061c31947a3a3dd46c3a81055573fe716ac6445a",
+      "gitBlob": "0d7a35150289331c14bf42c485fa8f10d2a0ead9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/animation.webp.derivation.json",
+      "bytes": 24865,
+      "sha256": "f7ac7291a9b9c6a8278ec7c3c2e2b48942e9d04b16b7ce0bc1935247ea097b13",
+      "gitBlob": "dadd60cf50e2d4dc418d75fb2be939451da12f59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/end.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/end.png.derivation.json",
+      "bytes": 3199,
+      "sha256": "09bc6fede3a6e6cf79fc06bb030497e5187592b995a1fe198265f010e3ed0287",
+      "gitBlob": "555a810fbeebbde3b0ff40d1d3967d593300ab67"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/middle.png",
+      "bytes": 231240,
+      "sha256": "f56dbd664b841da4c46f72da459dfbade53d555b12a3f19cca981f44e2f5e75f",
+      "gitBlob": "66b336a9072a2296c7755e4d11df3909939c4969"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/middle.png.derivation.json",
+      "bytes": 3245,
+      "sha256": "b8efe254a956a72d2957e3442aace5581526d8bd3ea988e44a6746952673dabe",
+      "gitBlob": "cae19b0ce64a2e06d52f0ec5a20c716b1043345a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/start.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-lose/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "cf965dacc66f36442fb45bb56984480838086eb2b9431356095b9522b06770bc",
+      "gitBlob": "4f883d4015ac83f45a92c390779d86f6981457ea"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/animation.webp",
+      "bytes": 1181382,
+      "sha256": "ada518929018665967cb206c9711277960d194bb543d205776ae430bbc9e86a4",
+      "gitBlob": "ac243d30ec1afc99f6e2fd5c8a65b0792d4ce423"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/animation.webp.derivation.json",
+      "bytes": 15604,
+      "sha256": "aed7873e5843966bfeb3f7e0527faaa7af3429344d6ddb6df98545b11bf18ef2",
+      "gitBlob": "621465fa260c63e4e00a36532e48beac25e2db4a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/end.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/end.png.derivation.json",
+      "bytes": 3196,
+      "sha256": "08b8d6598d3b12fda8b6944dad699b964484459e20d2c67aea49cf789433bee1",
+      "gitBlob": "f58bbd7fb22afecb7a670a231154c51966a95f0e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/middle.png",
+      "bytes": 244308,
+      "sha256": "cc0b483b1876fb20d130e298aa6d2325190db9e6e2cf320331368b0a400c4281",
+      "gitBlob": "2bc32e56a3cd7290b79e6cf4b8c7c664f6c8fa0b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/middle.png.derivation.json",
+      "bytes": 3775,
+      "sha256": "4287efa99157e5a42de147e0077edbb9291785ae1c8d386c0eda448037927731",
+      "gitBlob": "ea65dced78d7af02ecbd9f7e90388885a7e59111"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/start.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-play/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "29168cd6676dd51beb8e19f31231455e84301c5e7d234d6b7b9917773579dc2e",
+      "gitBlob": "f6c729ff786f972fd6a77c67df6fd0eda3a852ed"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/animation.webp",
+      "bytes": 2782300,
+      "sha256": "b0a4e8f8b13d61a276a18b8ee7798a8b81ba97a9e3b5e6e361feaf047539b86c",
+      "gitBlob": "19f3331998a663e46138614e2014116f7950b491"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/animation.webp.derivation.json",
+      "bytes": 27487,
+      "sha256": "e0451f6a98f4c286248d4c312e12f7f20e65653da148c0d2cacdae7a96366da8",
+      "gitBlob": "2763d7cd1671fe5d2bc162ea9d490b0229d7e0eb"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/end.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/end.png.derivation.json",
+      "bytes": 3201,
+      "sha256": "db8e03e71fe4fdabd4bf126b3a4d45a8879acc8947b1c1d06cf2f7e8e278fe7b",
+      "gitBlob": "1fdcd71d8fcbb875a65f4373ae1867035fac4cfe"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/middle.png",
+      "bytes": 237641,
+      "sha256": "9360668761209b6fd7f72d86b8893cf39020a6214b1f0fea918fc66edcc1d096",
+      "gitBlob": "50a3ad7d7e6543a8a16f05b158a0eacdc50488d0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/middle.png.derivation.json",
+      "bytes": 3204,
+      "sha256": "6dec13b3e3c891f90d7ef2860ddc84c74efc9be979b47ba77e75eb1cb174b9ac",
+      "gitBlob": "8f80c9898707678d63a1f438038b994bb9dbd4bb"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/start.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-think/start.png.derivation.json",
+      "bytes": 3196,
+      "sha256": "3b7fd8785872d64dbea6c2ac86512cac930cab75e4aea8ac85c79df45d113ebe",
+      "gitBlob": "44f3a92da2da307d38a5d1a29be7688f717e21ba"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/animation.webp",
+      "bytes": 1749506,
+      "sha256": "7bd94dcda056158a37a442ea53cddae3aaf596e6e1961aaf659236c839dfc073",
+      "gitBlob": "a0bd88f34032dd9a3628c0c1c6d1711f118e1168"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/animation.webp.derivation.json",
+      "bytes": 24786,
+      "sha256": "842eccc293dabdf29081207fc5be3fc9b8bab70e02269804779f0a437fd9fb8e",
+      "gitBlob": "b53181aadd497c4dab6fb3043375d5f66f870e08"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/end.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/end.png.derivation.json",
+      "bytes": 3197,
+      "sha256": "edfe58c0d4eee8a55db587029a6abc3b672f9fa505da2e88a42ffe5dbef9ba0e",
+      "gitBlob": "d40b04c063c3257cc385fd7ebfb548c21dedf3d0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/middle.png",
+      "bytes": 259022,
+      "sha256": "a2493bbdb85bbfe4092dcaa23f27e1f77a0574ead8e908cffc8b257a2f058425",
+      "gitBlob": "95e7d432ac33a6fe55f8b4fc92cfe161a50b257d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/middle.png.derivation.json",
+      "bytes": 3238,
+      "sha256": "36339cfc315b185173ce4b91b03a52759be5c944ece6829cf0ea21208042a154",
+      "gitBlob": "ef70fac9446119050a3382a18c4bd79bcb2a22fa"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/start.png",
+      "bytes": 237376,
+      "sha256": "1e74ed666101e7d6fac51cfe48ce5a6de0416a3c92180ac37d378a36fde3239a",
+      "gitBlob": "4107a0bd7d5bb514622187ad47dc42d670e27a59"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_moon-win/start.png.derivation.json",
+      "bytes": 3192,
+      "sha256": "ff6ef7a80343cc38e4af65c19585ada9bbd6a858b7fa55a5f298aeb44ae84645",
+      "gitBlob": "c42e603b9bc09582c106da7ce345b369a0c45803"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/animation.webp",
+      "bytes": 2299618,
+      "sha256": "041f328cb473498c2e635a718c685b69531ebb166069069ec2c363082ccf9f60",
+      "gitBlob": "9b68d0647fb81c1a30b48537f9bacbfa7d816304"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/animation.webp.derivation.json",
+      "bytes": 23318,
+      "sha256": "1572ffcd86cbb42b7963a7fd6644e28090037d8878437b03dd6a4e3f934fc292",
+      "gitBlob": "8902dbf15a67550b27f0b5162c96a99f035ac763"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/end.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/end.png.derivation.json",
+      "bytes": 3199,
+      "sha256": "631cc9c781a15a42eef681862d46495683d87bf3e502681022fbd48bae09bef3",
+      "gitBlob": "386774ad9ac25f2c8f7a9d37a401da747532de33"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/middle.png",
+      "bytes": 238472,
+      "sha256": "e07a4555f47ea76304b4ab4f0ce978f9ebbf548726b52d0705e10e3393fa7ac7",
+      "gitBlob": "5512898b1679958a28555207a4f3d771fd7d9369"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/middle.png.derivation.json",
+      "bytes": 3202,
+      "sha256": "4f0d1921db9e1d590868c8bc3493a3e1acf1522fee4d0bbad9dcad0f4f38419f",
+      "gitBlob": "5c7f531c27ee07bd989c79a954edc03454198bdb"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/start.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-idle/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "04632cf8e956a732f8d5bacf6961ee42336ef1493578e53bc47bf86b164201ee",
+      "gitBlob": "b2c367b0e7541bbe078517e9ee834fbb790d2fb5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/animation.webp",
+      "bytes": 1611198,
+      "sha256": "d5b6f570ceb784f158824314f9ab977a808b3916a58fe93a1cac0d64dfb7b441",
+      "gitBlob": "ce7e225343b260209df3dbea4a44c75de27c680a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/animation.webp.derivation.json",
+      "bytes": 24865,
+      "sha256": "946cba1b38be1a4c4561acb9093012a61120b957fe51207e1e9e41cc2fc958f8",
+      "gitBlob": "a94c315215be717770609184c99ca7955ae0b73e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/end.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/end.png.derivation.json",
+      "bytes": 3199,
+      "sha256": "d6bd8987778e4342c0235fd9f7ade4adadab007b765ddbd2981411b1e05767ee",
+      "gitBlob": "d357908f854a9828a63f4a4ef2c0e8ee64421416"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/middle.png",
+      "bytes": 223500,
+      "sha256": "e5908012f62aaa4c21e6d5a6bfa8205ff6247fc3a8a81e1c81a70d44dc932026",
+      "gitBlob": "f0c27d36b8d5cc5553159900cf3c5151e4c8d826"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/middle.png.derivation.json",
+      "bytes": 3245,
+      "sha256": "777c4c3d752df667ed05edec802844e220b41b1102c705b1842172c3fddf405a",
+      "gitBlob": "9d7eb8fdf02777d601273c1d3a43a4b2370066d3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/start.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-lose/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "91a2be4bde94225a1ea7778186aec0754247340ffbfc8a0f64ef6d000bd8d15c",
+      "gitBlob": "fc868feae8062a8cca533ec2255885b30633d526"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/animation.webp",
+      "bytes": 1136842,
+      "sha256": "85003f5d48a429bc5ec503169044cd082c9888078afd3c404f83fb2c9640ad9f",
+      "gitBlob": "693352b818d4f3b8a33e65d4d3b41c41fa34b47f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/animation.webp.derivation.json",
+      "bytes": 15604,
+      "sha256": "cc950fa704fc7fe1195391938253dc0307749342b0c33a455d4c37324b0941aa",
+      "gitBlob": "07bd69776f09fb715505a6baee220b0d8ca5a520"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/end.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/end.png.derivation.json",
+      "bytes": 3196,
+      "sha256": "8757f9c9b6050c030a389fc0d3bf09caea21841f00980c04c4bb89c6884d230e",
+      "gitBlob": "f3e2461becc58d10a71f7a9203ea3db697e6dc6d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/middle.png",
+      "bytes": 240770,
+      "sha256": "347f768d6f69af786af68fa229d41bf9a8d85753dd4ded0bd74cf9a537465ee8",
+      "gitBlob": "88b43bcfd3b52cb1052113d849548c3cced31b74"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/middle.png.derivation.json",
+      "bytes": 3775,
+      "sha256": "390de37fcbb8a3aa902b9f9db4ea3ce69af5bd82d8703f84e561bb4d0a846cf1",
+      "gitBlob": "86a4ee66514db6c1869681fb4a63c9830d924d01"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/start.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-play/start.png.derivation.json",
+      "bytes": 3194,
+      "sha256": "7b35da8913bc6549b5769dfed9baeb16b5bc1e403ff87c6a6164de1a631d3b05",
+      "gitBlob": "be847fc46769cc824f70a46aa955541d0a4e9101"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/animation.webp",
+      "bytes": 2694538,
+      "sha256": "1d0927c91d489275f1a815f7c099257c867438a6f9cbf13ac1689baff8891081",
+      "gitBlob": "d1441ac6191f6575b4e1360463bb8ebc5676996b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/animation.webp.derivation.json",
+      "bytes": 27487,
+      "sha256": "fe1c60cbf2c10ea9d40f2916d5d8b906aa1a228d9a592949961fc3d7c6cf9a66",
+      "gitBlob": "cdfdd71f9a6a43229ac77f0af7b0d73300b32f5b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/end.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/end.png.derivation.json",
+      "bytes": 3201,
+      "sha256": "268db9d9b8a8d9302c61104b2ba44cc1c88a22ec9a98d860ff1ada7ba1b430e7",
+      "gitBlob": "d59e7b75f8c8a0f9371932929368715ed9d985a7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/middle.png",
+      "bytes": 235090,
+      "sha256": "858e3d061b20fbc46423d790c5396e3df6332cb6f3a2c767923513dffe9d09f4",
+      "gitBlob": "6fd2568da323d25d54d6ede293aa961ab56da535"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/middle.png.derivation.json",
+      "bytes": 3204,
+      "sha256": "6fa51700a13da8addb8ca899da5a10d4737d07a23a5d0f2c1ae795ae51bf97da",
+      "gitBlob": "a57fd9ab26c6cbfc0e049785166e6b8b59c450f7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/start.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-think/start.png.derivation.json",
+      "bytes": 3196,
+      "sha256": "ee730a9121ba0431568285d432bb8373160e7c0dd4b6108384c154837675b5cf",
+      "gitBlob": "94c167ce39bed5e2735d69b2d64374d699ab6b78"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/animation.webp",
+      "bytes": 1678110,
+      "sha256": "1dd88de883fc29aed3f5ea1821b037006ebc4162a68e034d790e39e94ef4db43",
+      "gitBlob": "d040b8cb35faf23c89661fef4002c1b657378776"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/animation.webp.derivation.json",
+      "bytes": 24786,
+      "sha256": "aeb7825070cc74f1b310027ab071eca116f5eb86cd10cce8340f316c4284a4bd",
+      "gitBlob": "96940fa1548121aa857b2258111bc4020bb6eb6d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/end.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/end.png.derivation.json",
+      "bytes": 3197,
+      "sha256": "0efbd35ab17e03b8d69f57923950a8b863ef0f3138642617c3aa1ab9efa88aa9",
+      "gitBlob": "c73e28edf56d0258d27c0d0fba1448fa54112126"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/middle.png",
+      "bytes": 251949,
+      "sha256": "0cf94cba228dc0c1d8e8f7d2e5b86a287a9137e5afbc50325cd6a508b872aab7",
+      "gitBlob": "b4e3d02a6cd36b82084a61d1558efe2979bb5399"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/middle.png.derivation.json",
+      "bytes": 3238,
+      "sha256": "0a8900362e82bb305d61168c2a7b3942374a6fda6c85b50ff040501529231d03",
+      "gitBlob": "f84d8141d370e93a7d99177688de7fd1c0a4a54b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/start.png",
+      "bytes": 234581,
+      "sha256": "713b61eeb60f2f84115ef146c7d729e4a432e8faf6cd319a8ecac4050bec48fb",
+      "gitBlob": "ec20a0c6fbdbb69fc81700bf982e1d2f1178f792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_snow-win/start.png.derivation.json",
+      "bytes": 3192,
+      "sha256": "20ff89bcbcaffd2e5fd6d13ec8eee895b3922b074d8458adc0e963c14c9340e0",
+      "gitBlob": "3d2ac7d9ae1eb15ce8aff657cd1123f82881498e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/animation.webp",
+      "bytes": 2349150,
+      "sha256": "d3e120a536bb43f5ffd831ab8884d47fc4eec25244b9697b8a8e547f61d75fd5",
+      "gitBlob": "a5b69fa8da79d455f1850681e39feafa80ce549a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/animation.webp.derivation.json",
+      "bytes": 23406,
+      "sha256": "dcc601daea5190008f0569a2f7af4dae363b408734033f5b2be7988eb1203813",
+      "gitBlob": "fe0d0a0889384e6ca6173ecf6148512a58225118"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/end.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/end.png.derivation.json",
+      "bytes": 3211,
+      "sha256": "7e18761a9353d52a4d645502692a238e016ebd346bcc1b1cc89bd64ed3b64e44",
+      "gitBlob": "d058778c9c059b148fd88f693210620d7b4ae1ae"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/middle.png",
+      "bytes": 239774,
+      "sha256": "90ddde5c0fd8549611d13f9d1aa65bdd9e334c6e1bb6862a3b0c029b8d2010e7",
+      "gitBlob": "d53b09fe814bc14e0a380482babcf6239f531068"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/middle.png.derivation.json",
+      "bytes": 3214,
+      "sha256": "933344e8f7b80cbffd001e7315cf1b5c11b5d8fdb9d2299ba7d5f68c17586fb4",
+      "gitBlob": "303871fe75702d550853b9e62bea3b6686dee0c9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/start.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-idle/start.png.derivation.json",
+      "bytes": 3206,
+      "sha256": "a1169b4cc03168af8a9520c6e352e65fb6350b781fbc890d7056ec74fef0f0e4",
+      "gitBlob": "f4498ad643c321e26f8371cf349863d9b4587dd3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/animation.webp",
+      "bytes": 1754636,
+      "sha256": "0c94727944fde52c524aa226941f83a859837517b638641bf5289fb2c6c25555",
+      "gitBlob": "e8ea942eba919219c16fe6696055780e929dc6e9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/animation.webp.derivation.json",
+      "bytes": 24963,
+      "sha256": "ec97b15864580d05c854c295cfd71a377ca5b4ddd92efade1f3b42bb113a4229",
+      "gitBlob": "2925658d47fa369c44511155e53ab6a5f5567ab2"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/end.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/end.png.derivation.json",
+      "bytes": 3211,
+      "sha256": "84e08473798f268d3da182a19307a571b1583d97e8f7ef71b1868306501dc39b",
+      "gitBlob": "095e014da1c6715cd97b4dfb9855e5694bee61e0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/middle.png",
+      "bytes": 233103,
+      "sha256": "a1eab4c7010f91d43287ea78b2ac2bc7445ef43651f49de34f17a641f41e6974",
+      "gitBlob": "6c29225ae7345c23d1fd4676b0f072328abbd478"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/middle.png.derivation.json",
+      "bytes": 3257,
+      "sha256": "e566cc016609f238b15e890eb262e6bd51b862eb779eb520950cb611d8411df8",
+      "gitBlob": "b7504082c2e2ef3f8a40d5b382ee0ceb4932c0ac"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/start.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-lose/start.png.derivation.json",
+      "bytes": 3206,
+      "sha256": "27e68a8ab652035b63d5b79184d6ac70a974197f31eeaf953b760390fdc3d46b",
+      "gitBlob": "fce47baff324518254f6bbf7cbe159c33acdad1c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/animation.webp",
+      "bytes": 1165252,
+      "sha256": "9dfad2503246535383514996a92f3fd767f32446aabce0f2f4d1195a040c8374",
+      "gitBlob": "26a7c599272394e4536dd907dec572b7e831614c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/animation.webp.derivation.json",
+      "bytes": 15660,
+      "sha256": "b1df8307ebd3f703bb3d2961314a7baf7b29aef27d19f98f362c9fd9a9449fb7",
+      "gitBlob": "8c81909372894d33e7f91a2ba7abcfc4e9c9e01b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/end.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/end.png.derivation.json",
+      "bytes": 3208,
+      "sha256": "ef2beec1875c0c562a3f0ab05b8b7aeb03b3aba31354d31e37618c568db67cba",
+      "gitBlob": "62d24af7af5645a670a7527f3f34828bdc03228e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/middle.png",
+      "bytes": 242541,
+      "sha256": "3709ff694b057a4738334c652ab25a4a1f0c95dfdc48cde3593bec9b08a91b39",
+      "gitBlob": "d27719ab916c36dc0d2ff0ad555149745ed0bc0f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/middle.png.derivation.json",
+      "bytes": 3787,
+      "sha256": "11f05dbf4350917937978b8104a00bbf5235db6c41c67badbe36613f421b4ddf",
+      "gitBlob": "f71b888edc71533bd899e4d9b5e257fd8190b792"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/start.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-play/start.png.derivation.json",
+      "bytes": 3206,
+      "sha256": "12b719a77a178eb7c95c0afb143b75c3603c665477a0e044383ab13e3d7b8c1b",
+      "gitBlob": "1e88f29c545b6ddc71b76f86379d22fe8ec449de"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/animation.webp",
+      "bytes": 2749086,
+      "sha256": "f8c4f380a798cc936806aa97971dbe208dcae8c7ebf8bf86183331f3bd3f21bd",
+      "gitBlob": "970a7d9d49b801c5b6b97cf5de6c2bbd89baff9d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/animation.webp.derivation.json",
+      "bytes": 27591,
+      "sha256": "b801a51b9c422fc6de28dc7c85bd4387e309f12935900af64632fcaa0bd393cb",
+      "gitBlob": "0706f012d5e32f672cc2b603febc229ca8ae0bab"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/end.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/end.png.derivation.json",
+      "bytes": 3213,
+      "sha256": "8d77873c660d23c0b2aacdb65147590c0f13a17018ebfe51d37dc622a82c5526",
+      "gitBlob": "ea05017c7d7db3a7707482d7adaf1e339919e5b9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/middle.png",
+      "bytes": 236671,
+      "sha256": "7b4ad26cd26249a6bd6b9a160d0ad225fc34f1b2f6f5beb0fb380ff8e12e846e",
+      "gitBlob": "2cf96df268718553caf5f75ce081eca18d7bda32"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/middle.png.derivation.json",
+      "bytes": 3216,
+      "sha256": "e7730e13a52fc729ceeebf27af57f4c01700c21bf4f5f5f47062daed4c999084",
+      "gitBlob": "05d203794c178a42cb262a535be7870b2ff2ca38"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/start.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-think/start.png.derivation.json",
+      "bytes": 3208,
+      "sha256": "18f77d44a8d173d30a72eaed73eb79904c5499eccca32e08dda99ed17fbd5bb2",
+      "gitBlob": "567ab064a8ef1a50a22633a220b6ac4823fc6435"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/animation.webp",
+      "bytes": 1709822,
+      "sha256": "b66b53df34b2bce05340e99a9ebe3ae055a6c65e227cceb2e16ce06e4721b6a6",
+      "gitBlob": "3438b6f63d49b947078df5ffef776d2387aa1387"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/animation.webp.derivation.json",
+      "bytes": 24884,
+      "sha256": "a5f7f002ea9c36c7d30a61460a0c4ce92e23b69a814453620d66c8a351687352",
+      "gitBlob": "e126673c66aff78c4e505fcb948c21e492f4a384"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/end.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/end.png.derivation.json",
+      "bytes": 3209,
+      "sha256": "208f9b1ec61141bc18b86e0291b9d1cfce818233b02c51b5e683470c588e48ef",
+      "gitBlob": "2668d2886044307a3d7fd11c1613ac5a3ecc964f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/middle.png",
+      "bytes": 255142,
+      "sha256": "54b6c7581b1bfecfd1589ae941a9ed55f15d7bb04868497f591086cd57600c2a",
+      "gitBlob": "8632e9012968b40afa0b92bbcfbf191ac93e1b00"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/middle.png.derivation.json",
+      "bytes": 3250,
+      "sha256": "fe0945e6c34ef9f26123caebc470a7a701720439f72468a61b69e43c3c1cebdd",
+      "gitBlob": "f4c94862e8cfd257b171bc54c5da4174d1b40b37"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/start.png",
+      "bytes": 236201,
+      "sha256": "8790a1255b1ab5b895f72449619cd6780b3c11533b09e0b2f78dda81e74e8589",
+      "gitBlob": "aa97ae2c04a5cf8706996c0397e2990d536e8f2c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/daotong-daotong_spring-win/start.png.derivation.json",
+      "bytes": 3204,
+      "sha256": "487f66532b675f98d485e467b09456ae7cec3c7282e16cc3fe17a3190e4bd07f",
+      "gitBlob": "019f8784d94fbe8222a78af77dc1a8c126e7afd6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/animation.webp",
+      "bytes": 2261672,
+      "sha256": "bb293864088dce099dfa8d5cb7cfbf8d843db8ecb36c0121a749e1c4137d01ff",
+      "gitBlob": "57cc794e37b3eca42a192ad2862cddaeff17ad5d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/animation.webp.derivation.json",
+      "bytes": 22836,
+      "sha256": "6bcd2523f4b3488b471a058aeaf168c1b292341df99a1303872e438eca946ba4",
+      "gitBlob": "cfa7fb4ad8ae572d04bd7125d1dafa6224eb8f35"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/end.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/end.png.derivation.json",
+      "bytes": 3136,
+      "sha256": "b8fba06715c69c66a7bc6cc6c08b49ae7d7f3854ddb587a8a1e4c046dd82f854",
+      "gitBlob": "31fc246e987143d001fcf39f3465afe8cfad0f4d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/middle.png",
+      "bytes": 254328,
+      "sha256": "1697f7718aefd7a0cdfeec97e1d7aa3ab95a8e5a45e2e142c559d70d104b13ad",
+      "gitBlob": "e5ef352ff50e502aef308a8effcf29090ff9d210"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/middle.png.derivation.json",
+      "bytes": 3139,
+      "sha256": "7b3d48a583acd14767530bec7f0476368b7472d63cfd4c942e92db7f0713a83f",
+      "gitBlob": "65fca4e7f4180ff99d1c3a855f7ed2eb77798853"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/start.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-idle/start.png.derivation.json",
+      "bytes": 3131,
+      "sha256": "5f474fff4b5ba7064fd0754bc553e661fe9ced68dc8d18e83ce235c367e4a708",
+      "gitBlob": "454ebd1181a9211fb6ad920c1bb2038e1cebfa87"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/animation.webp",
+      "bytes": 1513478,
+      "sha256": "b380ae31d6ad62a2a340f29fad507842b8feb8ca60b87192e86df33d5dd0e399",
+      "gitBlob": "0bdada2eb8fb14c326c7158d7add23d8d09f6bc7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/animation.webp.derivation.json",
+      "bytes": 24290,
+      "sha256": "ffb82670d6a7d6f7fc181130469a9c382fe3591fae1378c7c3e21af16af5b337",
+      "gitBlob": "22b5c73e4d72066be60546641281b27c306e9cd6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/end.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/end.png.derivation.json",
+      "bytes": 3136,
+      "sha256": "3aec8fd45f5559d3dabb47fe51b332b839ad9381d9dcf9feddb2847ad24c0e5d",
+      "gitBlob": "119fd7cb0b8b5f8641fa2b7159895083de783be6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/middle.png",
+      "bytes": 230806,
+      "sha256": "753e347511624d2ed160001961768feb882a44a69a409a05edcf31695f423cfd",
+      "gitBlob": "8374f0b37699abf83e6ccf27392ce38063461ac3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/middle.png.derivation.json",
+      "bytes": 3129,
+      "sha256": "1b90c889429cc47c0e9575bafb58777bf3d7d151ebf61622864553791b61c7fa",
+      "gitBlob": "4ecbcd8fa1d00cdb74294ea8c03d4c9cb76585d7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/start.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-lose/start.png.derivation.json",
+      "bytes": 3131,
+      "sha256": "bff2ba08ff286dd0234d19624f954256132bb2b43a5d74cd3a8cb4bd799954b6",
+      "gitBlob": "5728728f9c4657a56275a66f83ff28b048b87db6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/animation.webp",
+      "bytes": 1121266,
+      "sha256": "1a8e5de9bcd65186d92154f7f082eddc5a42cfaa578282b0ec4f6a9240afab77",
+      "gitBlob": "87fe68a47a3c1c96ede594a700d451f3f4d69bc7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/animation.webp.derivation.json",
+      "bytes": 15298,
+      "sha256": "42c2eb0589407c2f173161a4060edb8545d648c1f52c17ca9d921aaf557a9a71",
+      "gitBlob": "48313f9f32e60a26107b255b47c14df98b82e0fd"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/end.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/end.png.derivation.json",
+      "bytes": 3133,
+      "sha256": "a85fcec128562d77836902ccbfe5fd4a0a4d5c6b03fb294d094f69cb24db9650",
+      "gitBlob": "ead22516806e473f87b526583418bfcdb14e5dc3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/middle.png",
+      "bytes": 256787,
+      "sha256": "3f292f38d9224882cc520183e2cf7a5bed0b82d744b25e00b828ec1a17f46869",
+      "gitBlob": "336ce6b195078935484907b558382bbade668bea"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/middle.png.derivation.json",
+      "bytes": 3712,
+      "sha256": "f8eb7248aa1c78b2df84cf32f7d923622e9c1639cd798720c0f6c34f2a62b9ae",
+      "gitBlob": "63d9bdea12038f00c2b1147f49ea8fe923e76ffa"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/start.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-play/start.png.derivation.json",
+      "bytes": 3131,
+      "sha256": "4a62cac74bcb7c4d3a5e173d627914295760a1c78c54b71ef4cf114fc7d112f3",
+      "gitBlob": "123cddae02c08dc3f1b2213a71f30c797394a230"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/animation.webp",
+      "bytes": 2800860,
+      "sha256": "6a14e08a68ce8c2a59803af7cc4f605e33d4cec54aa8c4d454a69024924ec777",
+      "gitBlob": "81ea9231b060eceb6af980288223d7c95428e34a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/animation.webp.derivation.json",
+      "bytes": 27956,
+      "sha256": "88f1f0eb8e28cc8fc238f711233c9b6426b7ddf9635b520dedbbe36619de177b",
+      "gitBlob": "1fd75994297e23d57c21a15b17be5adb54b288f9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/end.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/end.png.derivation.json",
+      "bytes": 3138,
+      "sha256": "a7a0148b2bfccee7ed03aba2498526e7e590bc73385ce58021848312af9b1e88",
+      "gitBlob": "81a4745dbeffc50afb6af1f94183867223aad11f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/middle.png",
+      "bytes": 277939,
+      "sha256": "a10cfeb49622ba1851d4accb942d1e2d64beef9b283b094f234cc822a6da4ba6",
+      "gitBlob": "2196169e34721bd71828f785a4bbb40d62e397a3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/middle.png.derivation.json",
+      "bytes": 4327,
+      "sha256": "3c21e491799cdaf294d0a6344982a84e85cf88cea1d0b07d87092265f4ed6bee",
+      "gitBlob": "b11697e8e457f82cd1ec5ab8c12be417a874cf3e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/start.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-think/start.png.derivation.json",
+      "bytes": 3133,
+      "sha256": "6f262d8e7d67f14d6e2c78a0418290057d6af9389750ce159241d6cd18f7a524",
+      "gitBlob": "db92296b36c2df86c288e1b0101c89d34f3f96b6"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/animation.webp",
+      "bytes": 1749436,
+      "sha256": "43ee3ed4c5ab6be145b42877d667c018d9ee2cd1e7faa7f468eab32d7cb0f4df",
+      "gitBlob": "7a0086ae72211fbb7783389e52ccdf6810f03d33"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/animation.webp.derivation.json",
+      "bytes": 24244,
+      "sha256": "7058754da0952add710271dc5c2b1257245ab6d7d9691091e617b2bb0f47e6ad",
+      "gitBlob": "f3d4a5ecd508cc8ca179ce053e7b7aa519ad69e5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/end.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/end.png.derivation.json",
+      "bytes": 3134,
+      "sha256": "0530ce424e54240f243f4a7a32a1aecd5ae3ce9fe9cef9bf92587c070d8d374e",
+      "gitBlob": "5ccbcc4fdb3f2a1d8d6be7051f2c35cfcb9d5217"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/middle.png",
+      "bytes": 283704,
+      "sha256": "d4b9a8b61c812f498516e53f19232725bcd1b9a8d44afa6b3ce432207738a2f0",
+      "gitBlob": "4cb77337180b5ffe955ca74a38144cc73b124ecc"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/middle.png.derivation.json",
+      "bytes": 3123,
+      "sha256": "f20db471222fb527f74d676fde5ceda2ed0d28b200c1a440fe78a8db47f42607",
+      "gitBlob": "d9845a01053ded7ff624d5c4f32ac4ca230c6880"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/start.png",
+      "bytes": 250758,
+      "sha256": "20e811cc915f03367d4a38f29bc902c30231c8ff6a34abe50ab4096b4c655e2a",
+      "gitBlob": "f773fd4a06cc1dc45c105d23b06e0c582e3bda09"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/hulu-hulu-win/start.png.derivation.json",
+      "bytes": 3129,
+      "sha256": "021292379e7eb03ff1351e750aff3873998bf6611e5340e043121fd8f1752195",
+      "gitBlob": "fffd5d9bd8d6e504a320d152b0091280ec29d111"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/animation.webp",
+      "bytes": 2560018,
+      "sha256": "c2afdf1f82ea06cc50760b8bab1d1af2f0e513b7bac1ed700fca9bf1484a2084",
+      "gitBlob": "4513ee87e05359813bcee01b4aabc84ce106ba24"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/animation.webp.derivation.json",
+      "bytes": 23006,
+      "sha256": "831e45410a9b79507ac331947da0890aae5fad40b6c8fae1f0bc5c6b8266b626",
+      "gitBlob": "c90f51731ea46ee35a5087c0f953fb18b1a2e7db"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/end.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/end.png.derivation.json",
+      "bytes": 3152,
+      "sha256": "61fd8e5e8883f60b15385303e43714851ca717fbed3af9890f0602dbe1598c8e",
+      "gitBlob": "7360ae99d3700a03d88330c501dbbca89b8b0f89"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/middle.png",
+      "bytes": 245664,
+      "sha256": "460db9e7b51e6f3cd177ccd2ef9bc74640e56ac4d96c42ea41e3bdcfe18c148a",
+      "gitBlob": "f8b6f94bfebb4356571165e691667dd8e48cbe92"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/middle.png.derivation.json",
+      "bytes": 3155,
+      "sha256": "c59e176eb39fdb6cddd6ee9b9e5bfc4ac35e251b8c608ae875501d3fb9978cf4",
+      "gitBlob": "a08556eaaafb8751c34f7c4dcbf029835e583d98"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/start.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-idle/start.png.derivation.json",
+      "bytes": 3147,
+      "sha256": "f1c65d5897fc822549016de274c73d0878f5638e1c198ec2ccc9d4c8f389c8f8",
+      "gitBlob": "500a3d1016026b4f59fda4679a37aeef4c3b1da2"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/animation.webp",
+      "bytes": 1789420,
+      "sha256": "3f06fa9e82d5f5c29cdfc88a87e0cb74b4c4461b99eede918e2e025049189e09",
+      "gitBlob": "ad3c1f794a52c89227fe8ac6cf8d6abad392dec0"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/animation.webp.derivation.json",
+      "bytes": 24474,
+      "sha256": "eaa94c0f1d90f302f4e1ea6668c9fe45544e022250e9198fd4c18b7ed68a046c",
+      "gitBlob": "2f6d7b472ff934f584a46510a6d12c43c2bc2a89"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/end.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/end.png.derivation.json",
+      "bytes": 3152,
+      "sha256": "9392aed309e30238f7364942526df23723aefcb392bc50b916559245c1058bf4",
+      "gitBlob": "80c437d96b3af18cecd63df2ce6b2e44dbff0f2d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/middle.png",
+      "bytes": 229233,
+      "sha256": "84332ab9721fd5e53ed87ff23546babf50546511090b2f996b9d6aff05266d80",
+      "gitBlob": "c35d3c54aed1bc226748bd52baf61e686402ca8c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/middle.png.derivation.json",
+      "bytes": 3145,
+      "sha256": "8fedd3d6a1d72bf96be41f8d124e6cd501f2505c59fdcb1344561ec429035360",
+      "gitBlob": "2d228ecbe57e8151d8c631eb0bc657c3fe5b4db4"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/start.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-lose/start.png.derivation.json",
+      "bytes": 3147,
+      "sha256": "7a29ceecd2152898b22cb847bd8da6bf22c74808b3a9165e3bdf34c73faaec35",
+      "gitBlob": "06fe0e3cb6717a3c88fefa7d6f53e2cd4cb25f07"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/animation.webp",
+      "bytes": 1268752,
+      "sha256": "9e76890dfbf58210c298e17f698be7f8b8c02fcfea3ebf4dc4ec9b125d23321a",
+      "gitBlob": "f5d2be40c177b1ee0b73830912cf500f99cd32b9"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/animation.webp.derivation.json",
+      "bytes": 15404,
+      "sha256": "2e5e153cf108a8b6bf862d2a7483f48c0a9e93b1d2678f1ad5d6d11aec69ebf2",
+      "gitBlob": "48ca39044f2c347c5c4669f46ed0b7fb8da4fb1b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/end.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/end.png.derivation.json",
+      "bytes": 3149,
+      "sha256": "0e2fd67d1d22042f27142c796489418870e47abe5386c80aaa81fd906c9925b5",
+      "gitBlob": "e7a536fd3d4b9b78b81af8c9dc1461884ea360c4"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/middle.png",
+      "bytes": 253127,
+      "sha256": "671a0bf79c11ad3951a09efb4ed94008ee5af40e2e26a51ea350425617599cbb",
+      "gitBlob": "279007b9a3ad148d9dc988d68248eabc1d370b1e"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/middle.png.derivation.json",
+      "bytes": 3728,
+      "sha256": "c240fcd8c7891e5c9598aabfdb50897bd41e9197bd99e9481b528c8c82bf7f17",
+      "gitBlob": "815050d072330a6f211cf0054ea438f96b0d89ee"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/start.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-play/start.png.derivation.json",
+      "bytes": 3147,
+      "sha256": "d0032f4c6902f56e47a0d94f69d375ef57694fab71195b7d6c15444c44ca3c5c",
+      "gitBlob": "6ded25fea2b31872f2e3c13dc0de16801bb9195a"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/animation.webp",
+      "bytes": 3129446,
+      "sha256": "3597133370d3839a776ebd6107f6b14183bbd990210b7caee3e7ad96cae2748c",
+      "gitBlob": "7709a07eeb2c6dab77dd040dbf649feb4b868f75"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/animation.webp.derivation.json",
+      "bytes": 28164,
+      "sha256": "1f855f67891d035ef50f521c196e1a208548f2e02bef3680e67d1de98783d1cb",
+      "gitBlob": "24d096912fde77110700d3b7b89c23798ae6dd9c"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/end.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/end.png.derivation.json",
+      "bytes": 3154,
+      "sha256": "9486f51ea8fb18601dcb4a7386a1915722764543a3aba7b4342289211c7f0bae",
+      "gitBlob": "a2c502e8f14b5c186f86bc259808bb3411a58cf5"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/middle.png",
+      "bytes": 266683,
+      "sha256": "d4af0fbabbe90f445f9a32bd1d25f276e7617eb5b1513a7121a7c002683b610a",
+      "gitBlob": "de44df0822e9b9ba507c6fdef78b5abdbb54b742"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/middle.png.derivation.json",
+      "bytes": 4351,
+      "sha256": "47230ea4f10f2cd98191f79b5d80c0669b3549f4a13c8dd3e2d9d21a4e9c5e76",
+      "gitBlob": "ca00963b0bc82dca775bb9090ce99b25589a082f"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/start.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-think/start.png.derivation.json",
+      "bytes": 3149,
+      "sha256": "0f17cb980018f3c31d134416d5d90ee8a0e368562737358c9e1386e8619257e9",
+      "gitBlob": "9d56ea7c53000e3bde101ecec01e002790692e05"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/animation.webp",
+      "bytes": 2124686,
+      "sha256": "8574e013977f465f773087a3fb718a2ba4563faa00d7b788dc071d8147555a52",
+      "gitBlob": "1225cc84cc49c306582e337f5482a1861c56d1db"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/animation.webp.derivation.json",
+      "bytes": 24395,
+      "sha256": "63e2aec3ff491f9b7ed2a3e4985cd99e27054f2a1b57de0b42933cf7ee52f70f",
+      "gitBlob": "df5fb78f7fb2f6bc5022456603b9db090af2f54b"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/end.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/end.png.derivation.json",
+      "bytes": 3150,
+      "sha256": "76bf1fd424d63e419b0402f88ad48d85549dbd261da9e3aa91b2f7aa8971f5f7",
+      "gitBlob": "c5fb6cd0ac8041d608fb21852d7449576f296dd7"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/middle.png",
+      "bytes": 294119,
+      "sha256": "0f33f630d46cf9a0577bb1230dbc218e9649406a3fd4fc7f2244d21924401580",
+      "gitBlob": "ab2e24837de4abe2c3ea558fbe1244f5003b4ee3"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/middle.png.derivation.json",
+      "bytes": 3138,
+      "sha256": "19ca74bd336ccfe4044d20d1b45c7472dfc7bdd73ac860e7c7c4442d583765ca",
+      "gitBlob": "10c2c8477a76dc75a50d9f8ba1b0ad12bc5ab8aa"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/start.png",
+      "bytes": 241967,
+      "sha256": "443ab29fb5069c3a5700f02347f17b697ac781953e128a0b509b8d8c77555b7a",
+      "gitBlob": "3fa978650e9cc35e7f544641f641dfadd9dc0c8d"
+    },
+    {
+      "file": "preview/native-playback-20261128/clips/taohua-taohua-win/start.png.derivation.json",
+      "bytes": 3145,
+      "sha256": "e71844463e8629a59cfb4954488a1d542f2452f322deb1bf12bda6ca131d49f4",
+      "gitBlob": "ce571e2d627e158602c2eeaccda638fdb9d072aa"
+    },
+    {
+      "file": "preview/native-playback-20261128/index.html",
+      "bytes": 41906,
+      "sha256": "0d91944d63df5a2dfd4e2b5fd19db96c468837818d5e999d614aaa667a387dc6",
+      "gitBlob": "20cbea94e864cada84d37c2347638c484553b306"
+    },
+    {
+      "file": "preview/native-playback-20261128/key-source-report.original.json",
+      "bytes": 39610,
+      "sha256": "90fdc19da32d0e753836c8be3db69c3b87ba21d90e4ec36e550b400c23f4a32b",
+      "gitBlob": "a38175b4ae55b605f16dd43c7f0291d0f960f99b"
+    },
+    {
+      "file": "preview/native-playback-20261128/manifest.json",
+      "bytes": 216496,
+      "sha256": "075d023103e903e9ef4a8326f142c87be87d0ae7c8400f0d86c8a7855d63f743",
+      "gitBlob": "bb24b112de547f055b18227e2bece53ad910302d"
+    },
+    {
+      "file": "preview/native-playback-20261128/render-report.original.json",
+      "bytes": 1008306,
+      "sha256": "ea53249b5704c9135f5cdce66e6cc26f19ae7366a361947f7a7db709854ba106",
+      "gitBlob": "dd1326bb94f71dd9b5af93bcb6653fa0c24a9681"
+    },
+    {
+      "file": "preview/native-playback-20261128/validation.json",
+      "bytes": 378,
+      "sha256": "e19821810cd6c63ec7561010b8b2e209ebc776f5758f6f81de2eb04b29958958",
+      "gitBlob": "fa78543b4f16aff04bddc066be8bdd74aad70cc3"
+    },
+    {
+      "file": "preview/review-20261128/index.html",
+      "bytes": 199060,
+      "sha256": "1a5453b8ca3d89efd491c48483a6a553ac37b6c2239943ad1bb48e28c381ae14",
+      "gitBlob": "230cc55de15ec9b4a9b34394b463ed0754bc5aaf"
+    },
+    {
+      "file": "preview/review-current.html",
+      "bytes": 272,
+      "sha256": "dfeb013def2dd1a2b9430de6fc2c99ae2d45041d215cc4a31aeb0dbeb317e73e",
+      "gitBlob": "7b42807d52c5516931682279085cb67c798e3ece"
+    },
+    {
+      "file": "tools/audit_art_evidence_versions.py",
+      "bytes": 4212,
+      "sha256": "0f479918d4d7e09bb23f5fd27d320aa2ed1634bc3048618aa7b1234ecb600a24",
+      "gitBlob": "d1295a594aa860f22734b1cf733510cb6e6c718e"
+    },
+    {
+      "file": "tools/build_current_art_review.py",
+      "bytes": 8620,
+      "sha256": "74f82171b8dd66101d81111e68383e0c4e9bb160651eaadf2e2faba45c25dbf8",
+      "gitBlob": "4289ff64d8d5e2c7f01016e4a3224b16ed5d28d8"
+    },
+    {
+      "file": "tools/check_native_key_sources.cjs",
+      "bytes": 3269,
+      "sha256": "35245377dfaf892e20c294a543bfa50723454248818c60757c698404d56506cf",
+      "gitBlob": "c0bfc273a143ed7f8cc8e85e459406f33bf109f2"
+    },
+    {
+      "file": "tools/package_native_art_review.py",
+      "bytes": 13080,
+      "sha256": "f1eec476dcd6de1e2de3755d70aebca4818f62368787fdbcc3993d9827e3a498",
+      "gitBlob": "1fe2071fc8c9d3adbf242398231cbba64d60acfd"
+    },
+    {
+      "file": "tools/prepare_current_art_delivery.py",
+      "bytes": 7617,
+      "sha256": "d14a84253105e01b51a184c1a32b33f48ba3f118250a9d49a1bfefa64f2cf7ea",
+      "gitBlob": "20683f36f1504f9ab8d515728e2d41813d77901f"
+    },
+    {
+      "file": "tools/render_current_actor_pixels.cjs",
+      "bytes": 8485,
+      "sha256": "6dc4f63aa6ed568d0fba6934e05c0ba61a75c493798c90e71c2fcfbac1ef92f3",
+      "gitBlob": "f4c3829679161711f52caf8a10bfb32602dc4d56"
+    },
+    {
+      "file": "tools/verify_current_art_delivery.py",
+      "bytes": 6711,
+      "sha256": "956ae298db19d9fde8fcc82c9c342f3aaf2a24263f847dbc75073b1b982f4db6",
+      "gitBlob": "3f99b687268d5d59cb64e89f2e4d1ec17f9a205c"
+    }
+  ],
+  "fileCountExcludingManifest": 341,
+  "totalBytesExcludingManifest": 110114052,
+  "pushMode": "normal commit and ordinary push; never force or rewrite history"
+}

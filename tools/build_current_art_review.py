@@ -17,12 +17,12 @@ css='''body{font:16px/1.7 "Microsoft YaHei",sans-serif;color:#173f32;background:
 parts=['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>道友请出牌 · 2026-11-28 美术审核</title><style>'+css+'</style><main>',
  '<h1>请审核这一批</h1><p>《道友请出牌》 · 2026-11-28 阶段候选</p><div class="notice">本批补齐现用播放器直接导出的透明像素帧与动画文件，并核对历史证据适用版本。它们是离线渲染预览，不能代替浏览器显示、实速测量或目标客户端终验。全部当前视觉效果仍待你审核。</div>',
  '<p>参照源已确认为手机端《欢乐斗地主》。具体手机系统、客户端版本和目标接入工程尚未锁定；本页的示例数据不作为其真实业务规则。</p>',
- '<nav class="links"><a href="../native-playback-20261128/index.html">当前播放器离线动画与透明帧</a><a href="#priority">重点审核</a><a href="#screens">60界面 / 223状态</a><a href="#motion">角色 / 服装 / 12FX</a><a href="#assets">全部采用素材</a><a href="../review-20261111/motion/index.html">历史实速录像</a><a href="../../docs/EVIDENCE_APPLICABILITY_20261128.json">证据版本对照</a></nav>',
+ '<nav class="links"><a href="../native-playback-20261128/index.html">当前播放器离线动画与透明帧</a><a href="../reference-coverage-20261128/index.html">逐图参考：道家Q版来源</a><a href="#priority">重点审核</a><a href="#screens">60界面 / 223状态</a><a href="#motion">角色 / 服装 / 12FX</a><a href="#assets">全部采用素材</a><a href="../review-20261111/motion/index.html">历史实速录像</a><a href="../../docs/EVIDENCE_APPLICABILITY_20261128.json">证据版本对照</a></nav>',
  '<section id="priority"><h2>本批优先审核</h2><ol><li>27/37详情和40资料：头像/商品完整，说明与末行可滚动查看。</li><li>角色卡页与匹配页：底部角色名、状态不被按钮遮住。</li><li>35装扮页：动作停住后换装立刻更新；加载期间快速换装保持最后选择；选中卡与服装一致。</li><li>三角色动作在大画面中保持清晰；快速切页、切动作后无旧角色触发的残留特效。</li><li>09准备/房主、17保座、20总分、22回放结束、28赛事结果、55记牌器/倍率、56单机练习的图片、按钮与文案对应。单机状态展示三人牌桌；金额、积分和难度均为美术示例。</li><li>两种横屏比例下内容完整；音量滑块显示当前百分比，12种特效首次加载也能看到开头。</li></ol><div class="links">']
 for n in ['05','09','27','33','34','35','37','40','55']:
     p=next(p for p in screens if p['id'].startswith(n+'-'))
     parts.append(runtime(n+' '+p['title'],screen=p['id']))
-parts.append('</div><p>请反馈“页号 / 状态 / 问题”；未审核或未在目标客户端验证的项目均保持待确认。</p></section>')
+parts.append('</div><p>大厅八个入口已按明确页面绑定；请点击经典、好友同玩、排位、赛事、残局、单机、商城、活动核对页面。全部243张采用PNG和60张当前设计稿的参考链可在逐图来源页复核。</p><p>请反馈“页号 / 状态 / 问题”；未审核或未在目标客户端验证的项目均保持待确认。</p></section>')
 parts.append('<section id="screens"><h2>全部界面与状态</h2><label>筛选页号或名称 <input id="find" placeholder="例如35、装扮、结算"></label>')
 for p in screens:
     parts.append('<details class="screen" data-search="'+escape(p['id']+' '+p['title'],quote=True)+'"><summary>'+escape(p['id']+' '+p['title'])+' · '+str(len(p['states']))+'状态</summary><div class="state-links">'+runtime('基础宽屏',screen=p['id'],aspect='wide')+runtime('基础16:9',screen=p['id'],aspect='standard')+'</div><div class="state-links">')

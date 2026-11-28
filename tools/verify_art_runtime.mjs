@@ -49,6 +49,18 @@ await new AsyncFunction(rewritten+'\nglobalThis.API={render,state,action,animate
 const settle=async()=>{let stable=0;for(let i=0;i<80&&stable<3;i++){const pending=[...inflightFetches,...inflightImages];if(pending.length){stable=0;await Promise.all(pending);}else stable++;await new Promise(resolve=>setImmediate(resolve));}if(stable<3)throw new Error('Local JSON/image mock did not settle');};
 await settle();
 const click=(nodeId,dataset)=>ids.get(nodeId).onclick({target:new Node('button',Object.fromEntries(Object.entries(dataset).map(([k,v])=>['data-'+k,v])))});
+// Exercise the rendered buttons through the real root click handler. The lobby
+// has its own eight-card list, whose indices differ from screens.json items.
+for(const [label,target] of [['经典模式','03-classic-select'],['好友同玩','06-friend-room-entry'],['排位赛','23-ranked-lobby'],['赛事','26-tournament-lobby'],['残局','30-puzzle-select'],['单机练习','56-offline'],['商城','36-shop'],['任务活动','45-events']]){
+ API.setPage('02-lobby');API.render();await settle();
+ const button=ids.get('canvas').querySelector('[data-go="'+target+'"]');
+ const markup=[...ids.get('canvas').innerHTML.matchAll(/<button\b[^>]*>[\s\S]*?<\/button>/g)].map(m=>m[0]).find(h=>h.includes('data-go="'+target+'"'));
+ const correctLabel=!!button&&!!markup&&markup.includes('<b>'+label+'</b>');
+ if(button)ids.get('canvas').onclick({target:button});await settle();
+ const actual=window.ART_PREVIEW.page(),passed=correctLabel&&actual===target;
+ notes.push({kind:'lobby-navigation',label,target,actual,passed});
+ if(!passed)failures.push({kind:'lobby-navigation',label,target,actual,buttonFound:!!button});
+}
 for(const p of API.pages){
  try{API.setPage(p.id);API.render();await API.animateActor();await settle();const imgs=ids.get('canvas').children.filter(n=>n.tagName==='IMG');for(const im of imgs){if(im.attrs.src){const u=new URL(im.attrs.src,runtimeURL);await access(fileURLToPath(u));}}
   for(let i=0;i<p.states.length;i++){ids.get('state').value=String(i);API.state();const h=ids.get('stateLayer').innerHTML;if(!h||!h.includes('data-state-art="'+p.id+'.state.'+i+'"'))failures.push({kind:'empty-state',page:p.id,index:i});for(const im of ids.get('stateLayer').children.filter(n=>n.tagName==='IMG'))if(im.attrs.src)await access(fileURLToPath(new URL(im.attrs.src,runtimeURL)));}

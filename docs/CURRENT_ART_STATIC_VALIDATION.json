@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "validatedAt": "2026-11-28T10:56:56.595005+00:00",
+  "validatedAt": "2026-11-28T14:32:12.828972+00:00",
   "status": "passed_static_checks_pending_user_visual_review",
   "browserOrGuiUsed": false,
   "visualPass": false,
   "userArtApproval": false,
   "targetClientVerified": false,
   "checks": {
-    "source_hash": 44,
-    "local_review_link": 1366,
+    "source_hash": 47,
+    "local_review_link": 1367,
     "deep_link_page": 632,
     "deep_link_state": 446,
     "deep_link_motion": 45,
@@ -29,7 +29,13 @@
     "per_image_actual_sources": 120,
     "native_acceptance_boundary": 1,
     "native_gallery_link": 323,
-    "historical_evidence_boundary": 1
+    "historical_evidence_boundary": 1,
+    "recorded_reference_coverage": 1,
+    "reference_dependency_hash": 825,
+    "reference_audit_script_hash": 1,
+    "complete_reference_coverage": 2,
+    "reference_acceptance_boundary": 1,
+    "reference_gallery_link": 3319
   },
   "errors": [],
   "reviewCoverage": {

@@ -2,7 +2,9 @@
 
 游戏名定为 **《道友请出牌》**，玩法副标 **“斗地主”**，宣传语 **“三位道友，一桌好牌。”**。品牌唯一配置见 [config/brand.json](config/brand.json)。
 
-## 请审核这一批（2026-11-11）
+## 请审核这一批（2026-11-28）
+
+**本轮续修：**大厅八个入口改为明确页面跳转，60屏/223态及八个实际按钮的模拟检查通过。[逐图道家Q版参考对照](preview/reference-coverage-20261128/index.html)覆盖243张采用PNG和60张当前设计稿，可查原记录、实际参考及当前绝对路径。它核对历史记录和来源哈希，画风与游戏内效果仍待你审核；9张已清理的旧编辑目标保留原记录与哈希，不补造图片或历史操作。
 
 **2026-11-28阶段交付：**[当前播放器离线动画与透明帧](preview/native-playback-20261128/index.html)可直接打开，包含40组独立动作、120张原样PNG关键帧，覆盖三角色和六服装的45个查看组合。它执行现用播放器并在原生Canvas上逐帧光栅化，保留绝对路径/哈希/来源记录；WebP为88质量有损预览、PNG原样复制。1568帧的透明边缘与循环端点检查通过，编码时长一致；这不是浏览器显示、实际实速或目标客户端验收。新一轮[整套审核入口](preview/review-current.html)与[历史证据适用对照](docs/EVIDENCE_APPLICABILITY_20261128.json)已更新，真人目验仍待确认。
 
@@ -10,11 +12,11 @@
 
 本地审核可运行 `powershell -ExecutionPolicy Bypass -File tools/start_preview.ps1 -View review`，再由用户打开 <http://127.0.0.1:8771/preview/review-current.html>。没有自动操作浏览器或桌面。
 
-当前候选版已修复面板/角色卡裁切、键盘适配、特效切页残留及部分状态显示绑定。[审核总入口](preview/review-20261111/index.html)按7批列出60界面、223状态，提供两种比例的逐态直达链接；[动作与FX审核](preview/review-20261111/motion/index.html)保留停止自动操作前的58段实速录像及固定来源说明。
+当前候选版已修复面板/角色卡裁切、键盘适配、特效切页残留、部分状态显示绑定及大厅八个功能入口的页面跳转。[当前审核总入口](preview/review-current.html)列出60界面、223状态，提供两种比例的逐态直达链接；[2026-11-11历史审核](preview/review-20261111/index.html)和[历史动作录像](preview/review-20261111/motion/index.html)保留原版本的截图、58段实速录像及固定来源说明。
 
-用户要求“不要用 computer use”“告诉我审核就行”，因此不再自动操作浏览器或桌面。当前新修改、界面显示和实速效果均**待用户审核**，历史录像和代理观察不能作为最终版本用户PASS。离线合同仍另行核验；整款美术终验尚未完成。最新交接见[候选版交接](docs/BROWSER_REVIEW_HANDOFF_20261111.json)。
+用户要求“不要用 computer use”“告诉我审核就行”，因此不再自动操作浏览器或桌面。当前新修改、界面显示和实速效果均**待用户审核**，历史录像和代理观察不能作为最终版本用户PASS。离线合同仍另行核验；整款美术终验尚未完成。最新交接见[当前候选版状态](docs/CURRENT_ART_STATUS.json)；[2026-11-11交接](docs/BROWSER_REVIEW_HANDOFF_20261111.json)仅适用于其固定批次。
 
-当前唯一目录为 `E:/work/doudizhu-image`。本地服务已开启时，可打开 <http://127.0.0.1:8771/preview/review-20261111/index.html>；否则先运行下述本地HTTP预览命令，再由用户查看页面。
+当前唯一目录为 `E:/work/doudizhu-image`。本地服务已开启时，可打开 <http://127.0.0.1:8771/preview/review-current.html>；否则先运行下述本地HTTP预览命令，再由用户查看页面。
 
 参照源已由用户于2026-11-12确认为**手机端《欢乐斗地主》**，见[最新参照源记录](docs/REFERENCE_CLIENT.json)。手机系统、版本号、构建号和可信来源仍待锁定；历史网页版本不代替本次客户端版本。2026-11-11审核批次与交接保留当时的固定记录，最新名称澄清以此记录为准。
 
@@ -99,4 +101,4 @@
 功能核验与设计推导边界见 [REFERENCE_RESEARCH.md](docs/REFERENCE_RESEARCH.md)。制作规则见 [AGENTS.md](AGENTS.md) 和 [ART_DIRECTION.md](docs/ART_DIRECTION.md)。
 公开仓库发布目标：[lhl-java/doudizhu-image](https://github.com/lhl-java/doudizhu-image)。用户于2026-10-26指定公开发布；实际创建和推送状态以远端回执为准。当前本地制作目录为 E:/work/doudizhu-image，原 image 项目的远端与上传批次独立管理。
 
-Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；正式图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮增量见[2026-11-28审核批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261128.json)，[2026-11-27](docs/REVIEW_PUBLICATION_MANIFEST_20261127.json)与[2026-11-11](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)清单保持原批次含义。
+Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；正式图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮参考与入口续修见[2026-11-28续修批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261128_followup.json)。原[2026-11-28像素预览批次](docs/REVIEW_PUBLICATION_MANIFEST_20261128.json)、[2026-11-27](docs/REVIEW_PUBLICATION_MANIFEST_20261127.json)与[2026-11-11](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)清单保持原批次含义。

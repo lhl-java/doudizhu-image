@@ -1,8 +1,8 @@
 {
   "status": "passed_static_and_mock_execution",
-  "validatedAt": "2026-11-27T17:47:17.567Z",
+  "validatedAt": "2026-11-28T14:27:58.477Z",
   "sourceFile": "runtime/art-preview.js",
-  "sourceSha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c",
+  "sourceSha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d",
   "rootSourceUnchangedDuringTest": true,
   "pages": 60,
   "states": 223,
@@ -26,6 +26,62 @@
   ],
   "failures": [],
   "findings": [
+    {
+      "kind": "lobby-navigation",
+      "label": "经典模式",
+      "target": "03-classic-select",
+      "actual": "03-classic-select",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "好友同玩",
+      "target": "06-friend-room-entry",
+      "actual": "06-friend-room-entry",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "排位赛",
+      "target": "23-ranked-lobby",
+      "actual": "23-ranked-lobby",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "赛事",
+      "target": "26-tournament-lobby",
+      "actual": "26-tournament-lobby",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "残局",
+      "target": "30-puzzle-select",
+      "actual": "30-puzzle-select",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "单机练习",
+      "target": "56-offline",
+      "actual": "56-offline",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "商城",
+      "target": "36-shop",
+      "actual": "36-shop",
+      "passed": true
+    },
+    {
+      "kind": "lobby-navigation",
+      "label": "任务活动",
+      "target": "45-events",
+      "actual": "45-events",
+      "passed": true
+    },
     {
       "kind": "costume-pose-source",
       "skin": "spring",
@@ -321,7 +377,7 @@
   "evidence": [
     {
       "file": "runtime/art-preview.js",
-      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c"
+      "sha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d"
     },
     {
       "file": "runtime/art-preview.html",
@@ -370,5 +426,5 @@
     "claim": "No browser screenshot, CSS layout or visual animation playback is asserted by this report. CSS source is hashed as evidence only; this tool does not measure layout."
   },
   "reproduction": "node --check runtime/art-preview.js; node tools/verify_art_runtime.mjs",
-  "scriptSha256": "c5466d2c3eed9466a3131399578e4dd8facfed37823d113033468c120fa217a3"
+  "scriptSha256": "a307f2febbc3d2bc55643fbb8fa83ddd9aac0ae3c4aedbaeaa9044a34d3d0f97"
 }

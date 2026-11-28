@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T10:56:55.923887+00:00",
+  "updatedAt": "2026-11-28T14:32:10.482516+00:00",
   "userFacingDate": "2026-11-28",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "54b5893616ef429110306ff597c857ed3cb8a94a",
+  "baseCommit": "9819784511638c5f91fa1aeccaec4d947efff341",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
   "reviewPage": "preview/review-20261128/index.html",
@@ -57,7 +57,9 @@
   "changes": [
     "Audit exact applicability of 566 historical display conditions and 58 historical motion cases; all 309 published historical media artifacts remain byte-identical.",
     "Export the unchanged actual player through native Canvas at 480x600: 40 unique clips / 45 review cases / 1568 source frames; preserve 120 exact PNG keyframes and timed WebP previews with per-image source paths.",
-    "Prepare a directly openable offline animation gallery and retain the complete 60-screen/223-state live preview for user review."
+    "Prepare a directly openable offline animation gallery and retain the complete 60-screen/223-state live preview for user review.",
+    "Correct all eight lobby navigation cards with explicit target-page IDs, verified through rendered buttons and the real click handler in the existing pure Node harness.",
+    "Audit the actual recorded reference chain for every adopted PNG and current screen design; publish a searchable per-image source index with current absolute paths and preserved historical submitted inputs."
   ],
   "staticReports": [
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
@@ -65,7 +67,8 @@
     "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
     "docs/CURRENT_ART_STATIC_VALIDATION.json",
     "docs/EVIDENCE_APPLICABILITY_20261128.json",
-    "preview/native-playback-20261128/validation.json"
+    "preview/native-playback-20261128/validation.json",
+    "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
     "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency.",
@@ -91,8 +94,8 @@
     },
     {
       "file": "runtime/art-preview.js",
-      "bytes": 22402,
-      "sha256": "1d74c46460d55991c46c40406893a533558d8df47c1ff918838b1942af277c0c"
+      "bytes": 22640,
+      "sha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d"
     },
     {
       "file": "runtime/art-preview.css",
@@ -162,7 +165,7 @@
     {
       "file": "assets/game/font-requirements.json",
       "bytes": 2700,
-      "sha256": "4dcecf413080eee5cbe19e71fabdc182c32a7b9deade4dce6a49710caf2d8392"
+      "sha256": "5c557f6d337cb912474dccfdeac9d7048e6a69648d3ce464aecc9854eec7d699"
     },
     {
       "file": "assets/game/font-characters.txt",
@@ -176,8 +179,8 @@
     },
     {
       "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
-      "bytes": 8860,
-      "sha256": "d9d6219fa56adec64108eb646b34c322b6bbb269c3c44f2d0f4fc56de8ffaf57"
+      "bytes": 10177,
+      "sha256": "5ae525bca835d3baad1c0975e869306b634133f9b665060b988f695e9353afd8"
     },
     {
       "file": "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
@@ -196,13 +199,13 @@
     },
     {
       "file": "preview/review-20261128/index.html",
-      "bytes": 199060,
-      "sha256": "1a5453b8ca3d89efd491c48483a6a553ac37b6c2239943ad1bb48e28c381ae14"
+      "bytes": 199384,
+      "sha256": "6a1fdf77cc618fd2bf3a5a36c35b6612a3f07f729c97778d76ba9256bd3e971b"
     },
     {
       "file": "tools/verify_art_runtime.mjs",
-      "bytes": 20298,
-      "sha256": "c5466d2c3eed9466a3131399578e4dd8facfed37823d113033468c120fa217a3"
+      "bytes": 21408,
+      "sha256": "a307f2febbc3d2bc55643fbb8fa83ddd9aac0ae3c4aedbaeaa9044a34d3d0f97"
     },
     {
       "file": "tools/character_animations/check_player_lifecycle.mjs",
@@ -216,8 +219,8 @@
     },
     {
       "file": "tools/build_current_art_review.py",
-      "bytes": 8620,
-      "sha256": "74f82171b8dd66101d81111e68383e0c4e9bb160651eaadf2e2faba45c25dbf8"
+      "bytes": 8944,
+      "sha256": "8d2bac3a1aa1e1439960ee11f90c2db5c307603faad4211f77824d0dba1da43b"
     },
     {
       "file": "tools/build_loading_plan.py",
@@ -231,13 +234,13 @@
     },
     {
       "file": "tools/prepare_current_art_delivery.py",
-      "bytes": 7617,
-      "sha256": "d14a84253105e01b51a184c1a32b33f48ba3f118250a9d49a1bfefa64f2cf7ea"
+      "bytes": 8700,
+      "sha256": "65edc5da91bf1a690c0e8dbaf7467a304775633f50388a8974c9e3bb9a8bc405"
     },
     {
       "file": "tools/verify_current_art_delivery.py",
-      "bytes": 6711,
-      "sha256": "956ae298db19d9fde8fcc82c9c342f3aaf2a24263f847dbc75073b1b982f4db6"
+      "bytes": 8198,
+      "sha256": "0d8c80b054e3a5ecb484eba3ab23f9e22b5f3de2c7b73b7bf22f10bec5881d5d"
     },
     {
       "file": "tools/validate_full_art.py",
@@ -252,7 +255,7 @@
     {
       "file": "docs/EVIDENCE_APPLICABILITY_20261128.json",
       "bytes": 119515,
-      "sha256": "7c3f9babc8074de5148ad9d2d8bc9ed94978da7814d1deeb7f458e5c05eb7753"
+      "sha256": "744eb076f29244ebcb849791f8976b51ea025773d04c9221c47133e7b0afaf4a"
     },
     {
       "file": "preview/native-playback-20261128/manifest.json",
@@ -283,6 +286,21 @@
       "file": "tools/audit_art_evidence_versions.py",
       "bytes": 4212,
       "sha256": "0f479918d4d7e09bb23f5fd27d320aa2ed1634bc3048618aa7b1234ecb600a24"
+    },
+    {
+      "file": "tools/audit_art_reference_coverage.py",
+      "bytes": 22820,
+      "sha256": "bb1c20de066bbbfb53b692fa6003910788f8fe7000d9c8bc1383f7975d5a14be"
+    },
+    {
+      "file": "docs/ART_REFERENCE_COVERAGE_20261128.json",
+      "bytes": 1041748,
+      "sha256": "5a57e576040fc141d837b046b9885c4740fe54a50dcd3bc9669e3f693cdf5954"
+    },
+    {
+      "file": "preview/reference-coverage-20261128/index.html",
+      "bytes": 824451,
+      "sha256": "bb3342b43868a20327b0a64adf92731f12d029deb2f1024c21c9a5bdc66a18c6"
     }
   ],
   "historicalEvidence": [
@@ -330,5 +348,28 @@
     "realSpeedPlaybackVerified": false,
     "userArtApproval": false,
     "boundary": "Actual unchanged player pixels on native Canvas, not browser/CSS/target-client rendering or measured real-speed playback. Derived rigid-pose previews, not new original artwork."
+  },
+  "referenceCoverage": {
+    "report": "docs/ART_REFERENCE_COVERAGE_20261128.json",
+    "entry": "preview/reference-coverage-20261128/index.html",
+    "status": "passed_recorded_reference_coverage_pending_user_visual_review",
+    "counts": {
+      "adoptedPng": 243,
+      "screenDesigns": 60,
+      "totalReviewEntries": 303,
+      "recordsVisited": 361,
+      "uniqueGenerationSources": 104,
+      "adoptedDirectlyGenerated": 7,
+      "adoptedDeterministicallyDerived": 236,
+      "adoptedWithRecordedPrimaryStyleChain": 243,
+      "screenDesignsWithRecordedPrimaryStyleChain": 60,
+      "generationSourcesWithPrimaryStyleInputs": 104,
+      "referenceOccurrences": 359,
+      "referenceOccurrencesPresentHashMatches": 350,
+      "historicalReferenceRemovedOccurrences": 9,
+      "historicalReferenceRemovedUniqueImages": 9,
+      "issues": 0
+    },
+    "boundary": "Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification."
   }
 }

@@ -73,6 +73,19 @@ for tag,href in native_links.refs:
     p=(native_page.parent/unquote(u.path)).resolve();check(p.is_relative_to(ROOT) and p.is_file(),'native_gallery_link',href)
 applicability=read('docs/EVIDENCE_APPLICABILITY_20261128.json')
 check(not applicability['historicalMotion']['artifactErrors'] and applicability['userArtApproval'] is False,'historical_evidence_boundary','original versions only, no current display approval')
+coverage=read('docs/ART_REFERENCE_COVERAGE_20261128.json')
+check(coverage['status']=='passed_recorded_reference_coverage_pending_user_visual_review' and not coverage['issues'],'recorded_reference_coverage',coverage['counts'])
+for e in coverage['inputEvidence']:check(digest(e['file'])==e['sha256'],'reference_dependency_hash',e['file'])
+check(digest(coverage['tool'])==coverage['toolSha256'],'reference_audit_script_hash',coverage['tool'])
+for scope,expected in [('adopted',{a['file'] for a in adopted}),('screen-design',{s['referenceDesign'] for s in screens.values()})]:
+    entries=[a for a in coverage['artifacts'] if a['scope']==scope]
+    check({a['file'] for a in entries}==expected and all(a['recordedPrimaryStyleChainPassed'] for a in entries),'complete_reference_coverage',scope)
+check(coverage['userArtApproval'] is False and coverage['productionRuntimeVerified'] is False and coverage['wholeGameArtCompletion'] is False and coverage['browserOrGuiUsed'] is False,'reference_acceptance_boundary','saved records do not constitute visual or target-client approval')
+reference_page=ROOT/coverage['galleryValidation']['file'];reference_links=Links();reference_links.refs=[];reference_links.feed(reference_page.read_text(encoding='utf-8'))
+for tag,href in reference_links.refs:
+    u=urlsplit(href)
+    if u.scheme or u.netloc or not u.path:continue
+    p=(reference_page.parent/unquote(u.path)).resolve();check(p.is_relative_to(ROOT) and p.is_file(),'reference_gallery_link',href)
 report={'schemaVersion':1,'validatedAt':datetime.now(timezone.utc).isoformat(),'status':'passed_static_checks_pending_user_visual_review' if not errors else 'failed_static_checks','browserOrGuiUsed':False,'visualPass':False,'userArtApproval':False,'targetClientVerified':False,'checks':counts,'errors':errors,'reviewCoverage':{'screens':len(deep_bases),'states':len(deep_states),'motionLinks':len(actions),'fxLinks':len(fx),'adoptedArtFiles':len(gallery)},'method':'Current source SHA256, local HTML links and exact query targets, adopted asset set equality, font requirement hashes and existing deterministic Node reports. No browser/layout/rasterization/real-time or client approval.'}
 (ROOT/'docs/CURRENT_ART_STATIC_VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(report,ensure_ascii=False,indent=2))

@@ -1,11 +1,12 @@
 """Freeze the authorized candidate increment; no commit, push, browser or GUI actions."""
 from pathlib import Path
 from datetime import datetime,timezone
-import subprocess,hashlib,json,argparse
+import subprocess,hashlib,json,argparse,re
 ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--date',default='20261127');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--date',default='20261127');parser.add_argument('--batch',default='');args=parser.parse_args()
 if len(args.date)!=8 or not args.date.isdigit():raise ValueError('Use YYYYMMDD for --date.')
-TARGET='docs/REVIEW_PUBLICATION_MANIFEST_'+args.date+'.json'
+if args.batch and not re.fullmatch(r'[a-z][a-z0-9_-]*',args.batch):raise ValueError('Use a lowercase batch label.')
+TARGET='docs/REVIEW_PUBLICATION_MANIFEST_'+args.date+('_'+args.batch if args.batch else '')+'.json'
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 names=set(git('diff','--name-only','-z','HEAD').decode('utf-8').split('\0'))
 names.update(git('ls-files','--others','--exclude-standard','-z').decode('utf-8').split('\0'))

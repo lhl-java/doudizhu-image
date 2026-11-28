@@ -56,6 +56,11 @@ check(not font['targetGlyphCoverageVerified'] and not font['downloadedFonts'],'f
 for file,key,value in [('docs/RUNTIME_INTEGRATION_VALIDATION.json','status','passed_static_and_mock_execution'),('docs/CHARACTER_PLAYER_VALIDATION_20261127.json','status','passed_node_lifecycle_checks'),('docs/STATE_SEMANTICS_VALIDATION_20261127.json','status','passed_node_state_semantics')]:
     r=read(file);check(r[key]==value,'current_simulation_report',file)
 check(status['userArtApproval'] is False and status['productionRuntimeVerified'] is False and status['wholeGameArtCompletion'] is False,'approval_boundary','no synthetic visual/client approval')
+scope=status['deliveryScope']
+check(scope['userClarification']=='不用管客户端' and scope['clientIntegrationInScope'] is False and scope['targetClientAcceptanceRequiredForThisDelivery'] is False and scope['exactReferenceClientVersionRequiredForThisDelivery'] is False and scope['artFileSetComplete'] is True,'user_art_delivery_scope','Client integration is excluded by explicit user clarification, while human art approval remains pending.')
+runtime_report=read('docs/RUNTIME_INTEGRATION_VALIDATION.json')
+for kind,expected in [('state-picker-roundtrip',60),('custom-row-feedback',6),('event-banner-description',3)]:
+    check(sum(x['kind']==kind and x['passed'] for x in runtime_report['findings'])==expected,'preview_interaction_regression',kind)
 native=read('preview/native-playback-20261128/manifest.json')
 check(native['counts']=={'uniqueClips':40,'reviewCases':45,'rawFrames':1568,'nativePngKeys':120},'native_offline_coverage',native['counts'])
 for e in native['inputEvidence']+native['artifacts']+[native['player'],native['renderScript'],native['packScript'],native['keySourceAuditScript']]:check(digest(e['file'])==e['sha256'],'native_evidence_hash',e['file'])

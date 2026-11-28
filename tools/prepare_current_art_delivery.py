@@ -12,6 +12,7 @@ files=['AGENTS.md','runtime/art-preview.js','runtime/art-preview.css','runtime/a
 files=[f.replace('preview/review-20261127/index.html','preview/review-20261128/index.html') for f in files]
 files += ['docs/EVIDENCE_APPLICABILITY_20261128.json','preview/native-playback-20261128/manifest.json','preview/native-playback-20261128/validation.json','tools/render_current_actor_pixels.cjs','tools/check_native_key_sources.cjs','tools/package_native_art_review.py','tools/audit_art_evidence_versions.py']
 files += ['tools/audit_art_reference_coverage.py','docs/ART_REFERENCE_COVERAGE_20261128.json','preview/reference-coverage-20261128/index.html']
+files += ['docs/FULL_GAME_ART_CONTRACT.md']
 missing=[f for f in files if not (ROOT/f).is_file()]
 if missing:raise FileNotFoundError(missing)
 scope=read('runtime/screens.json')['screens'];art=read('assets/game/manifest.json')['assets']
@@ -30,5 +31,9 @@ doc['staticReports'] += ['docs/EVIDENCE_APPLICABILITY_20261128.json','preview/na
 coverage=read('docs/ART_REFERENCE_COVERAGE_20261128.json')
 doc['referenceCoverage']={'report':'docs/ART_REFERENCE_COVERAGE_20261128.json','entry':'preview/reference-coverage-20261128/index.html','status':coverage['status'],'counts':coverage['counts'],'boundary':'Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification.'}
 doc['staticReports'].append('docs/ART_REFERENCE_COVERAGE_20261128.json')
+doc['deliveryScope']={'updatedOn':'2026-11-28','source':'Direct user reply in this project chat','userClarification':'不用管客户端','deliverable':'Complete contracted Daoist Q-version art files, source records, offline checks and review previews','clientIntegrationInScope':False,'targetClientAcceptanceRequiredForThisDelivery':False,'exactReferenceClientVersionRequiredForThisDelivery':False,'artFileSetComplete':True,'userVisualApprovalRequiredForFinalLabel':True}
+doc['remaining']=['User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency. Client integration and exact source-client version are outside this delivery scope by the user clarification.']
+doc['changes'] += ['Respect the user clarification that client integration is outside this art delivery scope; retain pending human art review without inventing production runtime approval.','Fix all-screen base/state selection and reopening, six custom-row labels and event-banner descriptions; verify actual event handlers through the existing pure Node harness.']
+doc['changes'].append('Repair preview service reuse in Windows PowerShell with basic HTTP parsing and exact served-file byte identity, independent of legacy text decoding.')
 (ROOT/'docs/CURRENT_ART_STATUS.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps({'status':doc['status'],'scope':doc['scope'],'inputFiles':len(files)},ensure_ascii=False))

@@ -8,11 +8,12 @@ $taskPage = @{ art='runtime/art-preview.html'; design='preview/index.html'; stat
 $taskUrl = "http://127.0.0.1:$Port/$taskPage"
 $taskExisting = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue
 if ($taskExisting) {
-    $taskResponse = Invoke-WebRequest -Uri $taskUrl -TimeoutSec 5
-    $taskMarker = if ($View -eq 'art') { 'src="art-preview.js"' } elseif ($View -eq 'review') { '道友请出牌 · 审核入口' } else { 'src="catalog.js"' }
-    if (-not $taskResponse.Content.Contains($taskMarker)) { throw "端口 $Port 已被其他服务使用" }
+    $taskResponse = Invoke-WebRequest -Uri $taskUrl -UseBasicParsing -TimeoutSec 5
+    $taskServedBytes = $taskResponse.RawContentStream.ToArray()
+    $taskExpectedBytes = [System.IO.File]::ReadAllBytes((Join-Path $taskRoot $taskPage))
+    if ([Convert]::ToBase64String($taskServedBytes) -cne [Convert]::ToBase64String($taskExpectedBytes)) { throw "端口 $Port 已被其他服务使用" }
     if ($View -eq 'art') {
-        $taskModule = Invoke-WebRequest -Uri "http://127.0.0.1:$Port/runtime/table-art.mjs" -Method Head -TimeoutSec 5
+        $taskModule = Invoke-WebRequest -Uri "http://127.0.0.1:$Port/runtime/table-art.mjs" -UseBasicParsing -Method Head -TimeoutSec 5
         if ($taskModule.Headers['Content-Type'] -notmatch 'javascript') {
             throw "端口 $Port 上的旧预览服务无法加载 JavaScript 模块。请用 -Port 8772 启动。"
         }

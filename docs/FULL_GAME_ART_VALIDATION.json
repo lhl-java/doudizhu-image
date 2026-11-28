@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "validatedAt": "2026-11-28T14:32:17.393509+00:00",
+  "validatedAt": "2026-11-28T15:54:02.203861+00:00",
   "status": "passed_offline_art_contract",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "artFilesReady": true,
@@ -54,8 +54,8 @@
     "runtime_art_count": 1,
     "unique_runtime_ids": 1,
     "art_kind_count": 16,
-    "file_exists": 1321,
-    "sha256_matches": 1321,
+    "file_exists": 1322,
+    "sha256_matches": 1322,
     "manifest_dimensions_match": 243,
     "runtime_png_format": 243,
     "record_exists": 255,
@@ -1408,7 +1408,7 @@
     },
     {
       "file": "docs/CURRENT_ART_STATUS.json",
-      "sha256": "266025e27968ac033ebdb859d5f71be1b19ee0c41647ef8cc22c689eb5a05945"
+      "sha256": "e9d7a1448880de3bb539e9143808f79c03c27fd3de5bcdbb35b39e0a5e0ee30a"
     },
     {
       "file": "docs/FINAL_VALIDATION.json",
@@ -1416,7 +1416,7 @@
     },
     {
       "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
-      "sha256": "5ae525bca835d3baad1c0975e869306b634133f9b665060b988f695e9353afd8"
+      "sha256": "c1d00cf2ca9cf01c6335153478b5d743c4a33a8a3eaee0c963269d6098cf1485"
     },
     {
       "file": "preview/integration/table-variants.derivation.json",

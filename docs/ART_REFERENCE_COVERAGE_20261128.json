@@ -3,7 +3,7 @@
   "batchDate": "2026-11-28",
   "status": "passed_recorded_reference_coverage_pending_user_visual_review",
   "tool": "tools/audit_art_reference_coverage.py",
-  "toolSha256": "bb1c20de066bbbfb53b692fa6003910788f8fe7000d9c8bc1383f7975d5a14be",
+  "toolSha256": "75811253fff41afee5c781ed6e2ef53cdf6372ffda1ee7b344a20d0ca097d1bf",
   "inputManifests": [
     {
       "file": "assets/game/manifest.json",
@@ -4956,8 +4956,8 @@
     {
       "file": "tools/audit_art_reference_coverage.py",
       "currentAbsolutePath": "E:\\work\\doudizhu-image\\tools\\audit_art_reference_coverage.py",
-      "bytes": 22820,
-      "sha256": "bb1c20de066bbbfb53b692fa6003910788f8fe7000d9c8bc1383f7975d5a14be"
+      "bytes": 22894,
+      "sha256": "75811253fff41afee5c781ed6e2ef53cdf6372ffda1ee7b344a20d0ca097d1bf"
     },
     {
       "file": "tools/characters_runtime/expression-layout-guide.png",
@@ -4993,7 +4993,7 @@
     "Historical submitted D:/ paths stay verbatim. Current E:/ paths are mapped by repository-relative suffix and checked hashes, never described as new image inputs.",
     "Deterministic crops, typography, padding and affine previews inherit their source art reference chain; they are not new model generations.",
     "Nine historical edit-target images were intentionally removed; preserved records and hashes prove the recorded lineage, but those absent image bytes cannot be rechecked here.",
-    "Reference coverage is a data check. Daoist Q-version visual consistency, current playback, and target-client acceptance remain pending user review.",
+    "Reference coverage is a data check. Daoist Q-version visual consistency and current playback remain pending user review. Client integration is outside this art delivery scope per the user.",
     "Actual image-model/quality fields remain as disclosed in the original records; configuration targets are not proof of actual model selection."
   ],
   "issues": [],

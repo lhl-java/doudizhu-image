@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T14:32:10.482516+00:00",
+  "updatedAt": "2026-11-28T15:53:56.757891+00:00",
   "userFacingDate": "2026-11-28",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "9819784511638c5f91fa1aeccaec4d947efff341",
+  "baseCommit": "62e51b14b2a41844162bba0ff4517d28a1ec87b8",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
   "reviewPage": "preview/review-20261128/index.html",
@@ -59,7 +59,10 @@
     "Export the unchanged actual player through native Canvas at 480x600: 40 unique clips / 45 review cases / 1568 source frames; preserve 120 exact PNG keyframes and timed WebP previews with per-image source paths.",
     "Prepare a directly openable offline animation gallery and retain the complete 60-screen/223-state live preview for user review.",
     "Correct all eight lobby navigation cards with explicit target-page IDs, verified through rendered buttons and the real click handler in the existing pure Node harness.",
-    "Audit the actual recorded reference chain for every adopted PNG and current screen design; publish a searchable per-image source index with current absolute paths and preserved historical submitted inputs."
+    "Audit the actual recorded reference chain for every adopted PNG and current screen design; publish a searchable per-image source index with current absolute paths and preserved historical submitted inputs.",
+    "Respect the user clarification that client integration is outside this art delivery scope; retain pending human art review without inventing production runtime approval.",
+    "Fix all-screen base/state selection and reopening, six custom-row labels and event-banner descriptions; verify actual event handlers through the existing pure Node harness.",
+    "Repair preview service reuse in Windows PowerShell with basic HTTP parsing and exact served-file byte identity, independent of legacy text decoding."
   ],
   "staticReports": [
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
@@ -71,9 +74,7 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
-    "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency.",
-    "Target-client project/platform for import, real fonts, device safe-area and performance acceptance; no target game client is present in this repository.",
-    "Exact mobile 欢乐斗地主 system/version/build and trusted source for any source-client comparison; the title/mobile identity is confirmed."
+    "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency. Client integration and exact source-client version are outside this delivery scope by the user clarification."
   ],
   "automationConstraints": {
     "computerUseAllowed": false,
@@ -89,13 +90,13 @@
   "candidateSourceEvidence": [
     {
       "file": "AGENTS.md",
-      "bytes": 5705,
-      "sha256": "967f1149e2a8094e05c078720888db99ab17fe88222b0fe27381eac034f0d2ea"
+      "bytes": 6056,
+      "sha256": "ac1598891ae1470f15bbdf6000a3239cd145f42f49b7d75d2bb851de5a05f6c4"
     },
     {
       "file": "runtime/art-preview.js",
-      "bytes": 22640,
-      "sha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d"
+      "bytes": 23065,
+      "sha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc"
     },
     {
       "file": "runtime/art-preview.css",
@@ -165,7 +166,7 @@
     {
       "file": "assets/game/font-requirements.json",
       "bytes": 2700,
-      "sha256": "5c557f6d337cb912474dccfdeac9d7048e6a69648d3ce464aecc9854eec7d699"
+      "sha256": "9a03ab61daf8fa37d66cc591a28d28bd092d9b9b638b15a817b2f64f0370b218"
     },
     {
       "file": "assets/game/font-characters.txt",
@@ -179,8 +180,8 @@
     },
     {
       "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
-      "bytes": 10177,
-      "sha256": "5ae525bca835d3baad1c0975e869306b634133f9b665060b988f695e9353afd8"
+      "bytes": 24601,
+      "sha256": "c1d00cf2ca9cf01c6335153478b5d743c4a33a8a3eaee0c963269d6098cf1485"
     },
     {
       "file": "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
@@ -199,13 +200,13 @@
     },
     {
       "file": "preview/review-20261128/index.html",
-      "bytes": 199384,
-      "sha256": "6a1fdf77cc618fd2bf3a5a36c35b6612a3f07f729c97778d76ba9256bd3e971b"
+      "bytes": 199612,
+      "sha256": "10b4282693174eadb5226bb9aadfcb234904d9345d1510263c3778c01641b88c"
     },
     {
       "file": "tools/verify_art_runtime.mjs",
-      "bytes": 21408,
-      "sha256": "a307f2febbc3d2bc55643fbb8fa83ddd9aac0ae3c4aedbaeaa9044a34d3d0f97"
+      "bytes": 23924,
+      "sha256": "d84654108a78ced297d3232cc7a8945e8d8902e3bc8345ed225366773d540cef"
     },
     {
       "file": "tools/character_animations/check_player_lifecycle.mjs",
@@ -219,8 +220,8 @@
     },
     {
       "file": "tools/build_current_art_review.py",
-      "bytes": 8944,
-      "sha256": "8d2bac3a1aa1e1439960ee11f90c2db5c307603faad4211f77824d0dba1da43b"
+      "bytes": 9172,
+      "sha256": "5e4d78850848a0b016803f9d8d8f69075af4cb36dde7bf082871470c963f17f3"
     },
     {
       "file": "tools/build_loading_plan.py",
@@ -234,13 +235,13 @@
     },
     {
       "file": "tools/prepare_current_art_delivery.py",
-      "bytes": 8700,
-      "sha256": "65edc5da91bf1a690c0e8dbaf7467a304775633f50388a8974c9e3bb9a8bc405"
+      "bytes": 10042,
+      "sha256": "cb4ff741da592e25bcf4e5e6525e224894be94b54a96c56c1eaeba47183a3cf0"
     },
     {
       "file": "tools/verify_current_art_delivery.py",
-      "bytes": 8198,
-      "sha256": "0d8c80b054e3a5ecb484eba3ab23f9e22b5f3de2c7b73b7bf22f10bec5881d5d"
+      "bytes": 8952,
+      "sha256": "601f486fdf02176ff0bff31679bbbf557907eb0edee5f8648a02f48ffdcc23b5"
     },
     {
       "file": "tools/validate_full_art.py",
@@ -249,13 +250,13 @@
     },
     {
       "file": "tools/start_preview.ps1",
-      "bytes": 2074,
-      "sha256": "0f5cc588da18b2c2a8aac719af929ace853d0648e0e7125fe4b61bb43e2f5bee"
+      "bytes": 2147,
+      "sha256": "ad28fd74ec100056ca7141a12b0fa827676cf86d1637b89df820927e1ea366ec"
     },
     {
       "file": "docs/EVIDENCE_APPLICABILITY_20261128.json",
-      "bytes": 119515,
-      "sha256": "744eb076f29244ebcb849791f8976b51ea025773d04c9221c47133e7b0afaf4a"
+      "bytes": 119517,
+      "sha256": "6ebac8887b2e420ee5cdc3c7756a21a832b47900fa46c913218600889d525379"
     },
     {
       "file": "preview/native-playback-20261128/manifest.json",
@@ -289,18 +290,23 @@
     },
     {
       "file": "tools/audit_art_reference_coverage.py",
-      "bytes": 22820,
-      "sha256": "bb1c20de066bbbfb53b692fa6003910788f8fe7000d9c8bc1383f7975d5a14be"
+      "bytes": 22894,
+      "sha256": "75811253fff41afee5c781ed6e2ef53cdf6372ffda1ee7b344a20d0ca097d1bf"
     },
     {
       "file": "docs/ART_REFERENCE_COVERAGE_20261128.json",
-      "bytes": 1041748,
-      "sha256": "5a57e576040fc141d837b046b9885c4740fe54a50dcd3bc9669e3f693cdf5954"
+      "bytes": 1041789,
+      "sha256": "006b0723fcb41e8f4e59185a43d1997517e1fcfac19f87b0e13776aa55857ca6"
     },
     {
       "file": "preview/reference-coverage-20261128/index.html",
-      "bytes": 824451,
-      "sha256": "bb3342b43868a20327b0a64adf92731f12d029deb2f1024c21c9a5bdc66a18c6"
+      "bytes": 824484,
+      "sha256": "01a72441ae49ab5400ab7bc62bd0c5892677583bc32da02377c129171b08516a"
+    },
+    {
+      "file": "docs/FULL_GAME_ART_CONTRACT.md",
+      "bytes": 3980,
+      "sha256": "006d345ee7f26bbd50d25322b861b07453aed2dac3f0eb97405e7400220aec5f"
     }
   ],
   "historicalEvidence": [
@@ -371,5 +377,16 @@
       "issues": 0
     },
     "boundary": "Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification."
+  },
+  "deliveryScope": {
+    "updatedOn": "2026-11-28",
+    "source": "Direct user reply in this project chat",
+    "userClarification": "不用管客户端",
+    "deliverable": "Complete contracted Daoist Q-version art files, source records, offline checks and review previews",
+    "clientIntegrationInScope": false,
+    "targetClientAcceptanceRequiredForThisDelivery": false,
+    "exactReferenceClientVersionRequiredForThisDelivery": false,
+    "artFileSetComplete": true,
+    "userVisualApprovalRequiredForFinalLabel": true
   }
 }

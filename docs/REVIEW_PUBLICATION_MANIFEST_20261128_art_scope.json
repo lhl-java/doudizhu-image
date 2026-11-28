@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-28T15:54:03.647060+00:00",
+  "userFacingDate": "2026-11-28",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "wholeGameArtCompletion": false,
+  "repository": "https://github.com/lhl-java/doudizhu-image",
+  "baseCommit": "62e51b14b2a41844162bba0ff4517d28a1ec87b8",
+  "method": "Exact current increment only; this manifest excludes itself to avoid a self-hash cycle. Original historical publication snapshots retain their fixed meaning.",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 6056,
+      "sha256": "ac1598891ae1470f15bbdf6000a3239cd145f42f49b7d75d2bb851de5a05f6c4",
+      "gitBlob": "a1260ed6b1b05a4e07321353c38106a7557224b9"
+    },
+    {
+      "file": "README.md",
+      "bytes": 13685,
+      "sha256": "deabf9be15056f02ab076f5c38ad2a0f18279bb8b3ef09595f1a9d014376b1d1",
+      "gitBlob": "46f4427f16c4dbbc3f131dc021b81f994b4f061d"
+    },
+    {
+      "file": "assets/game/font-requirements.json",
+      "bytes": 2700,
+      "sha256": "9a03ab61daf8fa37d66cc591a28d28bd092d9b9b638b15a817b2f64f0370b218",
+      "gitBlob": "fc6460c4aa6f0ac3bdda5a5b107e73df131d0627"
+    },
+    {
+      "file": "docs/ART_REFERENCE_COVERAGE_20261128.json",
+      "bytes": 1041789,
+      "sha256": "006b0723fcb41e8f4e59185a43d1997517e1fcfac19f87b0e13776aa55857ca6",
+      "gitBlob": "1e615f4568aee5ced32a9724503765074b679563"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATIC_VALIDATION.json",
+      "bytes": 1740,
+      "sha256": "931d8de12a2de6f8ba68cffc592e7fe28169de971c286d95753673cd5133857b",
+      "gitBlob": "defb4ff593c95537cd56ac57ed7cf643e23e7fed"
+    },
+    {
+      "file": "docs/CURRENT_ART_STATUS.json",
+      "bytes": 16188,
+      "sha256": "e9d7a1448880de3bb539e9143808f79c03c27fd3de5bcdbb35b39e0a5e0ee30a",
+      "gitBlob": "a50bbb3861024d0df034c7e656a2fe53d040fcf0"
+    },
+    {
+      "file": "docs/EVIDENCE_APPLICABILITY_20261128.json",
+      "bytes": 119517,
+      "sha256": "6ebac8887b2e420ee5cdc3c7756a21a832b47900fa46c913218600889d525379",
+      "gitBlob": "19a9cb0f58276a849c009d68147148dde4ecc376"
+    },
+    {
+      "file": "docs/FULL_GAME_ART_CONTRACT.md",
+      "bytes": 3980,
+      "sha256": "006d345ee7f26bbd50d25322b861b07453aed2dac3f0eb97405e7400220aec5f",
+      "gitBlob": "7b56930838c32fb974232991082222693a8f0444"
+    },
+    {
+      "file": "docs/FULL_GAME_ART_VALIDATION.json",
+      "bytes": 58702,
+      "sha256": "a0dd814a91b9fd127a44adb8178ebf0ab82f8c529c2e55c88572f58525827d68",
+      "gitBlob": "a71fa3b28d4b20ff6e75393c8f992d9f0e9d5028"
+    },
+    {
+      "file": "docs/PUBLISH_WORKFLOW.md",
+      "bytes": 2199,
+      "sha256": "79f6d3e91852c0da6ee35de59c7cadbaccea8424216ff45dc69aba16a8674c37",
+      "gitBlob": "e829a9d6c29b1da06f2dc66f3dbf792d302aff65"
+    },
+    {
+      "file": "docs/RUNTIME_INTEGRATION_VALIDATION.json",
+      "bytes": 24601,
+      "sha256": "c1d00cf2ca9cf01c6335153478b5d743c4a33a8a3eaee0c963269d6098cf1485",
+      "gitBlob": "b7b5a565b536528be181f1d1163b873c61f3497b"
+    },
+    {
+      "file": "preview/reference-coverage-20261128/index.html",
+      "bytes": 824484,
+      "sha256": "01a72441ae49ab5400ab7bc62bd0c5892677583bc32da02377c129171b08516a",
+      "gitBlob": "a366b90687887504b6ded8473dcd4683c2bd564d"
+    },
+    {
+      "file": "preview/review-20261128/index.html",
+      "bytes": 199612,
+      "sha256": "10b4282693174eadb5226bb9aadfcb234904d9345d1510263c3778c01641b88c",
+      "gitBlob": "ef0ec759b659d02f6179b1cd73a9dba4cdc7d027"
+    },
+    {
+      "file": "runtime/art-preview.js",
+      "bytes": 23065,
+      "sha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc",
+      "gitBlob": "462335118ab9127d550bb487a08729eae6f72cea"
+    },
+    {
+      "file": "tools/audit_art_reference_coverage.py",
+      "bytes": 22894,
+      "sha256": "75811253fff41afee5c781ed6e2ef53cdf6372ffda1ee7b344a20d0ca097d1bf",
+      "gitBlob": "73753769561e8589a4a805031d5874fe0160b038"
+    },
+    {
+      "file": "tools/build_current_art_review.py",
+      "bytes": 9172,
+      "sha256": "5e4d78850848a0b016803f9d8d8f69075af4cb36dde7bf082871470c963f17f3",
+      "gitBlob": "cc4e3ad17b9fb222ff6f10ba412a47c3ae245156"
+    },
+    {
+      "file": "tools/prepare_current_art_delivery.py",
+      "bytes": 10042,
+      "sha256": "cb4ff741da592e25bcf4e5e6525e224894be94b54a96c56c1eaeba47183a3cf0",
+      "gitBlob": "f5d5341589bf7548c699e5f200cd929a0fbf286f"
+    },
+    {
+      "file": "tools/start_preview.ps1",
+      "bytes": 2147,
+      "sha256": "ad28fd74ec100056ca7141a12b0fa827676cf86d1637b89df820927e1ea366ec",
+      "gitBlob": "4143908d7b2e24c9497a50e00f360e12916b9f9d"
+    },
+    {
+      "file": "tools/verify_art_runtime.mjs",
+      "bytes": 23924,
+      "sha256": "d84654108a78ced297d3232cc7a8945e8d8902e3bc8345ed225366773d540cef",
+      "gitBlob": "a563c1d23c4864992adc9a54d1dce3fbfe4d2520"
+    },
+    {
+      "file": "tools/verify_current_art_delivery.py",
+      "bytes": 8952,
+      "sha256": "601f486fdf02176ff0bff31679bbbf557907eb0edee5f8648a02f48ffdcc23b5",
+      "gitBlob": "847307d2250d1da0dfec51d0d165481f1ef78433"
+    }
+  ],
+  "fileCountExcludingManifest": 20,
+  "totalBytesExcludingManifest": 2415449,
+  "pushMode": "normal commit and ordinary push; never force or rewrite history"
+}

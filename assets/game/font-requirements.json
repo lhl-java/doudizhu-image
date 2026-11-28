@@ -52,7 +52,7 @@
     },
     {
       "file": "runtime/art-preview.js",
-      "sha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d"
+      "sha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc"
     },
     {
       "file": "runtime/state-art.mjs",

@@ -1,8 +1,8 @@
 {
   "status": "passed_static_and_mock_execution",
-  "validatedAt": "2026-11-28T14:27:58.477Z",
+  "validatedAt": "2026-11-28T15:26:40.110Z",
   "sourceFile": "runtime/art-preview.js",
-  "sourceSha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d",
+  "sourceSha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc",
   "rootSourceUnchangedDuringTest": true,
   "pages": 60,
   "states": 223,
@@ -80,6 +80,657 @@
       "label": "任务活动",
       "target": "45-events",
       "actual": "45-events",
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "01-launch-login",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "02-lobby",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "03-classic-select",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "04-stakes-select",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "05-matchmaking",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "06-friend-room-entry",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "07-create-room",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "08-join-room",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "09-room-waiting",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "10-invite-friends",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "11-deal-bid",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "12-rob-landlord",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "13-double",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "14-play-turn",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "15-follow-pass",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "16-trustee",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "17-reconnect",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "18-round-win",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "19-round-loss",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "20-room-summary",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "21-table-settings",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "22-replay-history",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "23-ranked-lobby",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "24-ranked-progress",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "25-ranked-result",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "26-tournament-lobby",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "27-tournament-detail",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "28-tournament-waiting",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "29-tournament-result",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "30-puzzle-select",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "31-puzzle-play",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "32-puzzle-result",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "33-character-select",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "34-character-detail",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "35-wardrobe",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "36-shop",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "37-item-detail",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "38-wallet",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "39-inventory",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "40-player-profile",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "41-friends",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "42-leaderboard",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "43-daily-missions",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "44-sign-in",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "45-events",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "46-mail",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "47-settings",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "48-help-rules",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "49-support-notices",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "50-shared-dialogs",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "51-common-components",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "52-card-and-effects",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "53-table-chat",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "54-disband-vote",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "55-card-counter",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "56-offline",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "57-hero-skills",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "58-season-shop",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "59-achievements-growth",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "state-picker-roundtrip",
+      "page": "60-account-notices",
+      "baseline": true,
+      "first": true,
+      "closed": true,
+      "reopened": true,
+      "cleared": true,
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "40-player-profile",
+      "label": "总局数 128",
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "40-player-profile",
+      "label": "胜利 72",
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "40-player-profile",
+      "label": "胜率 56.3%",
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "54-disband-vote",
+      "label": "青云小道 · 已同意",
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "54-disband-vote",
+      "label": "桃花牌友 · 待确认",
+      "passed": true
+    },
+    {
+      "kind": "custom-row-feedback",
+      "page": "54-disband-vote",
+      "label": "葫芦长者 · 待确认",
+      "passed": true
+    },
+    {
+      "kind": "event-banner-description",
+      "banner": "lantern-festival",
+      "passed": true
+    },
+    {
+      "kind": "event-banner-description",
+      "banner": "midautumn-festival",
+      "passed": true
+    },
+    {
+      "kind": "event-banner-description",
+      "banner": "spring-festival",
       "passed": true
     },
     {
@@ -377,7 +1028,7 @@
   "evidence": [
     {
       "file": "runtime/art-preview.js",
-      "sha256": "6bd525fd66ec27954c5994507e5d92dd711df3b2caac87bb93a71f9f136d1a1d"
+      "sha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc"
     },
     {
       "file": "runtime/art-preview.html",
@@ -426,5 +1077,5 @@
     "claim": "No browser screenshot, CSS layout or visual animation playback is asserted by this report. CSS source is hashed as evidence only; this tool does not measure layout."
   },
   "reproduction": "node --check runtime/art-preview.js; node tools/verify_art_runtime.mjs",
-  "scriptSha256": "a307f2febbc3d2bc55643fbb8fa83ddd9aac0ae3c4aedbaeaa9044a34d3d0f97"
+  "scriptSha256": "d84654108a78ced297d3232cc7a8945e8d8902e3bc8345ed225366773d540cef"
 }

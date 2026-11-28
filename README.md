@@ -4,6 +4,8 @@
 
 ## 请审核这一批（2026-11-28）
 
+用户已明确“**不用管客户端**”：本轮以整套美术资源、来源记录和预览为交付范围，资源文件范围已齐，不再将客户端接入或实机验收作为前提。当前画面及动作仍待你审核。状态选择器已补“基础画面”，关闭后可直接重开第0态；资料/投票按钮反馈与当前行对应，活动图片描述随节日切换。
+
 **本轮续修：**大厅八个入口改为明确页面跳转，60屏/223态及八个实际按钮的模拟检查通过。[逐图道家Q版参考对照](preview/reference-coverage-20261128/index.html)覆盖243张采用PNG和60张当前设计稿，可查原记录、实际参考及当前绝对路径。它核对历史记录和来源哈希，画风与游戏内效果仍待你审核；9张已清理的旧编辑目标保留原记录与哈希，不补造图片或历史操作。
 
 **2026-11-28阶段交付：**[当前播放器离线动画与透明帧](preview/native-playback-20261128/index.html)可直接打开，包含40组独立动作、120张原样PNG关键帧，覆盖三角色和六服装的45个查看组合。它执行现用播放器并在原生Canvas上逐帧光栅化，保留绝对路径/哈希/来源记录；WebP为88质量有损预览、PNG原样复制。1568帧的透明边缘与循环端点检查通过，编码时长一致；这不是浏览器显示、实际实速或目标客户端验收。新一轮[整套审核入口](preview/review-current.html)与[历史证据适用对照](docs/EVIDENCE_APPLICABILITY_20261128.json)已更新，真人目验仍待确认。
@@ -18,13 +20,13 @@
 
 当前唯一目录为 `E:/work/doudizhu-image`。本地服务已开启时，可打开 <http://127.0.0.1:8771/preview/review-current.html>；否则先运行下述本地HTTP预览命令，再由用户查看页面。
 
-参照源已由用户于2026-11-12确认为**手机端《欢乐斗地主》**，见[最新参照源记录](docs/REFERENCE_CLIENT.json)。手机系统、版本号、构建号和可信来源仍待锁定；历史网页版本不代替本次客户端版本。2026-11-11审核批次与交接保留当时的固定记录，最新名称澄清以此记录为准。
+参照源已由用户于2026-11-12确认为**手机端《欢乐斗地主》**，见[最新参照源记录](docs/REFERENCE_CLIENT.json)。具体版本未锁定，历史网页版本不代替真实客户端；按用户“不用管客户端”的说明，此信息不再作为本次美术交付前提。2026-11-11审核批次与交接保留当时的固定记录，最新名称澄清以此记录为准。
 
 - [透明Logo PNG](assets/brand/daoyou-qing-chupai/logo-v1.png)（1902×1015，原图1:1加透明留白）
 - [原生生成图](assets/brand/daoyou-qing-chupai/logo-native-v1.png)（1774×887）、[1024宽导出](assets/brand/daoyou-qing-chupai/logo-1024.png)
 - [Logo深浅底预览](assets/brand/daoyou-qing-chupai/preview.html)、[提示词](prompts/brand/daoyou-logo-v1.txt)、[生成记录](assets/brand/daoyou-qing-chupai/logo-native-v1.generation.json)
 
-按腾讯《欢乐斗地主》的斗地主相关功能梳理，延续相邻 image 项目已确认的道家 Q 版高清手绘风格。按用户最新要求先交付UI、角色和地图场景：现有设计与独立资源已覆盖三位原创角色、五套换装、场景、牌桌、扑克牌、图标、品牌及活动。五套服装新增10张独立胜负姿势并接入预览，223状态已有26类显式原生展示布局。资源包离线合同与[全包校验](docs/FULL_GAME_ART_VALIDATION.json)仅证明对应文件范围；网页实际视觉与目标客户端实机验收尚未完成。最新品牌见[品牌交付报告](docs/BRAND_DELIVERY.json)。
+按腾讯《欢乐斗地主》的斗地主相关功能梳理，延续相邻 image 项目已确认的道家 Q 版高清手绘风格。按用户最新要求先交付UI、角色和地图场景：现有设计与独立资源已覆盖三位原创角色、五套换装、场景、牌桌、扑克牌、图标、品牌及活动。五套服装新增10张独立胜负姿势并接入预览，223状态已有26类显式原生展示布局。资源包离线合同与[全包校验](docs/FULL_GAME_ART_VALIDATION.json)仅证明对应文件范围；当前画面和动作仍待用户审核，客户端接入已按用户要求排除本轮范围。最新品牌见[品牌交付报告](docs/BRAND_DELIVERY.json)。
 
 ## 完整美术入口
 
@@ -52,7 +54,7 @@
 
 动画采用真实独立姿势和表情配合位移、旋转、缩放、透明度关键帧；属于2D界面角色动画。五套新增装扮已有各自独立胜负图，复用时序并保持当前服装，不切回基础青云衣。它们没有连续全身骨骼或AI视频的验收声明。
 
-文件/哈希、透明边界、图集逐像素还原、动画时序与引用校验已通过；[运行时检查](docs/RUNTIME_INTEGRATION_VALIDATION.json)覆盖60项/223状态的模拟执行。停止自动操作前已取得历史浏览器截图和实播记录，其固定版本范围在最新交接中说明；当前修改后的最终显示、用户美术批准和客户端接入仍待审核。223 状态提供设计/文案绑定和本地反馈，不等于全部生产状态逻辑已经实现。音效配音、音乐、玩法程序、服务器与支付不在视觉美术文件范围。
+文件/哈希、透明边界、图集逐像素还原、动画时序与引用校验已通过；[运行时检查](docs/RUNTIME_INTEGRATION_VALIDATION.json)覆盖60项/223状态的模拟执行。停止自动操作前已取得历史浏览器截图和实播记录，其固定版本范围在最新交接中说明；当前修改后的最终显示与用户美术批准仍待审核，客户端接入不在本轮范围。223 状态提供设计/文案绑定和本地反馈，不等于全部生产状态逻辑已经实现。音效配音、音乐、玩法程序、服务器与支付不在视觉美术文件范围。
 
 对局预览分别呈现叫地主、抢地主、加倍、主动出牌、跟牌、托管、重连、回放和残局。切换玩家角色时另外两位角色自动补足座位。叫抢地主阶段展示三张扣住的底牌，主动出牌和跟牌支持选牌抬起、玉绿选中框和出牌后的手牌重排。牌面与牌局数字是美术示例。
 
@@ -101,4 +103,4 @@
 功能核验与设计推导边界见 [REFERENCE_RESEARCH.md](docs/REFERENCE_RESEARCH.md)。制作规则见 [AGENTS.md](AGENTS.md) 和 [ART_DIRECTION.md](docs/ART_DIRECTION.md)。
 公开仓库发布目标：[lhl-java/doudizhu-image](https://github.com/lhl-java/doudizhu-image)。用户于2026-10-26指定公开发布；实际创建和推送状态以远端回执为准。当前本地制作目录为 E:/work/doudizhu-image，原 image 项目的远端与上传批次独立管理。
 
-Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；正式图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮参考与入口续修见[2026-11-28续修批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261128_followup.json)。原[2026-11-28像素预览批次](docs/REVIEW_PUBLICATION_MANIFEST_20261128.json)、[2026-11-27](docs/REVIEW_PUBLICATION_MANIFEST_20261127.json)与[2026-11-11](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)清单保持原批次含义。
+Git按正常提交和普通push保存已核实的文件，候选修改明确待用户审核；正式图片、提示词及来源记录保持原字节，不依赖Git LFS。[PUBLISH_SNAPSHOT.json](docs/PUBLISH_SNAPSHOT.json)保留旧固定批次意义，本轮美术范围确认与预览修复见[2026-11-28美术批次清单](docs/REVIEW_PUBLICATION_MANIFEST_20261128_art_scope.json)。[参考与入口续修清单](docs/REVIEW_PUBLICATION_MANIFEST_20261128_followup.json)保留原固定批次。原[2026-11-28像素预览批次](docs/REVIEW_PUBLICATION_MANIFEST_20261128.json)、[2026-11-27](docs/REVIEW_PUBLICATION_MANIFEST_20261127.json)与[2026-11-11](docs/REVIEW_PUBLICATION_MANIFEST_20261111.json)清单保持原批次含义。

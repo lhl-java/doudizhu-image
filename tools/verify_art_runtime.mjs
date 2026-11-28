@@ -67,6 +67,39 @@ for(const p of API.pages){
   rows.push({page:p.id,states:p.states.length,render:'passed',imageRefs:imgs.length});
  }catch(e){failures.push({kind:'render-or-state',page:p.id,message:e.stack});}
 }
+// The selected state must describe what is visible, including closing a state
+// and selecting state zero again through the actual dropdown handler.
+for(const p of API.pages){
+ API.setPage(p.id);API.render();await settle();
+ const baseline=ids.get('state').value===''&&ids.get('stateLayer').innerHTML==='';
+ ids.get('state').value='0';ids.get('state').onchange();
+ const first=ids.get('stateLayer').innerHTML.includes('data-state-art="'+p.id+'.state.0"');
+ click('stateLayer',{'stateaction':'关闭'});
+ const closed=ids.get('state').value===''&&ids.get('stateLayer').innerHTML==='';
+ ids.get('state').value='0';ids.get('state').onchange();
+ const reopened=ids.get('stateLayer').innerHTML.includes('data-state-art="'+p.id+'.state.0"');
+ ids.get('state').value='';ids.get('state').onchange();
+ const cleared=ids.get('stateLayer').innerHTML===''&&!ids.get('stage').classList.contains('counter-unavailable')&&ids.get('stage').classList.contains('table-stage')===['table','replay','chat','vote','counter'].includes(p.template);
+ const passed=baseline&&first&&closed&&reopened&&cleared;
+ notes.push({kind:'state-picker-roundtrip',page:p.id,baseline,first,closed,reopened,cleared,passed});
+ if(!passed)failures.push({kind:'state-picker-roundtrip',page:p.id,baseline,first,closed,reopened,cleared});
+}
+for(const [page,labels] of [['40-player-profile',['总局数 128','胜利 72','胜率 56.3%']],['54-disband-vote',['青云小道 · 已同意','桃花牌友 · 待确认','葫芦长者 · 待确认']]]){
+ API.setPage(page);API.render();await settle();
+ for(const label of labels){
+  const button=ids.get('canvas').querySelector('[data-item-label="'+label+'"]');
+  if(button)ids.get('canvas').onclick({target:button});
+  const passed=!!button&&window.ART_PREVIEW.page()===page&&ids.get('feedback').textContent==='本地美术演示：'+label+'。';
+  notes.push({kind:'custom-row-feedback',page,label,passed});
+  if(!passed)failures.push({kind:'custom-row-feedback',page,label,feedback:ids.get('feedback').textContent});
+ }
+}
+API.setPage('45-events');API.render();await settle();
+for(const [banner,label] of [['lantern-festival','元宵活动'],['midautumn-festival','中秋活动'],['spring-festival','春节活动']]){
+ click('canvas',{'banner':banner});const image=ids.get('canvas').querySelector('.event-banner');
+ const passed=image.src.endsWith('/'+banner+'.png')&&image.alt===label;
+ notes.push({kind:'event-banner-description',banner,passed});if(!passed)failures.push({kind:'event-banner-description',banner});
+}
 // Real player API source checks from root callback integration.
 for(const actor of ['daotong','taohua','hulu']){
  ids.get('actor').value=actor;ids.get('action').value='idle';API.setPage('02-lobby');API.render();await API.animateActor();await settle();

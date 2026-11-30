@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rank-tier-8",
+  "file": "designs/ui/additions-20261130/rank-tier-8-v1.png",
+  "sha256": "1bea19a3b7eb9a6fa568decb69b4f33252a61c57a5a31237bffdea2301a70127",
+  "generatedAt": "2026-11-30T07:23:06.662Z",
+  "generatedAtEvidence": "宿主工具返回结果后记录的 UTC 时间",
+  "width": 1536,
+  "height": 1024,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    1536,
+    1024
+  ],
+  "alpha": {
+    "zeroPixels": 907888,
+    "partialPixels": 664976,
+    "opaquePixels": 0,
+    "extrema": [
+      0,
+      254
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未开放模型和质量选择器，回执未披露实际值",
+  "prompt": "prompts/ui-additions-20261130/rank-tier-8-v1.txt",
+  "promptSha256": "b9f11410a1444e126f211d06671f65baee1c4db083ccc207005fd6c2e1eff175",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "designs/ui/modes/24-ranked-progress-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+      "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+      "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+      "role": "现用排行榜图标，古金描边及透明图资产体量",
+      "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+    }
+  ],
+  "evidence": {
+    "sourcePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-6c213413-fab9-4a38-b9ac-3d7b7efe7e12.png",
+    "imageResultId": "exec-6c213413-fab9-4a38-b9ac-3d7b7efe7e12",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-6c213413-fab9-4a38-b9ac-3d7b7efe7e12.png by default.",
+    "sourceCopySha256Verified": true
+  },
+  "exportOperation": "原样复制宿主输出的 PNG",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "白玉仙冠、中央青石和两侧云翼彼此清楚。"
+  },
+  "status": "candidate_pending_user_review"
+}

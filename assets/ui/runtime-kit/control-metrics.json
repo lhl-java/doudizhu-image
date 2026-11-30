@@ -3570,6 +3570,690 @@
       },
       "constraints": "Keep aspect; no nine-slice for symbols/medallions/avatars/tassels/tooltips. For arbitrary aspect body panels use existing controls/panel.png and separate title/ornaments.",
       "qualityLimit": "Native source dimensions recorded; scaling in engine is rendering only, never a claim of new detail."
+    },
+    {
+      "id": "icon-mode-noshuffle",
+      "key": "icon/icon-mode-noshuffle",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "nativeSize": [
+        269,
+        239
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        64,
+        64
+      ],
+      "recommendedLogicalSize": [
+        80,
+        80
+      ],
+      "hitbox": {
+        "mode": "rect",
+        "minimumLogicalSize": [
+          88,
+          88
+        ],
+        "alphaHitTest": false,
+        "note": "Logical trigger bounds are separate from the decorative artwork."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "badge-mode-noshuffle",
+      "key": "icon/badge-mode-noshuffle",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "nativeSize": [
+        300,
+        104
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        120,
+        36
+      ],
+      "recommendedLogicalSize": [
+        160,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "badge-openhand-small",
+      "key": "icon/badge-openhand-small",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "nativeSize": [
+        256,
+        192
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "badge-openhand-banner",
+      "key": "icon/badge-openhand-banner",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "nativeSize": [
+        311,
+        239
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        160,
+        122
+      ],
+      "recommendedLogicalSize": [
+        240,
+        184
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "icon-spectate",
+      "key": "icon/icon-spectate",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "nativeSize": [
+        256,
+        244
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        64,
+        64
+      ],
+      "recommendedLogicalSize": [
+        80,
+        80
+      ],
+      "hitbox": {
+        "mode": "rect",
+        "minimumLogicalSize": [
+          88,
+          88
+        ],
+        "alphaHitTest": false,
+        "note": "Logical trigger bounds are separate from the decorative artwork."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "badge-spectating",
+      "key": "icon/badge-spectating",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "nativeSize": [
+        288,
+        96
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        120,
+        36
+      ],
+      "recommendedLogicalSize": [
+        160,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-1",
+      "key": "icon/rank-tier-1",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-2",
+      "key": "icon/rank-tier-2",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-3",
+      "key": "icon/rank-tier-3",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-4",
+      "key": "icon/rank-tier-4",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-5",
+      "key": "icon/rank-tier-5",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-6",
+      "key": "icon/rank-tier-6",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-7",
+      "key": "icon/rank-tier-7",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "rank-tier-8",
+      "key": "icon/rank-tier-8",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "icon-sort-rank",
+      "key": "icon/icon-sort-rank",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        64,
+        64
+      ],
+      "recommendedLogicalSize": [
+        80,
+        80
+      ],
+      "hitbox": {
+        "mode": "rect",
+        "minimumLogicalSize": [
+          88,
+          88
+        ],
+        "alphaHitTest": false,
+        "note": "Logical trigger bounds are separate from the decorative artwork."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "icon-sort-combo",
+      "key": "icon/icon-sort-combo",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        64,
+        64
+      ],
+      "recommendedLogicalSize": [
+        80,
+        80
+      ],
+      "hitbox": {
+        "mode": "rect",
+        "minimumLogicalSize": [
+          88,
+          88
+        ],
+        "alphaHitTest": false,
+        "note": "Logical trigger bounds are separate from the decorative artwork."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "icon-reconnect",
+      "key": "icon/icon-reconnect",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        32,
+        32
+      ],
+      "recommendedLogicalSize": [
+        40,
+        40
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "icon-relief-beans",
+      "key": "icon/icon-relief-beans",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "nativeSize": [
+        320,
+        288
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        128,
+        128
+      ],
+      "recommendedLogicalSize": [
+        180,
+        180
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
+      "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
     }
   ]
 }

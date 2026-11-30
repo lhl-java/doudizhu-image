@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-relief-beans",
+  "file": "designs/ui/additions-20261130/icon-relief-beans-v1.png",
+  "sha256": "214f45217a47e4be8b12fc43764a21715d35e2cc769916ce25df7bac0f6d6c93",
+  "generatedAt": "2026-11-30T06:53:02.635509+00:00",
+  "generatedAtEvidence": "宿主生成输出文件的修改时间，作为完成时间近似值",
+  "width": 1312,
+  "height": 1199,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    1312,
+    1199
+  ],
+  "alpha": {
+    "zeroPixels": 781153,
+    "partialPixels": 791496,
+    "opaquePixels": 439,
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/gift.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未开放模型和质量选择器，回执未披露实际值",
+  "prompt": "prompts/ui-additions-20261130/icon-relief-beans-v1.txt",
+  "promptSha256": "9d1fee759da1d6702f84388cfb9130ee7afa773d756e4d9f9a142d12dabb591a",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "role": "现用钱币暖金分面与如意云纹",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/gift.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/gift.png",
+      "role": "现用补助/奖励道具的光影、暖金米纸和玉绿质地",
+      "sha256": "977ac5669ae728347fda21c6783a9623d0b27ba01ce10b933c995ac36e6e2f03"
+    }
+  ],
+  "evidence": {
+    "sourcePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-c11613f3-43b6-4b2f-b08b-4a9158a5c157.png",
+    "imageResultId": "exec-c11613f3-43b6-4b2f-b08b-4a9158a5c157",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "工具中断后，按输出目录内原件的独有图形和文件时间关联。宿主 PNG：C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-c11613f3-43b6-4b2f-b08b-4a9158a5c157.png",
+    "sourceCopySha256Verified": true
+  },
+  "exportOperation": "原样复制宿主输出的 PNG",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "米白绢荷包、玉绳和金豆形金锭清楚，整体轮廓集中。"
+  },
+  "status": "candidate_pending_user_review"
+}

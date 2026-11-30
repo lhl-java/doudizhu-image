@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-sort-rank",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+  "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+  "width": 256,
+  "height": 256,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "牌桌智能理牌按钮的点数排序态",
+  "displayLabel": "按点数排序",
+  "operation": "移除低 Alpha 杂边，按记录规范化接近全不透明的主图像素，裁切原生 Alpha 边界，LANCZOS 等比缩小后居中放入指定 RGBA 导出尺寸。无拉伸、放大、旋转或重绘。",
+  "derivedFrom": {
+    "file": "designs/ui/additions-20261130/icon-sort-rank-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/additions-20261130/icon-sort-rank-v1.png",
+    "sha256": "9ea51d655dc7d890a06a4f5113a0ee73dd289c5fcfa87e5ca61b915eb7dac115",
+    "generationRecord": "designs/ui/additions-20261130/icon-sort-rank-v1.generation.json",
+    "role": "独立出图原件，作为该导出图的唯一像素来源"
+  },
+  "sourceRect": [
+    120,
+    109,
+    1131,
+    1175
+  ],
+  "croppedNativeSize": [
+    1011,
+    1066
+  ],
+  "contentExportSize": [
+    235,
+    248
+  ],
+  "exportOffset": [
+    10,
+    4
+  ],
+  "minimumTransparentExportPadding": 4,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlpha254To255": false,
+    "topAlphaNormalizedPixels": 0,
+    "floorRemovedPixels": 14184,
+    "faintDetachedRemovedPixels": 57
+  },
+  "alpha": {
+    "zeroPixels": 25265,
+    "partialPixels": 39590,
+    "opaquePixels": 681,
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "画内点数 3、6、9 作为排序图形的一部分",
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/classic.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+      "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+      "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+    }
+  ],
+  "status": "derived_asset_ready_user_review"
+}

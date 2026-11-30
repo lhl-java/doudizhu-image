@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-mode-noshuffle",
+  "file": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+  "sha256": "e473af2bc2f43d3fbe95283eefd38dcd968d7fae469c8ccba0af96a380e8d9c6",
+  "generatedAt": "2026-11-30T06:40:46.036Z",
+  "generatedAtEvidence": "宿主工具返回结果后记录的 UTC 时间",
+  "width": 2172,
+  "height": 724,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    2172,
+    724
+  ],
+  "alpha": {
+    "zeroPixels": 882297,
+    "partialPixels": 690184,
+    "opaquePixels": 47,
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未开放模型和质量选择器，回执未披露实际值",
+  "prompt": "prompts/ui-additions-20261130/badge-mode-noshuffle-v1.txt",
+  "promptSha256": "5aeb97a5aa61b74a36c6dd51a2d0ab34db3f6a7d41e8a669fbfcf40334d29a8a",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "role": "现用玉绿金边标题牌层次和云纹装饰",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e"
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "role": "现用牌桌身份徽章体量和云纹金边",
+      "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/bomb.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+      "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+      "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+    }
+  ],
+  "evidence": {
+    "sourcePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-5dfe1335-1998-47cf-8ab3-b1c825162e02.png",
+    "imageResultId": "exec-5dfe1335-1998-47cf-8ab3-b1c825162e02",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-5dfe1335-1998-47cf-8ab3-b1c825162e02.png by default.",
+    "sourceCopySha256Verified": true
+  },
+  "exportOperation": "原样复制宿主输出的 PNG",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "左端紫雷图形和右侧留白完整，玉绿金边底板便于叠加短标签。"
+  },
+  "status": "candidate_pending_user_review"
+}

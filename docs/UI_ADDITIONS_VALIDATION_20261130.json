@@ -1,0 +1,717 @@
+{
+  "schemaVersion": 1,
+  "batch": "ui-additions-20261130",
+  "generatedAt": "2026-11-30T08:11:01.044568+00:00",
+  "baselineCommit": "c52a9cc603955102fcaa0f6193f23d57a17fee49",
+  "status": "passed_file_and_pixel_checks_pending_user_art_review",
+  "userArtApproval": false,
+  "browserOrComputerUse": false,
+  "counts": {
+    "newAssets": 18,
+    "uniqueNativeImages": 18,
+    "uniquePngExports": 18,
+    "registeredPngs": 261,
+    "atlasFrames": 212,
+    "atlasTextures": 3,
+    "preservedOldAtlasFrames": 194,
+    "preservedOldAtlasTextures": 2
+  },
+  "evidence": [
+    {
+      "file": "assets/ui/runtime-kit/ui-additions-20261130.json",
+      "sha256": "30cf2f51d88f0acc549e6aa86be1e988f96ff34a7042aa4b67f2f1f0d34a36c0"
+    },
+    {
+      "file": "assets/game/atlas.json",
+      "sha256": "c2aff3672ea150fbcd8e70296a459a9ed8aef43d25486ed1f7c82ac0f316df6e"
+    },
+    {
+      "file": "assets/game/manifest.json",
+      "sha256": "70d9d65140c3c0178d1347db8e67f62ce6856ea81484343bf264513e41d416df"
+    },
+    {
+      "file": "assets/game/runtime-index.json",
+      "sha256": "e71577108a6953cfc10ad2cbcf25bfba8852714e49bc3b2569cdfa692ad428cc"
+    },
+    {
+      "file": "assets/ui/runtime-kit/manifest.json",
+      "sha256": "7ada4e5f43062862446ca91272ec915a1a6f890ee1cd0b0d5004e00278da9423"
+    },
+    {
+      "file": "assets/ui/runtime-kit/control-metrics.json",
+      "sha256": "864f48f8c06af6496185eaceb64c95e9a179c301b78ef1b4ba613c8237deec1f"
+    },
+    {
+      "file": "assets/game/loading-plan.json",
+      "sha256": "34bed8f397aaa55416ea917cba8ecf3efbbfb40b4ef06edc5b92ddf37b6c2f68"
+    }
+  ],
+  "assets": [
+    {
+      "id": "icon-mode-noshuffle",
+      "export": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "size": [
+        269,
+        239
+      ],
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "source": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.png",
+      "sourceSize": [
+        1331,
+        1182
+      ],
+      "sourceSha256": "a5d0baff0260339e481ec3cda1189aa6b97756e113bf79fcf063bf4472a7e6a2",
+      "generationRecord": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        22,
+        4,
+        246,
+        235
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        4,
+        556,
+        269,
+        239
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "雷云、金雷、漆面炸弹与两张牌背清楚，延续经典场入口的暖金纸牌描边。"
+    },
+    {
+      "id": "badge-mode-noshuffle",
+      "export": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "size": [
+        300,
+        104
+      ],
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "source": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "e473af2bc2f43d3fbe95283eefd38dcd968d7fae469c8ccba0af96a380e8d9c6",
+      "generationRecord": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.derivation.json",
+      "attachedReferencesVerified": 5,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        4,
+        17,
+        296,
+        87
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        537,
+        556,
+        300,
+        104
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "左端紫雷图形和右侧留白完整，玉绿金边底板便于叠加短标签。"
+    },
+    {
+      "id": "badge-openhand-small",
+      "export": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "size": [
+        256,
+        192
+      ],
+      "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "source": "designs/ui/additions-20261130/badge-openhand-small-v1.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sourceSha256": "8a7a5bed1fa3dfff667d3f6a13836e8af5e7305dd729dc5763acd3cd923e47de",
+      "generationRecord": "designs/ui/additions-20261130/badge-openhand-small-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        48,
+        4,
+        208,
+        188
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        277,
+        556,
+        256,
+        192
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "牌面翻开图形完整，前景红心易与头像旁其他身份区分。"
+    },
+    {
+      "id": "badge-openhand-banner",
+      "export": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "size": [
+        311,
+        239
+      ],
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "source": "designs/ui/additions-20261130/badge-openhand-banner-v1.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sourceSha256": "3cabae51470c095ee4c108ae40451dca063855e8177a4bc955f700dec7e14d2d",
+      "generationRecord": "designs/ui/additions-20261130/badge-openhand-banner-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.derivation.json",
+      "attachedReferencesVerified": 5,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        10,
+        4,
+        301,
+        235
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1596,
+        296,
+        311,
+        239
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "实看中心「明牌」两字正确，米金描边、暗玉底和两侧翻面牌清晰。"
+    },
+    {
+      "id": "icon-spectate",
+      "export": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "size": [
+        256,
+        244
+      ],
+      "sha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "source": "designs/ui/additions-20261130/icon-spectate-v1.png",
+      "sourceSize": [
+        1284,
+        1225
+      ],
+      "sourceSha256": "249588f961e561899bc0d6e85e53e1d75eb43218401a8c3097247d4ea5d91b04",
+      "generationRecord": "designs/ui/additions-20261130/icon-spectate-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-spectate-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        4,
+        5,
+        252,
+        238
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1336,
+        296,
+        256,
+        244
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "居中青玉眼形与后方翻面扑克牌可辨，构图紧凑。"
+    },
+    {
+      "id": "badge-spectating",
+      "export": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "size": [
+        288,
+        96
+      ],
+      "sha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "source": "designs/ui/additions-20261130/badge-spectating-v1.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "8de16317004e032e8d5d2c76d93c4776c18922c3be6d412d5101508f4c29a25b",
+      "generationRecord": "designs/ui/additions-20261130/badge-spectating-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/badge-spectating-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        4,
+        14,
+        284,
+        81
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        841,
+        556,
+        288,
+        96
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "板左眼形静态标识清楚，玉绿牌面右侧留出「观战中」位置。"
+    },
+    {
+      "id": "rank-tier-1",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "source": "designs/ui/additions-20261130/rank-tier-1-v1.png",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceSha256": "7df102009533603272e780ef77064429c3c1975f561cb259c87f2b675640805e",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-1-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-1-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        18,
+        4,
+        253,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        328,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "木令牌和青玉单气旋完整，主图形与后续段位相区分。"
+    },
+    {
+      "id": "rank-tier-2",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "source": "designs/ui/additions-20261130/rank-tier-2-v1.png",
+      "sourceSize": [
+        1316,
+        1195
+      ],
+      "sourceSha256": "29164525ed55e247a2beb2660f95f9ea1f7359bfddba45be49a1d6630225aec0",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-2-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-2-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        20,
+        4,
+        252,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        604,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "三层石基和单峰山峦可见，保留同系列金边圆章。"
+    },
+    {
+      "id": "rank-tier-3",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "source": "designs/ui/additions-20261130/rank-tier-3-v1.png",
+      "sourceSize": [
+        1330,
+        1182
+      ],
+      "sourceSha256": "e83e623873971eee1c602a19b9add6f54f644a6e54120a9675c81c9ce9a17a62",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-3-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-3-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        18,
+        4,
+        254,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        880,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "暖金丹珠与下方炉托形成清楚的主轮廓。"
+    },
+    {
+      "id": "rank-tier-4",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "source": "designs/ui/additions-20261130/rank-tier-4-v1.png",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceSha256": "d200a4a57a1ba1e19196c6d09b46ad9c4745dab874f7fa370ec429d8ead35dfc",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-4-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        21,
+        4,
+        251,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1156,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "玉莲托住米白灵胚，圆瓣造型完整。"
+    },
+    {
+      "id": "rank-tier-5",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "source": "designs/ui/additions-20261130/rank-tier-5-v1.png",
+      "sourceSize": [
+        1362,
+        1155
+      ],
+      "sourceSha256": "f0dddf2a0a401de1dcd066d7f8644313f9fda8911b60d2a749757141efaf6a49",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-5-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        24,
+        4,
+        247,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1432,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "金青神火与云纹玉底构成高挑的徽章核心。"
+    },
+    {
+      "id": "rank-tier-6",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "source": "designs/ui/additions-20261130/rank-tier-6-v1.png",
+      "sourceSize": [
+        1356,
+        1159
+      ],
+      "sourceSha256": "3c07d17fb3c7fea42836b6f21df285d574ad00a6938cc843d0ddfb29c3665978",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-6-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        13,
+        4,
+        259,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1708,
+        4,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "紫晶菱形、云片及深靛空核在缩小导出中可见。"
+    },
+    {
+      "id": "rank-tier-7",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "source": "designs/ui/additions-20261130/rank-tier-7-v1.png",
+      "sourceSize": [
+        1374,
+        1145
+      ],
+      "sourceSha256": "0c8a938a0437a442d90f2a4f3415674e4c33730eb2db242747dd269308fd0289",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-7-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        7,
+        4,
+        265,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        4,
+        296,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "紫雷云和金雷组合完整，与炼虚深靛空核有明显中心图形差异。"
+    },
+    {
+      "id": "rank-tier-8",
+      "export": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "size": [
+        272,
+        256
+      ],
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "source": "designs/ui/additions-20261130/rank-tier-8-v1.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sourceSha256": "1bea19a3b7eb9a6fa568decb69b4f33252a61c57a5a31237bffdea2301a70127",
+      "generationRecord": "designs/ui/additions-20261130/rank-tier-8-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/rank-tier-8-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        4,
+        43,
+        268,
+        212
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        280,
+        296,
+        272,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "白玉仙冠、中央青石和两侧云翼彼此清楚。"
+    },
+    {
+      "id": "icon-sort-rank",
+      "export": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "source": "designs/ui/additions-20261130/icon-sort-rank-v1.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sourceSha256": "9ea51d655dc7d890a06a4f5113a0ee73dd289c5fcfa87e5ca61b915eb7dac115",
+      "generationRecord": "designs/ui/additions-20261130/icon-sort-rank-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.derivation.json",
+      "attachedReferencesVerified": 3,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        10,
+        4,
+        245,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        1076,
+        296,
+        256,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "实看阶梯三张牌只出现 3、6、9 三个点数，上升箭头与牌形互补。"
+    },
+    {
+      "id": "icon-sort-combo",
+      "export": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "source": "designs/ui/additions-20261130/icon-sort-combo-v1.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sourceSha256": "1488763eda8b55faf569e5d9a92a7eef1142cf5b7ccc4a50872e323466e1ae78",
+      "generationRecord": "designs/ui/additions-20261130/icon-sort-combo-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        4,
+        18,
+        252,
+        237
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        816,
+        296,
+        256,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "紧叠牌组和漆金炸弹都易见，与阶梯点数图案区分。"
+    },
+    {
+      "id": "icon-reconnect",
+      "export": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "source": "designs/ui/additions-20261130/icon-reconnect-v1.png",
+      "sourceSize": [
+        1262,
+        1246
+      ],
+      "sourceSha256": "e79cab84fac3a9cf3372a3f6bb2bf3278b1e40a439cc55e50c853d474b8b8eef",
+      "generationRecord": "designs/ui/additions-20261130/icon-reconnect-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-reconnect-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        11,
+        4,
+        244,
+        252
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        556,
+        296,
+        256,
+        256
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "网络波纹与回环箭头共同可辨，笔画和空隙完整。"
+    },
+    {
+      "id": "icon-relief-beans",
+      "export": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "size": [
+        320,
+        288
+      ],
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "source": "designs/ui/additions-20261130/icon-relief-beans-v1.png",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceSha256": "214f45217a47e4be8b12fc43764a21715d35e2cc769916ce25df7bac0f6d6c93",
+      "generationRecord": "designs/ui/additions-20261130/icon-relief-beans-v1.generation.json",
+      "derivationRecord": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.derivation.json",
+      "attachedReferencesVerified": 4,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaContentBounds": [
+        29,
+        4,
+        291,
+        284
+      ],
+      "atlasTextureIndex": 2,
+      "atlasRect": [
+        4,
+        4,
+        320,
+        288
+      ],
+      "atlasCropPixelMatch": true,
+      "agentInspection": "米白绢荷包、玉绳和金豆形金锭清楚，整体轮廓集中。"
+    }
+  ]
+}

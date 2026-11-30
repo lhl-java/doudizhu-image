@@ -1,0 +1,136 @@
+{
+  "file": "assets/game/atlases/atlas-02.png",
+  "width": 2048,
+  "height": 1024,
+  "sha256": "34e4937a0f7b9ee3ac6b5a5d8621e2863adfc598c59f642acb0cec6924e0f242",
+  "operation": "RGBA sprite packing at source1:1; no resize, no rotation, 4px transparent gutters",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "record": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.derivation.json",
+      "purpose": "金豆不足时道观救济弹窗的主图标"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-1-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-2-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-3-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-8-v1.derivation.json",
+      "purpose": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "sha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "record": "assets/ui/runtime-kit/icons/icon-reconnect-v1.derivation.json",
+      "purpose": "断线重连横幅左侧的状态图标"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "sha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.derivation.json",
+      "purpose": "牌桌智能理牌按钮的炸弹或牌型优先态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.derivation.json",
+      "purpose": "牌桌智能理牌按钮的点数排序态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "sha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "record": "assets/ui/runtime-kit/icons/icon-spectate-v1.derivation.json",
+      "purpose": "大厅底栏或弹窗的实时观战入口"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.derivation.json",
+      "purpose": "亮出手牌瞬间的中央牌局提示徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json",
+      "purpose": "大厅第 4 档高炸弹不洗牌场次入口"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.derivation.json",
+      "purpose": "头像信息牌旁的明牌角标"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "record": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.derivation.json",
+      "purpose": "牌桌顶部常驻模式角标，叠加独立文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "sha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "record": "assets/ui/runtime-kit/icons/badge-spectating-v1.derivation.json",
+      "purpose": "牌桌顶部的观战状态标牌，叠加独立文字"
+    }
+  ],
+  "status": "candidate_pending_user_review"
+}

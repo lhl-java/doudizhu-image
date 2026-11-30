@@ -2,19 +2,25 @@
 
 游戏名定为 **《道友请出牌》**，玩法副标 **“斗地主”**，宣传语 **“三位道友，一桌好牌。”**。品牌唯一配置见 [config/brand.json](config/brand.json)。
 
-## 请审核这一批（2026-11-28）
+## 请审核这一批（2026-11-30）
+
+新增天劫不洗牌场、明牌、实时观战、道境段位、智能理牌、断线重连与道观补豆，共 6 组 18 项透明 UI 资源。[本批浅底／深底预览](preview/review-20261130/index.html)可直接打开，每项附原尺寸 PNG、生成源图和裁片记录。请查看场次入口与角标的辨识度、明牌字样，以及 8 枚段位徽章和 2 态理牌图标缩小后的区别。
+
+[新增资源清单](assets/ui/runtime-kit/ui-additions-20261130.json)列有资源 ID 和用途。[图集坐标](assets/game/atlas.json)、[资源索引](assets/game/runtime-index.json)和[素材总清单](assets/game/manifest.json)已同步。牌桌顶部的「天劫不洗牌」「观战中」与头像旁的「明牌」作为独立文字层示意，居中徽章的「明牌」包含在原画里。当前交接见[候选状态](docs/CURRENT_ART_STATUS.json)，汇总入口见[美术审核](preview/review-current.html)。
+
+## 上一批整套美术审核（2026-11-28）
 
 用户已明确“**不用管客户端**”：本轮以整套美术资源、来源记录和预览为交付范围，资源文件范围已齐，不再将客户端接入或实机验收作为前提。当前画面及动作仍待你审核。状态选择器已补“基础画面”，关闭后可直接重开第0态；资料/投票按钮反馈与当前行对应，活动图片描述随节日切换。
 
 **本轮续修：**大厅八个入口改为明确页面跳转，60屏/223态及八个实际按钮的模拟检查通过。[逐图道家Q版参考对照](preview/reference-coverage-20261128/index.html)覆盖243张采用PNG和60张当前设计稿，可查原记录、实际参考及当前绝对路径。它核对历史记录和来源哈希，画风与游戏内效果仍待你审核；9张已清理的旧编辑目标保留原记录与哈希，不补造图片或历史操作。
 
-**2026-11-28阶段交付：**[当前播放器离线动画与透明帧](preview/native-playback-20261128/index.html)可直接打开，包含40组独立动作、120张原样PNG关键帧，覆盖三角色和六服装的45个查看组合。它执行现用播放器并在原生Canvas上逐帧光栅化，保留绝对路径/哈希/来源记录；WebP为88质量有损预览、PNG原样复制。1568帧的透明边缘与循环端点检查通过，编码时长一致；这不是浏览器显示、实际实速或目标客户端验收。新一轮[整套审核入口](preview/review-current.html)与[历史证据适用对照](docs/EVIDENCE_APPLICABILITY_20261128.json)已更新，真人目验仍待确认。
+**2026-11-28阶段交付：**[当前播放器离线动画与透明帧](preview/native-playback-20261128/index.html)可直接打开，包含40组独立动作、120张原样PNG关键帧，覆盖三角色和六服装的45个查看组合。它执行现用播放器并在原生Canvas上逐帧光栅化，保留绝对路径/哈希/来源记录；WebP为88质量有损预览、PNG原样复制。1568帧的透明边缘与循环端点检查通过，编码时长一致；这不是浏览器显示、实际实速或目标客户端验收。新一轮[整套审核入口](preview/review-20261128/index.html)与[历史证据适用对照](docs/EVIDENCE_APPLICABILITY_20261128.json)已更新，真人目验仍待确认。
 
-**2026-11-27接续成果：**当前入口改为[整套美术审核](preview/review-current.html)，包含当前全部采用素材、60界面/223状态双比例直达、三角色/六服装动作和12FX。修复高清Canvas、停帧换装、异步切页回写与缓存问题，补齐详情/资料面板、准备/保座/回放/赛事按钮、总分表、记牌器及单机三人牌桌等状态对应，并提供[纹理装载清单](assets/game/loading-plan.json)及[字体需求](assets/game/font-requirements.json)。当前验收边界见[最新交接](docs/CURRENT_ART_STATUS.json)。以下2026-11-11批次保留历史来源意义，不代表最新显示已通过。
+**2026-11-27接续成果：**当前入口改为[整套美术审核](preview/review-20261128/index.html)，包含当前全部采用素材、60界面/223状态双比例直达、三角色/六服装动作和12FX。修复高清Canvas、停帧换装、异步切页回写与缓存问题，补齐详情/资料面板、准备/保座/回放/赛事按钮、总分表、记牌器及单机三人牌桌等状态对应，并提供[纹理装载清单](assets/game/loading-plan.json)及[字体需求](assets/game/font-requirements.json)。当前验收边界见[最新交接](docs/CURRENT_ART_STATUS.json)。以下2026-11-11批次保留历史来源意义，不代表最新显示已通过。
 
 本地审核可运行 `powershell -ExecutionPolicy Bypass -File tools/start_preview.ps1 -View review`，再由用户打开 <http://127.0.0.1:8771/preview/review-current.html>。没有自动操作浏览器或桌面。
 
-当前候选版已修复面板/角色卡裁切、键盘适配、特效切页残留、部分状态显示绑定及大厅八个功能入口的页面跳转。[当前审核总入口](preview/review-current.html)列出60界面、223状态，提供两种比例的逐态直达链接；[2026-11-11历史审核](preview/review-20261111/index.html)和[历史动作录像](preview/review-20261111/motion/index.html)保留原版本的截图、58段实速录像及固定来源说明。
+当前候选版已修复面板/角色卡裁切、键盘适配、特效切页残留、部分状态显示绑定及大厅八个功能入口的页面跳转。[当前审核总入口](preview/review-20261128/index.html)列出60界面、223状态，提供两种比例的逐态直达链接；[2026-11-11历史审核](preview/review-20261111/index.html)和[历史动作录像](preview/review-20261111/motion/index.html)保留原版本的截图、58段实速录像及固定来源说明。
 
 用户要求“不要用 computer use”“告诉我审核就行”，因此不再自动操作浏览器或桌面。当前新修改、界面显示和实速效果均**待用户审核**，历史录像和代理观察不能作为最终版本用户PASS。离线合同仍另行核验；整款美术终验尚未完成。最新交接见[当前候选版状态](docs/CURRENT_ART_STATUS.json)；[2026-11-11交接](docs/BROWSER_REVIEW_HANDOFF_20261111.json)仅适用于其固定批次。
 
@@ -33,7 +39,7 @@
 - [原生分层预览](runtime/art-preview.html)：60 项界面绑定、223 个状态文案、角色动作、换装和 12 种特效。对局可切换日间或月夜、玉绿或桃花牌桌，以及超宽屏或 16:9。
 - [角色动画播放器](assets/animations/characters/index.html)：三位角色各 5 组动作，含逐帧与时间轴。
 - [五套服装胜负姿势检查](assets/characters/review/costume-poses-light-dark.png)、[10姿势验收](docs/COSTUME_POSES_VALIDATION.json)、[223状态布局](runtime/state-art.json)。
-- [独立素材与接入清单](assets/game/manifest.json)、[引擎接入说明](assets/game/README.md)、[两张纹理图集](assets/game/atlas.json)。
+- [独立素材与接入清单](assets/game/manifest.json)、[引擎接入说明](assets/game/README.md)、[纹理图集](assets/game/atlas.json)。
 - [大厅组合检查](preview/integration/lobby.png)、[对局组合检查](preview/integration/table-day.png)、[换装组合检查](preview/integration/wardrobe.png)。三张为现有素材离线合成，附来源记录，不是浏览器截图。
 - [日夜场景与横屏对照](preview/integration/table-variants.png)展示两套牌桌、两种横屏比例和 20 张手牌的选中效果，附[离线合成来源](preview/integration/table-variants.derivation.json)。
 
@@ -44,13 +50,13 @@
 | UI设计与状态 | 57 页独立界面、3 套公共图板；223 个必要状态 |
 | 三位角色 | 9 张全身透明姿势、24 张表情头像；角色固定锚点 |
 | 道童装扮 | 基础青云衣及5套新增独立服装；新增服装各win/lose，共10张独立姿势 |
-| 公共UI | 48 个透明图标、16 种无字皮肤、24 个既有控件；88 条尺寸/九宫格/hitbox规则 |
+| 公共UI | 48 个通用透明图标、18 项新增 UI 透明资源、16 种无字皮肤、24 个既有控件，另有 106 条尺寸、九宫格与 hitbox 规则 |
 | 场景 | 3 张无字无人背景、2 张透明牌桌 |
 | 扑克牌 | 54 张准确花色点数牌；牌背、地主/农民、选中框等16个源素材 |
 | 角色动作 | 15 个可播放 clip、240 个预览帧、3 个动画 WebP；高清原图实时播放器 |
 | 对局FX | 12 种透明特效、12 条时间轴、192 个导出帧 |
 | 标识与活动 | 透明“道友请出牌”标题与“斗地主”副标、应用图标、3张节庆横幅、9个32–1024像素图标导出 |
-| 资源接入 | 243项总索引（含15张动画预览图板）、194个1:1图集切片、2张图集、Godot AtlasTexture文件 |
+| 资源接入 | 261 项总索引（含 15 张动画预览图板）、212 个 1:1 图集切片、3 张图集、Godot AtlasTexture 文件 |
 
 动画采用真实独立姿势和表情配合位移、旋转、缩放、透明度关键帧；属于2D界面角色动画。五套新增装扮已有各自独立胜负图，复用时序并保持当前服装，不切回基础青云衣。它们没有连续全身骨骼或AI视频的验收声明。
 

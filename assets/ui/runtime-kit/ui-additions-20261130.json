@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "batch": "ui-additions-20261130",
+  "date": "2026-11-30",
+  "product": "道友请出牌",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "total": 18,
+  "assetGroups": 6,
+  "atlas": "assets/game/atlas.json",
+  "runtimeIndex": "assets/game/runtime-index.json",
+  "review": "preview/review-20261130/index.html",
+  "assets": [
+    {
+      "id": "icon-mode-noshuffle",
+      "group": "no-shuffle",
+      "label": "天劫不洗牌场",
+      "usage": "大厅第 4 档高炸弹不洗牌场次入口",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json",
+      "width": 269,
+      "height": 239,
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "sourceFile": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.generation.json",
+      "sourceSize": [
+        1331,
+        1182
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-mode-noshuffle",
+      "group": "no-shuffle",
+      "label": "天劫不洗牌",
+      "usage": "牌桌顶部常驻模式角标，叠加独立文字",
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.derivation.json",
+      "width": 300,
+      "height": 104,
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "sourceFile": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.generation.json",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "textTreatment": "无字底板，另叠「天劫不洗牌」",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-openhand-small",
+      "group": "open-hand",
+      "label": "明牌",
+      "usage": "头像信息牌旁的明牌角标",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.derivation.json",
+      "width": 256,
+      "height": 192,
+      "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "sourceFile": "designs/ui/additions-20261130/badge-openhand-small-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/badge-openhand-small-v1.generation.json",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "textTreatment": "无字图形，可在头像信息牌旁配「明牌」",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-openhand-banner",
+      "group": "open-hand",
+      "label": "明牌",
+      "usage": "亮出手牌瞬间的中央牌局提示徽章",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.derivation.json",
+      "width": 311,
+      "height": 239,
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "sourceFile": "designs/ui/additions-20261130/badge-openhand-banner-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/badge-openhand-banner-v1.generation.json",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "textTreatment": "画内固定手绘文字「明牌」",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-spectate",
+      "group": "spectate",
+      "label": "实时观战",
+      "usage": "大厅底栏或弹窗的实时观战入口",
+      "file": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-spectate-v1.derivation.json",
+      "width": 256,
+      "height": 244,
+      "sha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "sourceFile": "designs/ui/additions-20261130/icon-spectate-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-spectate-v1.generation.json",
+      "sourceSize": [
+        1284,
+        1225
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-spectating",
+      "group": "spectate",
+      "label": "观战中",
+      "usage": "牌桌顶部的观战状态标牌，叠加独立文字",
+      "file": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-spectating-v1.derivation.json",
+      "width": 288,
+      "height": 96,
+      "sha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "sourceFile": "designs/ui/additions-20261130/badge-spectating-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/badge-spectating-v1.generation.json",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "textTreatment": "无字底板，另叠「观战中」",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-1",
+      "group": "rank",
+      "label": "炼气境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-1-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-1-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-1-v1.generation.json",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-2",
+      "group": "rank",
+      "label": "筑基境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-2-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-2-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-2-v1.generation.json",
+      "sourceSize": [
+        1316,
+        1195
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-3",
+      "group": "rank",
+      "label": "金丹境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-3-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-3-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-3-v1.generation.json",
+      "sourceSize": [
+        1330,
+        1182
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-4",
+      "group": "rank",
+      "label": "元婴境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-4-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-4-v1.generation.json",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-5",
+      "group": "rank",
+      "label": "化神境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-5-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-5-v1.generation.json",
+      "sourceSize": [
+        1362,
+        1155
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-6",
+      "group": "rank",
+      "label": "炼虚境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-6-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-6-v1.generation.json",
+      "sourceSize": [
+        1356,
+        1159
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-7",
+      "group": "rank",
+      "label": "渡劫境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-7-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-7-v1.generation.json",
+      "sourceSize": [
+        1374,
+        1145
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "rank-tier-8",
+      "group": "rank",
+      "label": "大乘仙尊",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-8-v1.derivation.json",
+      "width": 272,
+      "height": 256,
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "sourceFile": "designs/ui/additions-20261130/rank-tier-8-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/rank-tier-8-v1.generation.json",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-sort-rank",
+      "group": "sort",
+      "label": "按点数排序",
+      "usage": "牌桌智能理牌按钮的点数排序态",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.derivation.json",
+      "width": 256,
+      "height": 256,
+      "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "sourceFile": "designs/ui/additions-20261130/icon-sort-rank-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-sort-rank-v1.generation.json",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "textTreatment": "画内点数 3、6、9 作为排序图形的一部分",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-sort-combo",
+      "group": "sort",
+      "label": "按牌型排序",
+      "usage": "牌桌智能理牌按钮的炸弹或牌型优先态",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.derivation.json",
+      "width": 256,
+      "height": 256,
+      "sha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "sourceFile": "designs/ui/additions-20261130/icon-sort-combo-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-sort-combo-v1.generation.json",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-reconnect",
+      "group": "support",
+      "label": "断线重连",
+      "usage": "断线重连横幅左侧的状态图标",
+      "file": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-reconnect-v1.derivation.json",
+      "width": 256,
+      "height": 256,
+      "sha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "sourceFile": "designs/ui/additions-20261130/icon-reconnect-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-reconnect-v1.generation.json",
+      "sourceSize": [
+        1262,
+        1246
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-relief-beans",
+      "group": "support",
+      "label": "道观补豆",
+      "usage": "金豆不足时道观救济弹窗的主图标",
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.derivation.json",
+      "width": 320,
+      "height": 288,
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "sourceFile": "designs/ui/additions-20261130/icon-relief-beans-v1.png",
+      "sourceRecord": "designs/ui/additions-20261130/icon-relief-beans-v1.generation.json",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "textTreatment": "无字图形",
+      "status": "candidate_pending_user_review"
+    }
+  ]
+}

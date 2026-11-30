@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T15:53:56.757891+00:00",
-  "userFacingDate": "2026-11-28",
+  "updatedAt": "2026-11-30T08:21:19.989253+00:00",
+  "userFacingDate": "2026-11-30",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "62e51b14b2a41844162bba0ff4517d28a1ec87b8",
+  "baseCommit": "c52a9cc603955102fcaa0f6193f23d57a17fee49",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/review-20261128/index.html",
+  "reviewPage": "preview/review-20261130/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "Current 2026-11-28 evidence package: no browser/GUI automation or visual acceptance performed.",
+    "scope": "2026-11-30 新增 UI 候选的预览采用离线 HTML，进行文件、像素与链接检查，等待用户视觉审核。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -41,7 +41,7 @@
     "computerUseAllowed": false
   },
   "scope": {
-    "adoptedPngFiles": 243,
+    "adoptedPngFiles": 261,
     "screens": 60,
     "states": 223,
     "actors": 3,
@@ -49,22 +49,19 @@
     "costumesIncludingBase": 6,
     "costumeActionCases": 30,
     "fx": 12,
-    "newGeneratedImagesThisBatch": 0,
+    "newGeneratedImagesThisBatch": 18,
     "existingArtImageBytesChanged": false,
-    "newDerivedMotionPreviews": 40,
-    "nativePngKeys": 120
+    "newDerivedMotionPreviews": 0,
+    "nativePngKeys": 120,
+    "newExportedUiPngsThisBatch": 18
   },
   "changes": [
-    "Audit exact applicability of 566 historical display conditions and 58 historical motion cases; all 309 published historical media artifacts remain byte-identical.",
-    "Export the unchanged actual player through native Canvas at 480x600: 40 unique clips / 45 review cases / 1568 source frames; preserve 120 exact PNG keyframes and timed WebP previews with per-image source paths.",
-    "Prepare a directly openable offline animation gallery and retain the complete 60-screen/223-state live preview for user review.",
-    "Correct all eight lobby navigation cards with explicit target-page IDs, verified through rendered buttons and the real click handler in the existing pure Node harness.",
-    "Audit the actual recorded reference chain for every adopted PNG and current screen design; publish a searchable per-image source index with current absolute paths and preserved historical submitted inputs.",
-    "Respect the user clarification that client integration is outside this art delivery scope; retain pending human art review without inventing production runtime approval.",
-    "Fix all-screen base/state selection and reopening, six custom-row labels and event-banner descriptions; verify actual event handlers through the existing pure Node harness.",
-    "Repair preview service reuse in Windows PowerShell with basic HTTP parsing and exact served-file byte identity, independent of legacy text decoding."
+    "新增天劫不洗牌场、明牌、实时观战、道境段位、智能理牌、断线重连与道观补豆 6 组共 18 项独立透明 PNG。",
+    "同步素材总清单、资源索引与原尺寸图集坐标。保留既有界面和动画审核入口。",
+    "提供独立美术预览，逐项显示浅底和深底，链接原图、生成来源和裁片记录。"
   ],
   "staticReports": [
+    "docs/UI_ADDITIONS_VALIDATION_20261130.json",
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
     "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
     "docs/STATE_SEMANTICS_VALIDATION_20261127.json",
@@ -74,7 +71,8 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
-    "User visual review of the current full art batch: both landscape ratios, state correspondence, native-scale legibility, motion and clothing consistency. Client integration and exact source-client version are outside this delivery scope by the user clarification."
+    "用户审核新增 18 项美术的画风、文字、服帖度、段位递进及缩小后的辨识度。",
+    "用户审核 2026-11-28 整套画面与动作：60 界面、223 状态、两种横屏比例及动画。"
   ],
   "automationConstraints": {
     "computerUseAllowed": false,
@@ -82,10 +80,628 @@
     "fileDataChecksAllowed": true
   },
   "imageReferenceUse": {
-    "newImageGenerationOrEditing": false,
-    "newImageReferenceInputs": [],
-    "existingArtProvenance": "Original adopted PNGs and their source/generation records retained unchanged. Shared-reference instructions apply to any future generation; none are claimed as used in this batch.",
-    "derivedPreviewSources": "Each animation and exact key PNG has a derivation record listing actually drawn source PNG absolute paths, hashes, original generation records and technical checks. No new shared-style reference or image model was used."
+    "newImageGenerationOrEditing": true,
+    "newImageReferenceInputs": [
+      {
+        "file": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.png",
+        "record": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.generation.json",
+        "assetIds": [
+          "icon-mode-noshuffle"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/bomb.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+            "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+            "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-mode-noshuffle-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+        "record": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.generation.json",
+        "assetIds": [
+          "badge-mode-noshuffle"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/controls/title-primary.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+            "role": "现用玉绿金边标题牌层次和云纹装饰",
+            "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e"
+          },
+          {
+            "file": "assets/ui/cards-source/landlord.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+            "role": "现用牌桌身份徽章体量和云纹金边",
+            "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/bomb.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+            "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+            "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/badge-mode-noshuffle-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/badge-openhand-small-v1.png",
+        "record": "designs/ui/additions-20261130/badge-openhand-small-v1.generation.json",
+        "assetIds": [
+          "badge-openhand-small"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/cards-source/farmer.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/farmer.png",
+            "role": "现用牌桌身份徽章形态、纸绢和表面层次",
+            "sha256": "5cbe5643a0150da3710b0aba32952610644235020db7ba62250a49e19652763a"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/badge-openhand-small-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/badge-openhand-banner-v1.png",
+        "record": "designs/ui/additions-20261130/badge-openhand-banner-v1.generation.json",
+        "assetIds": [
+          "badge-openhand-banner"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/cards-source/spring.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/spring.png",
+            "role": "现用中央牌局提示的近方椭圆构图与手绘中文体量",
+            "sha256": "cc5078c5c5731777f2a72d23824deacc8878f334ddd338849dd256779b892ea0"
+          },
+          {
+            "file": "assets/ui/cards-source/landlord.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+            "role": "现用牌桌身份徽章体量和云纹金边",
+            "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/badge-openhand-banner-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/icon-spectate-v1.png",
+        "record": "designs/ui/additions-20261130/icon-spectate-v1.generation.json",
+        "assetIds": [
+          "icon-spectate"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/replay.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/replay.png",
+            "role": "现用功能入口图标的玉绿描金厚度与云纹尺度",
+            "sha256": "a17153b17ce81530b1b5c033934d11b5d132b098b3e8960c5d5d9a3a8effd0ff"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-spectate-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/badge-spectating-v1.png",
+        "record": "designs/ui/additions-20261130/badge-spectating-v1.generation.json",
+        "assetIds": [
+          "badge-spectating"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/controls/title-primary.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+            "role": "现用玉绿金边标题牌层次和云纹装饰",
+            "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/replay.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/replay.png",
+            "role": "现用功能入口图标的玉绿描金厚度与云纹尺度",
+            "sha256": "a17153b17ce81530b1b5c033934d11b5d132b098b3e8960c5d5d9a3a8effd0ff"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/badge-spectating-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-1-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-1-v1.generation.json",
+        "assetIds": [
+          "rank-tier-1"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-1-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-2-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-2-v1.generation.json",
+        "assetIds": [
+          "rank-tier-2"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-2-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-3-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-3-v1.generation.json",
+        "assetIds": [
+          "rank-tier-3"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-3-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-4-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-4-v1.generation.json",
+        "assetIds": [
+          "rank-tier-4"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-4-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-5-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-5-v1.generation.json",
+        "assetIds": [
+          "rank-tier-5"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-5-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-6-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-6-v1.generation.json",
+        "assetIds": [
+          "rank-tier-6"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-6-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-7-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-7-v1.generation.json",
+        "assetIds": [
+          "rank-tier-7"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-7-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/rank-tier-8-v1.png",
+        "record": "designs/ui/additions-20261130/rank-tier-8-v1.generation.json",
+        "assetIds": [
+          "rank-tier-8"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "designs/ui/modes/24-ranked-progress-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/designs/ui/modes/24-ranked-progress-v1.png",
+            "role": "现有段位画稿中木牌、铜铃、青玉、金璧、云冠的手绘浮雕与升阶语汇",
+            "sha256": "3f995732c630ddc4442521fb48526a88455c439bbcd3b5f568e20e3737b0aad3"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/rank.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+            "role": "现用排行榜图标，古金描边及透明图资产体量",
+            "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/rank-tier-8-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/icon-sort-rank-v1.png",
+        "record": "designs/ui/additions-20261130/icon-sort-rank-v1.generation.json",
+        "assetIds": [
+          "icon-sort-rank"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-sort-rank-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/icon-sort-combo-v1.png",
+        "record": "designs/ui/additions-20261130/icon-sort-combo-v1.generation.json",
+        "assetIds": [
+          "icon-sort-combo"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/classic.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+            "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+            "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/bomb.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+            "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+            "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-sort-combo-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/icon-reconnect-v1.png",
+        "record": "designs/ui/additions-20261130/icon-reconnect-v1.generation.json",
+        "assetIds": [
+          "icon-reconnect"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/network.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/network.png",
+            "role": "现用牌桌网络状态图标主体与雕玉材质",
+            "sha256": "367dd21bc8df83f0106c43f2575e295c00599691257204cb28cb0fd143cedfec"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/refresh.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/refresh.png",
+            "role": "现用重连概念的玉绿暖金环回形状与线宽",
+            "sha256": "9e2701e4944dd2699ada84f3986a96863b8099720bddcdd10053487fe48c4494"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-reconnect-v1.txt"
+      },
+      {
+        "file": "designs/ui/additions-20261130/icon-relief-beans-v1.png",
+        "record": "designs/ui/additions-20261130/icon-relief-beans-v1.generation.json",
+        "assetIds": [
+          "icon-relief-beans"
+        ],
+        "references": [
+          {
+            "file": "references/style/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+            "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+            "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+          },
+          {
+            "file": "references/style/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+            "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+            "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/coin.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+            "role": "现用钱币暖金分面与如意云纹",
+            "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+          },
+          {
+            "file": "assets/ui/runtime-kit/icons/gift.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/gift.png",
+            "role": "现用补助/奖励道具的光影、暖金米纸和玉绿质地",
+            "sha256": "977ac5669ae728347fda21c6783a9623d0b27ba01ce10b933c995ac36e6e2f03"
+          }
+        ],
+        "prompt": "prompts/ui-additions-20261130/icon-relief-beans-v1.txt"
+      }
+    ],
+    "existingArtProvenance": "既有正式原画与来源记录沿用；2026-11-28 参考覆盖报告保持原批次。"
   },
   "candidateSourceEvidence": [
     {
@@ -150,18 +766,18 @@
     },
     {
       "file": "assets/game/README.md",
-      "bytes": 7790,
-      "sha256": "aeac1e2b80861a94b3e80d4db01ad46733048cc1b2ed9470b1233789bf92ebb3"
+      "bytes": 8124,
+      "sha256": "4081531df41c9102eadbe3d7adf7806ab0a5836d53f29b83ef1f5ce18dd71791"
     },
     {
       "file": "assets/game/manifest.json",
-      "bytes": 107968,
-      "sha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb"
+      "bytes": 120462,
+      "sha256": "70d9d65140c3c0178d1347db8e67f62ce6856ea81484343bf264513e41d416df"
     },
     {
       "file": "assets/game/loading-plan.json",
-      "bytes": 324004,
-      "sha256": "0a69317ea703b3da4275a288b26c1c7046fc9109aa64e85fde8b0f3d401baf04"
+      "bytes": 341083,
+      "sha256": "34bed8f397aaa55416ea917cba8ecf3efbbfb40b4ef06edc5b92ddf37b6c2f68"
     },
     {
       "file": "assets/game/font-requirements.json",
@@ -195,8 +811,8 @@
     },
     {
       "file": "preview/review-current.html",
-      "bytes": 272,
-      "sha256": "dfeb013def2dd1a2b9430de6fc2c99ae2d45041d215cc4a31aeb0dbeb317e73e"
+      "bytes": 455,
+      "sha256": "cf947a7623c71dbf1b1a5168ff77c5536ff3bc63e549e85cb148f6971d6ab145"
     },
     {
       "file": "preview/review-20261128/index.html",
@@ -307,6 +923,56 @@
       "file": "docs/FULL_GAME_ART_CONTRACT.md",
       "bytes": 3980,
       "sha256": "006d345ee7f26bbd50d25322b861b07453aed2dac3f0eb97405e7400220aec5f"
+    },
+    {
+      "file": "README.md",
+      "bytes": 14750,
+      "sha256": "4983af7f10db2a1d49afa822b5558a7d719c5e9e39fa5df11b535fd840b2c72d"
+    },
+    {
+      "file": "docs/PRODUCTION_PLAN.md",
+      "bytes": 5283,
+      "sha256": "99d555b66fdd3c7fff6bab8cb0dffaa6896f19317b3b36f5934d443dec5d9232"
+    },
+    {
+      "file": "preview/review-20261130/index.html",
+      "bytes": 24513,
+      "sha256": "944e4d258aa4936c165d107fba01fe38b9638c9866468b553f5300e150a168bf"
+    },
+    {
+      "file": "assets/ui/runtime-kit/ui-additions-20261130.json",
+      "bytes": 14476,
+      "sha256": "30cf2f51d88f0acc549e6aa86be1e988f96ff34a7042aa4b67f2f1f0d34a36c0"
+    },
+    {
+      "file": "assets/ui/runtime-kit/manifest.json",
+      "bytes": 82812,
+      "sha256": "7ada4e5f43062862446ca91272ec915a1a6f890ee1cd0b0d5004e00278da9423"
+    },
+    {
+      "file": "assets/ui/runtime-kit/control-metrics.json",
+      "bytes": 125289,
+      "sha256": "864f48f8c06af6496185eaceb64c95e9a179c301b78ef1b4ba613c8237deec1f"
+    },
+    {
+      "file": "assets/game/runtime-index.json",
+      "bytes": 280772,
+      "sha256": "e71577108a6953cfc10ad2cbcf25bfba8852714e49bc3b2569cdfa692ad428cc"
+    },
+    {
+      "file": "assets/game/atlas.json",
+      "bytes": 99307,
+      "sha256": "c2aff3672ea150fbcd8e70296a459a9ed8aef43d25486ed1f7c82ac0f316df6e"
+    },
+    {
+      "file": "assets/game/atlases/atlas-02.png",
+      "bytes": 1667907,
+      "sha256": "34e4937a0f7b9ee3ac6b5a5d8621e2863adfc598c59f642acb0cec6924e0f242"
+    },
+    {
+      "file": "docs/UI_ADDITIONS_VALIDATION_20261130.json",
+      "bytes": 21717,
+      "sha256": "706310f19f1dfec9113afbd627070fe94297b872fe05110c7fced8c9ef41f875"
     }
   ],
   "historicalEvidence": [
@@ -379,14 +1045,52 @@
     "boundary": "Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification."
   },
   "deliveryScope": {
-    "updatedOn": "2026-11-28",
+    "updatedOn": "2026-11-30",
     "source": "Direct user reply in this project chat",
     "userClarification": "不用管客户端",
-    "deliverable": "Complete contracted Daoist Q-version art files, source records, offline checks and review previews",
+    "deliverable": "整套道家 Q 版美术文件、来源、离线检查与审核预览，含 2026-11-30 新增 18 项 UI。",
     "clientIntegrationInScope": false,
     "targetClientAcceptanceRequiredForThisDelivery": false,
     "exactReferenceClientVersionRequiredForThisDelivery": false,
     "artFileSetComplete": true,
     "userVisualApprovalRequiredForFinalLabel": true
+  },
+  "fullArtReviewPage": "preview/review-20261128/index.html",
+  "uiAdditions": {
+    "inventory": "assets/ui/runtime-kit/ui-additions-20261130.json",
+    "review": "preview/review-20261130/index.html",
+    "atlas": "assets/game/atlas.json",
+    "runtimeIndex": "assets/game/runtime-index.json",
+    "groupCount": 6,
+    "assetCount": 18,
+    "assetIds": [
+      "icon-mode-noshuffle",
+      "badge-mode-noshuffle",
+      "badge-openhand-small",
+      "badge-openhand-banner",
+      "icon-spectate",
+      "badge-spectating",
+      "rank-tier-1",
+      "rank-tier-2",
+      "rank-tier-3",
+      "rank-tier-4",
+      "rank-tier-5",
+      "rank-tier-6",
+      "rank-tier-7",
+      "rank-tier-8",
+      "icon-sort-rank",
+      "icon-sort-combo",
+      "icon-reconnect",
+      "icon-relief-beans"
+    ],
+    "atlasTextures": 3,
+    "atlasFrames": 212,
+    "previewChecks": {
+      "pageLocalLinks": 127,
+      "uniqueExportImages": 18,
+      "assetCards": 18
+    },
+    "visualStatus": "candidate_pending_user_review",
+    "clientIntegrationInScope": false
   }
 }

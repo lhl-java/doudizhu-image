@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-mode-noshuffle",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+  "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+  "width": 300,
+  "height": 104,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "牌桌顶部常驻模式角标，叠加独立文字",
+  "displayLabel": "天劫不洗牌",
+  "operation": "移除低 Alpha 杂边，按记录规范化接近全不透明的主图像素，裁切原生 Alpha 边界，LANCZOS 等比缩小后居中放入指定 RGBA 导出尺寸。无拉伸、放大、旋转或重绘。",
+  "derivedFrom": {
+    "file": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+    "sha256": "e473af2bc2f43d3fbe95283eefd38dcd968d7fae469c8ccba0af96a380e8d9c6",
+    "generationRecord": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.generation.json",
+    "role": "独立出图原件，作为该导出图的唯一像素来源"
+  },
+  "sourceRect": [
+    132,
+    109,
+    2052,
+    566
+  ],
+  "croppedNativeSize": [
+    1920,
+    457
+  ],
+  "contentExportSize": [
+    292,
+    70
+  ],
+  "exportOffset": [
+    4,
+    17
+  ],
+  "minimumTransparentExportPadding": 4,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlpha254To255": false,
+    "topAlphaNormalizedPixels": 0,
+    "floorRemovedPixels": 9258,
+    "faintDetachedRemovedPixels": 7
+  },
+  "alpha": {
+    "zeroPixels": 14461,
+    "partialPixels": 16160,
+    "opaquePixels": 579,
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "无字底板，另叠「天劫不洗牌」",
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "role": "现用玉绿金边标题牌层次和云纹装饰",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e"
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "role": "现用牌桌身份徽章体量和云纹金边",
+      "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/bomb.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+      "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+      "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+    }
+  ],
+  "status": "derived_asset_ready_user_review"
+}

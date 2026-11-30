@@ -4,11 +4,11 @@
   "art_source": "host_image",
   "route": "builtin",
   "status": "runtime_kit_ready_user_review",
-  "note": "48 icons + 16 blank skins planned. True native RGBA; adaptive transparent-gap crops and alpha hygiene, no source art resized or code-drawn. Dynamic labels are native text per font-contract.",
+  "note": "Original kit: 48 icons and 16 blank skins cut from native RGBA source sheets. Supplemental art uses independent original PNGs with dimensions and transforms in each derivation. Dynamic labels use the native text font contract.",
   "counts": {
-    "icons": 48,
+    "icons": 66,
     "skins": 16,
-    "total": 64
+    "total": 82
   },
   "assets": [
     {
@@ -1674,6 +1674,618 @@
         844
       ],
       "status": "derived_asset_ready_user_review"
+    },
+    {
+      "id": "icon-mode-noshuffle",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json",
+      "kind": "icon",
+      "width": 269,
+      "height": 239,
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "alpha": {
+        "zeroPixels": 35285,
+        "partialPixels": 28378,
+        "opaquePixels": 628,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-mode-noshuffle-v1",
+      "sourceSize": [
+        1331,
+        1182
+      ],
+      "sourceRect": [
+        161,
+        78,
+        1188,
+        1138
+      ],
+      "group": "no-shuffle",
+      "label": "天劫不洗牌场",
+      "usage": "大厅第 4 档高炸弹不洗牌场次入口",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "badge-mode-noshuffle",
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.derivation.json",
+      "kind": "icon",
+      "width": 300,
+      "height": 104,
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "alpha": {
+        "zeroPixels": 14461,
+        "partialPixels": 16160,
+        "opaquePixels": 579,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-mode-noshuffle-v1",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceRect": [
+        132,
+        109,
+        2052,
+        566
+      ],
+      "group": "no-shuffle",
+      "label": "天劫不洗牌",
+      "usage": "牌桌顶部常驻模式角标，叠加独立文字",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字底板，另叠「天劫不洗牌」"
+    },
+    {
+      "id": "badge-openhand-small",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.derivation.json",
+      "kind": "icon",
+      "width": 256,
+      "height": 192,
+      "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "alpha": {
+        "zeroPixels": 28888,
+        "partialPixels": 19810,
+        "opaquePixels": 454,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-openhand-small-v1",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sourceRect": [
+        325,
+        80,
+        1128,
+        1003
+      ],
+      "group": "open-hand",
+      "label": "明牌",
+      "usage": "头像信息牌旁的明牌角标",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形，可在头像信息牌旁配「明牌」"
+    },
+    {
+      "id": "badge-openhand-banner",
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.derivation.json",
+      "kind": "icon",
+      "width": 311,
+      "height": 239,
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "alpha": {
+        "zeroPixels": 22786,
+        "partialPixels": 50826,
+        "opaquePixels": 717,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-openhand-banner-v1",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sourceRect": [
+        126,
+        72,
+        1316,
+        1017
+      ],
+      "group": "open-hand",
+      "label": "明牌",
+      "usage": "亮出手牌瞬间的中央牌局提示徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "画内固定手绘文字「明牌」"
+    },
+    {
+      "id": "icon-spectate",
+      "file": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-spectate-v1.derivation.json",
+      "kind": "icon",
+      "width": 256,
+      "height": 244,
+      "sha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "alpha": {
+        "zeroPixels": 21515,
+        "partialPixels": 40325,
+        "opaquePixels": 624,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-spectate-v1",
+      "sourceSize": [
+        1284,
+        1225
+      ],
+      "sourceRect": [
+        131,
+        101,
+        1145,
+        1054
+      ],
+      "group": "spectate",
+      "label": "实时观战",
+      "usage": "大厅底栏或弹窗的实时观战入口",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "badge-spectating",
+      "file": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-spectating-v1.derivation.json",
+      "kind": "icon",
+      "width": 288,
+      "height": 96,
+      "sha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "alpha": {
+        "zeroPixels": 12191,
+        "partialPixels": 14902,
+        "opaquePixels": 555,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-spectating-v1",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceRect": [
+        88,
+        104,
+        2084,
+        580
+      ],
+      "group": "spectate",
+      "label": "观战中",
+      "usage": "牌桌顶部的观战状态标牌，叠加独立文字",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字底板，另叠「观战中」"
+    },
+    {
+      "id": "rank-tier-1",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-1-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "alpha": {
+        "zeroPixels": 31846,
+        "partialPixels": 37330,
+        "opaquePixels": 456,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-1-v1",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceRect": [
+        109,
+        21,
+        1198,
+        1169
+      ],
+      "group": "rank",
+      "label": "炼气境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-2",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-2-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "alpha": {
+        "zeroPixels": 30559,
+        "partialPixels": 38598,
+        "opaquePixels": 475,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-2-v1",
+      "sourceSize": [
+        1316,
+        1195
+      ],
+      "sourceRect": [
+        160,
+        57,
+        1148,
+        1115
+      ],
+      "group": "rank",
+      "label": "筑基境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-3",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-3-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "alpha": {
+        "zeroPixels": 29456,
+        "partialPixels": 39675,
+        "opaquePixels": 501,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-3-v1",
+      "sourceSize": [
+        1330,
+        1182
+      ],
+      "sourceRect": [
+        154,
+        32,
+        1167,
+        1097
+      ],
+      "group": "rank",
+      "label": "金丹境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-4",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "alpha": {
+        "zeroPixels": 27577,
+        "partialPixels": 41532,
+        "opaquePixels": 523,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-4-v1",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceRect": [
+        164,
+        30,
+        1127,
+        1069
+      ],
+      "group": "rank",
+      "label": "元婴境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-5",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "alpha": {
+        "zeroPixels": 31998,
+        "partialPixels": 37129,
+        "opaquePixels": 505,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-5-v1",
+      "sourceSize": [
+        1362,
+        1155
+      ],
+      "sourceRect": [
+        213,
+        41,
+        1131,
+        1061
+      ],
+      "group": "rank",
+      "label": "化神境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-6",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "alpha": {
+        "zeroPixels": 33935,
+        "partialPixels": 35195,
+        "opaquePixels": 502,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-6-v1",
+      "sourceSize": [
+        1356,
+        1159
+      ],
+      "sourceRect": [
+        162,
+        34,
+        1196,
+        1078
+      ],
+      "group": "rank",
+      "label": "炼虚境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-7",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "alpha": {
+        "zeroPixels": 30363,
+        "partialPixels": 38786,
+        "opaquePixels": 483,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-7-v1",
+      "sourceSize": [
+        1374,
+        1145
+      ],
+      "sourceRect": [
+        133,
+        31,
+        1229,
+        1084
+      ],
+      "group": "rank",
+      "label": "渡劫境",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "rank-tier-8",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "record": "assets/ui/runtime-kit/icons/rank-tier-8-v1.derivation.json",
+      "kind": "icon",
+      "width": 272,
+      "height": 256,
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "alpha": {
+        "zeroPixels": 44792,
+        "partialPixels": 24141,
+        "opaquePixels": 699,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "rank-tier-8-v1",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sourceRect": [
+        82,
+        60,
+        1454,
+        940
+      ],
+      "group": "rank",
+      "label": "大乘仙尊",
+      "usage": "大厅资料栏、仙榜、牌桌座位及晋级结算段位徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "icon-sort-rank",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.derivation.json",
+      "kind": "icon",
+      "width": 256,
+      "height": 256,
+      "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "alpha": {
+        "zeroPixels": 25265,
+        "partialPixels": 39590,
+        "opaquePixels": 681,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-sort-rank-v1",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sourceRect": [
+        120,
+        109,
+        1131,
+        1175
+      ],
+      "group": "sort",
+      "label": "按点数排序",
+      "usage": "牌桌智能理牌按钮的点数排序态",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "画内点数 3、6、9 作为排序图形的一部分"
+    },
+    {
+      "id": "icon-sort-combo",
+      "file": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.derivation.json",
+      "kind": "icon",
+      "width": 256,
+      "height": 256,
+      "sha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "alpha": {
+        "zeroPixels": 22121,
+        "partialPixels": 42694,
+        "opaquePixels": 721,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-sort-combo-v1",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sourceRect": [
+        90,
+        178,
+        1161,
+        1124
+      ],
+      "group": "sort",
+      "label": "按牌型排序",
+      "usage": "牌桌智能理牌按钮的炸弹或牌型优先态",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "icon-reconnect",
+      "file": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-reconnect-v1.derivation.json",
+      "kind": "icon",
+      "width": 256,
+      "height": 256,
+      "sha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "alpha": {
+        "zeroPixels": 28700,
+        "partialPixels": 35338,
+        "opaquePixels": 1498,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-reconnect-v1",
+      "sourceSize": [
+        1262,
+        1246
+      ],
+      "sourceRect": [
+        125,
+        100,
+        1116,
+        1154
+      ],
+      "group": "support",
+      "label": "断线重连",
+      "usage": "断线重连横幅左侧的状态图标",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
+    },
+    {
+      "id": "icon-relief-beans",
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.derivation.json",
+      "kind": "icon",
+      "width": 320,
+      "height": 288,
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "alpha": {
+        "zeroPixels": 41262,
+        "partialPixels": 50187,
+        "opaquePixels": 711,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-relief-beans-v1",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "sourceRect": [
+        128,
+        34,
+        1167,
+        1145
+      ],
+      "group": "support",
+      "label": "道观补豆",
+      "usage": "金豆不足时道观救济弹窗的主图标",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字图形"
     }
   ],
   "sheets": [
@@ -2311,5 +2923,155 @@
     "currentSourceSheets": 5,
     "supersededSourceSheets": 1,
     "sourceArtPolicy": "Selected source sheets retained as necessary input for runtime crops; superseded image removed with hashes retained"
-  }
+  },
+  "supplementalManifests": [
+    "assets/ui/runtime-kit/ui-additions-20261130.json"
+  ],
+  "supplementalSources": [
+    {
+      "id": "icon-mode-noshuffle-v1",
+      "file": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.png",
+      "record": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.generation.json",
+      "sha256": "a5d0baff0260339e481ec3cda1189aa6b97756e113bf79fcf063bf4472a7e6a2",
+      "width": 1331,
+      "height": 1182
+    },
+    {
+      "id": "badge-mode-noshuffle-v1",
+      "file": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.png",
+      "record": "designs/ui/additions-20261130/badge-mode-noshuffle-v1.generation.json",
+      "sha256": "e473af2bc2f43d3fbe95283eefd38dcd968d7fae469c8ccba0af96a380e8d9c6",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "id": "badge-openhand-small-v1",
+      "file": "designs/ui/additions-20261130/badge-openhand-small-v1.png",
+      "record": "designs/ui/additions-20261130/badge-openhand-small-v1.generation.json",
+      "sha256": "8a7a5bed1fa3dfff667d3f6a13836e8af5e7305dd729dc5763acd3cd923e47de",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "id": "badge-openhand-banner-v1",
+      "file": "designs/ui/additions-20261130/badge-openhand-banner-v1.png",
+      "record": "designs/ui/additions-20261130/badge-openhand-banner-v1.generation.json",
+      "sha256": "3cabae51470c095ee4c108ae40451dca063855e8177a4bc955f700dec7e14d2d",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "id": "icon-spectate-v1",
+      "file": "designs/ui/additions-20261130/icon-spectate-v1.png",
+      "record": "designs/ui/additions-20261130/icon-spectate-v1.generation.json",
+      "sha256": "249588f961e561899bc0d6e85e53e1d75eb43218401a8c3097247d4ea5d91b04",
+      "width": 1284,
+      "height": 1225
+    },
+    {
+      "id": "badge-spectating-v1",
+      "file": "designs/ui/additions-20261130/badge-spectating-v1.png",
+      "record": "designs/ui/additions-20261130/badge-spectating-v1.generation.json",
+      "sha256": "8de16317004e032e8d5d2c76d93c4776c18922c3be6d412d5101508f4c29a25b",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "id": "rank-tier-1-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-1-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-1-v1.generation.json",
+      "sha256": "7df102009533603272e780ef77064429c3c1975f561cb259c87f2b675640805e",
+      "width": 1312,
+      "height": 1199
+    },
+    {
+      "id": "rank-tier-2-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-2-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-2-v1.generation.json",
+      "sha256": "29164525ed55e247a2beb2660f95f9ea1f7359bfddba45be49a1d6630225aec0",
+      "width": 1316,
+      "height": 1195
+    },
+    {
+      "id": "rank-tier-3-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-3-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-3-v1.generation.json",
+      "sha256": "e83e623873971eee1c602a19b9add6f54f644a6e54120a9675c81c9ce9a17a62",
+      "width": 1330,
+      "height": 1182
+    },
+    {
+      "id": "rank-tier-4-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-4-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-4-v1.generation.json",
+      "sha256": "d200a4a57a1ba1e19196c6d09b46ad9c4745dab874f7fa370ec429d8ead35dfc",
+      "width": 1312,
+      "height": 1199
+    },
+    {
+      "id": "rank-tier-5-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-5-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-5-v1.generation.json",
+      "sha256": "f0dddf2a0a401de1dcd066d7f8644313f9fda8911b60d2a749757141efaf6a49",
+      "width": 1362,
+      "height": 1155
+    },
+    {
+      "id": "rank-tier-6-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-6-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-6-v1.generation.json",
+      "sha256": "3c07d17fb3c7fea42836b6f21df285d574ad00a6938cc843d0ddfb29c3665978",
+      "width": 1356,
+      "height": 1159
+    },
+    {
+      "id": "rank-tier-7-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-7-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-7-v1.generation.json",
+      "sha256": "0c8a938a0437a442d90f2a4f3415674e4c33730eb2db242747dd269308fd0289",
+      "width": 1374,
+      "height": 1145
+    },
+    {
+      "id": "rank-tier-8-v1",
+      "file": "designs/ui/additions-20261130/rank-tier-8-v1.png",
+      "record": "designs/ui/additions-20261130/rank-tier-8-v1.generation.json",
+      "sha256": "1bea19a3b7eb9a6fa568decb69b4f33252a61c57a5a31237bffdea2301a70127",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "icon-sort-rank-v1",
+      "file": "designs/ui/additions-20261130/icon-sort-rank-v1.png",
+      "record": "designs/ui/additions-20261130/icon-sort-rank-v1.generation.json",
+      "sha256": "9ea51d655dc7d890a06a4f5113a0ee73dd289c5fcfa87e5ca61b915eb7dac115",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "icon-sort-combo-v1",
+      "file": "designs/ui/additions-20261130/icon-sort-combo-v1.png",
+      "record": "designs/ui/additions-20261130/icon-sort-combo-v1.generation.json",
+      "sha256": "1488763eda8b55faf569e5d9a92a7eef1142cf5b7ccc4a50872e323466e1ae78",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "icon-reconnect-v1",
+      "file": "designs/ui/additions-20261130/icon-reconnect-v1.png",
+      "record": "designs/ui/additions-20261130/icon-reconnect-v1.generation.json",
+      "sha256": "e79cab84fac3a9cf3372a3f6bb2bf3278b1e40a439cc55e50c853d474b8b8eef",
+      "width": 1262,
+      "height": 1246
+    },
+    {
+      "id": "icon-relief-beans-v1",
+      "file": "designs/ui/additions-20261130/icon-relief-beans-v1.png",
+      "record": "designs/ui/additions-20261130/icon-relief-beans-v1.generation.json",
+      "sha256": "214f45217a47e4be8b12fc43764a21715d35e2cc769916ce25df7bac0f6d6c93",
+      "width": 1312,
+      "height": 1199
+    }
+  ],
+  "supplementalUpdatedAt": "2026-11-30T08:04:05.760640+00:00"
 }

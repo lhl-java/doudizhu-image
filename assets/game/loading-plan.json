@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T17:34:38.850028+00:00",
+  "generatedAt": "2026-11-30T08:04:12.422085+00:00",
   "generator": {
     "file": "tools/build_loading_plan.py",
     "sha256": "d96c59ed93800dc2bcb37e49bb1982d412aae64db8c8846176b97818637b4594"
@@ -27,27 +27,27 @@
     "mipmapEstimate": "A complete 2D mip chain tends toward 4/3 of base-level texels; neither mipmaps nor their import settings are asserted here."
   },
   "counts": {
-    "sourcePngs": 243,
-    "productionSourcePngs": 228,
+    "sourcePngs": 261,
+    "productionSourcePngs": 246,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 194,
+    "atlasCoveredSources": 212,
     "productionStandaloneSources": 34,
-    "atlasTextures": 2,
+    "atlasTextures": 3,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
   "totals": {
     "allManifestSourcePngs": {
-      "files": 243,
-      "diskBytes": 72876731,
-      "rgba8Bytes": 260329156,
-      "rgba8MiB": 248.26923
+      "files": 261,
+      "diskBytes": 74512011,
+      "rgba8Bytes": 264948788,
+      "rgba8MiB": 252.674854
     },
     "productionSourcePngs": {
-      "files": 228,
-      "diskBytes": 65146216,
-      "rgba8Bytes": 229609156,
-      "rgba8MiB": 218.972355
+      "files": 246,
+      "diskBytes": 66781496,
+      "rgba8Bytes": 234228788,
+      "rgba8MiB": 223.377979
     },
     "reviewPreviewSheets": {
       "files": 15,
@@ -56,10 +56,10 @@
       "rgba8MiB": 29.296875
     },
     "atlasCoveredSourcePngs": {
-      "files": 194,
-      "diskBytes": 18874806,
-      "rgba8Bytes": 61691196,
-      "rgba8MiB": 58.833309
+      "files": 212,
+      "diskBytes": 20510086,
+      "rgba8Bytes": 66310828,
+      "rgba8MiB": 63.238934
     },
     "productionStandalonePngs": {
       "files": 34,
@@ -68,10 +68,10 @@
       "rgba8MiB": 160.139046
     },
     "atlasTextures": {
-      "files": 2,
-      "diskBytes": 14855418,
-      "rgba8Bytes": 75497472,
-      "rgba8MiB": 72.0
+      "files": 3,
+      "diskBytes": 16523325,
+      "rgba8Bytes": 83886080,
+      "rgba8MiB": 80.0
     },
     "staticFxSourcePngs": {
       "files": 12,
@@ -323,13 +323,31 @@
         "assets/brand/app-icon.png",
         "assets/events/lantern-festival.png",
         "assets/events/midautumn-festival.png",
-        "assets/events/spring-festival.png"
+        "assets/events/spring-festival.png",
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+        "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+        "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+        "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+        "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+        "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+        "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+        "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+        "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+        "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png"
       ],
       "total": {
-        "files": 228,
-        "diskBytes": 65146216,
-        "rgba8Bytes": 229609156,
-        "rgba8MiB": 218.972355
+        "files": 246,
+        "diskBytes": 66781496,
+        "rgba8Bytes": 234228788,
+        "rgba8MiB": 223.377979
       },
       "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation."
     },
@@ -338,6 +356,7 @@
       "files": [
         "assets/game/atlases/atlas-00.png",
         "assets/game/atlases/atlas-01.png",
+        "assets/game/atlases/atlas-02.png",
         "assets/characters/daotong/master.png",
         "assets/characters/daotong/win.png",
         "assets/characters/daotong/lose.png",
@@ -374,12 +393,12 @@
         "assets/events/spring-festival.png"
       ],
       "total": {
-        "files": 36,
-        "diskBytes": 61126828,
-        "rgba8Bytes": 243415432,
-        "rgba8MiB": 232.139046
+        "files": 37,
+        "diskBytes": 62794735,
+        "rgba8Bytes": 251804040,
+        "rgba8MiB": 240.139046
       },
-      "strategy": "Use two complete atlas textures for the 194 covered sprites and standalone files for the remaining 34 production assets. Do not load the 194 duplicate source PNGs. AtlasTexture resources share their parent texture; every region does not allocate another copy."
+      "strategy": "Use 3 complete atlas textures for the 212 covered sprites and standalone files for the remaining 34 production assets. Do not load the 212 duplicate source PNGs. AtlasTexture resources share their parent texture; every region does not allocate another copy."
     },
     {
       "id": "production-source-baked-fx",
@@ -600,6 +619,24 @@
         "assets/events/lantern-festival.png",
         "assets/events/midautumn-festival.png",
         "assets/events/spring-festival.png",
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+        "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+        "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+        "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+        "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+        "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+        "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+        "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+        "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+        "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
         "assets/fx/frames/deal-trail/000.png",
         "assets/fx/frames/deal-trail/001.png",
         "assets/fx/frames/deal-trail/002.png",
@@ -794,23 +831,23 @@
         "assets/fx/frames/loading-ring/015.png"
       ],
       "total": {
-        "files": 408,
-        "diskBytes": 72904629,
-        "rgba8Bytes": 330272452,
-        "rgba8MiB": 314.972355
+        "files": 426,
+        "diskBytes": 74539909,
+        "rgba8Bytes": 334892084,
+        "rgba8MiB": 319.377979
       },
       "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not."
     }
   ],
   "routeComparison": {
-    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 13806276,
+    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 17575252,
     "bakedFxExtraVsStaticSourcesRGBA8Bytes": 100663296,
     "bakedFxAddedToAtlasRouteRGBA8Bytes": 113246208,
     "allSourceAtlasAndFxFramesAccidentallyResident": {
-      "files": 437,
-      "diskBytes": 97328321,
-      "rgba8Bytes": 449072836,
-      "rgba8MiB": 428.26923
+      "files": 456,
+      "diskBytes": 100631508,
+      "rgba8Bytes": 462081076,
+      "rgba8MiB": 440.674854
     },
     "notes": [
       "These are all-files-resident comparison scenarios, not recommended simultaneous loading sets or device budgets.",
@@ -7357,6 +7394,474 @@
       "usage": "review-only-preview-sheet",
       "textureRoute": "standalone",
       "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "width": 269,
+      "height": 239,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 80413,
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "rgba8Bytes": 257164,
+      "id": "icon-mode-noshuffle",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 208,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          4,
+          556,
+          269,
+          239
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-208.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "width": 300,
+      "height": 104,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 34292,
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "rgba8Bytes": 124800,
+      "id": "badge-mode-noshuffle",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 210,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          537,
+          556,
+          300,
+          104
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-210.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "width": 256,
+      "height": 192,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 48878,
+      "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "rgba8Bytes": 196608,
+      "id": "badge-openhand-small",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 209,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          277,
+          556,
+          256,
+          192
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-209.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "width": 311,
+      "height": 239,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 128362,
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "rgba8Bytes": 297316,
+      "id": "badge-openhand-banner",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 207,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1596,
+          296,
+          311,
+          239
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-207.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "width": 256,
+      "height": 244,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 99505,
+      "sha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "rgba8Bytes": 249856,
+      "id": "icon-spectate",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 206,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1336,
+          296,
+          256,
+          244
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-206.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "width": 288,
+      "height": 96,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 31965,
+      "sha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "rgba8Bytes": 110592,
+      "id": "badge-spectating",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 211,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          841,
+          556,
+          288,
+          96
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-211.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 98268,
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-1",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 195,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          328,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-195.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 103615,
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-2",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 196,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          604,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-196.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 107353,
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-3",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 197,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          880,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-197.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 107879,
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-4",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 198,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1156,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-198.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 102615,
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-5",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 199,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1432,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-199.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 105178,
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-6",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 200,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1708,
+          4,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-200.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 104182,
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-7",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 201,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          4,
+          296,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-201.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "width": 272,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 71498,
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "rgba8Bytes": 278528,
+      "id": "rank-tier-8",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 202,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          280,
+          296,
+          272,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-202.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 88893,
+      "sha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "rgba8Bytes": 262144,
+      "id": "icon-sort-rank",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 205,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          1076,
+          296,
+          256,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-205.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 93534,
+      "sha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "rgba8Bytes": 262144,
+      "id": "icon-sort-combo",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 204,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          816,
+          296,
+          256,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-204.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 101888,
+      "sha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "rgba8Bytes": 262144,
+      "id": "icon-reconnect",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 203,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          556,
+          296,
+          256,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-203.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "width": 320,
+      "height": 288,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 126962,
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "rgba8Bytes": 368640,
+      "id": "icon-relief-beans",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 194,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-02.png",
+        "rect": [
+          4,
+          4,
+          320,
+          288
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-194.tres",
+        "requiresWholeTextureAllocation": true
+      }
     }
   ],
   "atlasTextures": [
@@ -7384,6 +7889,19 @@
       "rgba8Bytes": 8388608,
       "index": 1,
       "spriteCount": 14,
+      "allocation": "whole-texture"
+    },
+    {
+      "file": "assets/game/atlases/atlas-02.png",
+      "width": 2048,
+      "height": 1024,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 1667907,
+      "sha256": "34e4937a0f7b9ee3ac6b5a5d8621e2863adfc598c59f642acb0cec6924e0f242",
+      "rgba8Bytes": 8388608,
+      "index": 2,
+      "spriteCount": 18,
       "allocation": "whole-texture"
     }
   ],
@@ -9972,13 +10490,13 @@
   "inputEvidence": [
     {
       "file": "assets/game/manifest.json",
-      "bytes": 107968,
-      "sha256": "99f9845d5f65ef50744c3998f3fac4c7b89bc45a700f10c6556a5830643cb5bb"
+      "bytes": 120462,
+      "sha256": "70d9d65140c3c0178d1347db8e67f62ce6856ea81484343bf264513e41d416df"
     },
     {
       "file": "assets/game/atlas.json",
-      "bytes": 90586,
-      "sha256": "da3e3d67b493822ab5d7271acbd9e188248dd0475a008b4cfe2d58dfd0ef2a0c"
+      "bytes": 99307,
+      "sha256": "c2aff3672ea150fbcd8e70296a459a9ed8aef43d25486ed1f7c82ac0f316df6e"
     },
     {
       "file": "assets/fx/manifest.json",
@@ -9997,8 +10515,8 @@
     },
     {
       "file": "assets/ui/runtime-kit/control-metrics.json",
-      "bytes": 106713,
-      "sha256": "3311e4a92831ead0b2cf4fddc56db05167ae8139749b9aa6d0d7aa52e19feb36"
+      "bytes": 125289,
+      "sha256": "864f48f8c06af6496185eaceb64c95e9a179c301b78ef1b4ba613c8237deec1f"
     },
     {
       "file": "assets/ui/runtime-kit/font-contract.json",
@@ -10127,9 +10645,9 @@
     }
   ],
   "checks": {
-    "sourceDimensionsAndHashes": 243,
-    "atlasTextureDimensionsAndHashes": 2,
-    "godotResourceTextureAndRegionPaths": 194,
+    "sourceDimensionsAndHashes": 261,
+    "atlasTextureDimensionsAndHashes": 3,
+    "godotResourceTextureAndRegionPaths": 212,
     "fxFrameDimensionsAndHashes": 192,
     "fxContiguousTimingAndSentinels": 12,
     "coordinateCanvasUniformity": 60,

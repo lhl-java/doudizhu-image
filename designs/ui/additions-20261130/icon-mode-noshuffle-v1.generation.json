@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-mode-noshuffle",
+  "file": "designs/ui/additions-20261130/icon-mode-noshuffle-v1.png",
+  "sha256": "a5d0baff0260339e481ec3cda1189aa6b97756e113bf79fcf063bf4472a7e6a2",
+  "generatedAt": "2026-11-30T06:32:41.980548+00:00",
+  "generatedAtEvidence": "宿主生成输出文件的修改时间，作为完成时间近似值",
+  "width": 1331,
+  "height": 1182,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    1331,
+    1182
+  ],
+  "alpha": {
+    "zeroPixels": 859583,
+    "partialPixels": 713367,
+    "opaquePixels": 292,
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未开放模型和质量选择器，回执未披露实际值",
+  "prompt": "prompts/ui-additions-20261130/icon-mode-noshuffle-v1.txt",
+  "promptSha256": "8c605c863daf43c851a881d4da3b67baec516be85fc8cc96a0e313dc6f514bfc",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，暖金玉绿纸绢材质、道家手绘和配色",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，玉绿雕边、标牌和小控件层级",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/classic.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+      "role": "大厅入口或扑克牌图案的现用轮廓和金边纸牌材质",
+      "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/bomb.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+      "role": "炸弹牌型的现用漆金笔触及紧凑构图",
+      "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571"
+    }
+  ],
+  "evidence": {
+    "sourcePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-578214b6-1557-4964-832e-722863eb2340.png",
+    "imageResultId": "exec-578214b6-1557-4964-832e-722863eb2340",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b25-ef45-7ea0-a194-370b26f648d6\\exec-578214b6-1557-4964-832e-722863eb2340.png by default.",
+    "sourceCopySha256Verified": true
+  },
+  "exportOperation": "原样复制宿主输出的 PNG",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "雷云、金雷、漆面炸弹与两张牌背清楚，延续经典场入口的暖金纸牌描边。"
+  },
+  "status": "candidate_pending_user_review"
+}

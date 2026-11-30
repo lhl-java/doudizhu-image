@@ -6,6 +6,22 @@
 
 2026-10-26 启动。用户已确认目录、GPT Image 2.5 目标和 image 项目风格；具体玩法变体、正式品牌名与客户端尺寸尚未指定。
 
+## 2026-11-30 新增 UI 资源
+
+本批按道家 Q 版规范出图，新增 6 组 18 项透明 PNG。图集按原尺寸打包，裁片坐标和资源索引见[图集与坐标](../assets/game/atlas.json)与[资源索引](../assets/game/runtime-index.json)，每项都能通过[新增资源清单](../assets/ui/runtime-kit/ui-additions-20261130.json)追溯到实际源图、提示词、参考和导出记录。
+
+| 用途 | 资源 ID |
+|---|---|
+| 天劫不洗牌场 | `icon-mode-noshuffle`、`badge-mode-noshuffle` |
+| 明牌 | `badge-openhand-small`、`badge-openhand-banner` |
+| 实时观战 | `icon-spectate`、`badge-spectating` |
+| 道境段位 | `rank-tier-1` 炼气境、`rank-tier-2` 筑基境、`rank-tier-3` 金丹境、`rank-tier-4` 元婴境、`rank-tier-5` 化神境、`rank-tier-6` 炼虚境、`rank-tier-7` 渡劫境、`rank-tier-8` 大乘仙尊 |
+| 智能理牌 | `icon-sort-rank`、`icon-sort-combo` |
+| 断线重连与道观补豆 | `icon-reconnect`、`icon-relief-beans` |
+
+- [x] 独立 PNG、生成与裁片记录、图集、资源索引和[深浅底预览](../preview/review-20261130/index.html)已交付。
+- [ ] 请审核本批画风、角标小尺寸识别、段位递进与理牌两态区分。画面仍待用户审核。
+
 ## 首批启动范围
 
 先交付两张独立概念成图，以便用户看到 UI 和角色的实际方向：

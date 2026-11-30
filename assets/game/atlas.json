@@ -12,6 +12,12 @@
       "width": 4096,
       "height": 512,
       "sha256": "7ec5d4b37df0beeaec34373e240c32319c2d21128e00c64c25b99da9a763953d"
+    },
+    {
+      "file": "assets/game/atlases/atlas-02.png",
+      "width": 2048,
+      "height": 1024,
+      "sha256": "34e4937a0f7b9ee3ac6b5a5d8621e2863adfc598c59f642acb0cec6924e0f242"
     }
   ],
   "frames": [
@@ -4277,6 +4283,402 @@
       "sourceSize": [
         76,
         77
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-relief-beans",
+      "source": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "sourceSha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29",
+      "texture": 2,
+      "rect": [
+        4,
+        4,
+        320,
+        288
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        320,
+        288
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-1",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "sourceSha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "texture": 2,
+      "rect": [
+        328,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-2",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "sourceSha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "texture": 2,
+      "rect": [
+        604,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-3",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "sourceSha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "texture": 2,
+      "rect": [
+        880,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-4",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "sourceSha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "texture": 2,
+      "rect": [
+        1156,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-5",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "sourceSha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "texture": 2,
+      "rect": [
+        1432,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-6",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "sourceSha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "texture": 2,
+      "rect": [
+        1708,
+        4,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-7",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "sourceSha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "texture": 2,
+      "rect": [
+        4,
+        296,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rank-tier-8",
+      "source": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "sourceSha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "texture": 2,
+      "rect": [
+        280,
+        296,
+        272,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        272,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-reconnect",
+      "source": "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
+      "sourceSha256": "7e85256b44a7a97f1356a3be559ec81cec92629c0ac2918aa5e88d5cc9a1bae3",
+      "texture": 2,
+      "rect": [
+        556,
+        296,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-sort-combo",
+      "source": "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
+      "sourceSha256": "6500a399d8eead86cc398d2ac0446008f2e5cc47b4bcaee4ed1cdb80bbf298e2",
+      "texture": 2,
+      "rect": [
+        816,
+        296,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-sort-rank",
+      "source": "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
+      "sourceSha256": "1d08258087025748296064099c3226cacabdb274bf8a108ee3a6e5013713e1b0",
+      "texture": 2,
+      "rect": [
+        1076,
+        296,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-spectate",
+      "source": "assets/ui/runtime-kit/icons/icon-spectate-v1.png",
+      "sourceSha256": "8abe35c6e121d554f1b381955b573fcb4204aee10c0c537798fb0e666a39e13b",
+      "texture": 2,
+      "rect": [
+        1336,
+        296,
+        256,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-openhand-banner",
+      "source": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "sourceSha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e",
+      "texture": 2,
+      "rect": [
+        1596,
+        296,
+        311,
+        239
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        311,
+        239
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-noshuffle",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "sourceSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "texture": 2,
+      "rect": [
+        4,
+        556,
+        269,
+        239
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        269,
+        239
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-openhand-small",
+      "source": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+      "sourceSha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+      "texture": 2,
+      "rect": [
+        277,
+        556,
+        256,
+        192
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        192
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-mode-noshuffle",
+      "source": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "sourceSha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559",
+      "texture": 2,
+      "rect": [
+        537,
+        556,
+        300,
+        104
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        300,
+        104
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-spectating",
+      "source": "assets/ui/runtime-kit/icons/badge-spectating-v1.png",
+      "sourceSha256": "f6ced6dc7834f5f83c721bd0a5aeab20b89db57090891687020320d23e8374f1",
+      "texture": 2,
+      "rect": [
+        841,
+        556,
+        288,
+        96
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        288,
+        96
       ],
       "pivot": [
         0.5,

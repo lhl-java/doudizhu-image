@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "cny-fortune-table-shadow-matte-v1",
+  "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+  "sha256": "30d3780368070be8bbf09d47897529f7fe9308d85677569f01c7de79399f10cb",
+  "generatedAt": "2026-11-30T11:55:58.329Z",
+  "generatedAtEvidence": "Host completion receipt observed UTC.",
+  "width": 2172,
+  "height": 724,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    2172,
+    724
+  ],
+  "alpha": {
+    "zeroPixels": 1100959,
+    "partialPixels": 471569,
+    "opaquePixels": 0,
+    "extrema": [
+      0,
+      234
+    ],
+    "bbox": [
+      0,
+      0,
+      2158,
+      724
+    ],
+    "bboxAbove16": [
+      160,
+      253,
+      2013,
+      464
+    ],
+    "transparentPadding": [
+      0,
+      0,
+      14,
+      0
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "The host did not expose model or quality switches or identify actual values.",
+  "prompt": "prompts/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.txt",
+  "promptSha256": "8ff4897ca00d1fe6a3f002fcd24a3bf37fcde6a322bdf1f44d90c1b922df048b",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "Primary project reference for soft hand-painted daylight and palette.",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "Primary project reference for softly shaded hand-painted material.",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+      "role": "Table geometry and support positions. The supplied input was the pre-composite export; the saved snapshot has identical bytes.",
+      "sha256": "6be93a40ef11e5ce968631bd13781e1b687563daca79cee0959915abd2ba299a",
+      "preservedSnapshotAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.png",
+      "snapshotDerivation": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.derivation.json"
+    }
+  ],
+  "evidence": {
+    "hostOutputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-52c5b361-69a6-4971-b77f-3dc5219fd470.png",
+    "imageResultId": "exec-52c5b361-69a6-4971-b77f-3dc5219fd470",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3 as C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-52c5b361-69a6-4971-b77f-3dc5219fd470.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "sourceCopySha256Verified": true
+  },
+  "status": "candidate_pending_user_review",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "已查看原生柔边阴影蒙版。本次取其真实 Alpha 并统一为深中性色，用于左右桌脚的轻贴地阴影。"
+  }
+}

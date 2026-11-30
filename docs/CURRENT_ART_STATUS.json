@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:21:19.989253+00:00",
+  "updatedAt": "2026-11-30T11:58:20.989858+00:00",
   "userFacingDate": "2026-11-30",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "c52a9cc603955102fcaa0f6193f23d57a17fee49",
+  "baseCommit": "9a60693271d90e790bb846c2854f6a8428ed4432",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/review-20261130/index.html",
+  "reviewPage": "preview/review-cny-fortune-20261130/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "2026-11-30 新增 UI 候选的预览采用离线 HTML，进行文件、像素与链接检查，等待用户视觉审核。",
+    "scope": "春节招财候选以离线 HTML 提供逐图查看和摆位叠字示意。文件与像素检查已完成，画面待用户审核。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -41,7 +41,7 @@
     "computerUseAllowed": false
   },
   "scope": {
-    "adoptedPngFiles": 261,
+    "adoptedPngFiles": 269,
     "screens": 60,
     "states": 223,
     "actors": 3,
@@ -49,18 +49,21 @@
     "costumesIncludingBase": 6,
     "costumeActionCases": 30,
     "fx": 12,
-    "newGeneratedImagesThisBatch": 18,
     "existingArtImageBytesChanged": false,
     "newDerivedMotionPreviews": 0,
     "nativePngKeys": 120,
-    "newExportedUiPngsThisBatch": 18
+    "newExportedUiPngsThisBatch": 5,
+    "newExportedScenePngsThisBatch": 3,
+    "newExportedPngsThisBatch": 8,
+    "retainedNativePngsThisBatch": 9
   },
   "changes": [
-    "新增天劫不洗牌场、明牌、实时观战、道境段位、智能理牌、断线重连与道观补豆 6 组共 18 项独立透明 PNG。",
-    "同步素材总清单、资源索引与原尺寸图集坐标。保留既有界面和动画审核入口。",
-    "提供独立美术预览，逐项显示浅底和深底，链接原图、生成来源和裁片记录。"
+    "新增两张春节庭院背景、透明牌桌、牌背、聚宝盆图标、彩金条与两张庆贺徽章，共 8 张独立 PNG。",
+    "两张背景和牌桌独立装载。五项 UI 素材按原尺寸入图集，登记资源 ID 与装载清单。",
+    "提供逐图原尺寸、透明素材深浅底、22 × 30 牌背与 36 × 36 聚宝盆，以及大厅和牌桌的摆位叠字示意。"
   ],
   "staticReports": [
+    "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
     "docs/UI_ADDITIONS_VALIDATION_20261130.json",
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
     "docs/CHARACTER_PLAYER_VALIDATION_20261127.json",
@@ -71,6 +74,7 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
+    "用户审核春节招财候选的节庆构图、牌面留白、小尺寸辨识与无字板叠字布局。",
     "用户审核新增 18 项美术的画风、文字、服帖度、段位递进及缩小后的辨识度。",
     "用户审核 2026-11-28 整套画面与动作：60 界面、223 状态、两种横屏比例及动画。"
   ],
@@ -79,7 +83,7 @@
     "browserOrAlternateGuiAutomationAllowed": false,
     "fileDataChecksAllowed": true
   },
-  "imageReferenceUse": {
+  "previousUiAdditionsImageReferenceUse": {
     "newImageGenerationOrEditing": true,
     "newImageReferenceInputs": [
       {
@@ -703,7 +707,7 @@
     ],
     "existingArtProvenance": "既有正式原画与来源记录沿用；2026-11-28 参考覆盖报告保持原批次。"
   },
-  "candidateSourceEvidence": [
+  "previousUiAdditionsSourceEvidence": [
     {
       "file": "AGENTS.md",
       "bytes": 6056,
@@ -1048,7 +1052,7 @@
     "updatedOn": "2026-11-30",
     "source": "Direct user reply in this project chat",
     "userClarification": "不用管客户端",
-    "deliverable": "整套道家 Q 版美术文件、来源、离线检查与审核预览，含 2026-11-30 新增 18 项 UI。",
+    "deliverable": "道家 Q 版游戏美术、来源记录、文件与像素检查和人工审核预览。最新春节招财候选含 8 张独立 PNG。",
     "clientIntegrationInScope": false,
     "targetClientAcceptanceRequiredForThisDelivery": false,
     "exactReferenceClientVersionRequiredForThisDelivery": false,
@@ -1091,6 +1095,382 @@
       "assetCards": 18
     },
     "visualStatus": "candidate_pending_user_review",
+    "clientIntegrationInScope": false,
+    "handoffSnapshot": {
+      "updatedAt": "2026-11-30T08:21:19.989253+00:00",
+      "baseCommit": "c52a9cc603955102fcaa0f6193f23d57a17fee49",
+      "browserValidation": {
+        "performed": false,
+        "scope": "2026-11-30 新增 UI 候选的预览采用离线 HTML，进行文件、像素与链接检查，等待用户视觉审核。",
+        "historicalEvidenceExists": true,
+        "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
+        "currentRevisionVisualApproved": false,
+        "reason": "User requested no computer use and to receive prepared review batches; all current checks are files, pixel metadata or pure Node simulation."
+      },
+      "scope": {
+        "adoptedPngFiles": 261,
+        "screens": 60,
+        "states": 223,
+        "actors": 3,
+        "baseActorActions": 15,
+        "costumesIncludingBase": 6,
+        "costumeActionCases": 30,
+        "fx": 12,
+        "newGeneratedImagesThisBatch": 18,
+        "existingArtImageBytesChanged": false,
+        "newDerivedMotionPreviews": 0,
+        "nativePngKeys": 120,
+        "newExportedUiPngsThisBatch": 18
+      },
+      "changes": [
+        "新增天劫不洗牌场、明牌、实时观战、道境段位、智能理牌、断线重连与道观补豆 6 组共 18 项独立透明 PNG。",
+        "同步素材总清单、资源索引与原尺寸图集坐标。保留既有界面和动画审核入口。",
+        "提供独立美术预览，逐项显示浅底和深底，链接原图、生成来源和裁片记录。"
+      ]
+    }
+  },
+  "imageReferenceUse": {
+    "newImageGenerationOrEditing": true,
+    "currentBatchAssetRecords": "assets/ui/runtime-kit/cny-fortune-20261130.json",
+    "referenceFields": "逐图生成记录和来源清单记录实附参考的绝对路径、用途与 SHA-256。"
+  },
+  "candidateSourceEvidence": [
+    {
+      "file": "preview/review-cny-fortune-20261130/index.html",
+      "bytes": 17129,
+      "sha256": "8177f86090c6d11244e13286b1f89f6618e8f75fa9d306d035f5e561e8b9c810"
+    },
+    {
+      "file": "preview/review-current.html",
+      "bytes": 570,
+      "sha256": "6b9f212abc08a1d0b85459db2385575feac77e04505a66f0137c4f8257b92ba1"
+    },
+    {
+      "file": "assets/ui/runtime-kit/cny-fortune-20261130.json",
+      "bytes": 23659,
+      "sha256": "ec254196848048afe96571b4e5b9fe4aa5e440f2f85f052ab9f3d245442d15b0"
+    },
+    {
+      "file": "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
+      "bytes": 13283,
+      "sha256": "80f31772b434c4e52f421dec0d749bd0af1deb218199a998dbabe0f0f333c37f"
+    },
+    {
+      "file": "assets/game/runtime-index.json",
+      "bytes": 293586,
+      "sha256": "2ec9216ac3761415d005f74d16ad38d3dd4d2a54586cfd9ca9bbf7d11e4261ed"
+    },
+    {
+      "file": "assets/game/atlas.json",
+      "bytes": 101881,
+      "sha256": "1814a96871b071df81e7a76b5a5e528edc174b87dec21163fd0c0cc79c9c0ee9"
+    },
+    {
+      "file": "assets/game/atlases/atlas-03.png",
+      "bytes": 421254,
+      "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075"
+    },
+    {
+      "file": "assets/game/loading-plan.json",
+      "bytes": 349123,
+      "sha256": "a491ab7bb2f4f093925bdbd47877bde4ec7512360c2cf7ed9e82875c06ea782f"
+    },
+    {
+      "file": "assets/game/manifest.json",
+      "bytes": 126829,
+      "sha256": "91828915608aa7c70ec785810049460ee8d9400c5b1f156be8316f8427224500"
+    },
+    {
+      "file": "assets/scenes/scenes.json",
+      "bytes": 6688,
+      "sha256": "a6458bd56360e1767499caf92c7011390f0d4a6fe075c9f72abe98a746e442e5"
+    },
+    {
+      "file": "assets/ui/runtime-kit/manifest.json",
+      "bytes": 90116,
+      "sha256": "9c35d29c6ef56b24cfe982469c8b119c292adcdfb078764a68036b0f042e0294"
+    },
+    {
+      "file": "assets/ui/runtime-kit/control-metrics.json",
+      "bytes": 131147,
+      "sha256": "e32dcbbc521f0389e998c4b2194bc099b1e7b17896845b1ba77da4f1158a48c2"
+    },
+    {
+      "file": "README.md",
+      "bytes": 15699,
+      "sha256": "4b6e9d55e7bb5efbb7f61f853eedce643a30c53ceca90e33b79f6244bbe3d003"
+    },
+    {
+      "file": "docs/PRODUCTION_PLAN.md",
+      "bytes": 6513,
+      "sha256": "00346f7501a9ae56048f0be4807c4dd6f0e90aa1faa14a7d9a39828a3586e24b"
+    },
+    {
+      "file": "assets/game/README.md",
+      "bytes": 8515,
+      "sha256": "f72a39c8fc263e31816cdc1401374fd13a860c2097aa21138e0497e3da90a94a"
+    },
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "bytes": 2909960,
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866"
+    },
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "bytes": 3782,
+      "sha256": "f0550cb252c444ee357ac06733d099f851c367edd4766e01c57d4f957768785f"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.generation.json",
+      "bytes": 4798,
+      "sha256": "376d73c079090f39539ef54003f7b4ce507b0b62e4947619cfeb0b81d201f37e"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/courtyard-lobby-cny-v1.txt",
+      "bytes": 2006,
+      "sha256": "9130a2ea5fe2056336a1233437b3e8857951032612ba42f90572a47c3ed9c1f5"
+    },
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "bytes": 2923483,
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78"
+    },
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "bytes": 3770,
+      "sha256": "2b4b9bb99455217b00c144592769c9fe04b85c15de31543f19c7cc12cd9d8a2c"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.generation.json",
+      "bytes": 4784,
+      "sha256": "a30a3fe77980ae140133f71a9568063249e56ce0c6ff7731cff6067396bb0e0d"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/courtyard-table-cny-v1.txt",
+      "bytes": 1795,
+      "sha256": "11459a496169f718b7345ceac17b3b7599efe494ed429a510fe9f6deb0b6c25a"
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "bytes": 1576523,
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1"
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "bytes": 6280,
+      "sha256": "8508255e19029c304a27e23f2312c5a81c34fe4569c056400a4c712752dee162"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.generation.json",
+      "bytes": 4855,
+      "sha256": "9c746e47df8641deda4be424da814b3434cac41dc1f2ef9361c1de0727461a2a"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/cny-fortune-table-v1.txt",
+      "bytes": 1923,
+      "sha256": "03a7c2d76d4f36c82d427cfabec33454e457704f4462d2266a6c07e3e5ba99a9"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "bytes": 107147,
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json",
+      "bytes": 3481,
+      "sha256": "522d692301007d01df27efd4e32389d295791237b39199fd3b731a5752a28712"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/card-back-cny-v1.generation.json",
+      "bytes": 4263,
+      "sha256": "a98c44adff2c92c7114d9ea3d704ec04a215ac18bf7c84748f748fd1d2c0fdc1"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/card-back-cny-v1.txt",
+      "bytes": 1413,
+      "sha256": "17f37c2e77b3694e83c7b03c55b3797152f38d007a62839c17c7305c935e3025"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "bytes": 101650,
+      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json",
+      "bytes": 3264,
+      "sha256": "0f7c5c65e346c7fd728457401272f1448eb255adf208a59e6bf9f509338c5f66"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.generation.json",
+      "bytes": 4665,
+      "sha256": "f3e44470e11cc0e4943d552e4643eb326e925718d373499204ca87cdbbe67dab"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/icon-cny-treasure-bowl-v1.txt",
+      "bytes": 1251,
+      "sha256": "9739adfdb403a5513c4010a68c1c1724aebae8754f4e3916692dac9e426510c3"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "bytes": 24360,
+      "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.derivation.json",
+      "bytes": 3333,
+      "sha256": "725cba7ed6d528ce7766889bdae1cd0549977c23e5bb6bbad9b1273e866f3875"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.generation.json",
+      "bytes": 4658,
+      "sha256": "35b093fa13ef61d8d67b585fb9c61043ad5c78e40d6e0af8d3aed767d77e4928"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/badge-cny-pot-v1.txt",
+      "bytes": 1427,
+      "sha256": "291bc14afc8cbe8f46a53f499dc11b91db1e0805c274316c5e530b4b806e4e35"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "bytes": 76164,
+      "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.derivation.json",
+      "bytes": 3332,
+      "sha256": "5d42a58022ec093b9b75c0e57f052ab02b79dbd66aac2ab9ffd35965b3873652"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.generation.json",
+      "bytes": 4662,
+      "sha256": "c186c84502c0f9f0defb8899db855dcc84af97da81d7b8a9dcb08613eb6f034f"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/badge-cny-win-v1.txt",
+      "bytes": 1420,
+      "sha256": "836e873b29deebe438507e4ba53b447e246de31d6ccaf723f05a2c055db1aec5"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "bytes": 98551,
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json",
+      "bytes": 3683,
+      "sha256": "225caa2536e91f945c7146aacf04a4c35debcc3e5764ff6017771c69c0e65216"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.generation.json",
+      "bytes": 5096,
+      "sha256": "846a03e8fde7dc13dc252001eb47cf70b003dd44bb79862294d45c702fed776f"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/badge-cny-pot-claim-v1.txt",
+      "bytes": 1469,
+      "sha256": "5d99ed8e1fb7de31cade11ce89e6098815c2fd727af5dc03389dc3f9cfb86671"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+      "bytes": 1699077,
+      "sha256": "99d7c33ca9466a674c339ff76342783091252d123181db9840343bac74fafd2d"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+      "bytes": 782084,
+      "sha256": "c981986a80512d17731a3b0dd4616592ed5ed9bc8618da401bbd7dc4fafcf5f4"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+      "bytes": 1789143,
+      "sha256": "0ecb2ca7d75ede933c0695bf27885fa437820511505cc0bc1eb6a4d2343de9a3"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+      "bytes": 2573545,
+      "sha256": "07ff199e6f1b6538b994af7a08ac5969c6462e439b30a1a5d233344d3d870242"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+      "bytes": 764535,
+      "sha256": "30d3780368070be8bbf09d47897529f7fe9308d85677569f01c7de79399f10cb"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+      "bytes": 1527788,
+      "sha256": "5084f9a084a2ad59fedd4993a2befd39f2bcfc92f9726fc8997c7c46ecace1dd"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.png",
+      "bytes": 3085599,
+      "sha256": "96347977a781ffc4138e1d3bdc035e20b111813fdc1121bd5b702d0c149ea987"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.png",
+      "bytes": 3117835,
+      "sha256": "996705de8e2ca3c760b53cbd3ba0c4918b10f5dd15142cd260aa522081653f02"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.png",
+      "bytes": 1244335,
+      "sha256": "f9ff11f5ef770bc772589489869f035935cc7533aca7737b6b9628aa4e557fcf"
+    },
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.generation.json",
+      "bytes": 4677,
+      "sha256": "ae8344f8a0f828bfd60c407a09827e2fb150b1d935e3889f368c3d18cd174d2c"
+    },
+    {
+      "file": "prompts/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.txt",
+      "bytes": 1023,
+      "sha256": "8ff4897ca00d1fe6a3f002fcd24a3bf37fcde6a322bdf1f44d90c1b922df048b"
+    }
+  ],
+  "cnyFortune": {
+    "inventory": "assets/ui/runtime-kit/cny-fortune-20261130.json",
+    "review": "preview/review-cny-fortune-20261130/index.html",
+    "atlas": "assets/game/atlas.json",
+    "atlasTexture": "assets/game/atlases/atlas-03.png",
+    "runtimeIndex": "assets/game/runtime-index.json",
+    "loadingPlan": "assets/game/loading-plan.json",
+    "fileValidation": "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
+    "assetCount": 8,
+    "assetIds": [
+      "courtyard-lobby-cny",
+      "courtyard-table-cny",
+      "cny-fortune-table",
+      "card-back-cny",
+      "icon-cny-treasure-bowl",
+      "badge-cny-pot",
+      "badge-cny-win",
+      "badge-cny-pot-claim"
+    ],
+    "sceneKeys": [
+      "scenes.cny-lobby",
+      "scenes.cny-table",
+      "tables.cny-fortune"
+    ],
+    "standaloneTexturesThisBatch": 3,
+    "atlasFramesThisBatch": 5,
+    "atlasTextures": 4,
+    "atlasFrames": 217,
+    "visualStatus": "candidate_pending_user_review",
+    "previewChecks": {
+      "pageLocalLinksAndAnchors": 76,
+      "assetCards": 8,
+      "smallDisplaySamples": [
+        [
+          22,
+          30
+        ],
+        [
+          36,
+          36
+        ]
+      ],
+      "layoutExecution": "static_html_source",
+      "browserOrGuiUsed": false
+    },
     "clientIntegrationInScope": false
   }
 }

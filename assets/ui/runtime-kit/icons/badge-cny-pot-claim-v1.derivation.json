@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-cny-pot-claim",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+  "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+  "width": 320,
+  "height": 240,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "牌局中央聚宝盆彩金到账弹出庆贺徽章",
+  "operation": "清理低 Alpha 杂边，取原生 Alpha 边界，采用 LANCZOS 等比缩小并居中放置于指定像素画布。",
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+    "sha256": "99d7c33ca9466a674c339ff76342783091252d123181db9840343bac74fafd2d",
+    "generationRecord": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.generation.json",
+    "role": "独立宿主出图原件，作为导出图色彩唯一来源。"
+  },
+  "sourceRect": [
+    5,
+    28,
+    1444,
+    1071
+  ],
+  "croppedNativeSize": [
+    1439,
+    1043
+  ],
+  "contentExportSize": [
+    304,
+    220
+  ],
+  "exportOffset": [
+    8,
+    10
+  ],
+  "minimumTransparentExportPadding": 8,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlphaTo255From": null,
+    "topAlphaNormalizedPixels": 0,
+    "floorRemovedPixels": 10750,
+    "faintDetachedRemovedPixels": 139
+  },
+  "alpha": {
+    "zeroPixels": 36699,
+    "partialPixels": 39257,
+    "opaquePixels": 844,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      8,
+      10,
+      312,
+      230
+    ],
+    "padding": [
+      8,
+      10,
+      8,
+      10
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "纯无字底板，可叠加标题「聚宝盆彩金到手」",
+  "textSafetyRectPx": [
+    55,
+    147,
+    265,
+    179
+  ],
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "role": "现用明牌弹出徽章，中央出牌提示的轮廓、云纹抛边与横幅体量",
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+      "role": "现用豆袋中金元宝与道家手绘材质样式",
+      "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "role": "现用方孔铜钱造型和材质",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+    }
+  ],
+  "status": "derived_asset_ready_user_review"
+}

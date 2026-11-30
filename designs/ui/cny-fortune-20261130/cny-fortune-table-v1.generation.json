@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "cny-fortune-table",
+  "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+  "sha256": "5084f9a084a2ad59fedd4993a2befd39f2bcfc92f9726fc8997c7c46ecace1dd",
+  "generatedAt": "2026-11-30T11:42:14.011Z",
+  "generatedAtEvidence": "Host image completion receipt observed at this time in UTC",
+  "width": 1855,
+  "height": 848,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "nativeResolution": [
+    1855,
+    848
+  ],
+  "alpha": {
+    "zeroPixels": 738663,
+    "partialPixels": 834359,
+    "opaquePixels": 18,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      0,
+      19,
+      1854,
+      832
+    ],
+    "bboxAbove16": [
+      86,
+      132,
+      1769,
+      747
+    ],
+    "transparentPadding": [
+      0,
+      19,
+      1,
+      16
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+      "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "The host did not expose model or quality switches or identify the actual values in its receipt.",
+  "prompt": "prompts/cny-fortune-20261130/cny-fortune-table-v1.txt",
+  "promptSha256": "03a7c2d76d4f36c82d427cfabec33454e457704f4462d2266a6c07e3e5ba99a9",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "Primary project reference for soft palette, carved contours and reference style",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/scenes/jade-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+      "role": "Editing reference for the existing jade table silhouette, play surface and support geometry",
+      "sha256": "ed7f7f3858c4d569dd741eb0f02aa03978216c551e3efe2a344c2eb9684c1451"
+    },
+    {
+      "file": "assets/scenes/peach-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png",
+      "role": "Existing themed table reference for how accents vary inside standard framing",
+      "sha256": "a6289c2ee501a8bb059a10dcd48cd28cd6a17f9fcdc2b9e80fe8616e54960071"
+    }
+  ],
+  "evidence": {
+    "hostOutputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-fc5735d0-d9b0-4d1d-80c4-98afdfc32cfa.png",
+    "imageResultId": "exec-fc5735d0-d9b0-4d1d-80c4-98afdfc32cfa",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3 as C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-fc5735d0-d9b0-4d1d-80c4-98afdfc32cfa.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "sourceCopySha256Verified": true
+  },
+  "status": "candidate_pending_user_review",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "已用深浅底与玉绿桌同屏比较。上下桌沿和桌体摆位沿用玉绿桌，底部红结比原桌脚延伸约 22 像素。金元宝和铜钱落在桌沿，中心牌区保持无字素面。"
+  }
+}

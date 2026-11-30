@@ -18,6 +18,12 @@
       "width": 2048,
       "height": 1024,
       "sha256": "34e4937a0f7b9ee3ac6b5a5d8621e2863adfc598c59f642acb0cec6924e0f242"
+    },
+    {
+      "file": "assets/game/atlases/atlas-03.png",
+      "width": 1024,
+      "height": 512,
+      "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075"
     }
   ],
   "frames": [
@@ -4679,6 +4685,116 @@
       "sourceSize": [
         288,
         96
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "card-back-cny",
+      "source": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "sourceSha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "texture": 3,
+      "rect": [
+        4,
+        4,
+        218,
+        286
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        218,
+        286
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-cny-treasure-bowl",
+      "source": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "sourceSha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "texture": 3,
+      "rect": [
+        226,
+        4,
+        288,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        288,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-cny-pot",
+      "source": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "sourceSha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+      "texture": 3,
+      "rect": [
+        550,
+        264,
+        360,
+        92
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        360,
+        92
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-cny-win",
+      "source": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "sourceSha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+      "texture": 3,
+      "rect": [
+        518,
+        4,
+        360,
+        240
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        360,
+        240
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-cny-pot-claim",
+      "source": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "sourceSha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "texture": 3,
+      "rect": [
+        226,
+        264,
+        320,
+        240
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        320,
+        240
       ],
       "pivot": [
         0.5,

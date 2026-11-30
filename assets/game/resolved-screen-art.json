@@ -4,11 +4,14 @@
   "backgroundLogicalIds": {
     "lobby": "assets/scenes/courtyard-lobby.png",
     "day": "assets/scenes/courtyard-day.png",
-    "night": "assets/scenes/courtyard-moon-v2.png"
+    "night": "assets/scenes/courtyard-moon-v2.png",
+    "cny-lobby": "assets/scenes/courtyard-lobby-cny-v1.png",
+    "cny-table": "assets/scenes/courtyard-table-cny-v1.png"
   },
   "tableLogicalIds": {
     "jade": "assets/scenes/jade-table-runtime.png",
-    "peach": "assets/scenes/peach-table-runtime.png"
+    "peach": "assets/scenes/peach-table-runtime.png",
+    "cny-fortune": "assets/scenes/cny-fortune-table-runtime.png"
   },
   "actorLogicalIds": {
     "daotong": {

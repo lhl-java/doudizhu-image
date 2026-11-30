@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:04:12.422085+00:00",
+  "generatedAt": "2026-11-30T11:57:47.907585+00:00",
   "generator": {
     "file": "tools/build_loading_plan.py",
     "sha256": "d96c59ed93800dc2bcb37e49bb1982d412aae64db8c8846176b97818637b4594"
@@ -27,27 +27,27 @@
     "mipmapEstimate": "A complete 2D mip chain tends toward 4/3 of base-level texels; neither mipmaps nor their import settings are asserted here."
   },
   "counts": {
-    "sourcePngs": 261,
-    "productionSourcePngs": 246,
+    "sourcePngs": 269,
+    "productionSourcePngs": 254,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 212,
-    "productionStandaloneSources": 34,
-    "atlasTextures": 3,
+    "atlasCoveredSources": 217,
+    "productionStandaloneSources": 37,
+    "atlasTextures": 4,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
   "totals": {
     "allManifestSourcePngs": {
-      "files": 261,
-      "diskBytes": 74512011,
-      "rgba8Bytes": 264948788,
-      "rgba8MiB": 252.674854
+      "files": 269,
+      "diskBytes": 82329849,
+      "rgba8Bytes": 286615124,
+      "rgba8MiB": 273.337482
     },
     "productionSourcePngs": {
-      "files": 246,
-      "diskBytes": 66781496,
-      "rgba8Bytes": 234228788,
-      "rgba8MiB": 223.377979
+      "files": 254,
+      "diskBytes": 74599334,
+      "rgba8Bytes": 255895124,
+      "rgba8MiB": 244.040607
     },
     "reviewPreviewSheets": {
       "files": 15,
@@ -56,22 +56,22 @@
       "rgba8MiB": 29.296875
     },
     "atlasCoveredSourcePngs": {
-      "files": 212,
-      "diskBytes": 20510086,
-      "rgba8Bytes": 66310828,
-      "rgba8MiB": 63.238934
+      "files": 217,
+      "diskBytes": 20917958,
+      "rgba8Bytes": 67640412,
+      "rgba8MiB": 64.506924
     },
     "productionStandalonePngs": {
-      "files": 34,
-      "diskBytes": 46271410,
-      "rgba8Bytes": 167917960,
-      "rgba8MiB": 160.139046
+      "files": 37,
+      "diskBytes": 53681376,
+      "rgba8Bytes": 188254712,
+      "rgba8MiB": 179.533684
     },
     "atlasTextures": {
-      "files": 3,
-      "diskBytes": 16523325,
-      "rgba8Bytes": 83886080,
-      "rgba8MiB": 80.0
+      "files": 4,
+      "diskBytes": 16944579,
+      "rgba8Bytes": 85983232,
+      "rgba8MiB": 82.0
     },
     "staticFxSourcePngs": {
       "files": 12,
@@ -341,13 +341,21 @@
         "assets/ui/runtime-kit/icons/icon-sort-rank-v1.png",
         "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
         "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
-        "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png"
+        "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+        "assets/scenes/courtyard-lobby-cny-v1.png",
+        "assets/scenes/courtyard-table-cny-v1.png",
+        "assets/scenes/cny-fortune-table-runtime.png",
+        "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+        "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png"
       ],
       "total": {
-        "files": 246,
-        "diskBytes": 66781496,
-        "rgba8Bytes": 234228788,
-        "rgba8MiB": 223.377979
+        "files": 254,
+        "diskBytes": 74599334,
+        "rgba8Bytes": 255895124,
+        "rgba8MiB": 244.040607
       },
       "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation."
     },
@@ -357,6 +365,7 @@
         "assets/game/atlases/atlas-00.png",
         "assets/game/atlases/atlas-01.png",
         "assets/game/atlases/atlas-02.png",
+        "assets/game/atlases/atlas-03.png",
         "assets/characters/daotong/master.png",
         "assets/characters/daotong/win.png",
         "assets/characters/daotong/lose.png",
@@ -390,15 +399,18 @@
         "assets/brand/app-icon.png",
         "assets/events/lantern-festival.png",
         "assets/events/midautumn-festival.png",
-        "assets/events/spring-festival.png"
+        "assets/events/spring-festival.png",
+        "assets/scenes/courtyard-lobby-cny-v1.png",
+        "assets/scenes/courtyard-table-cny-v1.png",
+        "assets/scenes/cny-fortune-table-runtime.png"
       ],
       "total": {
-        "files": 37,
-        "diskBytes": 62794735,
-        "rgba8Bytes": 251804040,
-        "rgba8MiB": 240.139046
+        "files": 41,
+        "diskBytes": 70625955,
+        "rgba8Bytes": 274237944,
+        "rgba8MiB": 261.533684
       },
-      "strategy": "Use 3 complete atlas textures for the 212 covered sprites and standalone files for the remaining 34 production assets. Do not load the 212 duplicate source PNGs. AtlasTexture resources share their parent texture; every region does not allocate another copy."
+      "strategy": "Use 4 atlas textures for 217 sprites and standalone files for the other 37 production assets. Each AtlasTexture region shares its parent texture."
     },
     {
       "id": "production-source-baked-fx",
@@ -637,6 +649,14 @@
         "assets/ui/runtime-kit/icons/icon-sort-combo-v1.png",
         "assets/ui/runtime-kit/icons/icon-reconnect-v1.png",
         "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+        "assets/scenes/courtyard-lobby-cny-v1.png",
+        "assets/scenes/courtyard-table-cny-v1.png",
+        "assets/scenes/cny-fortune-table-runtime.png",
+        "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+        "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
         "assets/fx/frames/deal-trail/000.png",
         "assets/fx/frames/deal-trail/001.png",
         "assets/fx/frames/deal-trail/002.png",
@@ -831,23 +851,23 @@
         "assets/fx/frames/loading-ring/015.png"
       ],
       "total": {
-        "files": 426,
-        "diskBytes": 74539909,
-        "rgba8Bytes": 334892084,
-        "rgba8MiB": 319.377979
+        "files": 434,
+        "diskBytes": 82357747,
+        "rgba8Bytes": 356558420,
+        "rgba8MiB": 340.040607
       },
       "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not."
     }
   ],
   "routeComparison": {
-    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 17575252,
+    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 18342820,
     "bakedFxExtraVsStaticSourcesRGBA8Bytes": 100663296,
     "bakedFxAddedToAtlasRouteRGBA8Bytes": 113246208,
     "allSourceAtlasAndFxFramesAccidentallyResident": {
-      "files": 456,
-      "diskBytes": 100631508,
-      "rgba8Bytes": 462081076,
-      "rgba8MiB": 440.674854
+      "files": 465,
+      "diskBytes": 108870600,
+      "rgba8Bytes": 485844564,
+      "rgba8MiB": 463.337482
     },
     "notes": [
       "These are all-files-resident comparison scenarios, not recommended simultaneous loading sets or device budgets.",
@@ -1535,6 +1555,51 @@
       {
         "id": "peach-table",
         "file": "assets/scenes/peach-table-runtime.png",
+        "safeAreaNormalized": {
+          "left": 0.2,
+          "top": 0.27,
+          "right": 0.8,
+          "bottom": 0.68
+        },
+        "fit": "contain",
+        "anchorNormalized": {
+          "x": 0.5,
+          "y": 0.82
+        }
+      },
+      {
+        "id": "courtyard-lobby-cny",
+        "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+        "safeAreaNormalized": {
+          "left": 0.14,
+          "top": 0.08,
+          "right": 0.86,
+          "bottom": 0.92
+        },
+        "fit": "cover",
+        "anchorNormalized": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      {
+        "id": "courtyard-table-cny",
+        "file": "assets/scenes/courtyard-table-cny-v1.png",
+        "safeAreaNormalized": {
+          "left": 0.14,
+          "top": 0.08,
+          "right": 0.86,
+          "bottom": 0.92
+        },
+        "fit": "cover",
+        "anchorNormalized": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      {
+        "id": "cny-fortune-table",
+        "file": "assets/scenes/cny-fortune-table-runtime.png",
         "safeAreaNormalized": {
           "left": 0.2,
           "top": 0.27,
@@ -7862,6 +7927,181 @@
         "godotAtlasTexture": "assets/game/godot/sprite-194.tres",
         "requiresWholeTextureAllocation": true
       }
+    },
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "width": 1931,
+      "height": 814,
+      "pngBitDepth": 8,
+      "pngColorType": 2,
+      "diskBytes": 2909960,
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "rgba8Bytes": 6287336,
+      "id": "courtyard-lobby-cny",
+      "kind": "background",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "width": 1931,
+      "height": 814,
+      "pngBitDepth": 8,
+      "pngColorType": 2,
+      "diskBytes": 2923483,
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78",
+      "rgba8Bytes": 6287336,
+      "id": "courtyard-table-cny",
+      "kind": "background",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "width": 2060,
+      "height": 942,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 1576523,
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+      "rgba8Bytes": 7762080,
+      "id": "cny-fortune-table",
+      "kind": "foreground",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "width": 218,
+      "height": 286,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 107147,
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "rgba8Bytes": 249392,
+      "id": "card-back-cny",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 212,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-03.png",
+        "rect": [
+          4,
+          4,
+          218,
+          286
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-212.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "width": 288,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 101650,
+      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "rgba8Bytes": 294912,
+      "id": "icon-cny-treasure-bowl",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 213,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-03.png",
+        "rect": [
+          226,
+          4,
+          288,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-213.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "width": 360,
+      "height": 92,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 24360,
+      "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+      "rgba8Bytes": 132480,
+      "id": "badge-cny-pot",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 214,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-03.png",
+        "rect": [
+          550,
+          264,
+          360,
+          92
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-214.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "width": 360,
+      "height": 240,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 76164,
+      "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+      "rgba8Bytes": 345600,
+      "id": "badge-cny-win",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 215,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-03.png",
+        "rect": [
+          518,
+          4,
+          360,
+          240
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-215.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "width": 320,
+      "height": 240,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 98551,
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "rgba8Bytes": 307200,
+      "id": "badge-cny-pot-claim",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 216,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-03.png",
+        "rect": [
+          226,
+          264,
+          320,
+          240
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-216.tres",
+        "requiresWholeTextureAllocation": true
+      }
     }
   ],
   "atlasTextures": [
@@ -7902,6 +8142,19 @@
       "rgba8Bytes": 8388608,
       "index": 2,
       "spriteCount": 18,
+      "allocation": "whole-texture"
+    },
+    {
+      "file": "assets/game/atlases/atlas-03.png",
+      "width": 1024,
+      "height": 512,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 421254,
+      "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075",
+      "rgba8Bytes": 2097152,
+      "index": 3,
+      "spriteCount": 5,
       "allocation": "whole-texture"
     }
   ],
@@ -10490,13 +10743,13 @@
   "inputEvidence": [
     {
       "file": "assets/game/manifest.json",
-      "bytes": 120462,
-      "sha256": "70d9d65140c3c0178d1347db8e67f62ce6856ea81484343bf264513e41d416df"
+      "bytes": 126829,
+      "sha256": "91828915608aa7c70ec785810049460ee8d9400c5b1f156be8316f8427224500"
     },
     {
       "file": "assets/game/atlas.json",
-      "bytes": 99307,
-      "sha256": "c2aff3672ea150fbcd8e70296a459a9ed8aef43d25486ed1f7c82ac0f316df6e"
+      "bytes": 101881,
+      "sha256": "1814a96871b071df81e7a76b5a5e528edc174b87dec21163fd0c0cc79c9c0ee9"
     },
     {
       "file": "assets/fx/manifest.json",
@@ -10505,8 +10758,8 @@
     },
     {
       "file": "assets/scenes/scenes.json",
-      "bytes": 4383,
-      "sha256": "c61fff4105e8d35f4e562e77d9f16864183a4affedc5871976ad11d253176072"
+      "bytes": 6688,
+      "sha256": "a6458bd56360e1767499caf92c7011390f0d4a6fe075c9f72abe98a746e442e5"
     },
     {
       "file": "runtime/screens.json",
@@ -10515,8 +10768,8 @@
     },
     {
       "file": "assets/ui/runtime-kit/control-metrics.json",
-      "bytes": 125289,
-      "sha256": "864f48f8c06af6496185eaceb64c95e9a179c301b78ef1b4ba613c8237deec1f"
+      "bytes": 131147,
+      "sha256": "e32dcbbc521f0389e998c4b2194bc099b1e7b17896845b1ba77da4f1158a48c2"
     },
     {
       "file": "assets/ui/runtime-kit/font-contract.json",
@@ -10645,9 +10898,9 @@
     }
   ],
   "checks": {
-    "sourceDimensionsAndHashes": 261,
-    "atlasTextureDimensionsAndHashes": 3,
-    "godotResourceTextureAndRegionPaths": 212,
+    "sourceDimensionsAndHashes": 269,
+    "atlasTextureDimensionsAndHashes": 4,
+    "godotResourceTextureAndRegionPaths": 217,
     "fxFrameDimensionsAndHashes": 192,
     "fxContiguousTimingAndSentinels": 12,
     "coordinateCanvasUniformity": 60,

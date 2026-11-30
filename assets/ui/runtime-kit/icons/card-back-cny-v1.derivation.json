@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "card-back-cny",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+  "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+  "width": 218,
+  "height": 286,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "春节招财牌背，底牌、对手手牌计数及发牌牌背",
+  "operation": "依据原图 Alpha 整理红色牌背主体，LANCZOS 下采样到现用牌背实测牌体范围，复用标准牌背圆角几何裁切。",
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+    "sha256": "07ff199e6f1b6538b994af7a08ac5969c6462e439b30a1a5d233344d3d870242",
+    "generationRecord": "designs/ui/cny-fortune-20261130/card-back-cny-v1.generation.json",
+    "role": "独立宿主出图原件，作为导出图色彩唯一来源。"
+  },
+  "sourceRect": [
+    71,
+    36,
+    1022,
+    1383
+  ],
+  "croppedNativeSize": [
+    951,
+    1347
+  ],
+  "contentExportSize": [
+    188,
+    270
+  ],
+  "exportOffset": [
+    16,
+    10
+  ],
+  "minimumTransparentExportPadding": 5,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlpha254To255": false,
+    "topAlphaNormalizedPixels": 0,
+    "floorRemovedPixels": 19617,
+    "faintDetachedRemovedPixels": 1747
+  },
+  "alpha": {
+    "zeroPixels": 11199,
+    "partialPixels": 786,
+    "opaquePixels": 50363,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      15,
+      9,
+      205,
+      281
+    ],
+    "padding": [
+      15,
+      9,
+      13,
+      5
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "无字，聚宝元宝和方孔铜钱图案",
+  "textSafetyRectPx": null,
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/back-jade.png",
+      "role": "现用玉绿牌背，圆角、牌体宽高、透视与暖金边框的原图参考",
+      "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863"
+    }
+  ],
+  "status": "derived_asset_ready_user_review",
+  "geometryReference": {
+    "file": "assets/ui/cards-source/back-jade.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/back-jade.png",
+    "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863",
+    "role": "派生裁切时判定标准牌背圆角轮廓，按 Alpha≥128 外轮廓填实内部并保留 1px 邻近抗锯齿；不复用 RGB 图案。",
+    "alpha128Bounds": [
+      16,
+      10,
+      204,
+      280
+    ],
+    "rowContourMatchesReference": true
+  }
+}

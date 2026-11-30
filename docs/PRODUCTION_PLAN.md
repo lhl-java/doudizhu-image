@@ -6,6 +6,23 @@
 
 2026-10-26 启动。用户已确认目录、GPT Image 2.5 目标和 image 项目风格；具体玩法变体、正式品牌名与客户端尺寸尚未指定。
 
+## 2026-11-30 春节招财美术
+
+| 美术资源 | 稳定资源 ID | 导出尺寸 |
+|---|---|---|
+| 大厅背景 | `courtyard-lobby-cny`（`scenes.cny-lobby`） | 1931 × 814 |
+| 对局背景 | `courtyard-table-cny`（`scenes.cny-table`） | 1931 × 814 |
+| 透明牌桌 | `cny-fortune-table`（`tables.cny-fortune`） | 2060 × 942 |
+| 牌背 | `card-back-cny` | 218 × 286 |
+| 聚宝盆图标 | `icon-cny-treasure-bowl` | 288 × 256 |
+| 彩金条底板 | `badge-cny-pot` | 360 × 92 |
+| 大胜徽章 | `badge-cny-win` | 360 × 240 |
+| 彩金到手徽章 | `badge-cny-pot-claim` | 320 × 240 |
+
+- [x] 8 张独立 PNG，原图、提示词、实附参考和导出来源。[春节招财资源清单](../assets/ui/runtime-kit/cny-fortune-20261130.json)
+- [x] 两张庭院背景和牌桌独立装载，五项 UI 裁片原尺寸入图集。[图集坐标](../assets/game/atlas.json) · [资源索引](../assets/game/runtime-index.json) · [装载清单](../assets/game/loading-plan.json)
+- [ ] 请审核春节装饰与道家 Q 版原画的协调性，对局画面留白，22 × 30 牌背和 36 × 36 聚宝盆的识别，以及三项无字底板的叠字空间。[本批审核预览](../preview/review-cny-fortune-20261130/index.html)
+
 ## 2026-11-30 新增 UI 资源
 
 本批按道家 Q 版规范出图，新增 6 组 18 项透明 PNG。图集按原尺寸打包，裁片坐标和资源索引见[图集与坐标](../assets/game/atlas.json)与[资源索引](../assets/game/runtime-index.json)，每项都能通过[新增资源清单](../assets/ui/runtime-kit/ui-additions-20261130.json)追溯到实际源图、提示词、参考和导出记录。

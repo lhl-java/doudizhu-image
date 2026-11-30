@@ -4254,6 +4254,217 @@
       },
       "constraints": "Keep the illustration aspect ratio. Logical bounds are recommendations.",
       "qualityLimit": "Native source/export size recorded. Texture rendering does not add source detail."
+    },
+    {
+      "id": "card-back-cny",
+      "key": "icon/card-back-cny",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "nativeSize": [
+        218,
+        286
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        22,
+        30
+      ],
+      "recommendedLogicalSize": [
+        44,
+        60
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep aspect ratio. Logical sizes are display recommendations. 无字，聚宝元宝和方孔铜钱图案",
+      "qualityLimit": "PNG export size is exact; texture rendering preserves source detail."
+    },
+    {
+      "id": "icon-cny-treasure-bowl",
+      "key": "icon/icon-cny-treasure-bowl",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "nativeSize": [
+        288,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        48,
+        48
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep aspect ratio. Logical sizes are display recommendations. 无字、无数字",
+      "qualityLimit": "PNG export size is exact; texture rendering preserves source detail."
+    },
+    {
+      "id": "badge-cny-pot",
+      "key": "icon/badge-cny-pot",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "nativeSize": [
+        360,
+        92
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        180,
+        46
+      ],
+      "recommendedLogicalSize": [
+        270,
+        69
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep aspect ratio. Logical sizes are display recommendations. 纯无字底板，左侧叠图标，中右侧叠聚宝盆彩金和动态数字",
+      "qualityLimit": "PNG export size is exact; texture rendering preserves source detail.",
+      "textSafetyRectPx": [
+        78,
+        25,
+        307,
+        47
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels"
+    },
+    {
+      "id": "badge-cny-win",
+      "key": "icon/badge-cny-win",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "nativeSize": [
+        360,
+        240
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        180,
+        120
+      ],
+      "recommendedLogicalSize": [
+        270,
+        180
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep aspect ratio. Logical sizes are display recommendations. 纯无字底板，可叠加标题「新春开运大胜」",
+      "qualityLimit": "PNG export size is exact; texture rendering preserves source detail.",
+      "textSafetyRectPx": [
+        82,
+        108,
+        278,
+        133
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels"
+    },
+    {
+      "id": "badge-cny-pot-claim",
+      "key": "icon/badge-cny-pot-claim",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "nativeSize": [
+        320,
+        240
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        160,
+        120
+      ],
+      "recommendedLogicalSize": [
+        240,
+        180
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Display sprite has no independent hitbox."
+      },
+      "constraints": "Keep aspect ratio. Logical sizes are display recommendations. 纯无字底板，可叠加标题「聚宝盆彩金到手」",
+      "qualityLimit": "PNG export size is exact; texture rendering preserves source detail.",
+      "textSafetyRectPx": [
+        55,
+        147,
+        265,
+        179
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels"
     }
   ]
 }

@@ -121,6 +121,78 @@
         "right": 0.8,
         "bottom": 0.68
       }
+    },
+    {
+      "id": "courtyard-lobby-cny",
+      "logicalId": "cny-lobby",
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "record": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "width": 1931,
+      "height": 814,
+      "kind": "background",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "layer": "background",
+      "z": 0,
+      "status": "candidate_pending_user_review",
+      "fit": "cover",
+      "safeAreaNormalized": {
+        "left": 0.14,
+        "top": 0.08,
+        "right": 0.86,
+        "bottom": 0.92
+      },
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866"
+    },
+    {
+      "id": "courtyard-table-cny",
+      "logicalId": "cny-table",
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "record": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "width": 1931,
+      "height": 814,
+      "kind": "background",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "layer": "background",
+      "z": 0,
+      "status": "candidate_pending_user_review",
+      "fit": "cover",
+      "safeAreaNormalized": {
+        "left": 0.14,
+        "top": 0.08,
+        "right": 0.86,
+        "bottom": 0.92
+      },
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78"
+    },
+    {
+      "id": "cny-fortune-table",
+      "logicalId": "cny-fortune",
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "record": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "width": 2060,
+      "height": 942,
+      "kind": "foreground",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "layer": "table",
+      "z": 20,
+      "status": "candidate_pending_user_review",
+      "fit": "contain",
+      "safeAreaNormalized": {
+        "left": 0.2,
+        "top": 0.27,
+        "right": 0.8,
+        "bottom": 0.68
+      },
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1"
     }
   ],
   "scenes": [
@@ -138,6 +210,16 @@
       "id": "night",
       "background": "courtyard-moon",
       "table": "peach-table"
+    },
+    {
+      "id": "cny-lobby",
+      "background": "courtyard-lobby-cny",
+      "table": null
+    },
+    {
+      "id": "cny-table",
+      "background": "courtyard-table-cny",
+      "table": "cny-fortune-table"
     }
   ],
   "cropPolicy": {

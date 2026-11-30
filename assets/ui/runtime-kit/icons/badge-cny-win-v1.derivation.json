@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-cny-win",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+  "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+  "width": 360,
+  "height": 240,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "新春开运大胜结算标题上方或背景徽章底板",
+  "operation": "清理低 Alpha 杂边，取原生 Alpha 边界，采用 LANCZOS 等比缩小并居中放置于指定像素画布。",
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+    "sha256": "0ecb2ca7d75ede933c0695bf27885fa437820511505cc0bc1eb6a4d2343de9a3",
+    "generationRecord": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.generation.json",
+    "role": "独立宿主出图原件，作为导出图色彩唯一来源。"
+  },
+  "sourceRect": [
+    36,
+    132,
+    1500,
+    828
+  ],
+  "croppedNativeSize": [
+    1464,
+    696
+  ],
+  "contentExportSize": [
+    344,
+    164
+  ],
+  "exportOffset": [
+    8,
+    38
+  ],
+  "minimumTransparentExportPadding": 8,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlphaTo255From": 250,
+    "topAlphaNormalizedPixels": 535921,
+    "floorRemovedPixels": 19705,
+    "faintDetachedRemovedPixels": 249
+  },
+  "alpha": {
+    "zeroPixels": 54196,
+    "partialPixels": 3815,
+    "opaquePixels": 28389,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      8,
+      38,
+      352,
+      202
+    ],
+    "padding": [
+      8,
+      38,
+      8,
+      38
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "纯无字底板，可叠加标题「新春开运大胜」",
+  "textSafetyRectPx": [
+    82,
+    108,
+    278,
+    133
+  ],
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+      "role": "现用横向庆贺徽章，大字承载区与描金云纹结构",
+      "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/trophy.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/trophy.png",
+      "role": "现用胜利意象参考，暖金层次、玉绿与对称结构",
+      "sha256": "6dcd9eb8af7ede490fc0e9494dfc95dbafac4dde5c5ba994b40682f97b5a9054"
+    }
+  ],
+  "status": "derived_asset_ready_user_review"
+}

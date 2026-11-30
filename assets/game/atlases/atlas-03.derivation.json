@@ -1,0 +1,45 @@
+{
+  "file": "assets/game/atlases/atlas-03.png",
+  "width": 1024,
+  "height": 512,
+  "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075",
+  "operation": "RGBA source-size sprite packing at 1:1, with 4-pixel transparent gutters and original orientation.",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "record": "assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json",
+      "purpose": "底牌位、余牌位与发牌时的春节牌背"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "record": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json",
+      "purpose": "记牌器下方彩金条及结算明细旁的彩金图标"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.derivation.json",
+      "purpose": "记牌器下方的彩金信息条底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-win-v1.derivation.json",
+      "purpose": "胜利结算面板顶部庆贺徽章"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json",
+      "purpose": "胜方瓜分彩金时的牌桌中央提示徽章"
+    }
+  ],
+  "status": "candidate_pending_user_review"
+}

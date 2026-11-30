@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-cny-pot",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+  "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+  "width": 360,
+  "height": 92,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "牌桌记牌器下方聚宝盆彩金横向信息条底板",
+  "operation": "清理低 Alpha 杂边，取原生 Alpha 边界，采用 LANCZOS 等比缩小并居中放置于指定像素画布。",
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+    "sha256": "c981986a80512d17731a3b0dd4616592ed5ed9bc8618da401bbd7dc4fafcf5f4",
+    "generationRecord": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.generation.json",
+    "role": "独立宿主出图原件，作为导出图色彩唯一来源。"
+  },
+  "sourceRect": [
+    63,
+    173,
+    2104,
+    581
+  ],
+  "croppedNativeSize": [
+    2041,
+    408
+  ],
+  "contentExportSize": [
+    352,
+    70
+  ],
+  "exportOffset": [
+    4,
+    11
+  ],
+  "minimumTransparentExportPadding": 4,
+  "alphaHygiene": {
+    "alphaFloor": 4,
+    "solidThreshold": 32,
+    "faintKeepRadiusPx": 2,
+    "normalizeTopAlphaTo255From": 254,
+    "topAlphaNormalizedPixels": 10638,
+    "floorRemovedPixels": 11899,
+    "faintDetachedRemovedPixels": 26
+  },
+  "alpha": {
+    "zeroPixels": 17436,
+    "partialPixels": 14802,
+    "opaquePixels": 882,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      4,
+      11,
+      356,
+      81
+    ],
+    "padding": [
+      4,
+      11,
+      4,
+      11
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "纯无字底板，左侧叠图标，中右侧叠聚宝盆彩金和动态数字",
+  "textSafetyRectPx": [
+    78,
+    25,
+    307,
+    47
+  ],
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+      "role": "现用横条无字底板，窄高比、细金边和边角体量",
+      "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "role": "现用方孔钱币的暖金材质，仅供小角标参考",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+    }
+  ],
+  "status": "derived_asset_ready_user_review"
+}

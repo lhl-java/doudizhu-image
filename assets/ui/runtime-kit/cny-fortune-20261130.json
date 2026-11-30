@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "batch": "cny-fortune-20261130",
+  "date": "2026-11-30",
+  "product": "道友请出牌",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "total": 8,
+  "textSafetyRectUnits": "PNG pixels [left, top, right, bottom); PNG origin at upper left",
+  "atlas": "assets/game/atlas.json",
+  "runtimeIndex": "assets/game/runtime-index.json",
+  "packageManifest": "assets/game/manifest.json",
+  "review": "preview/review-cny-fortune-20261130/index.html",
+  "assets": [
+    {
+      "id": "courtyard-lobby-cny",
+      "lookupKey": "scenes.cny-lobby",
+      "label": "新春招财大厅背景",
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "record": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "width": 1931,
+      "height": 814,
+      "mode": "RGB",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "sourceFile": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.generation.json",
+      "sourceSize": [
+        1932,
+        814
+      ],
+      "prompt": "prompts/cny-fortune-20261130/courtyard-lobby-cny-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "Primary project reference for soft palette, carved contours and reference style",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/scenes/courtyard-lobby.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby.png",
+          "role": "Editing reference for lobby framing, perspective and positions reserved for foreground",
+          "sha256": "019b75dfa37d04cb457f68e1799ce8e334e1e3ce5642429babb737219b89f875"
+        },
+        {
+          "file": "assets/events/spring-festival.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/events/spring-festival.png",
+          "role": "Project Spring Festival motif reference for silk knots and lanterns",
+          "sha256": "70e2f35f9248d37e2d89eaa4af6618ee6d0396cb3841d809b7948c20eaa24ac8"
+        }
+      ],
+      "atlasPacked": false,
+      "textTreatment": "朱砂灯笼、门窗红纸与聚宝盆在场景里。无界面文字。",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "courtyard-table-cny",
+      "lookupKey": "scenes.cny-table",
+      "label": "新春招财牌桌场景",
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-table-cny-v1.png",
+      "record": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "width": 1931,
+      "height": 814,
+      "mode": "RGB",
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78",
+      "sourceFile": "designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.generation.json",
+      "sourceSize": [
+        1931,
+        814
+      ],
+      "prompt": "prompts/cny-fortune-20261130/courtyard-table-cny-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "Primary project reference for soft palette, carved contours and reference style",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/scenes/courtyard-day.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-day.png",
+          "role": "Editing reference for match courtyard geometry, railings, terrain and safe center",
+          "sha256": "f8203722e5ad59e0bd94661728146576a8d21c81efde2d306a7bd6092e366d5a"
+        },
+        {
+          "file": "assets/events/spring-festival.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/events/spring-festival.png",
+          "role": "Project Spring Festival motif reference for silk knots and lanterns",
+          "sha256": "70e2f35f9248d37e2d89eaa4af6618ee6d0396cb3841d809b7948c20eaa24ac8"
+        }
+      ],
+      "atlasPacked": false,
+      "textTreatment": "春节贴饰布置于边缘与远景。无界面文字。",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "cny-fortune-table",
+      "lookupKey": "tables.cny-fortune",
+      "label": "新春招财牌桌桌面",
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+      "record": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "width": 2060,
+      "height": 942,
+      "mode": "RGBA",
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+      "sourceFile": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.generation.json",
+      "sourceSize": [
+        1855,
+        848
+      ],
+      "prompt": "prompts/cny-fortune-20261130/cny-fortune-table-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "Primary project reference for soft palette, carved contours and reference style",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/scenes/jade-table-runtime.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+          "role": "Editing reference for the existing jade table silhouette, play surface and support geometry",
+          "sha256": "ed7f7f3858c4d569dd741eb0f02aa03978216c551e3efe2a344c2eb9684c1451"
+        },
+        {
+          "file": "assets/scenes/peach-table-runtime.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png",
+          "role": "Existing themed table reference for how accents vary inside standard framing",
+          "sha256": "a6289c2ee501a8bb059a10dcd48cd28cd6a17f9fcdc2b9e80fe8616e54960071"
+        }
+      ],
+      "additionalSources": [
+        {
+          "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+          "sha256": "30d3780368070be8bbf09d47897529f7fe9308d85677569f01c7de79399f10cb",
+          "generationRecord": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.generation.json",
+          "role": "Source for the soft contact shadow below each painted support",
+          "prompt": "prompts/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.txt",
+          "generationReferences": [
+            {
+              "file": "references/style/01-mail-event.png",
+              "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "role": "Primary project reference for soft hand-painted daylight and palette.",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "role": "Primary project reference for softly shaded hand-painted material.",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            {
+              "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.png",
+              "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+              "role": "Table geometry and support positions. The supplied input was the pre-composite export; the saved snapshot has identical bytes.",
+              "sha256": "6be93a40ef11e5ce968631bd13781e1b687563daca79cee0959915abd2ba299a",
+              "preservedSnapshotAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.png",
+              "snapshotDerivation": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.derivation.json"
+            }
+          ]
+        }
+      ],
+      "atlasPacked": false,
+      "textTreatment": "无字桌面，招财饰件在桌边。",
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "card-back-cny",
+      "lookupKey": "icons.card-back-cny",
+      "label": "新春招财扑克牌背",
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "record": "assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json",
+      "width": 218,
+      "height": 286,
+      "mode": "RGBA",
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "sourceFile": "designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/card-back-cny-v1.generation.json",
+      "sourceSize": [
+        1095,
+        1437
+      ],
+      "prompt": "prompts/cny-fortune-20261130/card-back-cny-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/ui/cards-source/back-jade.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/back-jade.png",
+          "role": "现用玉绿牌背，圆角、牌体宽高、透视与暖金边框的原图参考",
+          "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863"
+        }
+      ],
+      "atlasPacked": true,
+      "textTreatment": "无字，预览含 22×30 实际尺寸。",
+      "textSafetyRectPx": null,
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "icon-cny-treasure-bowl",
+      "lookupKey": "icons.icon-cny-treasure-bowl",
+      "label": "聚宝盆彩金图标",
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json",
+      "width": 288,
+      "height": 256,
+      "mode": "RGBA",
+      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "sourceFile": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.generation.json",
+      "sourceSize": [
+        1330,
+        1182
+      ],
+      "prompt": "prompts/cny-fortune-20261130/icon-cny-treasure-bowl-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+          "role": "现用补豆图标，圆润手绘金元宝体量和玉绿配色",
+          "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/coin.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+          "role": "现用方孔铜钱，暖金厚边与手绘材质",
+          "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+        }
+      ],
+      "atlasPacked": true,
+      "textTreatment": "无字，预览含 36×36 实际尺寸。",
+      "textSafetyRectPx": null,
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-cny-pot",
+      "lookupKey": "icons.badge-cny-pot",
+      "label": "聚宝盆彩金条底板",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.derivation.json",
+      "width": 360,
+      "height": 92,
+      "mode": "RGBA",
+      "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+      "sourceFile": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.generation.json",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "prompt": "prompts/cny-fortune-20261130/badge-cny-pot-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-mode-noshuffle-v1.png",
+          "role": "现用横条无字底板，窄高比、细金边和边角体量",
+          "sha256": "c82002988ef121adcb21ccb732c57d58f149baf6f2f2feb6e81ad4983f9b9559"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/coin.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+          "role": "现用方孔钱币的暖金材质，仅供小角标参考",
+          "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+        }
+      ],
+      "atlasPacked": true,
+      "textTreatment": "无字底板，左侧图标位、中右侧文字位。",
+      "textSafetyRectPx": [
+        78,
+        25,
+        307,
+        47
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-cny-win",
+      "lookupKey": "icons.badge-cny-win",
+      "label": "新春开运大胜结算徽章",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-win-v1.derivation.json",
+      "width": 360,
+      "height": 240,
+      "mode": "RGBA",
+      "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+      "sourceFile": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.generation.json",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "prompt": "prompts/cny-fortune-20261130/badge-cny-win-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+          "role": "现用横向庆贺徽章，大字承载区与描金云纹结构",
+          "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/trophy.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/trophy.png",
+          "role": "现用胜利意象参考，暖金层次、玉绿与对称结构",
+          "sha256": "6dcd9eb8af7ede490fc0e9494dfc95dbafac4dde5c5ba994b40682f97b5a9054"
+        }
+      ],
+      "atlasPacked": true,
+      "textTreatment": "无字底板，结算标题由独立文字叠加。",
+      "textSafetyRectPx": [
+        82,
+        108,
+        278,
+        133
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "badge-cny-pot-claim",
+      "lookupKey": "icons.badge-cny-pot-claim",
+      "label": "聚宝盆彩金到手提示徽章",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json",
+      "width": 320,
+      "height": 240,
+      "mode": "RGBA",
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "sourceFile": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+      "sourceAbsolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+      "sourceRecord": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.generation.json",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "prompt": "prompts/cny-fortune-20261130/badge-cny-pot-claim-v1.txt",
+      "generationReferences": [
+        {
+          "file": "references/style/01-mail-event.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+          "role": "项目指定主参考，纸绢、暖金玉绿与圆润手绘画法",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/style/team-ui-v2.png",
+          "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+          "role": "项目指定主参考，控件层级、玉绿雕饰、金线与朱砂红点缀",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png",
+          "role": "现用明牌弹出徽章，中央出牌提示的轮廓、云纹抛边与横幅体量",
+          "sha256": "3b0bcebdb445a7c502239892282ada4e76f001a3be34a8fcf68ec95d3dd9b01e"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-relief-beans-v1.png",
+          "role": "现用豆袋中金元宝与道家手绘材质样式",
+          "sha256": "d41b5f7dfae445cee3424a1ec43ea278f08fa5d84a31d88ed22fdccd43af0b29"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/coin.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+          "role": "现用方孔铜钱造型和材质",
+          "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778"
+        }
+      ],
+      "atlasPacked": true,
+      "textTreatment": "无字徽章，提示标题由独立文字叠加。",
+      "textSafetyRectPx": [
+        55,
+        147,
+        265,
+        179
+      ],
+      "status": "candidate_pending_user_review"
+    }
+  ]
+}

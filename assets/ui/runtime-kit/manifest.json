@@ -6,9 +6,9 @@
   "status": "runtime_kit_ready_user_review",
   "note": "Original kit: 48 icons and 16 blank skins cut from native RGBA source sheets. Supplemental art uses independent original PNGs with dimensions and transforms in each derivation. Dynamic labels use the native text font contract.",
   "counts": {
-    "icons": 66,
+    "icons": 71,
     "skins": 16,
-    "total": 82
+    "total": 87
   },
   "assets": [
     {
@@ -2286,6 +2286,197 @@
       "usage": "金豆不足时道观救济弹窗的主图标",
       "status": "candidate_pending_user_review",
       "textTreatment": "无字图形"
+    },
+    {
+      "id": "card-back-cny",
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "record": "assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json",
+      "kind": "icon",
+      "width": 218,
+      "height": 286,
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "group": "cny-fortune",
+      "label": "新春招财扑克牌背",
+      "usage": "底牌位、余牌位与发牌时的春节牌背",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字，聚宝元宝和方孔铜钱图案",
+      "alpha": {
+        "zeroPixels": 11199,
+        "partialPixels": 786,
+        "opaquePixels": 50363,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "card-back-cny-v1",
+      "sourceSize": [
+        1095,
+        1437
+      ],
+      "sourceRect": [
+        71,
+        36,
+        1022,
+        1383
+      ]
+    },
+    {
+      "id": "icon-cny-treasure-bowl",
+      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json",
+      "kind": "icon",
+      "width": 288,
+      "height": 256,
+      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "group": "cny-fortune",
+      "label": "聚宝盆彩金图标",
+      "usage": "记牌器下方彩金条及结算明细旁的彩金图标",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "无字、无数字",
+      "alpha": {
+        "zeroPixels": 31070,
+        "partialPixels": 41724,
+        "opaquePixels": 934,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "icon-cny-treasure-bowl-v1",
+      "sourceSize": [
+        1330,
+        1182
+      ],
+      "sourceRect": [
+        150,
+        101,
+        1161,
+        1016
+      ]
+    },
+    {
+      "id": "badge-cny-pot",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-v1.derivation.json",
+      "kind": "icon",
+      "width": 360,
+      "height": 92,
+      "sha256": "b099025e896642ea5f57dddd5939ba34a9f801000c897d58a929b50228accaa2",
+      "group": "cny-fortune",
+      "label": "聚宝盆彩金条",
+      "usage": "记牌器下方的彩金信息条底板",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "纯无字底板，左侧叠图标，中右侧叠聚宝盆彩金和动态数字",
+      "textSafetyRectPx": [
+        78,
+        25,
+        307,
+        47
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels",
+      "alpha": {
+        "zeroPixels": 17436,
+        "partialPixels": 14802,
+        "opaquePixels": 882,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-cny-pot-v1",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceRect": [
+        63,
+        173,
+        2104,
+        581
+      ]
+    },
+    {
+      "id": "badge-cny-win",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-win-v1.derivation.json",
+      "kind": "icon",
+      "width": 360,
+      "height": 240,
+      "sha256": "ee053c420259725706bd184ec066f05b032c0e22cc478e94adaa61d3e3edb12f",
+      "group": "cny-fortune",
+      "label": "新春开运大胜徽章",
+      "usage": "胜利结算面板顶部庆贺徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "纯无字底板，可叠加标题「新春开运大胜」",
+      "textSafetyRectPx": [
+        82,
+        108,
+        278,
+        133
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels",
+      "alpha": {
+        "zeroPixels": 54196,
+        "partialPixels": 3815,
+        "opaquePixels": 28389,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-cny-win-v1",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sourceRect": [
+        36,
+        132,
+        1500,
+        828
+      ]
+    },
+    {
+      "id": "badge-cny-pot-claim",
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json",
+      "kind": "icon",
+      "width": 320,
+      "height": 240,
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "group": "cny-fortune",
+      "label": "聚宝盆彩金到手徽章",
+      "usage": "胜方瓜分彩金时的牌桌中央提示徽章",
+      "status": "candidate_pending_user_review",
+      "textTreatment": "纯无字底板，可叠加标题「聚宝盆彩金到手」",
+      "textSafetyRectPx": [
+        55,
+        147,
+        265,
+        179
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels",
+      "alpha": {
+        "zeroPixels": 36699,
+        "partialPixels": 39257,
+        "opaquePixels": 844,
+        "extrema": [
+          0,
+          255
+        ]
+      },
+      "sourceAsset": "badge-cny-pot-claim-v1",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sourceRect": [
+        5,
+        28,
+        1444,
+        1071
+      ]
     }
   ],
   "sheets": [
@@ -2925,7 +3116,8 @@
     "sourceArtPolicy": "Selected source sheets retained as necessary input for runtime crops; superseded image removed with hashes retained"
   },
   "supplementalManifests": [
-    "assets/ui/runtime-kit/ui-additions-20261130.json"
+    "assets/ui/runtime-kit/ui-additions-20261130.json",
+    "assets/ui/runtime-kit/cny-fortune-20261130.json"
   ],
   "supplementalSources": [
     {
@@ -3071,7 +3263,47 @@
       "sha256": "214f45217a47e4be8b12fc43764a21715d35e2cc769916ce25df7bac0f6d6c93",
       "width": 1312,
       "height": 1199
+    },
+    {
+      "id": "card-back-cny-v1",
+      "file": "designs/ui/cny-fortune-20261130/card-back-cny-v1.png",
+      "record": "designs/ui/cny-fortune-20261130/card-back-cny-v1.generation.json",
+      "sha256": "07ff199e6f1b6538b994af7a08ac5969c6462e439b30a1a5d233344d3d870242",
+      "width": 1095,
+      "height": 1437
+    },
+    {
+      "id": "icon-cny-treasure-bowl-v1",
+      "file": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.png",
+      "record": "designs/ui/cny-fortune-20261130/icon-cny-treasure-bowl-v1.generation.json",
+      "sha256": "f9ff11f5ef770bc772589489869f035935cc7533aca7737b6b9628aa4e557fcf",
+      "width": 1330,
+      "height": 1182
+    },
+    {
+      "id": "badge-cny-pot-v1",
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.png",
+      "record": "designs/ui/cny-fortune-20261130/badge-cny-pot-v1.generation.json",
+      "sha256": "c981986a80512d17731a3b0dd4616592ed5ed9bc8618da401bbd7dc4fafcf5f4",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "id": "badge-cny-win-v1",
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.png",
+      "record": "designs/ui/cny-fortune-20261130/badge-cny-win-v1.generation.json",
+      "sha256": "0ecb2ca7d75ede933c0695bf27885fa437820511505cc0bc1eb6a4d2343de9a3",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "badge-cny-pot-claim-v1",
+      "file": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.png",
+      "record": "designs/ui/cny-fortune-20261130/badge-cny-pot-claim-v1.generation.json",
+      "sha256": "99d7c33ca9466a674c339ff76342783091252d123181db9840343bac74fafd2d",
+      "width": 1448,
+      "height": 1086
     }
   ],
-  "supplementalUpdatedAt": "2026-11-30T08:04:05.760640+00:00"
+  "supplementalUpdatedAt": "2026-11-30T11:57:47.112298+00:00"
 }

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>道友请出牌 · 春节招财美术审核</title>
+<style>
+:root { color-scheme: light; --ink: #292f24; --quiet: #575d4e; --paper: #fff9ed; --line: #d6b98c; --red: #813127; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #efe7d8; color: var(--ink); font: 16px/1.55 "Microsoft YaHei", "PingFang SC", sans-serif; }
+main { max-width: 1300px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+header { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { color: var(--red); font-size: clamp(28px, 4.2vw, 48px); margin: 0 0 .3em; }
+h2 { font-size: 24px; margin: 0 0 10px; }
+h3 { font-size: 17px; margin: 0 0 6px; }
+section { padding: 24px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 12px; }
+p { margin: .45em 0; }
+a { color: #75372e; text-underline-offset: .15em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #904137; outline-offset: 3px; }
+nav, .links { display: flex; flex-wrap: wrap; gap: 5px 14px; }
+nav { margin-top: 13px; }
+ul { padding-left: 1.4em; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+figure { margin: 0; min-width: 0; }
+.item { padding: 10px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+.item + .item { margin-top: 12px; }
+.gallery .item + .item { margin-top: 0; }
+figcaption { padding: 8px 2px 2px; }
+code { color: var(--quiet); overflow-wrap: anywhere; }
+.full { display: block; width: 100%; height: auto; border-radius: 5px; }
+.table-preview { padding: 10px; background: #304d3a; border-radius: 5px; }
+.table-preview.light { margin-top: 8px; background: #eee2cb; }
+.board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 5px; }
+.board > div { display: grid; place-items: center; min-height: 112px; padding: 8px; border-radius: 5px; }
+.light { background: #eee2cb; }
+.dark { background: #304a3b; }
+.board img { display: block; width: auto; height: auto; max-width: 100%; max-height: var(--sample-height, 112px); }
+.tiny { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin: 6px 0; }
+.tiny > span { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 4px; }
+.tiny img { display: block; object-fit: contain; }
+details { margin-top: 10px; }
+summary { cursor: pointer; width: fit-content; }
+.sample-image { position: relative; margin-top: 10px; }
+.sample-image > img { display: block; width: 100%; height: auto; }
+.sample-image span { color: #fff2cb; font-size: clamp(13px, 2.4vw, 30px); line-height: 1.1; font-weight: 700; position: absolute; top: var(--title-y, 50%); left: var(--title-x, 50%); transform: translate(-50%, -50%); white-space: nowrap; text-align: center; }
+.mockups { display: grid; gap: 15px; }
+.mockups figure { padding: 10px; border: 1px solid var(--line); background: var(--paper); border-radius: 8px; }
+.scene { position: relative; aspect-ratio: 1931 / 814; overflow: hidden; isolation: isolate; border-radius: 5px; container-type: inline-size; }
+.scene img { position: absolute; display: block; height: auto; }
+.scene .backdrop { inset: 0; width: 100%; }
+.scene .actor-lobby { left: 11%; bottom: -8%; width: 31%; }
+.scene .table-surface { left: 16.6%; top: 27%; width: 66.8%; }
+.scene .actor-left { left: 2%; top: 18%; width: 19%; }
+.scene .actor-right { right: 2%; top: 18%; width: 19%; }
+.scene .actor-self { left: -1%; bottom: -8%; width: 20%; }
+.mock-label { position: absolute; display: grid; place-items: center; min-width: 0; padding: .35em .6em; border: 1px solid #b19667; border-radius: .5em; background: #fbebc9d9; color: #283727; font-weight: 700; text-align: center; font-size: 1.48cqw; }
+.lobby-entries { position: absolute; left: 54%; right: 8%; top: 25%; bottom: 27%; display: grid; grid-template-columns: 1.45fr 1fr; gap: 5%; }
+.lobby-entries span, .lobby-bar span { position: static; }
+.lobby-bar { position: absolute; left: 30%; right: 7%; bottom: 6%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5%; }
+.score { top: 2%; left: 32%; width: 27%; }
+.seat-left { left: 3%; top: 52%; }
+.seat-right { right: 3%; top: 52%; }
+.seat-self { left: 2%; bottom: 5%; }
+.mini-back { right: 5%; top: 51%; width: 2%; transform: translateX(105%); z-index: 1; }
+.bottom-cards { position: absolute; left: 61%; top: 2.4%; width: 12%; display: flex; gap: 4%; align-items: flex-start; }
+.bottom-cards img { position: static; width: 30%; }
+.pot-example { position: absolute; top: 15%; left: 32%; width: 27%; aspect-ratio: 360 / 92; color: #fff2cb; font-size: 1.44cqw; line-height: 1.1; font-weight: 700; }
+.pot-example img:first-child { inset: 0; width: 100%; }
+.pot-example .pot-icon { left: 15%; top: 39.1%; width: 16%; transform: translate(-50%, -50%); }
+.pot-example span { position: absolute; left: 53.5%; top: 39.1%; transform: translate(-50%, -50%); white-space: nowrap; }
+.cards { position: absolute; left: 44%; top: 43%; width: 16%; display: flex; justify-content: center; }
+.cards img, .hand img { position: static; width: 39%; }
+.cards img + img { margin-left: -17%; }
+.hand { position: absolute; left: 30%; right: 21%; bottom: -1%; display: flex; justify-content: center; }
+.hand img { width: 19%; }
+.hand img + img { margin-left: -7%; }
+.comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.comparison figure { background: var(--paper); padding: 8px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>请审核这一批 · 春节招财</h1>
+<p>《道友请出牌》新增两张庭院背景、一张牌桌、一个牌背和四项彩金或庆贺资源。逐图可查看原尺寸、透明边缘、来源和示意合图。</p>
+<nav aria-label="审核内容">
+<a href="#scenes">大厅、对局和牌桌</a>
+<a href="#ui">牌背、图标和徽章</a>
+<a href="#mockups">摆位与叠字示意</a>
+<a href="../../assets/ui/runtime-kit/cny-fortune-20261130.json">资源 ID 与来源清单</a>
+<a href="../../docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json">文件与像素检查</a>
+</nav>
+</header>
+<section id="scenes" aria-labelledby="scenes-heading">
+<h2 id="scenes-heading">大厅、对局和牌桌</h2>
+<p>请检查柔和日景、檐角和门窗的春节装饰，右侧卡片位、底栏与牌桌中央的视觉留白。</p>
+<figure class="item" data-asset="courtyard-lobby-cny">
+<a href="../../assets/scenes/courtyard-lobby-cny-v1.png"><img class="full" src="../../assets/scenes/courtyard-lobby-cny-v1.png" alt="新春招财大厅庭院纯背景" width="1931" height="814"></a>
+<figcaption><h3>新春招财大厅背景</h3><p><code>scenes.cny-lobby</code> · 1931 × 814</p><p class="links"><a href="../../assets/scenes/courtyard-lobby-cny-v1.png">原尺寸 PNG</a><a href="../../assets/scenes/courtyard-lobby-cny-v1.derivation.json">导出记录</a><a href="../../assets/scenes/courtyard-lobby.png">现用大厅原图</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="courtyard-table-cny">
+<a href="../../assets/scenes/courtyard-table-cny-v1.png"><img class="full" src="../../assets/scenes/courtyard-table-cny-v1.png" alt="新春招财对局庭院纯背景" width="1931" height="814"></a>
+<figcaption><h3>新春招财牌桌场景背景</h3><p><code>scenes.cny-table</code> · 1931 × 814</p><p class="links"><a href="../../assets/scenes/courtyard-table-cny-v1.png">原尺寸 PNG</a><a href="../../assets/scenes/courtyard-table-cny-v1.derivation.json">导出记录</a><a href="../../assets/scenes/courtyard-day.png">现用对局原图</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="cny-fortune-table">
+<a href="../../assets/scenes/cny-fortune-table-runtime.png"><div class="table-preview"><img class="full" src="../../assets/scenes/cny-fortune-table-runtime.png" alt="显示在深绿底上的透明新春招财牌桌" width="2060" height="942"></div></a>
+<figcaption><h3>新春招财牌桌桌面</h3><p><code>tables.cny-fortune</code> · 2060 × 942</p><p class="links"><a href="../../assets/scenes/cny-fortune-table-runtime.png">原尺寸 PNG</a><a href="../../assets/scenes/cny-fortune-table-runtime.derivation.json">导出记录</a><a href="../../assets/scenes/jade-table-runtime.png">现用玉绿牌桌原图</a></p><details><summary>查看浅底边缘</summary><div class="table-preview light"><img class="full" src="../../assets/scenes/cny-fortune-table-runtime.png" alt="显示在浅米底上的透明新春招财牌桌" width="2060" height="942"></div></details></figcaption>
+</figure>
+</section>
+<section id="ui" aria-labelledby="ui-heading">
+<h2 id="ui-heading">牌背、图标和徽章</h2>
+<p>浅底与深底可对照透明轮廓。牌背和聚宝盆分别另列 22 × 30 和 36 × 36 的显示尺寸样张。</p>
+<div class="gallery">
+<figure class="item" data-asset="card-back-cny">
+<div class="board"><div class="light"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="浅底牌背"></div><div class="dark"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="深底牌背"></div></div>
+<figcaption><h3>新春招财扑克牌背</h3><p><code>card-back-cny</code> · 218 × 286</p>
+<div class="tiny"><span class="light"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" width="22" height="30" alt="22 × 30 的浅底牌背"></span><span class="dark"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" width="22" height="30" alt="22 × 30 的深底牌背"></span>22 × 30</div>
+<p class="links"><a href="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png">原尺寸 PNG</a><a href="../../assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json">导出记录</a><a href="../../assets/ui/cards-source/back-jade.png">现用玉绿牌背</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="icon-cny-treasure-bowl">
+<div class="board"><div class="light"><img src="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png" alt="浅底聚宝盆"></div><div class="dark"><img src="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png" alt="深底聚宝盆"></div></div>
+<figcaption><h3>聚宝盆彩金图标</h3><p><code>icon-cny-treasure-bowl</code> · 288 × 256</p>
+<div class="tiny"><span class="light"><img src="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png" width="36" height="36" alt="36 × 36 图标位里的浅底聚宝盆"></span><span class="dark"><img src="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png" width="36" height="36" alt="36 × 36 图标位里的深底聚宝盆"></span>36 × 36</div>
+<p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png">原尺寸 PNG</a><a href="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json">导出记录</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="badge-cny-pot">
+<div class="board"><div class="light"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-v1.png" alt="浅底彩金条"></div><div class="dark"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-v1.png" alt="深底彩金条"></div></div>
+<figcaption><h3>聚宝盆彩金条底板</h3><p><code>badge-cny-pot</code> · 360 × 92</p>
+<p>左侧放独立聚宝盆图标，中右侧排彩金文案。</p>
+<p class="links"><a href="../../assets/ui/runtime-kit/icons/badge-cny-pot-v1.png">原尺寸 PNG</a><a href="../../assets/ui/runtime-kit/icons/badge-cny-pot-v1.derivation.json">导出记录</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="badge-cny-win">
+<div class="board"><div class="light"><img src="../../assets/ui/runtime-kit/icons/badge-cny-win-v1.png" alt="浅底新春胜利徽章"></div><div class="dark"><img src="../../assets/ui/runtime-kit/icons/badge-cny-win-v1.png" alt="深底新春胜利徽章"></div></div>
+<figcaption><h3>新春开运大胜徽章</h3><p><code>badge-cny-win</code> · 360 × 240</p>
+<p>结算标题单独叠加在中央横幅。</p>
+<p class="links"><a href="../../assets/ui/runtime-kit/icons/badge-cny-win-v1.png">原尺寸 PNG</a><a href="../../assets/ui/runtime-kit/icons/badge-cny-win-v1.derivation.json">导出记录</a></p></figcaption>
+</figure>
+<figure class="item" data-asset="badge-cny-pot-claim">
+<div class="board"><div class="light"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png" alt="浅底聚宝盆彩金到手徽章"></div><div class="dark"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png" alt="深底聚宝盆彩金到手徽章"></div></div>
+<figcaption><h3>聚宝盆彩金到手徽章</h3><p><code>badge-cny-pot-claim</code> · 320 × 240</p>
+<p>无字图形，彩金提示文案单独叠加。</p>
+<p class="links"><a href="../../assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png">原尺寸 PNG</a><a href="../../assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json">导出记录</a><a href="../../assets/ui/runtime-kit/icons/badge-openhand-banner-v1.png">现用居中明牌徽章</a></p></figcaption>
+</figure>
+</div>
+</section>
+<section id="mockups" aria-labelledby="mockups-heading">
+<h2 id="mockups-heading">摆位与叠字示意</h2>
+<p>页面以独立图片和文字层示意大厅卡片、角色、出牌位和彩金条。请看叠放后的留白、牌面和收益文字能否清楚辨识。</p>
+<div class="mockups">
+<figure>
+<div class="scene">
+<img class="backdrop" src="../../assets/scenes/courtyard-lobby-cny-v1.png" alt="新春大厅背景">
+<img class="actor-lobby" src="../../assets/characters/daotong/master.png" alt="道童立绘">
+<div class="lobby-entries"><span class="mock-label">场次入口</span><span class="mock-label">好友房</span></div>
+<div class="lobby-bar"><span class="mock-label">角色</span><span class="mock-label">任务</span><span class="mock-label">邮件</span><span class="mock-label">设置</span></div>
+</div>
+<figcaption>大厅 · 左侧角色、右侧半透明入口与底栏站位</figcaption>
+</figure>
+<figure>
+<div class="scene">
+<img class="backdrop" src="../../assets/scenes/courtyard-table-cny-v1.png" alt="春节对局场景">
+<img class="table-surface" src="../../assets/scenes/cny-fortune-table-runtime.png" alt="新春招财牌桌">
+<img class="actor-left" src="../../assets/characters/taohua/master.png" alt="桃花女修">
+<img class="actor-right" src="../../assets/characters/hulu/master.png" alt="葫芦长者">
+<img class="actor-self" src="../../assets/characters/daotong/master.png" alt="道童">
+<span class="mock-label score">记牌器</span>
+<span class="mock-label seat-left">桃花女修 · 8</span><span class="mock-label seat-right">葫芦长者 · 10</span><span class="mock-label seat-self">道童</span>
+<img class="mini-back" src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="余牌计数小牌背">
+<div class="bottom-cards"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="三张未翻开的底牌"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt=""><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt=""></div>
+<div class="pot-example"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-v1.png" alt=""><img class="pot-icon" src="../../assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png" alt=""><span>聚宝盆彩金：+888 豆</span></div>
+<div class="cards" aria-label="桌面三张出牌"><img src="../../assets/ui/cards/spades-A.png" alt="黑桃 A"><img src="../../assets/ui/cards/hearts-A.png" alt="红桃 A"><img src="../../assets/ui/cards/clubs-A.png" alt="梅花 A"></div>
+<div class="hand" aria-label="底部手牌"><img src="../../assets/ui/cards/diamonds-3.png" alt="方块 3"><img src="../../assets/ui/cards/spades-5.png" alt="黑桃 5"><img src="../../assets/ui/cards/hearts-7.png" alt="红桃 7"><img src="../../assets/ui/cards/hearts-9.png" alt="红桃 9"><img src="../../assets/ui/cards/clubs-J.png" alt="梅花 J"><img src="../../assets/ui/cards/hearts-K.png" alt="红桃 K"><img src="../../assets/ui/cards/spades-2.png" alt="黑桃 2"></div>
+</div>
+<figcaption>对局 · 三位角色、顶栏、牌背、彩金条、出牌与手牌</figcaption>
+</figure>
+</div>
+<div class="comparison">
+<figure><div class="sample-image" style="--title-y:50.2%"><img src="../../assets/ui/runtime-kit/icons/badge-cny-win-v1.png" alt=""><span>新春开运大胜</span></div><figcaption>结算标题示意</figcaption></figure>
+<figure><div class="sample-image" style="--title-y:67.9%"><img src="../../assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png" alt=""><span>聚宝盆彩金到手</span></div><figcaption>彩金到手提示示意</figcaption></figure>
+</div>
+</section>
+<footer>
+<p class="links"><a href="../review-current.html">美术审核入口</a><a href="../review-20261130/index.html">同日先前 18 项 UI</a><a href="../review-20261128/index.html">整套美术审核 · 60 界面与 223 状态</a><a href="../../docs/CURRENT_ART_STATUS.json">交接状态</a></p>
+</footer>
+</main>
+</body>
+</html>

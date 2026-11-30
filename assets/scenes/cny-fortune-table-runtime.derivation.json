@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "cny-fortune-table",
+  "kind": "table",
+  "file": "assets/scenes/cny-fortune-table-runtime.png",
+  "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+  "width": 2060,
+  "height": 942,
+  "format": "PNG",
+  "mode": "RGBA",
+  "usage": "Fortune tabletop foreground",
+  "operation": "Clear Alpha <=4 and distant haze, crop padded original subject, align table body bounds to the jade table using LANCZOS horizontal and vertical scaling, retaining the extra hanging knot below the body, and paste into exact-size transparent canvas. Extract the generated matte alpha, apply a dark neutral shadow tint and composite the two feathered contact shadows beneath the feet.",
+  "sourceRect": [
+    76,
+    122,
+    1779,
+    757
+  ],
+  "originalSubjectBBoxAbove16": [
+    86,
+    132,
+    1769,
+    747
+  ],
+  "originalTableBodyBottomAbove16": 726,
+  "geometryReference": {
+    "file": "assets/scenes/jade-table-runtime.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+    "sha256": "ed7f7f3858c4d569dd741eb0f02aa03978216c551e3efe2a344c2eb9684c1451",
+    "bboxAbove16": [
+      97,
+      152,
+      1964,
+      797
+    ]
+  },
+  "axisScale": [
+    1.109328579916815,
+    1.0858585858585859
+  ],
+  "contentExportSize": [
+    1889,
+    690
+  ],
+  "exportOffset": [
+    86,
+    141
+  ],
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-v1.png",
+    "sha256": "5084f9a084a2ad59fedd4993a2befd39f2bcfc92f9726fc8997c7c46ecace1dd",
+    "generationRecord": "designs/ui/cny-fortune-20261130/cny-fortune-table-v1.generation.json",
+    "role": "Host ImageGen original; sole painted-pixel source for export"
+  },
+  "sourceInspectionMontage": {
+    "file": ".work/cny-20261130/inspect-scenes.png",
+    "absolutePath": "E:/work/doudizhu-image/.work/cny-20261130/inspect-scenes.png",
+    "role": "Local inspection montage only; original references above supplied to ImageGen",
+    "includedOriginalAbsolutePaths": [
+      "E:/work/doudizhu-image/assets/scenes/courtyard-lobby.png",
+      "E:/work/doudizhu-image/assets/scenes/courtyard-day.png",
+      "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+      "E:/work/doudizhu-image/assets/events/spring-festival.png",
+      "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png"
+    ]
+  },
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "Primary project reference for soft palette, carved contours and reference style",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/scenes/jade-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+      "role": "Editing reference for the existing jade table silhouette, play surface and support geometry",
+      "sha256": "ed7f7f3858c4d569dd741eb0f02aa03978216c551e3efe2a344c2eb9684c1451"
+    },
+    {
+      "file": "assets/scenes/peach-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png",
+      "role": "Existing themed table reference for how accents vary inside standard framing",
+      "sha256": "a6289c2ee501a8bb059a10dcd48cd28cd6a17f9fcdc2b9e80fe8616e54960071"
+    }
+  ],
+  "alpha": {
+    "zeroPixels": 940845,
+    "partialPixels": 999369,
+    "opaquePixels": 306,
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      97,
+      152,
+      1966,
+      820
+    ],
+    "bboxAbove16": [
+      97,
+      152,
+      1964,
+      820
+    ],
+    "transparentPadding": [
+      97,
+      152,
+      94,
+      122
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "No lettering",
+  "status": "derived_asset_ready_user_review",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "已查看最终导出在浅米与深玉底的表现。两处柔和阴影贴在桌脚下，桌面中心素净，桌沿、脚与摆位主体像素保持；红绳尾端留在透明画布内。"
+  },
+  "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+  "additionalSources": [
+    {
+      "file": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.png",
+      "sha256": "30d3780368070be8bbf09d47897529f7fe9308d85677569f01c7de79399f10cb",
+      "generationRecord": "designs/ui/cny-fortune-20261130/cny-fortune-table-shadow-matte-v1.generation.json",
+      "role": "Source for the soft contact shadow below each painted support"
+    }
+  ],
+  "compositing": {
+    "preservedTableExport": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.png",
+    "preservedTableExportSha256": "6be93a40ef11e5ce968631bd13781e1b687563daca79cee0959915abd2ba299a",
+    "preservedTableDerivation": "designs/ui/cny-fortune-20261130/cny-fortune-table-pre-shadow-v1.derivation.json",
+    "shadowSourceCrop": [
+      137,
+      247,
+      2050,
+      469
+    ],
+    "shadowSourceVisibleBounds": [
+      140,
+      250,
+      2047,
+      466
+    ],
+    "shadowCropThreshold": 11,
+    "shadowSize": [
+      218,
+      38
+    ],
+    "shadowOffsets": [
+      [
+        290,
+        774
+      ],
+      [
+        1552,
+        774
+      ]
+    ],
+    "shadowMaximumAlpha": 51,
+    "shadowTintRGB": [
+      34,
+      32,
+      25
+    ],
+    "addedVisibleAlphaPixels": 9161,
+    "tableBodyAlpha128IdenticalToPreservedExport": true,
+    "pixelsAtAlpha128AndHigherUnchanged": true
+  }
+}

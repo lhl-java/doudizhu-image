@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "courtyard-table-cny",
+  "file": "designs/ui/cny-fortune-20261130/courtyard-table-cny-v1.png",
+  "sha256": "996705de8e2ca3c760b53cbd3ba0c4918b10f5dd15142cd260aa522081653f02",
+  "generatedAt": "2026-11-30T11:42:53.876Z",
+  "generatedAtEvidence": "Host image completion receipt observed at this time in UTC",
+  "width": 1931,
+  "height": 814,
+  "format": "PNG",
+  "pixelMode": "RGB",
+  "nativeResolution": [
+    1931,
+    814
+  ],
+  "alpha": {
+    "zeroPixels": 0,
+    "partialPixels": 0,
+    "opaquePixels": 1571834,
+    "extrema": [
+      255,
+      255
+    ],
+    "bbox": [
+      0,
+      0,
+      1931,
+      814
+    ],
+    "bboxAbove16": [
+      0,
+      0,
+      1931,
+      814
+    ],
+    "transparentPadding": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/scenes/courtyard-day.png",
+      "E:/work/doudizhu-image/assets/events/spring-festival.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "The host did not expose model or quality switches or identify the actual values in its receipt.",
+  "prompt": "prompts/cny-fortune-20261130/courtyard-table-cny-v1.txt",
+  "promptSha256": "11459a496169f718b7345ceac17b3b7599efe494ed429a510fe9f6deb0b6c25a",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "Primary project reference for soft palette, carved contours and reference style",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/scenes/courtyard-day.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-day.png",
+      "role": "Editing reference for match courtyard geometry, railings, terrain and safe center",
+      "sha256": "f8203722e5ad59e0bd94661728146576a8d21c81efde2d306a7bd6092e366d5a"
+    },
+    {
+      "file": "assets/events/spring-festival.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/events/spring-festival.png",
+      "role": "Project Spring Festival motif reference for silk knots and lanterns",
+      "sha256": "70e2f35f9248d37e2d89eaa4af6618ee6d0396cb3841d809b7948c20eaa24ac8"
+    }
+  ],
+  "evidence": {
+    "hostOutputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-5d83d707-59f8-4d44-87e5-1a06bd14980d.png",
+    "imageResultId": "exec-5d83d707-59f8-4d44-87e5-1a06bd14980d",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3 as C:\\Users\\luyua\\.codex\\generated_images\\01a22c3b-798b-73a1-9160-61f63969d5b3\\exec-5d83d707-59f8-4d44-87e5-1a06bd14980d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "sourceCopySha256Verified": true
+  },
+  "status": "candidate_pending_user_review",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "已查看原生与导出图。春节灯笼、门联、窗花、铜钱与红纸屑留在远景和边角。中部保留开阔铺石，对局信息和角色需结合合图审核。"
+  }
+}

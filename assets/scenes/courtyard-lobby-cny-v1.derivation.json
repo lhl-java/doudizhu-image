@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "courtyard-lobby-cny",
+  "kind": "scene",
+  "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+  "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+  "width": 1931,
+  "height": 814,
+  "format": "PNG",
+  "mode": "RGB",
+  "usage": "Lobby courtyard background",
+  "operation": "Centered crop to the exact RGB size; retained pixels copied 1:1.",
+  "sourceRect": [
+    0,
+    0,
+    1931,
+    814
+  ],
+  "derivedFrom": {
+    "file": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.png",
+    "sha256": "96347977a781ffc4138e1d3bdc035e20b111813fdc1121bd5b702d0c149ea987",
+    "generationRecord": "designs/ui/cny-fortune-20261130/courtyard-lobby-cny-v1.generation.json",
+    "role": "Host ImageGen original; sole painted-pixel source for export"
+  },
+  "sourceInspectionMontage": {
+    "file": ".work/cny-20261130/inspect-scenes.png",
+    "absolutePath": "E:/work/doudizhu-image/.work/cny-20261130/inspect-scenes.png",
+    "role": "Local inspection montage only; original references above supplied to ImageGen",
+    "includedOriginalAbsolutePaths": [
+      "E:/work/doudizhu-image/assets/scenes/courtyard-lobby.png",
+      "E:/work/doudizhu-image/assets/scenes/courtyard-day.png",
+      "E:/work/doudizhu-image/assets/scenes/jade-table-runtime.png",
+      "E:/work/doudizhu-image/assets/events/spring-festival.png",
+      "E:/work/doudizhu-image/assets/scenes/peach-table-runtime.png"
+    ]
+  },
+  "generationReferences": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "role": "Primary project reference for Daoist chibi brushwork, jade and warm gold material",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "role": "Primary project reference for soft palette, carved contours and reference style",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/scenes/courtyard-lobby.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby.png",
+      "role": "Editing reference for lobby framing, perspective and positions reserved for foreground",
+      "sha256": "019b75dfa37d04cb457f68e1799ce8e334e1e3ce5642429babb737219b89f875"
+    },
+    {
+      "file": "assets/events/spring-festival.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/events/spring-festival.png",
+      "role": "Project Spring Festival motif reference for silk knots and lanterns",
+      "sha256": "70e2f35f9248d37e2d89eaa4af6618ee6d0396cb3841d809b7948c20eaa24ac8"
+    }
+  ],
+  "alpha": {
+    "zeroPixels": 0,
+    "partialPixels": 0,
+    "opaquePixels": 1571834,
+    "extrema": [
+      255,
+      255
+    ],
+    "bbox": [
+      0,
+      0,
+      1931,
+      814
+    ],
+    "bboxAbove16": [
+      0,
+      0,
+      1931,
+      814
+    ],
+    "transparentPadding": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "clipping": false,
+  "textTreatment": "No fixed UI text; doorway Spring Festival paper is part of the illustrated environment.",
+  "status": "derived_asset_ready_user_review",
+  "inspection": {
+    "status": "agent_visually_checked_pending_user_review",
+    "notes": "已查看原生与导出图。门侧红灯笼、招财盆、元宝、福字剪纸清楚。门联与横批小字按远景笔触处理。右侧与底栏保留开阔铺石和湖景。"
+  }
+}

@@ -29,7 +29,7 @@
       "file": "assets/game/atlases/atlas-04.png",
       "width": 1024,
       "height": 512,
-      "sha256": "edbf3cbb18b411778bc619cb49d07b877a1c790cec5cdca514c594351619656f"
+      "sha256": "6dab0467aa32a41136c2ad2d73de5c98e4213e0da28847d2055bb71667a81e2c"
     }
   ],
   "frames": [
@@ -4955,6 +4955,28 @@
       "sourceSize": [
         244,
         242
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "source": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sourceSha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "texture": 4,
+      "rect": [
+        784,
+        4,
+        236,
+        230
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        236,
+        230
       ],
       "pivot": [
         0.5,

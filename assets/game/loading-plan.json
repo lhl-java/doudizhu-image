@@ -30,7 +30,7 @@
     "sourcePngs": 269,
     "productionSourcePngs": 254,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 224,
+    "atlasCoveredSources": 225,
     "productionStandaloneSources": 37,
     "atlasTextures": 5,
     "bakedFxSequences": 12,
@@ -356,7 +356,8 @@
         "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
         "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
         "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
-        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png"
+        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png"
       ],
       "total": {
         "files": 254,
@@ -863,7 +864,8 @@
         "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
         "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
         "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
-        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png"
+        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png"
       ],
       "total": {
         "files": 434,

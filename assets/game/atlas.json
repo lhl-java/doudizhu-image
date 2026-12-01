@@ -29,7 +29,7 @@
       "file": "assets/game/atlases/atlas-04.png",
       "width": 1024,
       "height": 512,
-      "sha256": "81bef7eb5485e34822d509e9c027421c55e8cf5c7002894facec58d8c178c11b"
+      "sha256": "edbf3cbb18b411778bc619cb49d07b877a1c790cec5cdca514c594351619656f"
     }
   ],
   "frames": [
@@ -4911,6 +4911,50 @@
       "sourceSize": [
         255,
         256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-journey-pass",
+      "source": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "sourceSha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "texture": 4,
+      "rect": [
+        524,
+        264,
+        243,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        243,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-ad-free-card",
+      "source": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "sourceSha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "texture": 4,
+      "rect": [
+        776,
+        264,
+        244,
+        242
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        244,
+        242
       ],
       "pivot": [
         0.5,

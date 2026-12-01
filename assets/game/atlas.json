@@ -24,6 +24,12 @@
       "width": 1024,
       "height": 512,
       "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075"
+    },
+    {
+      "file": "assets/game/atlases/atlas-04.png",
+      "width": 1024,
+      "height": 512,
+      "sha256": "81bef7eb5485e34822d509e9c027421c55e8cf5c7002894facec58d8c178c11b"
     }
   ],
   "frames": [
@@ -4795,6 +4801,116 @@
       "sourceSize": [
         320,
         240
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-laizi",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "sourceSha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "texture": 4,
+      "rect": [
+        4,
+        4,
+        256,
+        253
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        253
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "sourceSha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "texture": 4,
+      "rect": [
+        264,
+        4,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-grab",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "sourceSha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "texture": 4,
+      "rect": [
+        524,
+        4,
+        256,
+        248
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        248
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-two-player",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "sourceSha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "texture": 4,
+      "rect": [
+        4,
+        264,
+        253,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        253,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "sourceSha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "texture": 4,
+      "rect": [
+        264,
+        264,
+        255,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        255,
+        256
       ],
       "pivot": [
         0.5,

@@ -30,9 +30,9 @@
     "sourcePngs": 269,
     "productionSourcePngs": 254,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 217,
+    "atlasCoveredSources": 222,
     "productionStandaloneSources": 37,
-    "atlasTextures": 4,
+    "atlasTextures": 5,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
@@ -349,7 +349,12 @@
         "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
-        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png"
+        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png"
       ],
       "total": {
         "files": 254,
@@ -402,7 +407,8 @@
         "assets/events/spring-festival.png",
         "assets/scenes/courtyard-lobby-cny-v1.png",
         "assets/scenes/courtyard-table-cny-v1.png",
-        "assets/scenes/cny-fortune-table-runtime.png"
+        "assets/scenes/cny-fortune-table-runtime.png",
+        "assets/game/atlases/atlas-04.png"
       ],
       "total": {
         "files": 41,
@@ -848,7 +854,12 @@
         "assets/fx/frames/loading-ring/012.png",
         "assets/fx/frames/loading-ring/013.png",
         "assets/fx/frames/loading-ring/014.png",
-        "assets/fx/frames/loading-ring/015.png"
+        "assets/fx/frames/loading-ring/015.png",
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png"
       ],
       "total": {
         "files": 434,

@@ -30,9 +30,9 @@
     "sourcePngs": 269,
     "productionSourcePngs": 254,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 225,
+    "atlasCoveredSources": 227,
     "productionStandaloneSources": 37,
-    "atlasTextures": 5,
+    "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
@@ -357,7 +357,9 @@
         "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
         "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
         "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
-        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png"
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png"
       ],
       "total": {
         "files": 254,
@@ -411,7 +413,8 @@
         "assets/scenes/courtyard-lobby-cny-v1.png",
         "assets/scenes/courtyard-table-cny-v1.png",
         "assets/scenes/cny-fortune-table-runtime.png",
-        "assets/game/atlases/atlas-04.png"
+        "assets/game/atlases/atlas-04.png",
+        "assets/game/atlases/atlas-05.png"
       ],
       "total": {
         "files": 41,
@@ -865,7 +868,9 @@
         "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
         "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
         "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
-        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png"
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png"
       ],
       "total": {
         "files": 434,

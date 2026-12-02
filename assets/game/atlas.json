@@ -30,6 +30,12 @@
       "width": 1024,
       "height": 512,
       "sha256": "6dab0467aa32a41136c2ad2d73de5c98e4213e0da28847d2055bb71667a81e2c"
+    },
+    {
+      "file": "assets/game/atlases/atlas-05.png",
+      "width": 512,
+      "height": 256,
+      "sha256": "419cdc18fbf996d0b864a8990fdab84c468beea34fb948ff550ddffa39a74ff3"
     }
   ],
   "frames": [
@@ -4977,6 +4983,50 @@
       "sourceSize": [
         236,
         230
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+      "sourceSha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+      "texture": 5,
+      "rect": [
+        4,
+        4,
+        243,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        243,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-four-player",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+      "sourceSha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+      "texture": 5,
+      "rect": [
+        260,
+        4,
+        242,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        242,
+        244
       ],
       "pivot": [
         0.5,

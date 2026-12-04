@@ -33,9 +33,9 @@
     },
     {
       "file": "assets/game/atlases/atlas-05.png",
-      "width": 512,
-      "height": 256,
-      "sha256": "419cdc18fbf996d0b864a8990fdab84c468beea34fb948ff550ddffa39a74ff3"
+      "width": 1024,
+      "height": 512,
+      "sha256": "157f5aa2fa75a6b283db8c15767621c7742e0776166cf60dbdd38c81eb5cf19c"
     }
   ],
   "frames": [
@@ -5026,6 +5026,94 @@
       "trimmed": false,
       "sourceSize": [
         242,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "source": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+      "sourceSha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+      "texture": 5,
+      "rect": [
+        516,
+        4,
+        238,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        238,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-redouble-counter",
+      "source": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+      "sourceSha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+      "texture": 5,
+      "rect": [
+        772,
+        4,
+        244,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        244,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-emote-ingot",
+      "source": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+      "sourceSha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+      "texture": 5,
+      "rect": [
+        4,
+        260,
+        241,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        241,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "source": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+      "sourceSha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+      "texture": 5,
+      "rect": [
+        260,
+        260,
+        241,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        241,
         244
       ],
       "pivot": [

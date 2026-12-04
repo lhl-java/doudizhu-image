@@ -30,7 +30,7 @@
     "sourcePngs": 269,
     "productionSourcePngs": 254,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 227,
+    "atlasCoveredSources": 231,
     "productionStandaloneSources": 37,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
@@ -359,7 +359,11 @@
         "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
         "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
         "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
-        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png"
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+        "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+        "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png"
       ],
       "total": {
         "files": 254,
@@ -870,7 +874,11 @@
         "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
         "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
         "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
-        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png"
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+        "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+        "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png"
       ],
       "total": {
         "files": 434,

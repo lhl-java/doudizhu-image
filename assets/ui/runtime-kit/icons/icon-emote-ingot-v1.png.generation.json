@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+    "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+    "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png"
+  ],
+  "output_path": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+  "sha256": "ff4947f0c3fdb880b98fe1748c0ddb2b489f54373517ec95ff067d08cda43013",
+  "bytes": 1506569,
+  "created_utc": "2026-12-04T06:10:22Z",
+  "usage": {
+    "input_tokens": 3408,
+    "input_tokens_details": {
+      "image_tokens": 3255,
+      "text_tokens": 153
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 10432
+  },
+  "runtime_size": [
+    241,
+    244
+  ],
+  "runtime_sha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+  "runtime_bytes": 84700
+}

@@ -1505,7 +1505,17 @@
       "expectedVisibility": "PRIVATE",
       "activeAccountPermission": "READ",
       "status": "pending_confirmed_private_destination_with_write_access",
-      "pushed": false
+      "pushed": false,
+      "checkedBranch": "main",
+      "observedHead": "87795953852acf9de86b9a30c80b3fdfd6f01273",
+      "sharedBase": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
+      "remoteCommitsSinceBase": 5,
+      "existingIconReceiptsIdentical": 14,
+      "existingIconLfsBytesVerified": 14,
+      "originalAtlasLfsBytesVerified": 2,
+      "correctedAtlasAndReviewPublished": false,
+      "localCandidateCommit": "db8047bb5464a02eb4e913c8d6ec6046ffe95c58",
+      "localVerificationReceiptSha256": "4cde2c582af2757a621b83c22be98fa567e334708a32af7a9f6168ac3aa355d6"
     }
   }
 }

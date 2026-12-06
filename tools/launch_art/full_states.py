@@ -18,7 +18,7 @@ BASE_EQUIVALENTS = {
     '37-item-detail.state.0', '38-wallet.state.0', '39-inventory.state.0', '40-player-profile.state.0',
     '42-leaderboard.state.0', '44-sign-in.state.0', '45-events.state.0', '46-mail.state.1',
     '48-help-rules.state.0', '49-support-notices.state.0', '53-table-chat.state.0', '54-disband-vote.state.0',
-    '55-card-counter.state.0', '56-offline.state.0', '56-offline.state.1', '57-hero-skills.state.2',
+    '55-card-counter.state.0', '56-offline.state.0', '57-hero-skills.state.2',
 }
 
 COPY = {
@@ -222,6 +222,26 @@ def seat_art(a,state,cx,y):
         a.label(flag,(x+13,y+80,141,27),22,flag+'座位标识',color=CREAM if selected else JADE)
 
 
+def round_scores(a, state, cx):
+    player_won = state['screen'].startswith('18-')
+    winning_landlord = state['name'] in ('地主胜','春天','农民负')
+    landlord_seat = 0 if winning_landlord == player_won else 2
+    score_factor = 2 if state['name'] in ('春天','反春天') else 1
+    total = 800*score_factor
+    left = cx-61
+    a.label('三人得分',(left,240,385,40),29,'胜负状态三人得分',font='title',align='left')
+    names = ('玉绿道童','桃花女修','葫芦长者')
+    for i,name in enumerate(names):
+        landlord = i==landlord_seat
+        score = (total if landlord else -total//2)*(1 if winning_landlord else -1)
+        visible_id = '地主' if landlord else '农民'
+        y=293+i*61
+        a.solid((left,y,386,53),'#f3e5c0' if i==0 else '#fdf5e1',9)
+        a.label(name,(left+13,y+7,127,39),23,name+'结算姓名',align='left')
+        a.label(visible_id,(left+148,y+7,65,39),22,name+'本局身份')
+        a.label(f'{score:+d}',(left+232,y+7,138,39),24,name+'结算铜钱变动',color=RED if score<0 else JADE)
+
+
 def modal(a,state,title,copy):
     cx=a.width/2
     design=state.get('visualBinding',{})
@@ -275,7 +295,10 @@ def modal(a,state,title,copy):
         if design.get('expressionId'):
             current=hero['expressions'][design['expressionId']]
         a.sprite(current,(cx-315,233,230,266),'本状态角色 · '+hero['name'])
-        lines(a,copy or [hero['name']],cx-61,274,396,count=4,step=37)
+        if layout=='result' and state['screen'] in ('18-round-win','19-round-loss'):
+            round_scores(a,state,cx)
+        else:
+            lines(a,copy or [hero['name']],cx-61,274,396,count=4,step=37)
     else:
         icon(a,choose_icon(a,state),(cx-54,225,108,101),'状态标识图')
         if layout=='reward':
@@ -300,3 +323,8 @@ def paint(a,state):
         return False
     modal(a,state,title,copy)
     return True
+
+
+def notice_scene(a):
+    a.cover(a.index['scenes']['cny-lobby'],'独立空态与反馈的春节庭院',center=(.52,.5))
+    a.button('返回',(58,51,145,61),'独立反馈返回入口',kind='secondary')

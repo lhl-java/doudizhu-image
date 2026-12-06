@@ -3333,7 +3333,7 @@
         "sha256": "b077919defec40511c6313aad3ee7e9e47b9bb737a74b23287c1fe7a35e6fc7c",
         "title": "单机练习进行中",
         "case": "56-active-table",
-        "section": "table",
+        "section": "state-context",
         "layout": "wide",
         "canvas": [
           1920,
@@ -3349,7 +3349,7 @@
         "sha256": "01f54522f32a746a654fb8a932b0912468b80f63a22d7cb5995a3a5153b00fc5",
         "title": "单机练习进行中",
         "case": "56-active-table",
-        "section": "table",
+        "section": "state-context",
         "layout": "standard",
         "canvas": [
           1440,
@@ -3365,7 +3365,7 @@
         "sha256": "a3ec1c392b77caac14a801b1bd62d246d8f9ee8b00a042a076390968f500bcad",
         "title": "单机练习进行中",
         "case": "56-active-table",
-        "section": "table",
+        "section": "state-context",
         "layout": "desktop",
         "canvas": [
           1296,
@@ -3375,6 +3375,256 @@
         "actualTextRuns": 15,
         "actualLayerCount": 54,
         "checkedBounds": 36
+      }
+    },
+    "neutral-feedback": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/neutral-feedback-wide.webp",
+        "sha256": "8ff5e47ab1d1fc5c3ce3fc594dd12e213eb1adcca51a26e154179d623e4e39b8",
+        "title": "春节庭院 · 独立反馈画面",
+        "case": "neutral-feedback",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/neutral-feedback-wide.derivation.json",
+        "actualTextRuns": 1,
+        "actualLayerCount": 3,
+        "checkedBounds": 2
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/neutral-feedback-standard.webp",
+        "sha256": "ed2009ebba47cfc5b8fc571c52d2d097a50f9a7d0ac7f75b620780c404d2907b",
+        "title": "春节庭院 · 独立反馈画面",
+        "case": "neutral-feedback",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/neutral-feedback-standard.derivation.json",
+        "actualTextRuns": 1,
+        "actualLayerCount": 3,
+        "checkedBounds": 2
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/neutral-feedback-desktop.webp",
+        "sha256": "5321646e9ad15cbbb5d04a4af7e6ab6ff74418687aa1c5e2fd9c61fb279152ef",
+        "title": "春节庭院 · 独立反馈画面",
+        "case": "neutral-feedback",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/neutral-feedback-desktop.derivation.json",
+        "actualTextRuns": 1,
+        "actualLayerCount": 3,
+        "checkedBounds": 2
+      }
+    },
+    "turn-no-selection": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/turn-no-selection-wide.webp",
+        "sha256": "1d80032bf1a722497787aeafdfc5f96f497eb7dcbd7d2b18ccd9200ebfec929a",
+        "title": "主动出牌 · 未选牌",
+        "case": "turn-no-selection",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-no-selection-wide.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 61,
+        "checkedBounds": 38
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/turn-no-selection-standard.webp",
+        "sha256": "b81876c32dacfe09c0d9a0d5ab7ed03078f751477e852a83d86a936d48d68f9c",
+        "title": "主动出牌 · 未选牌",
+        "case": "turn-no-selection",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-no-selection-standard.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 61,
+        "checkedBounds": 38
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/turn-no-selection-desktop.webp",
+        "sha256": "45ec7fc06f7e2a92330e09fee541075813945d189691ad4b47cc885b6c00596d",
+        "title": "主动出牌 · 未选牌",
+        "case": "turn-no-selection",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-no-selection-desktop.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 61,
+        "checkedBounds": 38
+      }
+    },
+    "turn-invalid": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/turn-invalid-wide.webp",
+        "sha256": "a532243c244a1ff3a9bccdeb1718cc608dac758627e1ca9a4fbebf9095f068e5",
+        "title": "主动出牌 · 无效组合",
+        "case": "turn-invalid",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-invalid-wide.derivation.json",
+        "actualTextRuns": 14,
+        "actualLayerCount": 63,
+        "checkedBounds": 37
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/turn-invalid-standard.webp",
+        "sha256": "e8c6cc5aef6b5400d1b3bcbf31229ff75989348ec832c8095251c1d35a806dc3",
+        "title": "主动出牌 · 无效组合",
+        "case": "turn-invalid",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-invalid-standard.derivation.json",
+        "actualTextRuns": 14,
+        "actualLayerCount": 63,
+        "checkedBounds": 37
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/turn-invalid-desktop.webp",
+        "sha256": "ff6580e4b988d680004d3a10f957e6b96a57696cac5d0bd6593c7f57fdb42319",
+        "title": "主动出牌 · 无效组合",
+        "case": "turn-invalid",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-invalid-desktop.derivation.json",
+        "actualTextRuns": 14,
+        "actualLayerCount": 63,
+        "checkedBounds": 37
+      }
+    },
+    "turn-warning": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/turn-warning-wide.webp",
+        "sha256": "594b74619b7a836f9b3c63ec71389121e904197bbce3af77927c8abf8e4ccddd",
+        "title": "主动出牌 · 报单",
+        "case": "turn-warning",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-warning-wide.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 52,
+        "checkedBounds": 27
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/turn-warning-standard.webp",
+        "sha256": "957479f6b3b69233b3217e7364cf4755679f0e8f69058ee3ddb83bf9871d8b98",
+        "title": "主动出牌 · 报单",
+        "case": "turn-warning",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-warning-standard.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 52,
+        "checkedBounds": 27
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/turn-warning-desktop.webp",
+        "sha256": "22c4f90257c5185bca90009d6187bde3b2646fa6076ad77d75c5409d20882911",
+        "title": "主动出牌 · 报单",
+        "case": "turn-warning",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/turn-warning-desktop.derivation.json",
+        "actualTextRuns": 15,
+        "actualLayerCount": 52,
+        "checkedBounds": 27
+      }
+    },
+    "unbeatable-pair": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/unbeatable-pair-wide.webp",
+        "sha256": "0e17cb81652c9656365efc0ea5fcd57449479d49971c8054a0f5f18eda4c79b6",
+        "title": "跟牌 · 要不起",
+        "case": "unbeatable-pair",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/unbeatable-pair-wide.derivation.json",
+        "actualTextRuns": 16,
+        "actualLayerCount": 57,
+        "checkedBounds": 32
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/unbeatable-pair-standard.webp",
+        "sha256": "a949d4f742bf95f592fcc7810c4e795374358ea704220112311074b557de2d37",
+        "title": "跟牌 · 要不起",
+        "case": "unbeatable-pair",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/unbeatable-pair-standard.derivation.json",
+        "actualTextRuns": 16,
+        "actualLayerCount": 57,
+        "checkedBounds": 32
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/unbeatable-pair-desktop.webp",
+        "sha256": "93ce9cd53a7c438e9b86989445d68e7a366083c047b5f706e461c0c87864bef0",
+        "title": "跟牌 · 要不起",
+        "case": "unbeatable-pair",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/unbeatable-pair-desktop.derivation.json",
+        "actualTextRuns": 16,
+        "actualLayerCount": 57,
+        "checkedBounds": 32
       }
     }
   },
@@ -6947,6 +7197,7 @@
       "name": "无最近房间",
       "title": "无最近房间",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -11916,6 +12167,7 @@
       "name": "无在线好友",
       "title": "无在线好友",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -14447,265 +14699,8 @@
       "name": "未选",
       "title": "未选",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "rect": [
-            507,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 提示",
-          "sourceCrop": [
-            31,
-            62,
-            361,
-            161
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "rect": [
-            726,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 出牌",
-          "sourceCrop": [
-            5,
-            43,
-            334,
-            142
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "未选",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            704,
-            307,
-            776,
-            341
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "提示",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            581,
-            502,
-            639,
-            530
-          ],
-          "box": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "text": "出牌",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            800,
-            502,
-            858,
-            530
-          ],
-          "box": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            704,
-            307,
-            776,
-            341
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示",
-          "rect": [
-            507,
-            485,
-            714,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示文案",
-          "rect": [
-            581,
-            502,
-            639,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌",
-          "rect": [
-            726,
-            485,
-            933,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌文案",
-          "rect": [
-            800,
-            502,
-            858,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/help.png",
-          "sha256": "7094d2ca6e4089c1a8926f51cdbdba185ea486c303b93244932deb69fa201372",
-          "nativeSize": [
-            294,
-            251
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/help.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-          "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-          "nativeSize": [
-            363,
-            182
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 提示"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
-          "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
-          "nativeSize": [
-            348,
-            167
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
-          "purposes": [
-            "当前状态操作 · 出牌"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          4,
-          318,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "turn-no-selection"
     },
     "14-play-turn.state.1": {
       "id": "14-play-turn.state.1",
@@ -14723,303 +14718,8 @@
       "name": "不合法牌型",
       "title": "无法出牌",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "rect": [
-            507,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 提示",
-          "sourceCrop": [
-            31,
-            62,
-            361,
-            161
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "rect": [
-            726,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 出牌",
-          "sourceCrop": [
-            5,
-            43,
-            334,
-            142
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 3,
-          "rect": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "无法出牌",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            668,
-            307,
-            812,
-            341
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "所选牌无法组成有效牌型。",
-          "fontRole": "body",
-          "fontPx": 25,
-          "color": "#fff3d4",
-          "inkRect": [
-            570,
-            362,
-            870,
-            386
-          ],
-          "box": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "text": "提示",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            581,
-            502,
-            639,
-            530
-          ],
-          "box": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "text": "出牌",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            800,
-            502,
-            858,
-            530
-          ],
-          "box": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            668,
-            307,
-            812,
-            341
-          ]
-        },
-        {
-          "purpose": "牌桌状态说明",
-          "rect": [
-            570,
-            362,
-            870,
-            386
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示",
-          "rect": [
-            507,
-            485,
-            714,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示文案",
-          "rect": [
-            581,
-            502,
-            639,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌",
-          "rect": [
-            726,
-            485,
-            933,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌文案",
-          "rect": [
-            800,
-            502,
-            858,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/help.png",
-          "sha256": "7094d2ca6e4089c1a8926f51cdbdba185ea486c303b93244932deb69fa201372",
-          "nativeSize": [
-            294,
-            251
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/help.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-          "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-          "nativeSize": [
-            363,
-            182
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 提示"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
-          "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
-          "nativeSize": [
-            348,
-            167
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
-          "purposes": [
-            "当前状态操作 · 出牌"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          730,
-          318,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "turn-invalid"
     },
     "14-play-turn.state.3": {
       "id": "14-play-turn.state.3",
@@ -15028,319 +14728,8 @@
       "name": "剩余一张",
       "title": "报单",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "rect": [
-            442,
-            295,
-            63,
-            58
-          ],
-          "fit": "solid",
-          "fill": [
-            113,
-            55,
-            24,
-            255
-          ],
-          "radiusPx": 16
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "rect": [
-            507,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 提示",
-          "sourceCrop": [
-            31,
-            62,
-            361,
-            161
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            726,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 出牌",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 3,
-          "rect": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "报单",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            704,
-            306,
-            776,
-            342
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "上家只剩最后 1 张牌。",
-          "fontRole": "body",
-          "fontPx": 25,
-          "color": "#fff3d4",
-          "inkRect": [
-            593,
-            362,
-            847,
-            387
-          ],
-          "box": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "text": "提示",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            581,
-            502,
-            639,
-            530
-          ],
-          "box": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "text": "出牌",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            800,
-            502,
-            858,
-            530
-          ],
-          "box": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            704,
-            306,
-            776,
-            342
-          ]
-        },
-        {
-          "purpose": "牌桌状态说明",
-          "rect": [
-            593,
-            362,
-            847,
-            387
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示",
-          "rect": [
-            507,
-            485,
-            714,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示文案",
-          "rect": [
-            581,
-            502,
-            639,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌",
-          "rect": [
-            726,
-            485,
-            933,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌文案",
-          "rect": [
-            800,
-            502,
-            858,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-          "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
-          "nativeSize": [
-            160,
-            160
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-          "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-          "nativeSize": [
-            363,
-            182
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 提示"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
-          "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
-          "nativeSize": [
-            363,
-            141
-          ],
-          "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 出牌"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          4,
-          632,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "turn-warning"
     },
     "15-follow-pass.state.0": {
       "id": "15-follow-pass.state.0",
@@ -15358,370 +14747,8 @@
       "name": "要不起",
       "title": "要不起",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            398,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 不出",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            415,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 不出文案"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            616,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 提示",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 3,
-          "rect": [
-            633,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "rect": [
-            836,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 出牌",
-          "sourceCrop": [
-            5,
-            43,
-            334,
-            142
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 4,
-          "rect": [
-            853,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "要不起",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            685,
-            308,
-            794,
-            340
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "当前手牌无法压过上家，请选择不出。",
-          "fontRole": "body",
-          "fontPx": 25,
-          "color": "#fff3d4",
-          "inkRect": [
-            507,
-            362,
-            932,
-            387
-          ],
-          "box": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "text": "不出",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            472,
-            502,
-            530,
-            529
-          ],
-          "box": [
-            415,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 不出文案"
-        },
-        {
-          "text": "提示",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            690,
-            502,
-            748,
-            530
-          ],
-          "box": [
-            633,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 提示文案"
-        },
-        {
-          "text": "出牌",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            910,
-            502,
-            968,
-            530
-          ],
-          "box": [
-            853,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 出牌文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            685,
-            308,
-            794,
-            340
-          ]
-        },
-        {
-          "purpose": "牌桌状态说明",
-          "rect": [
-            507,
-            362,
-            932,
-            387
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 不出",
-          "rect": [
-            398,
-            485,
-            605,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 不出文案",
-          "rect": [
-            472,
-            502,
-            530,
-            529
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示",
-          "rect": [
-            616,
-            485,
-            823,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 提示文案",
-          "rect": [
-            690,
-            502,
-            748,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌",
-          "rect": [
-            836,
-            485,
-            1043,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 出牌文案",
-          "rect": [
-            910,
-            502,
-            968,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/help.png",
-          "sha256": "7094d2ca6e4089c1a8926f51cdbdba185ea486c303b93244932deb69fa201372",
-          "nativeSize": [
-            294,
-            251
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/help.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
-          "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
-          "nativeSize": [
-            363,
-            141
-          ],
-          "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 不出",
-            "当前状态操作 · 提示"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-disabled.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
-          "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
-          "nativeSize": [
-            348,
-            167
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
-          "purposes": [
-            "当前状态操作 · 出牌"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          730,
-          632,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "unbeatable-pair"
     },
     "15-follow-pass.state.2": {
       "id": "15-follow-pass.state.2",
@@ -16039,7 +15066,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          946,
+          318,
           722,
           310
         ]
@@ -16361,7 +15388,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           730,
-          946,
+          318,
           722,
           310
         ]
@@ -16558,7 +15585,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          1260,
+          632,
           722,
           310
         ]
@@ -16746,7 +15773,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           730,
-          1260,
+          632,
           722,
           310
         ]
@@ -17574,10 +16601,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           730,
-          318,
+          1260,
           656,
           197
         ]
@@ -18110,6 +17137,7 @@
       "name": "地主胜",
       "title": "地主胜",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "18-round-win.state.1": {
@@ -18119,6 +17147,7 @@
       "name": "农民胜",
       "title": "农民胜",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -18173,11 +17202,134 @@
           "textIndex": 1,
           "rect": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "rect": [
+            659,
+            293,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#f3e5c0",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "textIndex": 3,
+          "rect": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            354,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "textIndex": 6,
+          "rect": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "textIndex": 7,
+          "rect": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            415,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 8,
+          "rect": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "textIndex": 9,
+          "rect": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "textIndex": 10,
+          "rect": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "file": "assets/ui/controls/secondary-normal.png",
@@ -18199,7 +17351,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 2,
+          "textIndex": 11,
           "rect": [
             524,
             567,
@@ -18228,7 +17380,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 3,
+          "textIndex": 12,
           "rect": [
             743,
             567,
@@ -18259,23 +17411,194 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
-          "fontRole": "body",
-          "fontPx": 25,
+          "text": "三人得分",
+          "fontRole": "title",
+          "fontPx": 29,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
           ],
           "box": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "text": "玉绿道童",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            308,
+            764,
+            331
+          ],
+          "box": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            309,
+            861,
+            330
+          ],
+          "box": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "text": "+400",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            930,
+            310,
+            990,
+            328
+          ],
+          "box": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "text": "桃花女修",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            369,
+            764,
+            392
+          ],
+          "box": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            370,
+            861,
+            391
+          ],
+          "box": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "text": "+400",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            930,
+            371,
+            990,
+            389
+          ],
+          "box": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "text": "葫芦长者",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            430,
+            764,
+            452
+          ],
+          "box": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "text": "地主",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            431,
+            861,
+            451
+          ],
+          "box": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "text": "-800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            934,
+            432,
+            986,
+            450
+          ],
+          "box": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "text": "返回大厅",
@@ -18327,12 +17650,93 @@
           ]
         },
         {
-          "purpose": "状态说明第 1 行",
+          "purpose": "胜负状态三人得分",
           "rect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算姓名",
+          "rect": [
+            672,
+            308,
+            764,
+            331
+          ]
+        },
+        {
+          "purpose": "玉绿道童本局身份",
+          "rect": [
+            817,
+            309,
+            861,
+            330
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算铜钱变动",
+          "rect": [
+            930,
+            310,
+            990,
+            328
+          ]
+        },
+        {
+          "purpose": "桃花女修结算姓名",
+          "rect": [
+            672,
+            369,
+            764,
+            392
+          ]
+        },
+        {
+          "purpose": "桃花女修本局身份",
+          "rect": [
+            817,
+            370,
+            861,
+            391
+          ]
+        },
+        {
+          "purpose": "桃花女修结算铜钱变动",
+          "rect": [
+            930,
+            371,
+            990,
+            389
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算姓名",
+          "rect": [
+            672,
+            430,
+            764,
+            452
+          ]
+        },
+        {
+          "purpose": "葫芦长者本局身份",
+          "rect": [
+            817,
+            431,
+            861,
+            451
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算铜钱变动",
+          "rect": [
+            934,
+            432,
+            986,
+            450
           ]
         },
         {
@@ -18444,6 +17848,7 @@
       "name": "春天",
       "title": "春天",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -18498,11 +17903,134 @@
           "textIndex": 1,
           "rect": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "rect": [
+            659,
+            293,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#f3e5c0",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "textIndex": 3,
+          "rect": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            354,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "textIndex": 6,
+          "rect": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "textIndex": 7,
+          "rect": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            415,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 8,
+          "rect": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "textIndex": 9,
+          "rect": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "textIndex": 10,
+          "rect": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "file": "assets/ui/controls/secondary-normal.png",
@@ -18524,7 +18052,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 2,
+          "textIndex": 11,
           "rect": [
             524,
             567,
@@ -18553,7 +18081,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 3,
+          "textIndex": 12,
           "rect": [
             743,
             567,
@@ -18584,23 +18112,194 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
-          "fontRole": "body",
-          "fontPx": 25,
+          "text": "三人得分",
+          "fontRole": "title",
+          "fontPx": 29,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
           ],
           "box": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "text": "玉绿道童",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            308,
+            764,
+            331
+          ],
+          "box": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "text": "地主",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            309,
+            861,
+            329
+          ],
+          "box": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "text": "+1600",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            923,
+            310,
+            997,
+            328
+          ],
+          "box": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "text": "桃花女修",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            369,
+            764,
+            392
+          ],
+          "box": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            370,
+            861,
+            391
+          ],
+          "box": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "text": "-800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            934,
+            371,
+            986,
+            389
+          ],
+          "box": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "text": "葫芦长者",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            430,
+            764,
+            452
+          ],
+          "box": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            431,
+            861,
+            452
+          ],
+          "box": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "text": "-800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            934,
+            432,
+            986,
+            450
+          ],
+          "box": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "text": "返回大厅",
@@ -18652,12 +18351,93 @@
           ]
         },
         {
-          "purpose": "状态说明第 1 行",
+          "purpose": "胜负状态三人得分",
           "rect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算姓名",
+          "rect": [
+            672,
+            308,
+            764,
+            331
+          ]
+        },
+        {
+          "purpose": "玉绿道童本局身份",
+          "rect": [
+            817,
+            309,
+            861,
+            329
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算铜钱变动",
+          "rect": [
+            923,
+            310,
+            997,
+            328
+          ]
+        },
+        {
+          "purpose": "桃花女修结算姓名",
+          "rect": [
+            672,
+            369,
+            764,
+            392
+          ]
+        },
+        {
+          "purpose": "桃花女修本局身份",
+          "rect": [
+            817,
+            370,
+            861,
+            391
+          ]
+        },
+        {
+          "purpose": "桃花女修结算铜钱变动",
+          "rect": [
+            934,
+            371,
+            986,
+            389
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算姓名",
+          "rect": [
+            672,
+            430,
+            764,
+            452
+          ]
+        },
+        {
+          "purpose": "葫芦长者本局身份",
+          "rect": [
+            817,
+            431,
+            861,
+            452
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算铜钱变动",
+          "rect": [
+            934,
+            432,
+            986,
+            450
           ]
         },
         {
@@ -18769,6 +18549,7 @@
       "name": "反春天",
       "title": "反春天",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -18823,11 +18604,134 @@
           "textIndex": 1,
           "rect": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "rect": [
+            659,
+            293,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#f3e5c0",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "textIndex": 3,
+          "rect": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            354,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "textIndex": 6,
+          "rect": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "textIndex": 7,
+          "rect": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            415,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 8,
+          "rect": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "textIndex": 9,
+          "rect": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "textIndex": 10,
+          "rect": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "file": "assets/ui/controls/secondary-normal.png",
@@ -18849,7 +18753,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 2,
+          "textIndex": 11,
           "rect": [
             524,
             567,
@@ -18878,7 +18782,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 3,
+          "textIndex": 12,
           "rect": [
             743,
             567,
@@ -18909,23 +18813,194 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
-          "fontRole": "body",
-          "fontPx": 25,
+          "text": "三人得分",
+          "fontRole": "title",
+          "fontPx": 29,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
           ],
           "box": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "text": "玉绿道童",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            308,
+            764,
+            331
+          ],
+          "box": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            309,
+            861,
+            330
+          ],
+          "box": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "text": "+800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            930,
+            310,
+            990,
+            328
+          ],
+          "box": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "text": "桃花女修",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            369,
+            764,
+            392
+          ],
+          "box": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            370,
+            861,
+            391
+          ],
+          "box": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "text": "+800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            930,
+            371,
+            990,
+            389
+          ],
+          "box": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "text": "葫芦长者",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            430,
+            764,
+            452
+          ],
+          "box": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "text": "地主",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            431,
+            861,
+            451
+          ],
+          "box": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "text": "-1600",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            927,
+            432,
+            993,
+            450
+          ],
+          "box": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "text": "返回大厅",
@@ -18977,12 +19052,93 @@
           ]
         },
         {
-          "purpose": "状态说明第 1 行",
+          "purpose": "胜负状态三人得分",
           "rect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算姓名",
+          "rect": [
+            672,
+            308,
+            764,
+            331
+          ]
+        },
+        {
+          "purpose": "玉绿道童本局身份",
+          "rect": [
+            817,
+            309,
+            861,
+            330
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算铜钱变动",
+          "rect": [
+            930,
+            310,
+            990,
+            328
+          ]
+        },
+        {
+          "purpose": "桃花女修结算姓名",
+          "rect": [
+            672,
+            369,
+            764,
+            392
+          ]
+        },
+        {
+          "purpose": "桃花女修本局身份",
+          "rect": [
+            817,
+            370,
+            861,
+            391
+          ]
+        },
+        {
+          "purpose": "桃花女修结算铜钱变动",
+          "rect": [
+            930,
+            371,
+            990,
+            389
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算姓名",
+          "rect": [
+            672,
+            430,
+            764,
+            452
+          ]
+        },
+        {
+          "purpose": "葫芦长者本局身份",
+          "rect": [
+            817,
+            431,
+            861,
+            451
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算铜钱变动",
+          "rect": [
+            927,
+            432,
+            993,
+            450
           ]
         },
         {
@@ -19094,6 +19250,7 @@
       "name": "地主负",
       "title": "地主负",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "19-round-loss.state.1": {
@@ -19103,6 +19260,7 @@
       "name": "农民负",
       "title": "农民负",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -19157,11 +19315,134 @@
           "textIndex": 1,
           "rect": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "rect": [
+            659,
+            293,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#f3e5c0",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "textIndex": 3,
+          "rect": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            354,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "textIndex": 6,
+          "rect": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "textIndex": 7,
+          "rect": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "rect": [
+            659,
+            415,
+            386,
+            53
+          ],
+          "fit": "solid",
+          "fill": "#fdf5e1",
+          "radiusPx": 9
+        },
+        {
+          "textIndex": 8,
+          "rect": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "textIndex": 9,
+          "rect": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "textIndex": 10,
+          "rect": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "file": "assets/ui/controls/secondary-normal.png",
@@ -19183,7 +19464,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 2,
+          "textIndex": 11,
           "rect": [
             524,
             567,
@@ -19212,7 +19493,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 3,
+          "textIndex": 12,
           "rect": [
             743,
             567,
@@ -19243,23 +19524,194 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
-          "fontRole": "body",
-          "fontPx": 25,
+          "text": "三人得分",
+          "fontRole": "title",
+          "fontPx": 29,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
           ],
           "box": [
             659,
-            274,
-            396,
-            33
+            240,
+            385,
+            40
           ],
-          "purpose": "状态说明第 1 行"
+          "purpose": "胜负状态三人得分"
+        },
+        {
+          "text": "玉绿道童",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            308,
+            764,
+            331
+          ],
+          "box": [
+            672,
+            300,
+            127,
+            39
+          ],
+          "purpose": "玉绿道童结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            309,
+            861,
+            330
+          ],
+          "box": [
+            807,
+            300,
+            65,
+            39
+          ],
+          "purpose": "玉绿道童本局身份"
+        },
+        {
+          "text": "-400",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            934,
+            310,
+            986,
+            328
+          ],
+          "box": [
+            891,
+            300,
+            138,
+            39
+          ],
+          "purpose": "玉绿道童结算铜钱变动"
+        },
+        {
+          "text": "桃花女修",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            369,
+            764,
+            392
+          ],
+          "box": [
+            672,
+            361,
+            127,
+            39
+          ],
+          "purpose": "桃花女修结算姓名"
+        },
+        {
+          "text": "农民",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            370,
+            861,
+            391
+          ],
+          "box": [
+            807,
+            361,
+            65,
+            39
+          ],
+          "purpose": "桃花女修本局身份"
+        },
+        {
+          "text": "-400",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#903a2a",
+          "inkRect": [
+            934,
+            371,
+            986,
+            389
+          ],
+          "box": [
+            891,
+            361,
+            138,
+            39
+          ],
+          "purpose": "桃花女修结算铜钱变动"
+        },
+        {
+          "text": "葫芦长者",
+          "fontRole": "body",
+          "fontPx": 23,
+          "color": "#234438",
+          "inkRect": [
+            672,
+            430,
+            764,
+            452
+          ],
+          "box": [
+            672,
+            422,
+            127,
+            39
+          ],
+          "purpose": "葫芦长者结算姓名"
+        },
+        {
+          "text": "地主",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            817,
+            431,
+            861,
+            451
+          ],
+          "box": [
+            807,
+            422,
+            65,
+            39
+          ],
+          "purpose": "葫芦长者本局身份"
+        },
+        {
+          "text": "+800",
+          "fontRole": "body",
+          "fontPx": 24,
+          "color": "#244438",
+          "inkRect": [
+            930,
+            432,
+            990,
+            450
+          ],
+          "box": [
+            891,
+            422,
+            138,
+            39
+          ],
+          "purpose": "葫芦长者结算铜钱变动"
         },
         {
           "text": "返回大厅",
@@ -19311,12 +19763,93 @@
           ]
         },
         {
-          "purpose": "状态说明第 1 行",
+          "purpose": "胜负状态三人得分",
           "rect": [
-            807,
-            278,
-            907,
-            303
+            659,
+            246,
+            775,
+            273
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算姓名",
+          "rect": [
+            672,
+            308,
+            764,
+            331
+          ]
+        },
+        {
+          "purpose": "玉绿道童本局身份",
+          "rect": [
+            817,
+            309,
+            861,
+            330
+          ]
+        },
+        {
+          "purpose": "玉绿道童结算铜钱变动",
+          "rect": [
+            934,
+            310,
+            986,
+            328
+          ]
+        },
+        {
+          "purpose": "桃花女修结算姓名",
+          "rect": [
+            672,
+            369,
+            764,
+            392
+          ]
+        },
+        {
+          "purpose": "桃花女修本局身份",
+          "rect": [
+            817,
+            370,
+            861,
+            391
+          ]
+        },
+        {
+          "purpose": "桃花女修结算铜钱变动",
+          "rect": [
+            934,
+            371,
+            986,
+            389
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算姓名",
+          "rect": [
+            672,
+            430,
+            764,
+            452
+          ]
+        },
+        {
+          "purpose": "葫芦长者本局身份",
+          "rect": [
+            817,
+            431,
+            861,
+            451
+          ]
+        },
+        {
+          "purpose": "葫芦长者结算铜钱变动",
+          "rect": [
+            930,
+            432,
+            990,
+            450
           ]
         },
         {
@@ -19727,6 +20260,7 @@
       "name": "未满局",
       "title": "未满局",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -20052,6 +20586,7 @@
       "name": "满局",
       "title": "满局",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "20-room-summary.state.2": {
@@ -21440,6 +21975,7 @@
       "name": "无记录",
       "title": "无记录",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -21920,10 +22456,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          4,
+          946,
           722,
           310
         ]
@@ -21936,6 +22472,7 @@
       "name": "结束",
       "title": "回放已结束",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -23818,6 +24355,7 @@
       "name": "升星",
       "title": "升星",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -24076,6 +24614,7 @@
       "name": "掉星",
       "title": "掉星",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -24334,6 +24873,7 @@
       "name": "升段",
       "title": "升段",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "25-ranked-result.state.3": {
@@ -26186,6 +26726,7 @@
       "name": "晋级",
       "title": "晋级",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "28-tournament-waiting.state.2": {
@@ -26195,6 +26736,7 @@
       "name": "淘汰",
       "title": "淘汰",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -27096,6 +27638,7 @@
       "name": "无奖励",
       "title": "无奖励",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -28062,10 +28605,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           730,
-          4,
+          946,
           722,
           310
         ]
@@ -28367,10 +28910,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          318,
+          1260,
           722,
           310
         ]
@@ -28383,6 +28926,7 @@
       "name": "成功",
       "title": "挑战成功",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "base"
     },
     "32-puzzle-result.state.1": {
@@ -28392,6 +28936,7 @@
       "name": "失败",
       "title": "挑战未完成",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -28755,6 +29300,7 @@
       "name": "全部完成",
       "title": "全部关卡已完成",
       "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -34918,6 +35464,7 @@
       "name": "空背包",
       "title": "背包空空如也",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -35734,7 +36281,7 @@
         "file": "preview/full-launch-art/states/atlas-28.webp",
         "rect": [
           4,
-          632,
+          4,
           656,
           197
         ]
@@ -36727,7 +37274,7 @@
         "file": "preview/full-launch-art/states/atlas-28.webp",
         "rect": [
           664,
-          632,
+          4,
           656,
           197
         ]
@@ -37180,6 +37727,7 @@
       "name": "空列表",
       "title": "暂无好友",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -37822,6 +38370,7 @@
       "name": "未上榜",
       "title": "尚未上榜",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -39154,6 +39703,7 @@
       "name": "空",
       "title": "暂无任务",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -41718,6 +42268,7 @@
       "name": "空",
       "title": "暂无邮件",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -43109,7 +43660,7 @@
         "file": "preview/full-launch-art/states/atlas-28.webp",
         "rect": [
           1324,
-          632,
+          4,
           656,
           197
         ]
@@ -44735,7 +45286,7 @@
         "file": "preview/full-launch-art/states/atlas-28.webp",
         "rect": [
           4,
-          833,
+          205,
           656,
           197
         ]
@@ -44748,6 +45299,7 @@
       "name": "空",
       "title": "暂无反馈记录",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -46158,6 +46710,7 @@
       "name": "空态",
       "title": "空态",
       "layout": "empty",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -52710,8 +53263,8 @@
       "name": "进行中",
       "title": "轮到你出牌",
       "layout": "table",
-      "context": "offline-table",
-      "mode": "base"
+      "mode": "context",
+      "context": "offline-table"
     },
     "56-offline.state.2": {
       "id": "56-offline.state.2",
@@ -58722,7 +59275,7 @@
         1584,
         1732
       ],
-      "sha256": "31a6c4ccd20353d1aa5145caf28ee366081a21f37cbecd8e9cf8b0838604e4a8",
+      "sha256": "02e1284569f50df151b11f0397810a8ab82c7a5a03b31f02845e1ffa576dd198",
       "crops": 6
     },
     {
@@ -58920,17 +59473,17 @@
         1984,
         1726
       ],
-      "sha256": "8f41e38bede5ca6c106659949f82dc00acfa7275825d89640a684b51300f0c84",
+      "sha256": "f4a061c97a704142f0abec5c0c36c6a374d5c62c07ca5808bfa69be810ed3fff",
       "crops": 13
     },
     {
       "file": "preview/full-launch-art/states/atlas-28.webp",
       "size": [
         1984,
-        1034
+        406
       ],
-      "sha256": "6b2793f57fe552ecedc759f3b1775db503f916d26c2a7356b4730b928204f701",
-      "crops": 8
+      "sha256": "5ddffe64bc11126209a90d428553818a4897e59a446737b74a5c5fe69b61e91d",
+      "crops": 4
     }
   ]
 }

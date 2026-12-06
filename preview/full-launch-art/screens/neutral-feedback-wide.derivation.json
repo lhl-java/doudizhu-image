@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/neutral-feedback-wide.webp",
+  "sha256": "8ff5e47ab1d1fc5c3ce3fc594dd12e213eb1adcca51a26e154179d623e4e39b8",
+  "title": "春节庭院 · 独立反馈画面",
+  "case": "neutral-feedback",
+  "section": "state-context",
+  "layout": "wide",
+  "canvas": [
+    1920,
+    810
+  ],
+  "safeRect": [
+    48,
+    32,
+    1872,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "独立空态与反馈的春节庭院",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "独立反馈返回入口",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "独立反馈返回入口文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "独立反馈返回入口文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "独立反馈返回入口",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "独立反馈返回入口文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "独立空态与反馈的春节庭院"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "独立反馈返回入口"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

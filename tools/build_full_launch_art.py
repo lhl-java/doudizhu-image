@@ -57,6 +57,25 @@ def reusable_previews():
             for module in REUSED_ART for case, _, fn in import_module('launch_art.'+module).CASES}
 
 
+def context_painters():
+    from launch_art.full_table import STATE_CONTEXTS
+    from launch_art.full_tools import offline_live
+
+    extra = {'offline-table': ('单机练习进行中',offline_live),
+             'neutral-feedback': ('春节庭院 · 独立反馈画面',full_states.notice_scene)}
+    extra.update((key,(title,fn)) for key,title,fn in STATE_CONTEXTS.values())
+    direct = {key: spec[0] for key,spec in STATE_CONTEXTS.items()}
+    direct['56-offline.state.1'] = 'offline-table'
+    return extra,direct
+
+
+def paint_contexts(extra):
+    return {key:{view: publish(ROOT / OUT / 'screens','56-active-table' if key=='offline-table' else key,
+                               title,'state-context',view,fn,
+                               quality=QUALITY,method=3) for view in VIEWS}
+            for key,(title,fn) in extra.items()}
+
+
 def paint_base(screens, painter_by_id, reused):
     copies = read(COPY)['screens']
     rows = {}
@@ -78,12 +97,17 @@ def paint_base(screens, painter_by_id, reused):
     return rows
 
 
-def paint_state(state, overrides):
+def paint_state(state, overrides, direct):
     ident = state['id']
     title, _ = full_states.copy_for(state)
     detail = {'id': ident, 'screen': state['screen'], 'index': state['index'], 'name': state['name'],
               'title': title, 'layout': state['layout']}
+    if ident in direct:
+        detail.update(mode='context', context=direct[ident])
+        return detail,None
     context = state.get('visualBinding', {}).get('stageMode')
+    if not context and state['layout'] in ('empty','result'):
+        context = 'neutral-feedback'
     if context:
         detail['context'] = context
     if ident in full_states.BASE_EQUIVALENTS and ident not in overrides:
@@ -137,11 +161,11 @@ def atlas_layout(sizes):
     return pages
 
 
-def paint_states(states, overrides):
+def paint_states(states, overrides, direct):
     detailed = {}
     tiles = {}
     for state in states:
-        detail, tile = paint_state(state, overrides)
+        detail, tile = paint_state(state, overrides, direct)
         detailed[state['id']] = detail
         if tile is not None:
             tiles[state['id']] = tile
@@ -229,6 +253,7 @@ def verify(manifest, screen_data, state_data):
 
     atlas = {}
     positions = {}
+    _,direct = context_painters()
     for sheet in manifest['atlases']:
         with Image.open(ROOT / sheet['file']) as opened:
             assert opened.size == tuple(sheet['size']) and opened.mode == 'RGBA', sheet['file']
@@ -243,6 +268,10 @@ def verify(manifest, screen_data, state_data):
         assert row['screen'] in actual, name
         if 'context' in row:
             assert manifest['contexts'][row['context']], name
+        if row['mode'] == 'context':
+            assert direct[name] == row['context'], name
+            counts['directContextStates'] += 1
+            continue
         if row['mode'] == 'base':
             assert name in full_states.BASE_EQUIVALENTS, name
             counts['baseEquivalentStates'] += 1
@@ -297,12 +326,11 @@ def main():
     if args.verify_only:
         manifest = read(OUT / 'manifest.json')
     else:
-        from launch_art.full_tools import offline_live
-
         screen_painters, state_painters = painters(PARTS)
         assert screen_painters.keys() == {k['id'] for k in screen_data}, set(screen_painters)^set(k['id'] for k in screen_data)
         assert state_painters.keys() <= {k['id'] for k in state_data}, set(state_painters)-{k['id'] for k in state_data}
-        state_rows, atlases = paint_states(state_data, state_painters)
+        extra,direct = context_painters()
+        state_rows, atlases = paint_states(state_data, state_painters,direct)
         print(f'Built {len(state_rows)} states on {len(atlases)} sheets.', flush=True)
         manifest = {
             'schemaVersion': 1, 'review': 'art_candidate_pending_user_review', 'userArtApproval': False,
@@ -311,9 +339,7 @@ def main():
                                      'atlasOverlayOrigin': 'x relative to canvas center, y relative to top'},
             'fonts': {role: {'file': path.as_posix(), 'sha256': digest(path)} for role, path in FONT_FILES.items()},
             'screens': paint_base(screen_data, screen_painters, reusable_previews()),
-            'contexts': {'offline-table': {view: publish(ROOT / OUT / 'screens', '56-active-table', '单机练习进行中',
-                                                          'table', view, offline_live, quality=QUALITY, method=3)
-                                           for view in VIEWS}},
+            'contexts': paint_contexts(extra),
             'states': state_rows, 'atlases': atlases,
         }
         write(OUT / 'manifest.json', manifest)

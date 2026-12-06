@@ -4,7 +4,7 @@
   "sha256": "a3ec1c392b77caac14a801b1bd62d246d8f9ee8b00a042a076390968f500bcad",
   "title": "单机练习进行中",
   "case": "56-active-table",
-  "section": "table",
+  "section": "state-context",
   "layout": "desktop",
   "canvas": [
     1296,

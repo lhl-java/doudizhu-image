@@ -226,6 +226,66 @@ def replay(a):
         a.button(label, (right+i*(button+gap), 603, button, 66), "逐手回放·"+label, kind=kind)
 
 
+
+
+def turn_state(a, variant):
+    cx = a.width / 2
+    table_base(a, '主动出牌', 100, 3)
+    cards = LANDLORD_HAND if variant != 'warning' else LANDLORD_HAND[:9]
+    prior_seats(a, role='地主', counts=(len(cards), 1 if variant == 'warning' else 17, 17))
+    bottom_cards(a, ('clubs-Q','hearts-8','diamonds-5'))
+    if variant == 'invalid':
+        message(a,'所选牌无法组成牌型',(cx-224,259,448,57),'出牌不合法提示',32)
+        card_row(a,('spades-K','clubs-J'),cx,329,(83,117),84,'两张不同点数的无效选牌')
+        picked=(5,7)
+    elif variant == 'warning':
+        message(a,'桃花女修只剩 1 张',(cx-190,273,380,60),'上家报单与警钟',32,'icon-table-card-warning-bell')
+        picked=()
+    else:
+        message(a,'轮到你领出',(cx-169,268,338,57),'本方尚未选择手牌',35)
+        message(a,'点选手牌后出牌',(cx-143,366,286,47),'清空已选牌时的操作提示',26)
+        picked=()
+    a.button('提示',(cx-172,492,158,60),'可请求出牌提示',kind='secondary')
+    a.button('出牌',(cx+14,492,174,60),'所选牌无效或为空时禁用出牌',kind='disabled')
+    hand(a,cards,width=99,picked=picked)
+
+
+def turn_no_selection(a):
+    turn_state(a,'no-selection')
+
+
+def turn_invalid(a):
+    turn_state(a,'invalid')
+
+
+def turn_warning(a):
+    turn_state(a,'warning')
+
+
+def follow_unbeatable(a):
+    cx=a.width/2
+    table_base(a,'跟牌与不出',100,4)
+    keys=('joker-small','spades-2','clubs-A','diamonds-K','hearts-J','diamonds-J','clubs-10',
+          'hearts-9','spades-8','diamonds-7','hearts-6','spades-4')
+    prior_seats(a,counts=(len(keys),6,12))
+    bottom_cards(a,('hearts-3','diamonds-5','diamonds-9'))
+    message(a,'上家出牌 · 对 Q',(cx-176,259,352,53),'待压制的上一手牌',31)
+    card_row(a,('hearts-Q','spades-Q'),cx,324,(88,115),83,'上家打出的对 Q')
+    message(a,'当前没有能压过上家的对子',(cx-219,449,438,42),'要不起时的反馈',25)
+    a.button('不出',(cx-261,502,162,60),'要不起时可不出')
+    a.button('提示',(cx-83,502,155,60),'没有合法牌时停用提示',kind='disabled')
+    a.button('出牌',(cx+88,502,178,60),'无法压过上一手时停用出牌',kind='disabled')
+    hand(a,keys)
+
+
+STATE_CONTEXTS = {
+    '14-play-turn.state.0': ('turn-no-selection','主动出牌 · 未选牌',turn_no_selection),
+    '14-play-turn.state.2': ('turn-invalid','主动出牌 · 无效组合',turn_invalid),
+    '14-play-turn.state.3': ('turn-warning','主动出牌 · 报单',turn_warning),
+    '15-follow-pass.state.1': ('unbeatable-pair','跟牌 · 要不起',follow_unbeatable),
+}
+
+
 SCREENS = {
     "12-rob-landlord": rob_landlord,
     "13-double": doubling,

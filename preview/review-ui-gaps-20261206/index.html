@@ -155,6 +155,16 @@
     .mode .mode-art { width: 74px; height: 74px; }
     .state-samples { grid-template-columns: minmax(0, 1fr); }
   }
+
+  .size-review { margin-top: 26px; }
+  .size-review h2 { margin-bottom: 10px; }
+  .size-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 9px; }
+  .size-item { padding: 9px; background: #f9f2df; color: #173b30; border-radius: 9px; text-align: center; }
+  .size-item h3 { margin: 1px 0 7px; font-size: 14px; }
+  .size-line { display: flex; min-height: 46px; gap: 12px; align-items: center; justify-content: center; padding: 4px 8px; }
+  .size-line img { display: block; object-fit: contain; }
+  .size-line span { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; }
+  .size-line.darker { background: #244c3f; color: #fff3d6; border-radius: 4px; }
 </style>
 </head>
 <body>
@@ -233,6 +243,36 @@
       <a href="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json">场次图标来源</a>
     </div>
   </aside>
+  <section class="size-review" aria-labelledby="actual-size-compare">
+    <h2 id="actual-size-compare">24 和 36 像素对照</h2>
+    <div class="size-grid">
+      <article class="size-item">
+        <h3>经典</h3>
+        <div class="size-line" aria-label="浅底"><span><img src="../../assets/ui/runtime-kit/icons/classic.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/classic.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+        <div class="size-line darker" aria-label="深底"><span><img src="../../assets/ui/runtime-kit/icons/classic.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/classic.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+      </article>
+      <article class="size-item">
+        <h3>通用不洗牌</h3>
+        <div class="size-line" aria-label="浅底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+        <div class="size-line darker" aria-label="深底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+      </article>
+      <article class="size-item">
+        <h3>癞子</h3>
+        <div class="size-line" aria-label="浅底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+        <div class="size-line darker" aria-label="深底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+      </article>
+      <article class="size-item">
+        <h3>天地癞子</h3>
+        <div class="size-line" aria-label="浅底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+        <div class="size-line darker" aria-label="深底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+      </article>
+      <article class="size-item">
+        <h3>天劫不洗牌场</h3>
+        <div class="size-line" aria-label="浅底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+        <div class="size-line darker" aria-label="深底"><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt="" width="24" height="24" loading="lazy">24</span><span><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt="" width="36" height="36" loading="lazy">36</span></div>
+      </article>
+    </div>
+  </section>
   <footer><a href="../../assets/ui/runtime-kit/control-metrics.json">共享控件与贴图度量</a></footer>
 </main>
 </body>

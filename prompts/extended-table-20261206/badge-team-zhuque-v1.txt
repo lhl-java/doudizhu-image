@@ -1,0 +1,5 @@
+Use case: stylized-concept
+Asset type: original single raster UI sprite, 春节道家 Q 版, 《道友请出牌》.
+Inputs in order: canonical project mail art for warm surfaces and economical gold lines; canonical project team art for shape hierarchy and outline legibility; one nearest same-game icon for relative scale and visual finish.
+One standalone 朱雀 team seat identity badge for a Daoist Q-style Chinese New Year card game. At actual 24–36 px it must read as a vermilion bird in side profile facing left: clear pointed ivory-tipped beak, short flame-shaped crest and ONE clean raised feathered wing. Broad warm cinnabar or lacquer-red fills with clear muted apricot and antique gold edge, painted in layered, soft daylight like the references. Use a one-sided gently curled cloud at the base, no enclosing shield. Different silhouette from a dragon head even in grayscale. Rich hand painting with compact shapes. No dragon features, no storm of feathers, no surrounding flames/glow, no cards, no neon, no baked shadow, no letters or numbers, no object touching the edge. True transparency with 14% empty clear padding on all four sides.
+Output 1024 by 1024 RGBA PNG with real alpha.

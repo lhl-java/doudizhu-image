@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-table-card-warning-bell",
+  "label": "报单、报双警钟",
+  "usage": "在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+  "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+  "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+  "width": 160,
+  "height": 160,
+  "mode": "RGBA",
+  "transparentPerimeterPx": 11,
+  "source": {
+    "file": "designs/ui/extended-table-20261206/icon-table-card-warning-bell-v1.native.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/extended-table-20261206/icon-table-card-warning-bell-v1.native.png",
+    "sha256": "ce5d39e2b24ae0e15bb787353eb6ae33247ee6ae1451093098ee86eedd61ce68",
+    "width": 1024,
+    "height": 1024,
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "receipt": "designs/ui/extended-table-20261206/icon-table-card-warning-bell-v1.native.png.generation.json",
+    "receiptSha256": "16e6368b03602a8d32df43f83738ec0dfa3884bf7a8f43cf8ef2fbdbeb07987d"
+  },
+  "generation": {
+    "prompt": "prompts/extended-table-20261206/icon-table-card-warning-bell-v1.txt",
+    "promptSha256": "ef0bc0a178206d488bd52e2244f5e07cf00ab4b97dba8ec76c56fc45dcff9ea5",
+    "generatedAt": "2026-12-06T06:25:19Z",
+    "apiKeyUsed": true,
+    "keySlot": 1,
+    "keyMask": "sk-proj-...crkA",
+    "modelRequested": "gpt-image-2.6-sunburst",
+    "qualityRequested": "max",
+    "modelDisclosedByResponse": null,
+    "qualityDisclosedByResponse": null,
+    "route": "openai_images_api",
+    "references": [
+      {
+        "file": "references/style/01-mail-event.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+        "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+        "purpose": "已确认邮件界面的暖金线、纸绢与克制高光"
+      },
+      {
+        "file": "references/style/team-ui-v2.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+        "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+        "purpose": "已确认组队界面的玉绿材质、圆形层级及剪影"
+      },
+      {
+        "file": "assets/ui/runtime-kit/icons/timer.png",
+        "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/timer.png",
+        "sha256": "49c332a1c9ae0f321ddc819029b014235ea5070df9cc9d79eaabeee1d38ebb14",
+        "purpose": "已有牌局计时图标的金属质感、体积与牌桌识别尺寸"
+      }
+    ]
+  },
+  "operations": [
+    {
+      "type": "alpha_extent_crop",
+      "threshold": 2,
+      "sourceMarginPx": 8,
+      "sourceRect": [
+        224,
+        200,
+        852,
+        835
+      ]
+    },
+    {
+      "type": "lanczos_fit",
+      "longestSidePx": 138
+    },
+    {
+      "type": "copy_straight_rgba",
+      "destinationRect": [
+        12,
+        11,
+        148,
+        149
+      ]
+    }
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "review": "preview/review-extended-table-20261206/index.html#duel"
+}

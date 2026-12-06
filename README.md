@@ -2,6 +2,10 @@
 
 游戏名定为 **《道友请出牌》**，玩法副标 **“斗地主”**，宣传语 **“三位道友，一桌好牌。”**。品牌唯一配置见 [config/brand.json](config/brand.json)。
 
+## 2026-12-06 · 扩展玩法美术
+
+新增癞子金角标底、青龙和朱雀队徽、报单报双警钟，逐图保存原图、提示词、实际参考与透明导出。请检查四席、33 张双行手牌、队友牌可见提示、角标和警钟，再看九个扩展场次入口、赛事和 20 关残局塔。[扩展牌桌](preview/review-extended-table-20261206/index.html) · [扩展入口](preview/review-extended-lobby-20261206/index.html) · [扩展玩法美术核对](docs/EXTENDED_MODE_ART_SCOPE_20261206.json)
+
 ## 2026-12-06 · 经典玩法入口与原画归档
 
 新增通用「不洗牌」图标，并用现有经典和两种癞子图标组合成离线摆位页。请比较通用入口与天劫场，查看选中、锁定、规则提示及小尺寸表现。[经典玩法审核](preview/review-ui-gaps-20261206/index.html) · [整套美术核对](docs/FULL_GAME_ART_CHECK_20261206.json)

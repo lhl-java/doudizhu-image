@@ -16,11 +16,13 @@
     "historicalInputsWithMatchingContemporaneousImage": 1,
     "historicalInputsDocumentedByPathAndCurrentBytes": 2,
     "v2PerimeterRepairs": 6,
-    "byteExactHistoricalExportReplays": 14
+    "byteExactHistoricalExportReplays": 14,
+    "styleReferencePathsVerifiedAgainstPreInvocationArchivedVersions": 2,
+    "perInvocationUploadPayloadsAvailable": 0
   },
   "referenceEvidenceNotes": [
     "逐图成功回执与原生归档 PNG 的 SHA-256、字节数均匹配。提示词从这些回执对应的成功命令提取。",
-    "三项附件路径来自成功的历史命令。邮件图与组队图保留同一绝对路径的现存字节副本，原请求未记录附件哈希，仍无同时期副本逐字节对照。",
+    "两张外部风格图的历史传入路径、11 月 23 日采用报告、同时期归档图、当前原路径图和本项目副本均相符。API 回执没有逐次上传载荷或附件哈希。",
     "不洗牌场参考存在同时期浏览档案，字节与旧工程实际路径和现有项目副本完全一致。"
   ],
   "assets": [
@@ -80,11 +82,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -93,11 +100,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -199,11 +211,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -212,11 +229,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -318,11 +340,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -331,11 +358,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -437,11 +469,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -450,11 +487,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -556,11 +598,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -569,11 +616,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -675,11 +727,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -688,11 +745,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -794,11 +856,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -807,11 +874,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -913,11 +985,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -926,11 +1003,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1032,11 +1114,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1045,11 +1132,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1173,11 +1265,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1186,11 +1283,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1314,11 +1416,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1327,11 +1434,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1455,11 +1567,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1468,11 +1585,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1596,11 +1718,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1609,11 +1736,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1737,11 +1869,16 @@
             "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
             "bytes": 2135907,
             "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+            "preInvocationArchivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "preInvocationAdoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
@@ -1750,11 +1887,16 @@
             "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
             "bytes": 1840225,
             "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
-            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "evidence": "historical_command_path_with_pre_invocation_byte_identical_adopted_copy",
             "historicalAttachmentHash": null,
             "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
             "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
-            "historicalContentSha256": null
+            "historicalContentSha256": null,
+            "preInvocationArchivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+            "preInvocationArchivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "preInvocationAdoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+            "preInvocationSourceVersionCorroborated": true,
+            "perInvocationUploadPayloadHashRecorded": false
           },
           {
             "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
@@ -1821,6 +1963,38 @@
         "sourceMaximumPerimeterAlpha": 51,
         "outputMaximumPerimeterAlpha": 0
       }
+    }
+  ],
+  "historicalStyleSourceAdoptionEvidence": [
+    {
+      "sourceAsInvoked": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+      "localReviewCopy": "references/ui-six-recovered-20261204/01-mail-event.png",
+      "sourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "archivedSource": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/01-mail-event-transparent-final.png",
+      "archivedSourceSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "adoptionReport": "F:/work/image/designs/mail-ui-v1/background-removal-20261123/adoption-verification.json",
+      "adoptionReportSha256": "42ea8802cd13336173310cc242910c3c68449506b64dda21115c8a57cdc2704d",
+      "adoptionCheckedAtUtc": "2026-11-23T06:38:24.130560+00:00",
+      "reportEntry": "mail01",
+      "adoptedSourceRecord": "F:/work/image/designs/mail-ui-v1/01-mail-event.png.generation.json",
+      "adoptedSourceRecordSha256": "49dc83fef71eaea75924aba3779563537fec82b8dc9e8742a7767b825589028c",
+      "preInvocationSourceVersionCorroborated": true,
+      "perInvocationUploadPayloadHashRecorded": false
+    },
+    {
+      "sourceAsInvoked": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+      "localReviewCopy": "references/ui-six-recovered-20261204/team-ui-v2.png",
+      "sourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "archivedSource": "F:/work/image/designs/team-ui-v2/background-removal-20261123/team-ui-v2-transparent-affine-final.png",
+      "archivedSourceSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "adoptionReport": "F:/work/image/designs/team-ui-v2/background-removal-20261123/adoption-verification.json",
+      "adoptionReportSha256": "eac44bbef779aa45d66f29a1e9eebbac11d5fc2876e3255eb3751fa95016f17a",
+      "adoptionCheckedAtUtc": "2026-11-23T06:38:06.902554+00:00",
+      "reportEntry": "team-screen",
+      "adoptedSourceRecord": "F:/work/image/designs/team-ui-v2/team-ui-v2.png.generation.json",
+      "adoptedSourceRecordSha256": "d30280efdb9ab63332b98b6552a3a78dfcbe64691c7a339fc64a4007d881b736",
+      "preInvocationSourceVersionCorroborated": true,
+      "perInvocationUploadPayloadHashRecorded": false
     }
   ]
 }

@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 扩展玩法牌桌审核</title>
+<style>
+:root {
+  color-scheme: dark;
+  --ink: #12282a;
+  --board: #244943;
+  --paper: #f5edda;
+  --gold: #e5bc74;
+  --vermilion: #ffbead;
+  --jade: #b8efe0;
+  font: 16px/1.55 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  color: var(--paper);
+  background: var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1420px; margin: auto; padding: clamp(14px, 4vw, 54px); }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, .center-title, .subtitle { font-family: "STKaiti", "KaiTi", "Kaiti SC", "Microsoft YaHei", serif; }
+h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.13; margin: 14px 0 8px; }
+h2 { font-size: clamp(25px, 4vw, 40px); line-height: 1.2; }
+h3 { font-size: 18px; }
+a { color: #ffe3a6; text-underline-offset: 4px; }
+a:focus-visible { outline: 2px solid #fff3c6; outline-offset: 4px; }
+header > p, .intro { max-width: 47em; color: #dbe9df; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 16px 0 0; }
+section { border-top: 1px solid #55756d; padding: clamp(20px, 4.4vw, 48px) 0; }
+header { padding-bottom: 22px; }
+.intro { margin: 8px 0 16px; }
+.board {
+  color: var(--paper);
+  background: url("../../assets/scenes/cny-fortune-table-runtime.png") center 49% / 92% auto no-repeat,
+              linear-gradient(#37281824, #1328234a), url("../../assets/scenes/courtyard-table-cny-v1.png") center / cover;
+  background-color: var(--board);
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 18px 36px #03201c42;
+  display: grid;
+  grid-template-columns: minmax(104px, 1fr) minmax(0, 3.1fr) minmax(104px, 1fr);
+  grid-template-rows: auto minmax(150px, 1fr) auto auto;
+  grid-template-areas: ". top ." "left center right" "self hand right" "footer footer footer";
+  min-height: 410px;
+  min-width: 0;
+  gap: clamp(5px, 1.2vw, 14px);
+  align-items: center;
+  padding: clamp(8px, 1.7vw, 23px);
+}
+.seat {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  max-width: 100%;
+  width: max-content;
+  padding: 6px 10px 6px 7px;
+  border: 1px solid #d9b875;
+  border-radius: 24px 9px 9px 24px;
+  background: #132c2cee;
+  box-shadow: 0 1px 5px #17201c88;
+  font-size: 13px;
+}
+.seat.qinglong { border-color: #9ce6d1; }
+.seat.zhuque { border-color: #ffad99; }
+.seat-copy { display: grid; align-content: center; gap: 3px; }
+.seat-copy > strong { line-height: 1.2; }
+.portrait {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: clamp(35px, 5.7vw, 62px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #b49759 url("../../assets/ui/controls/avatar-frame.png") center / 100% 100%;
+}
+.portrait img { width: 87%; height: 87%; border-radius: 50%; object-fit: contain; }
+.seat[data-seat="3"] .portrait img { width: 122%; height: 152%; object-fit: cover; object-position: center 12%; }
+.seat.top { grid-area: top; justify-self: center; }
+.seat.left { grid-area: left; justify-self: start; }
+.seat.right { grid-area: right; justify-self: end; }
+.seat.self { grid-area: self; align-self: start; justify-self: start; }
+.badge { display: inline-flex; align-items: center; line-height: 1; gap: 4px; width: max-content; color: #ffe7b3; font-size: 12px; }
+.badge img { width: 22px; height: 22px; object-fit: contain; }
+.badge.qinglong { color: var(--jade); }
+.badge.zhuque { color: var(--vermilion); }
+.left-count { display: flex; align-items: center; gap: 3px; color: #fdf2d3; white-space: nowrap; }
+.left-count img { width: 13px; height: 17px; object-fit: contain; }
+.seat-status { color: var(--gold); font-size: 11px; }
+.center {
+  grid-area: center; justify-self: center; display: grid; min-width: 0; width: 100%;
+  justify-items: center; gap: 7px; padding: 9px 4px;
+}
+.center-title { font-size: clamp(15px, 2.3vw, 26px); background: #162f2bf0; border-radius: 8px; padding: 4px 10px; text-align: center; }
+.table-note {
+  padding: 3px 8px; color: #ffebbc; background: #17312bea; border-radius: 6px;
+  font-size: clamp(11px, 1.6vw, 15px); text-align: center;
+}
+.private {
+  display: grid; justify-items: center; gap: 5px; max-width: 100%; padding: 8px 12px;
+  border: 1px dashed #a4ecda; border-radius: 11px; background: #183b37ef;
+}
+.private > strong { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #d0ffee; white-space: nowrap; }
+.private > strong img { width: 16px; height: 16px; object-fit: contain; }
+.cards, .hand-row { display: flex; justify-content: center; align-items: end; min-width: 0; }
+.cards { flex-wrap: nowrap; gap: clamp(2px, .6vw, 6px); }
+.cards .face, .cards > img { width: clamp(17px, 3.3vw, 41px); flex: 0 0 auto; }
+.mini-card { display: block; width: 100%; aspect-ratio: 218 / 286; object-fit: contain; }
+.face { position: relative; display: block; }
+.hand { grid-area: hand; min-width: 0; width: 100%; }
+.hand-compact .hand-row { padding-top: 9px; }
+.hand-row .face { flex: 0 0 auto; width: clamp(28px, 5.7vw, 67px); }
+.hand-row.dense .face { width: clamp(27px, 4.25vw, 57px); }
+.hand-row.dense .face:not(:first-child) { margin-left: clamp(-28px, -2.15vw, -13px); }
+.hand-row + .hand-row { margin-top: 2px; }
+.action-row { grid-area: footer; display: flex; align-items: center; justify-content: center; gap: 8px 16px; flex-wrap: wrap; }
+.action {
+  display: grid; place-items: center; min-width: 124px; min-height: 43px;
+  background: url("../../assets/ui/controls/primary-normal.png") center / 100% 100% no-repeat;
+  color: #fff2c7; font-size: 16px; font-weight: 750; text-shadow: 0 2px 2px #122c21; padding: 5px 16px;
+}
+.pick-tag {
+  position: absolute; inset: 2px 2px auto auto; color: #fff3cd; background: #76561c; border: 1px solid #d7bc79;
+  border-radius: 4px; font-size: 11px; line-height: 1.2; font-weight: 750; padding: 0 3px;
+}
+.picked { transform: translateY(-8px); filter: drop-shadow(0 0 1px #f4c868); outline: 2px solid #eec76b; outline-offset: -2px; border-radius: 6px; }
+.laizi { display: grid; position: absolute; inline-size: 30px; aspect-ratio: 1; top: -4px; right: -5px; place-items: center; }
+.laizi img { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: contain; }
+.laizi b { grid-area: 1 / 1; color: #522f16; font-size: 14px; line-height: 1; }
+.laizi-sample .hand-row { gap: clamp(6px, 2vw, 16px); }
+.warning-strip { display: flex; gap: 8px 18px; flex-wrap: wrap; margin: 10px 0 0; }
+.warning-strip .badge { color: #ffe0a0; background: #203d35; border-radius: 7px; padding: 5px 8px; font-size: 13px; }
+.warning-strip .badge img { width: 30px; height: 30px; }
+figcaption { color: #cbdacf; font-size: 14px; margin-top: 10px; }
+.feedback-note { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--gold); background: #23423b; }
+.feedback-note > strong { color: #ffe2aa; }
+.feedback-note > p { font-size: 14px; color: #d7e4da; }
+.feedback-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.feedback-item {
+  min-width: 0; display: grid; align-content: start; justify-items: start; gap: 8px; min-height: 110px;
+  background: #203c35; padding: 13px; border-radius: 7px; border: 1px solid #50746a;
+}
+.feedback-item > p { font-size: 14px; color: #dce8dd; }
+.feedback-item .cards { max-width: 100%; }
+.feedback-emblem { display: flex; gap: 8px; align-items: center; color: #ffedbe; }
+.feedback-emblem img { width: 44px; height: 44px; object-fit: contain; }
+.flight { display: flex; flex-wrap: wrap; align-items: center; justify-content: start; gap: 7px; color: #e8cf8b; font-size: 13px; }
+.flight img { width: 38px; height: 38px; object-fit: contain; }
+footer { padding-top: 16px; border-top: 1px solid #55756d; color: #cbdacf; font-size: 14px; }
+@media (max-width: 700px) {
+  .feedback-grid { grid-template-columns: minmax(0, 1fr); }
+  .board { grid-template-columns: minmax(66px, 1fr) minmax(0, 2.3fr) minmax(66px, 1fr);
+    grid-template-rows: auto minmax(145px, 1fr) auto auto auto;
+    grid-template-areas: ". top ." "left center right" "self self self" "hand hand hand" "footer footer footer";
+    min-height: 346px; background-size: 125% auto, auto, cover;
+  }
+  .seat { display: grid; justify-items: center; padding: 6px 6px 7px; border-radius: 10px; text-align: center; }
+  .seat.top, .seat.self { display: flex; text-align: left; }
+  .seat.left .seat-copy, .seat.right .seat-copy { justify-items: center; }
+  .seat.left .badge, .seat.right .badge { font-size: 10px; gap: 2px; }
+  .seat.left .badge img, .seat.right .badge img { width: 17px; height: 17px; }
+  .hand-row .face { width: clamp(29px, 9vw, 58px); }
+  .hand-row.dense .face { width: clamp(22px, 6.6vw, 43px); }
+  .hand-row.dense .face:not(:first-child) { margin-left: clamp(-18px, -2.5vw, -8px); }
+  .cards.bottom { gap: 2px; }
+  .cards.bottom .face { width: clamp(12px, 2.8vw, 27px); }
+  .laizi { width: 25px; }
+  .laizi b { font-size: 12px; }
+  .private { padding: 5px; }
+  .private > strong { font-size: 10px; }
+}
+
+.variants { display: flex; flex-wrap: wrap; gap: 5px; }
+.variants b { padding: 3px 7px; border-radius: 5px; color: #f5d898; background: #122f29; }
+.small-art-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,195px),1fr)); gap: 8px; }
+.small-art-card { display: grid; gap: 6px; padding: 10px; background: #223e36; border: 1px solid #55756d; border-radius: 9px; }
+.small-art-card h3 { font-size: 16px; }
+.small-art-line { display: flex; justify-content: center; align-items: center; gap: 12px; min-height: 42px; color: #2c2a1f; background: #f4e8cd; border-radius: 5px; }
+.small-art-line.darker { background: #123833; color: #fff0d4; }
+.small-art-line > span { display: inline-flex; gap: 4px; align-items: center; font-size: 11px; color: inherit; }
+.small-art-line i { display: inline-grid; align-items: center; justify-items: center; font-style: normal; color: #3b2714; }
+.small-art-line img { grid-area: 1 / 1; display: block; object-fit: contain; }
+.small-art-line strong { grid-area: 1 / 1; z-index: 1; line-height: 1; font-size: var(--glyph); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a href="../review-current.html">返回美术审核</a>
+  <h1>扩展玩法牌桌审核</h1>
+  <p>请查看同一春节牌桌上的四席位置、队友专属牌面、底牌与手牌排布，以及各阶段提示的辨识度。以下牌局和数值为离线美术摆位样例。</p>
+  <nav aria-label="审核样例">
+    <a href="#team">2v2 组队</a>
+    <a href="#four">四人两副牌</a>
+    <a href="#swap">换三张</a>
+    <a href="#duel">二人极速让牌</a>
+    <a href="#laizi">天地癞子</a>
+    <a href="#feedback">牌局反馈</a>
+    <a href="#small-art">新标识小尺寸对照</a>
+  </nav>
+</header>
+
+<section id="team" aria-labelledby="team-heading">
+  <h2 id="team-heading">2v2 组队开黑</h2>
+  <p class="intro">青龙队是 0 号和 2 号座位。朱雀队是 1 号和 3 号座位。</p>
+  <figure>
+  <div class="board">
+    <div class="seat top qinglong" data-seat="2" data-cards-left="3" data-team="青龙队">
+  <span class="portrait"><img src="../../assets/characters/hulu/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>2 号 · 队友</strong><span class="badge qinglong"><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" loading="lazy" decoding="async"><span>青龙队</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>3 张</span></span>
+    <span class="seat-status">仅队友可见</span>
+  </div>
+</div>
+    <div class="seat left zhuque" data-seat="1" data-cards-left="6" data-team="朱雀队">
+  <span class="portrait"><img src="../../assets/characters/taohua/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>1 号</strong><span class="badge zhuque"><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" loading="lazy" decoding="async"><span>朱雀队</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>6 张</span></span>
+
+  </div>
+</div>
+    <div class="seat right zhuque" data-seat="3" data-cards-left="2" data-team="朱雀队">
+  <span class="portrait"><img src="../../assets/characters/daotong/costumes/festival.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>3 号</strong><span class="badge zhuque"><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" loading="lazy" decoding="async"><span>朱雀队</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>2 张</span></span>
+
+  </div>
+</div>
+    <div class="seat self qinglong" data-seat="0" data-cards-left="5" data-team="青龙队">
+  <span class="portrait"><img src="../../assets/characters/daotong/expressions/smile.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>0 号 · 你</strong><span class="badge qinglong"><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" loading="lazy" decoding="async"><span>青龙队</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>5 张</span></span>
+
+  </div>
+</div>
+    <div class="center">
+      <strong class="center-title">轮到你出牌</strong>
+      <div class="private">
+        <strong><img src="../../assets/ui/runtime-kit/icons/lock.png" alt="" loading="lazy" decoding="async">仅青龙队可见</strong>
+        <div class="cards" role="group" aria-label="2 号队友的三张剩余手牌" data-count="3"><span class="face" data-rank="diamonds-6"><img src="../../assets/ui/cards/diamonds-6.png" alt="方块6" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-9"><img src="../../assets/ui/cards/clubs-9.png" alt="梅花9" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-J"><img src="../../assets/ui/cards/hearts-J.png" alt="红桃J" class="mini-card" loading="lazy" decoding="async"></span></div>
+      </div>
+      <span class="table-note">对手只显示余牌张数</span>
+    </div>
+    <div class="hand"><div class="hand-row" role="group" aria-label="本座位手牌" data-count="5"><span class="face" data-rank="spades-5"><img src="../../assets/ui/cards/spades-5.png" alt="黑桃5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-7"><img src="../../assets/ui/cards/clubs-7.png" alt="梅花7" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-8"><img src="../../assets/ui/cards/hearts-8.png" alt="红桃8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-Q"><img src="../../assets/ui/cards/diamonds-Q.png" alt="方块Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-2"><img src="../../assets/ui/cards/spades-2.png" alt="黑桃2" class="mini-card" loading="lazy" decoding="async"></span></div></div>
+    <div class="action-row"><span class="action">出牌</span></div>
+  </div>
+  <figcaption>请检查两队徽记在四个位置是否容易区分。虚线围合队友牌区。</figcaption>
+  </figure>
+  <div class="feedback-note" aria-label="接风独立状态样例">
+    <strong>接风 · 轮到你领出</strong>
+    <p>青龙队 2 号已出完，接风时由同队 0 号领出。</p>
+  </div>
+</section>
+<section id="four" aria-labelledby="four-heading">
+  <h2 id="four-heading">四人两副牌</h2>
+  <p class="intro">108 张牌，1 名地主和 3 名农民。此处示范地主拿到 8 张底牌后，33 张手牌分两行显示。</p>
+  <figure>
+  <div class="board">
+    <div class="seat top " data-seat="2" data-cards-left="25" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/hulu/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>2 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>25 张</span></span>
+
+  </div>
+</div>
+    <div class="seat left " data-seat="1" data-cards-left="25" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/taohua/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>1 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>25 张</span></span>
+
+  </div>
+</div>
+    <div class="seat right " data-seat="3" data-cards-left="25" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/daotong/costumes/festival.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>3 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>25 张</span></span>
+
+  </div>
+</div>
+    <div class="seat self " data-seat="0" data-cards-left="33" data-role="地主">
+  <span class="portrait"><img src="../../assets/characters/daotong/expressions/smile.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>0 号 · 你</strong><span class="badge landlord"><img src="../../assets/ui/cards-source/landlord.png" alt="" loading="lazy" decoding="async"><span>地主</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>33 张</span></span>
+
+  </div>
+</div>
+    <div class="center">
+      <strong class="center-title">已亮出 8 张底牌</strong>
+      <div class="cards bottom" role="group" aria-label="八张公开底牌" data-count="8"><span class="face" data-rank="clubs-3"><img src="../../assets/ui/cards/clubs-3.png" alt="梅花3" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-4"><img src="../../assets/ui/cards/spades-4.png" alt="黑桃4" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-5"><img src="../../assets/ui/cards/diamonds-5.png" alt="方块5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-8"><img src="../../assets/ui/cards/clubs-8.png" alt="梅花8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-J"><img src="../../assets/ui/cards/hearts-J.png" alt="红桃J" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-Q"><img src="../../assets/ui/cards/diamonds-Q.png" alt="方块Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-A"><img src="../../assets/ui/cards/spades-A.png" alt="黑桃A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-big"><img src="../../assets/ui/cards/joker-big.png" alt="大王" class="mini-card" loading="lazy" decoding="async"></span></div>
+      <span class="table-note">这 8 张牌已并入地主手牌</span>
+    </div>
+    <div class="hand">
+      <div class="hand-row dense" role="group" aria-label="地主手牌上行 17 张" data-count="17"><span class="face" data-rank="clubs-3"><img src="../../assets/ui/cards/clubs-3.png" alt="梅花3" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-3"><img src="../../assets/ui/cards/diamonds-3.png" alt="方块3" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-3"><img src="../../assets/ui/cards/hearts-3.png" alt="红桃3" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-4"><img src="../../assets/ui/cards/clubs-4.png" alt="梅花4" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-4"><img src="../../assets/ui/cards/spades-4.png" alt="黑桃4" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-5"><img src="../../assets/ui/cards/clubs-5.png" alt="梅花5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-5"><img src="../../assets/ui/cards/diamonds-5.png" alt="方块5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-5"><img src="../../assets/ui/cards/spades-5.png" alt="黑桃5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-6"><img src="../../assets/ui/cards/hearts-6.png" alt="红桃6" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-6"><img src="../../assets/ui/cards/spades-6.png" alt="黑桃6" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-7"><img src="../../assets/ui/cards/clubs-7.png" alt="梅花7" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-7"><img src="../../assets/ui/cards/hearts-7.png" alt="红桃7" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-8"><img src="../../assets/ui/cards/clubs-8.png" alt="梅花8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-8"><img src="../../assets/ui/cards/diamonds-8.png" alt="方块8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-8"><img src="../../assets/ui/cards/spades-8.png" alt="黑桃8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-9"><img src="../../assets/ui/cards/hearts-9.png" alt="红桃9" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-9"><img src="../../assets/ui/cards/spades-9.png" alt="黑桃9" class="mini-card" loading="lazy" decoding="async"></span></div>
+      <div class="hand-row dense" role="group" aria-label="地主手牌下行 16 张" data-count="16"><span class="face" data-rank="clubs-10"><img src="../../assets/ui/cards/clubs-10.png" alt="梅花10" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-10"><img src="../../assets/ui/cards/spades-10.png" alt="黑桃10" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-J"><img src="../../assets/ui/cards/hearts-J.png" alt="红桃J" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-J"><img src="../../assets/ui/cards/spades-J.png" alt="黑桃J" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-Q"><img src="../../assets/ui/cards/clubs-Q.png" alt="梅花Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-Q"><img src="../../assets/ui/cards/clubs-Q.png" alt="梅花Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-Q"><img src="../../assets/ui/cards/diamonds-Q.png" alt="方块Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-K"><img src="../../assets/ui/cards/clubs-K.png" alt="梅花K" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-K"><img src="../../assets/ui/cards/hearts-K.png" alt="红桃K" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-A"><img src="../../assets/ui/cards/clubs-A.png" alt="梅花A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-A"><img src="../../assets/ui/cards/diamonds-A.png" alt="方块A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-A"><img src="../../assets/ui/cards/spades-A.png" alt="黑桃A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-2"><img src="../../assets/ui/cards/clubs-2.png" alt="梅花2" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-2"><img src="../../assets/ui/cards/spades-2.png" alt="黑桃2" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-small"><img src="../../assets/ui/cards/joker-small.png" alt="小王" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-big"><img src="../../assets/ui/cards/joker-big.png" alt="大王" class="mini-card" loading="lazy" decoding="async"></span></div>
+    </div>
+    <div class="action-row"><span class="action">出牌</span></div>
+  </div>
+  <figcaption>请检查八张公开底牌与双行手牌有没有互相遮挡，以及最后一张王能否完整辨认。</figcaption>
+  </figure>
+</section>
+<section id="swap" aria-labelledby="swap-heading">
+  <h2 id="swap-heading">疯狂换三张</h2>
+  <p class="intro">发牌后每席选 3 张，确认后顺时针互换。手牌区突出已选牌，桌面明示目标座位。</p>
+  <figure>
+  <div class="board hand-compact">
+    <div class="seat left " data-seat="1" data-cards-left="17">
+  <span class="portrait"><img src="../../assets/characters/taohua/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>1 号 · 接收</strong>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>17 张</span></span>
+    <span class="seat-status">下家</span>
+  </div>
+</div>
+    <div class="seat right " data-seat="2" data-cards-left="17">
+  <span class="portrait"><img src="../../assets/characters/hulu/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>2 号</strong>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>17 张</span></span>
+    <span class="seat-status">等待选牌</span>
+  </div>
+</div>
+    <div class="seat self " data-seat="0" data-cards-left="17">
+  <span class="portrait"><img src="../../assets/characters/daotong/expressions/smile.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>0 号 · 你</strong>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>17 张</span></span>
+
+  </div>
+</div>
+    <div class="center">
+      <strong class="center-title">已选 3 / 3</strong>
+      <span class="table-note">顺时针换牌　0 号 → 1 号 → 2 号 → 0 号</span>
+      <span class="table-note">你交给左侧的 1 号</span>
+    </div>
+    <div class="hand"><div class="hand-row" role="group" aria-label="八张手牌抽样，其中前三张待换" data-count="8"><span class="face picked" data-rank="diamonds-3" data-selected="true"><img src="../../assets/ui/cards/diamonds-3.png" alt="方块3" class="mini-card" loading="lazy" decoding="async"><span class="pick-tag" aria-hidden="true">换</span></span><span class="face picked" data-rank="clubs-4" data-selected="true"><img src="../../assets/ui/cards/clubs-4.png" alt="梅花4" class="mini-card" loading="lazy" decoding="async"><span class="pick-tag" aria-hidden="true">换</span></span><span class="face picked" data-rank="diamonds-6" data-selected="true"><img src="../../assets/ui/cards/diamonds-6.png" alt="方块6" class="mini-card" loading="lazy" decoding="async"><span class="pick-tag" aria-hidden="true">换</span></span><span class="face" data-rank="hearts-7"><img src="../../assets/ui/cards/hearts-7.png" alt="红桃7" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-9"><img src="../../assets/ui/cards/spades-9.png" alt="黑桃9" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-10"><img src="../../assets/ui/cards/clubs-10.png" alt="梅花10" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-Q"><img src="../../assets/ui/cards/diamonds-Q.png" alt="方块Q" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-A"><img src="../../assets/ui/cards/spades-A.png" alt="黑桃A" class="mini-card" loading="lazy" decoding="async"></span></div></div>
+    <div class="action-row"><span class="action">确认换牌</span></div>
+  </div>
+  <figcaption>请检查已选牌抬升与「换」标记是否清楚，以及顺时针去向能否一眼理解。</figcaption>
+  </figure>
+</section>
+<section id="duel" aria-labelledby="duel-heading">
+  <h2 id="duel-heading">二人极速让牌</h2>
+  <p class="intro">46 张牌，去掉 3 和 4。此处示范让 3 张时农民余 2 张，牌局已结束。</p>
+  <figure>
+  <div class="board">
+    <div class="seat top " data-seat="1" data-cards-left="2" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/taohua/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>1 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>2 张</span></span>
+
+  </div>
+</div>
+    <div class="seat self " data-seat="0" data-cards-left="7" data-role="地主">
+  <span class="portrait"><img src="../../assets/characters/daotong/expressions/smile.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>0 号 · 你</strong><span class="badge landlord"><img src="../../assets/ui/cards-source/landlord.png" alt="" loading="lazy" decoding="async"><span>地主</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>7 张</span></span>
+
+  </div>
+</div>
+    <div class="center">
+      <strong class="center-title">让牌 3 张</strong>
+      <span class="table-note">农民余 2 张 · 农民获胜</span>
+    </div>
+    <div class="hand"><div class="hand-row" role="group" aria-label="地主剩余七张手牌" data-count="7"><span class="face" data-rank="diamonds-5"><img src="../../assets/ui/cards/diamonds-5.png" alt="方块5" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-6"><img src="../../assets/ui/cards/hearts-6.png" alt="红桃6" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-9"><img src="../../assets/ui/cards/spades-9.png" alt="黑桃9" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-10"><img src="../../assets/ui/cards/clubs-10.png" alt="梅花10" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-K"><img src="../../assets/ui/cards/hearts-K.png" alt="红桃K" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-A"><img src="../../assets/ui/cards/spades-A.png" alt="黑桃A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-2"><img src="../../assets/ui/cards/diamonds-2.png" alt="方块2" class="mini-card" loading="lazy" decoding="async"></span></div></div>
+    <div class="action-row"><span class="action">查看结算</span></div>
+  </div>
+  <figcaption>请检查让牌数和余牌数的区分。下方另外展示对局仍在继续时的单报、双报提醒。</figcaption>
+  </figure>
+  <div class="warning-strip" aria-label="两个独立提醒样例">
+    <span class="badge "><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" loading="lazy" decoding="async"><span>报单 · 对手剩 1 张</span></span>
+    <span class="badge "><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" loading="lazy" decoding="async"><span>报双 · 对手剩 2 张</span></span>
+  </div>
+</section>
+<section id="laizi" aria-labelledby="laizi-heading">
+  <h2 id="laizi-heading">天地癞子</h2>
+  <p class="intro">发牌翻天癞，确认地主后翻地癞。此处示范天癞 7、地癞 K，两种点数共用金色「癞」角标。</p>
+  <figure>
+  <div class="board laizi-sample">
+    <div class="seat left " data-seat="1" data-cards-left="17" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/taohua/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>1 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>17 张</span></span>
+
+  </div>
+</div>
+    <div class="seat right " data-seat="2" data-cards-left="17" data-role="农民">
+  <span class="portrait"><img src="../../assets/characters/hulu/expressions/calm.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>2 号</strong><span class="badge farmer"><img src="../../assets/ui/cards-source/farmer.png" alt="" loading="lazy" decoding="async"><span>农民</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>17 张</span></span>
+
+  </div>
+</div>
+    <div class="seat self " data-seat="0" data-cards-left="20" data-role="地主">
+  <span class="portrait"><img src="../../assets/characters/daotong/expressions/smile.png" alt="" loading="lazy" decoding="async"></span>
+  <div class="seat-copy"><strong>0 号 · 你</strong><span class="badge landlord"><img src="../../assets/ui/cards-source/landlord.png" alt="" loading="lazy" decoding="async"><span>地主</span></span>
+    <span class="left-count"><img src="../../assets/ui/runtime-kit/icons/card-back-cny-v1.png" alt="" loading="lazy" decoding="async"><span>20 张</span></span>
+
+  </div>
+</div>
+    <div class="center">
+      <strong class="center-title">天癞 7　地癞 K</strong>
+      <span class="table-note">只在相应点数的手牌上叠加角标</span>
+    </div>
+    <div class="hand"><div class="hand-row" role="group" aria-label="七张手牌抽样，两个 7 和一个 K 为癞子" data-count="7"><span class="face" data-rank="diamonds-6"><img src="../../assets/ui/cards/diamonds-6.png" alt="方块6" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-7" data-laizi="true"><img src="../../assets/ui/cards/clubs-7.png" alt="梅花7" class="mini-card" loading="lazy" decoding="async"><span class="laizi" aria-label="癞子"><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="" loading="lazy" decoding="async"><b aria-hidden="true">癞</b></span></span><span class="face" data-rank="hearts-7" data-laizi="true"><img src="../../assets/ui/cards/hearts-7.png" alt="红桃7" class="mini-card" loading="lazy" decoding="async"><span class="laizi" aria-label="癞子"><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="" loading="lazy" decoding="async"><b aria-hidden="true">癞</b></span></span><span class="face" data-rank="spades-9"><img src="../../assets/ui/cards/spades-9.png" alt="黑桃9" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-K" data-laizi="true"><img src="../../assets/ui/cards/spades-K.png" alt="黑桃K" class="mini-card" loading="lazy" decoding="async"><span class="laizi" aria-label="癞子"><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="" loading="lazy" decoding="async"><b aria-hidden="true">癞</b></span></span><span class="face" data-rank="clubs-A"><img src="../../assets/ui/cards/clubs-A.png" alt="梅花A" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-small"><img src="../../assets/ui/cards/joker-small.png" alt="小王" class="mini-card" loading="lazy" decoding="async"></span></div></div>
+    <div class="action-row"><span class="action">提示</span><span class="action">出牌</span></div>
+  </div>
+  <figcaption>请检查金色底板与「癞」字是否清楚，且牌面左上点数、花色和小王保持可读。</figcaption>
+  </figure>
+</section>
+<section id="feedback" aria-labelledby="feedback-heading">
+  <h2 id="feedback-heading">牌局反馈</h2>
+  <p class="intro">四人桌的炸弹与四王、牌局中的反加倍，以及飞行表情分别检查。</p>
+  <div class="feedback-grid">
+    <article class="feedback-item">
+      <h3>4 至 8 张同点炸弹</h3>
+      <div class="cards" role="group" data-count="8" aria-label="八张 8 的出牌样例"><span class="face" data-rank="clubs-8"><img src="../../assets/ui/cards/clubs-8.png" alt="梅花8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-8"><img src="../../assets/ui/cards/diamonds-8.png" alt="方块8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-8"><img src="../../assets/ui/cards/hearts-8.png" alt="红桃8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-8"><img src="../../assets/ui/cards/spades-8.png" alt="黑桃8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="clubs-8"><img src="../../assets/ui/cards/clubs-8.png" alt="梅花8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="diamonds-8"><img src="../../assets/ui/cards/diamonds-8.png" alt="方块8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="hearts-8"><img src="../../assets/ui/cards/hearts-8.png" alt="红桃8" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="spades-8"><img src="../../assets/ui/cards/spades-8.png" alt="黑桃8" class="mini-card" loading="lazy" decoding="async"></span></div>
+      <p>示例为八张 8，同点牌沿用现有牌面。</p>
+    </article>
+    <article class="feedback-item">
+      <h3>四王天王炸</h3>
+      <div class="cards" role="group" data-count="4" aria-label="两张小王和两张大王"><span class="face" data-rank="joker-small"><img src="../../assets/ui/cards/joker-small.png" alt="小王" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-big"><img src="../../assets/ui/cards/joker-big.png" alt="大王" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-small"><img src="../../assets/ui/cards/joker-small.png" alt="小王" class="mini-card" loading="lazy" decoding="async"></span><span class="face" data-rank="joker-big"><img src="../../assets/ui/cards/joker-big.png" alt="大王" class="mini-card" loading="lazy" decoding="async"></span></div>
+      <p>天王炸 ×4。两张大王与两张小王，沿用各自牌面。</p>
+    </article>
+    <article class="feedback-item">
+      <h3>地主反加倍</h3>
+      <div class="feedback-emblem">
+        <img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="" loading="lazy" decoding="async">
+        <strong>反加倍 ×2</strong>
+      </div>
+      <p>倍率独立叠字。</p>
+    </article>
+    <article class="feedback-item">
+      <h3>飞行表情</h3>
+      <div class="flight">
+        <span>发出座位</span><span aria-hidden="true">· · ·</span>
+        <img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="招财元宝表情" loading="lazy" decoding="async">
+        <span aria-hidden="true">· · ·</span><span>目标座位</span>
+      </div>
+      <p>静态示范表情在座位间经过的位置。</p>
+    </article>
+
+    <article class="feedback-item">
+      <h3>经典翻底牌</h3>
+      <div class="cards" role="group" data-count="3" aria-label="红桃七、八、九">
+        <span class="face" data-rank="hearts-7"><img src="../../assets/ui/cards/hearts-7.png" alt="红桃7" class="mini-card" loading="lazy"></span>
+        <span class="face" data-rank="hearts-8"><img src="../../assets/ui/cards/hearts-8.png" alt="红桃8" class="mini-card" loading="lazy"></span>
+        <span class="face" data-rank="hearts-9"><img src="../../assets/ui/cards/hearts-9.png" alt="红桃9" class="mini-card" loading="lazy"></span>
+      </div>
+      <div class="variants"><b>同花顺 ×4</b></div>
+    </article>
+    <article class="feedback-item">
+      <h3>明牌阶段区分</h3>
+      <div class="feedback-emblem">
+        <img src="../../assets/ui/runtime-kit/icons/badge-openhand-small-v1.png" alt="" loading="lazy">
+        <span class="variants"><b>明牌开始 ×5</b><b>明牌抢攻 ×3</b><b>常规明牌 ×2</b></span>
+      </div>
+    </article>
+    <article class="feedback-item">
+      <h3>抢地主三阶段</h3>
+      <div class="variants"><b>叫地主</b><b>抢地主 ×2</b><b>原叫主反抢</b></div>
+    </article>
+    <article class="feedback-item">
+      <h3>队伍结算</h3>
+      <div class="feedback-emblem">
+        <img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="青龙" loading="lazy">
+        <span class="variants"><b>双游完胜 ×2</b></span>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="small-art" aria-labelledby="small-art-heading">
+  <h2 id="small-art-heading">新标识小尺寸对照</h2>
+  <p class="intro">两种底色统一展示 24 和 36 像素。请比较青龙和朱雀的轮廓，以及金角标上的「癞」字和警钟的清晰度。</p>
+  <div class="small-art-grid">
+    <article class="small-art-card">
+      <h3>手牌癞子金角标底</h3>
+      <div class="small-art-line" aria-label="浅底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="癞子角标" width="24" height="24" loading="lazy"><strong style="--glyph:11px" aria-hidden="true">癞</strong></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="癞子角标" width="36" height="36" loading="lazy"><strong style="--glyph:16px" aria-hidden="true">癞</strong></i>36 px</span></div><div class="small-art-line darker" aria-label="深底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="癞子角标" width="24" height="24" loading="lazy"><strong style="--glyph:11px" aria-hidden="true">癞</strong></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png" alt="癞子角标" width="36" height="36" loading="lazy"><strong style="--glyph:16px" aria-hidden="true">癞</strong></i>36 px</span></div>
+      <a href="../../assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.derivation.json">原图、逐图来源与导出</a>
+    </article>
+    <article class="small-art-card">
+      <h3>青龙身份徽记</h3>
+      <div class="small-art-line" aria-label="浅底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div><div class="small-art-line darker" aria-label="深底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div>
+      <a href="../../assets/ui/runtime-kit/icons/badge-team-qinglong-v1.derivation.json">原图、逐图来源与导出</a>
+    </article>
+    <article class="small-art-card">
+      <h3>朱雀身份徽记</h3>
+      <div class="small-art-line" aria-label="浅底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div><div class="small-art-line darker" aria-label="深底"><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div>
+      <a href="../../assets/ui/runtime-kit/icons/badge-team-zhuque-v1.derivation.json">原图、逐图来源与导出</a>
+    </article>
+    <article class="small-art-card">
+      <h3>报单、报双警钟</h3>
+      <div class="small-art-line" aria-label="浅底"><span><i><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div><div class="small-art-line darker" aria-label="深底"><span><i><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" width="24" height="24" loading="lazy"></i>24 px</span><span><i><img src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="" width="36" height="36" loading="lazy"></i>36 px</span></div>
+      <a href="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json">原图、逐图来源与导出</a>
+    </article>
+  </div>
+</section>
+<footer>
+  <p>场景和牌桌来自已有春节招财资源。四席用三个既有角色头像及道童节日装扮作摆位样例。</p>
+  <nav aria-label="其它审核资料">
+    <a href="../../docs/EXTENDED_MODE_ART_SCOPE_20261206.json">扩展玩法美术清单</a>
+    <a href="../review-cny-fortune-20261130/index.html">春节场景与牌桌审核</a>
+    <a href="../review-ui-six-20261204/index.html">玩法入口图标与逐图来源</a>
+    <a href="../review-current.html">返回美术审核</a>
+  </nav>
+</footer>
+</main>
+</body>
+</html>

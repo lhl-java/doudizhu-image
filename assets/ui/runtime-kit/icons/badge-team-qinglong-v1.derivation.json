@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-team-qinglong",
+  "label": "青龙身份徽记",
+  "usage": "2v2 的 0、2 号同队，用龙头轮廓与「青龙」并列识别。",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+  "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+  "sha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+  "width": 160,
+  "height": 160,
+  "mode": "RGBA",
+  "transparentPerimeterPx": 11,
+  "source": {
+    "file": "designs/ui/extended-table-20261206/badge-team-qinglong-v1.native.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/extended-table-20261206/badge-team-qinglong-v1.native.png",
+    "sha256": "c69b0293bb07db89555bc499be63936870e97d42de0fecf053f591e7cb5f1574",
+    "width": 1024,
+    "height": 1024,
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "receipt": "designs/ui/extended-table-20261206/badge-team-qinglong-v1.native.png.generation.json",
+    "receiptSha256": "b56128021d90858f9df95992ae8eec07051b2efa1ccd73f6fe17b450455b4595"
+  },
+  "generation": {
+    "prompt": "prompts/extended-table-20261206/badge-team-qinglong-v1.txt",
+    "promptSha256": "6a82edf2913a51e5eec5e14ae6fb23810897a8bc887e4639ca336590d51f2b17",
+    "generatedAt": "2026-12-06T06:25:09Z",
+    "apiKeyUsed": true,
+    "keySlot": 1,
+    "keyMask": "sk-proj-...crkA",
+    "modelRequested": "gpt-image-2.6-sunburst",
+    "qualityRequested": "max",
+    "modelDisclosedByResponse": null,
+    "qualityDisclosedByResponse": null,
+    "route": "openai_images_api",
+    "references": [
+      {
+        "file": "references/style/01-mail-event.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+        "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+        "purpose": "已确认邮件界面的暖金线、纸绢与克制高光"
+      },
+      {
+        "file": "references/style/team-ui-v2.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+        "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+        "purpose": "已确认组队界面的玉绿材质、圆形层级及剪影"
+      },
+      {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+        "purpose": "同批组队入口图的玉绿、金边和节庆手绘风格"
+      }
+    ]
+  },
+  "operations": [
+    {
+      "type": "alpha_extent_crop",
+      "threshold": 2,
+      "sourceMarginPx": 8,
+      "sourceRect": [
+        148,
+        145,
+        826,
+        861
+      ]
+    },
+    {
+      "type": "lanczos_fit",
+      "longestSidePx": 138
+    },
+    {
+      "type": "copy_straight_rgba",
+      "destinationRect": [
+        14,
+        11,
+        145,
+        149
+      ]
+    }
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "review": "preview/review-extended-table-20261206/index.html#team"
+}

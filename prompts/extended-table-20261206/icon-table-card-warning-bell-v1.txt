@@ -1,0 +1,5 @@
+Use case: stylized-concept
+Asset type: original single raster UI sprite, 春节道家 Q 版, 《道友请出牌》.
+Inputs in order: canonical project mail art for warm surfaces and economical gold lines; canonical project team art for shape hierarchy and outline legibility; one nearest same-game icon for relative scale and visual finish.
+One isolated transparent Q-style tabletop warning bell icon, used for both one-card and two-card remaining notices. A squat clear bell shape in mellow warm antique gold, with one dark lower lip and clearly visible central clapper, a broad simple dark-red cord loop and tiny jade bead above if needed. Overall silhouette is an old Daoist bronze handbell, readable at 24 px. Gentle natural shadows contained within the object, coherent with the rounded clock and reference materials. Mild urgency conveyed by the form and warm color, without strobe, rays, fragments, glowing halo, backdrop, impact spikes, playing cards, badges, lettering, digits, labels or watermark. Centered 1024 square, generous true transparent padding at all four edges.
+Output 1024 by 1024 RGBA PNG with real alpha.

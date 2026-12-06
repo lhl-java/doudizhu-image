@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>道友请出牌 · 扩展玩法美术审核</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --jade: #204b3d;
+      --deep-jade: #14382f;
+      --paper: #fbf2dc;
+      --gold: #b58b49;
+      --ink: #223f35;
+      --muted: #4f6459;
+      --focus: #8e352c;
+      font: 16px/1.55 "Microsoft YaHei", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background: #e7e6d6;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100%, 1120px); padding: 0 clamp(14px, 3vw, 36px) 36px; margin: 0 auto; }
+    h1, h2, h3, p, ul, ol { margin: 0; }
+    h1, h2 { font-family: "KaiTi", "STKaiti", "Kaiti SC", "Microsoft YaHei", serif; line-height: 1.2; }
+    h1 { font-size: clamp(28px, 5vw, 55px); }
+    h2 { font-size: clamp(24px, 3vw, 38px); }
+    h3 { font-size: clamp(16px, 2vw, 22px); line-height: 1.28; }
+    a { color: #265c4b; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+    .hero {
+      min-height: 278px;
+      display: grid;
+      align-content: end;
+      justify-items: start;
+      gap: 12px;
+      padding: clamp(14px, 4vw, 44px);
+      color: #fff4dc;
+      background:
+        linear-gradient(90deg, #14382ff7 4%, #14382fe6 38%, #14382f29 78%),
+        #35694f url("../../assets/scenes/courtyard-lobby-cny-v1.png") center / cover;
+      border: 1px solid var(--gold);
+      border-top: 0;
+      border-radius: 0 0 17px 17px;
+    }
+    .hero p { max-width: 44em; }
+    .hero a { color: #fff4dc; }
+    .hero a:focus-visible { outline-color: #fff4dc; }
+    nav { display: flex; flex-wrap: wrap; gap: 9px 22px; margin: 18px 0 32px; font-weight: 700; }
+    section { margin-block: 32px; scroll-margin-top: 16px; }
+    .section-head { display: flex; flex-wrap: wrap; gap: 5px 18px; align-items: baseline; margin-bottom: 11px; }
+    .section-head p { color: var(--muted); }
+    .modes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,270px),1fr)); gap: 9px; padding: 0; list-style: none; }
+    .mode {
+      min-width: 0;
+      min-height: 121px;
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border: 16px solid transparent;
+      border-image: url("../../assets/ui/runtime-kit/skins/item-normal.png") 64 fill stretch;
+      border-image-width: 1;
+    }
+    .mode img, .case-head img { object-fit: contain; display: block; }
+    .mode p { font-size: 14px; color: var(--muted); }
+    .mode .rank { font-size: 13px; color: #815b28; }
+    .puzzle, .rights { background: var(--paper); border: 1px solid #bd9d61; border-radius: 13px; padding: clamp(12px, 2.6vw, 26px); }
+    .puzzle { display: grid; grid-template-columns: minmax(165px,.8fr) minmax(0,1.6fr); gap: 22px; align-items: center; }
+    .puzzle-cover { display: grid; gap: 5px; justify-items: center; text-align: center; padding: 12px 8px; }
+    .puzzle-cover img { width: 145px; max-width: 100%; height: 145px; object-fit: contain; }
+    .puzzle-cover p, .puzzle-path p { color: var(--muted); }
+    .chapter-list, .actions { display: flex; flex-wrap: wrap; gap: 7px 17px; padding: 0; list-style: none; align-items: center; }
+    .chapter-list { margin-bottom: 10px; font-weight: 700; }
+    .stages {
+      display: grid;
+      grid-template-columns: repeat(10, minmax(28px, 1fr));
+      list-style: none;
+      gap: 4px;
+      padding: 0;
+    }
+    .stages li {
+      min-height: 35px;
+      display: grid;
+      place-items: center;
+      padding: 2px;
+      border: 1px solid #ad9973;
+      border-radius: 4px;
+      background: #fffaed;
+      font-variant-numeric: tabular-nums;
+    }
+    .stages .current { color: #fff6df; background: var(--jade); border-color: var(--gold); font-weight: 700; }
+    .actions { margin-top: 12px; }
+    .control {
+      display: inline-grid;
+      place-items: center;
+      min-width: 102px;
+      min-height: 39px;
+      padding: 2px 13px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff7e1;
+      background: var(--jade) url("../../assets/ui/controls/primary-normal.png") center / 100% 100%;
+      border-radius: 8px;
+      text-shadow: 0 1px 2px var(--deep-jade);
+    }
+    .control.secondary {
+      color: var(--deep-jade);
+      background: #fbf2dc url("../../assets/ui/controls/secondary-normal.png") center / 100% 100%;
+      text-shadow: none;
+    }
+    .events { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,245px),1fr)); gap: 12px; }
+    .case { background: var(--deep-jade); color: #fff4dc; border-top: 2px solid var(--gold); padding: 13px 15px; border-radius: 4px 4px 9px 9px; }
+    .case-head { display: flex; align-items: center; gap: 11px; margin-bottom: 10px; min-height: 61px; }
+    .case-head img { width: 58px; height: 58px; flex: none; }
+    .case ol { padding-left: 1.35em; }
+    .case p { color: #e8eadf; }
+    .case .jj-states { display: grid; gap: 5px; list-style: none; padding: 0; }
+    .jj-states li { display: grid; grid-template-columns: 3em 1fr; gap: 6px; border-top: 1px solid #587769; padding-top: 5px; }
+    .jj-states strong { color: #ffdb9b; }
+    .case .multipliers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 7px 0;
+      list-style: none;
+      padding: 0;
+    }
+    .multipliers li { color: #213b31; background: #fae6b8; padding: 1px 7px; border-radius: 3px; }
+    .rights { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 14px; }
+    .rights article { display: grid; grid-template-columns: 79px 1fr; gap: 13px; align-items: start; }
+    .rights img { width: 79px; height: 79px; object-fit: contain; }
+    .rights p { margin: 4px 0; color: var(--muted); }
+    .status { display: inline-block; border: 1px solid #a18c59; border-radius: 4px; padding: 1px 7px; color: #36574a; font-weight: 700; }
+    footer { display: flex; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid #a89e77; gap: 7px 21px; }
+    @media (max-width: 700px) {
+      .puzzle { grid-template-columns: 1fr; gap: 7px; }
+      .puzzle-cover { grid-template-columns: 79px 1fr; text-align: left; justify-items: start; gap: 8px; }
+      .puzzle-cover img { width: 79px; height: 79px; }
+    }
+    @media (max-width: 435px) { .stages { grid-template-columns: repeat(5, minmax(28px, 1fr)); } }
+  </style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <a href="../review-current.html">返回美术审核</a>
+    <h1>道友请出牌 · 扩展玩法审核</h1>
+    <p>查看现有图标在新场次、残局、赛事和权益入口的离线摆位。请核对图案辨识、状态文字和控件留白。</p>
+  </header>
+  <nav aria-label="本页审核内容">
+    <a href="#modes">场次入口</a>
+    <a href="#puzzle">道门残局塔</a>
+    <a href="#tournaments">赛事</a>
+    <a href="#benefits">游历与权益</a>
+  </nav>
+  <section id="modes" aria-labelledby="modes-title">
+    <div class="section-head"><h2 id="modes-title">场次入口</h2><p>第 3 至 11 档</p></div>
+    <ul class="modes">
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/rank.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 3 档</p><h3>紫霄排位</h3><p>八阶道境与连胜排行</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 4 档</p><h3>天劫不洗牌</h3><p>聚簇发牌与高频炸弹</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 5 档</p><h3>仙符单癞子</h3><p>定地主后翻出一张癞子</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 6 档</p><h3>天地双癞子</h3><p>发牌翻天癞，定地主翻地癞</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 7 档</p><h3>欢乐抢地主</h3><p>叫主、抢主、原叫主反抢</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 8 档</p><h3>二人极速让牌</h3><p>两座对决，每次抢主让牌加一</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 9 档</p><h3>疯狂换三张</h3><p>发牌后选三张，顺时针交换</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 10 档</p><h3>2v2 组队开黑</h3><p>青龙队对朱雀队，队友接风</p></div>
+      </li>
+      <li class="mode">
+        <img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="" width="84" height="84" loading="lazy">
+        <div><p class="rank">第 11 档</p><h3>四人两副牌</h3><p>一地主对三农民，地主双行手牌</p></div>
+      </li>
+    </ul>
+  </section>
+  <section id="puzzle" aria-labelledby="puzzle-title">
+    <div class="puzzle">
+      <div class="puzzle-cover">
+        <img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="" width="145" height="145" loading="lazy">
+        <div><h2 id="puzzle-title">道门残局塔</h2><p>20 关与首通奖励</p></div>
+      </div>
+      <div class="puzzle-path">
+        <ul class="chapter-list" aria-label="四阶难度"><li>初窥</li><li>精妙</li><li>宗师</li><li>仙尊</li></ul>
+        <ol class="stages" aria-label="20 个关卡的摆位样例">
+          <li class="current" aria-current="step" aria-label="第 1 关">1</li>
+          <li aria-label="第 2 关">2</li>
+          <li aria-label="第 3 关">3</li>
+          <li aria-label="第 4 关">4</li>
+          <li aria-label="第 5 关">5</li>
+          <li aria-label="第 6 关">6</li>
+          <li aria-label="第 7 关">7</li>
+          <li aria-label="第 8 关">8</li>
+          <li aria-label="第 9 关">9</li>
+          <li aria-label="第 10 关">10</li>
+          <li aria-label="第 11 关">11</li>
+          <li aria-label="第 12 关">12</li>
+          <li aria-label="第 13 关">13</li>
+          <li aria-label="第 14 关">14</li>
+          <li aria-label="第 15 关">15</li>
+          <li aria-label="第 16 关">16</li>
+          <li aria-label="第 17 关">17</li>
+          <li aria-label="第 18 关">18</li>
+          <li aria-label="第 19 关">19</li>
+          <li aria-label="第 20 关">20</li>
+        </ol>
+        <div class="actions" aria-label="挑战操作摆位">
+          <span class="control">悔牌一步</span><span class="control secondary">重来</span><p>悔牌免费，可重复使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="tournaments" aria-labelledby="tournaments-title">
+    <div class="section-head"><h2 id="tournaments-title">赛事</h2><p>三种赛制对照</p></div>
+    <div class="events">
+      <article class="case">
+        <div class="case-head">
+          <img src="../../assets/ui/runtime-kit/icons/tournament.png" alt="" width="58" height="58" loading="lazy">
+          <h3>仙门大奖赛</h3>
+        </div>
+        <ol><li>初赛 · 1 倍</li><li>复赛 · 2 倍</li><li>决赛 · 4 倍</li></ol>
+      </article>
+      <article class="case">
+        <div class="case-head">
+          <img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="58" height="58" loading="lazy">
+          <h3>五关翻倍闯关赛</h3>
+        </div>
+        <ol class="multipliers" aria-label="第 1 至 5 关的倍数">
+          <li>1 倍</li><li>2 倍</li><li>4 倍</li><li>8 倍</li><li>16 倍</li>
+        </ol>
+        <p>晋级后可续战或领取已得奖励。</p>
+      </article>
+      <article class="case">
+        <div class="case-head">
+          <img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="" width="58" height="58" loading="lazy">
+          <h3>JJ 杯赛</h3>
+        </div>
+        <ol class="jj-states" aria-label="JJ 杯赛三个阶段的摆位样例">
+          <li><strong>报名</strong><span>满人即可开赛</span></li>
+          <li><strong>初赛</strong><span>打立出局，显示动态淘汰线</span></li>
+          <li><strong>决赛</strong><span>三强轮庄，打满三副</span></li>
+        </ol>
+        <p>奖杯沿用已收录的候选图。</p>
+      </article>
+    </div>
+  </section>
+  <section id="benefits" aria-labelledby="benefits-title">
+    <div class="section-head"><h2 id="benefits-title">游历与权益</h2><p>状态摆位样例</p></div>
+    <div class="rights">
+      <article>
+        <img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="79" height="79" loading="lazy">
+        <div><h3>游历通行证</h3><p>游历进度长期保留，可解锁外观。</p><span class="status">外观待领取</span></div>
+      </article>
+      <article>
+        <img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="79" height="79" loading="lazy">
+        <div><h3>永久免广告特权卡</h3><p>权益启用后，可直接领取原激励视频奖励。</p><span class="status">已启用</span></div>
+      </article>
+    </div>
+  </section>
+  <footer>
+    <a href="../../docs/EXTENDED_MODE_ART_SCOPE_20261206.json">摆位和素材清单</a>
+    <a href="../review-ui-six-20261204/index.html">图标与来源审核</a>
+  </footer>
+</main>
+</body>
+</html>

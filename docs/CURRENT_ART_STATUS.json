@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:13:02.998046+00:00",
+  "updatedAt": "2026-12-06T06:27:35.118312+00:00",
   "userFacingDate": "2026-12-06",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
@@ -63,9 +63,9 @@
     "recoveredNativePngs": 14
   },
   "changes": [
-    "恢复 14 张原生 PNG 与逐字原提示词，逐图绑定成功调用、实际附件路径与导出链。",
-    "历史导出 14 项逐图重演，PNG SHA-256 全部一致。六张导出新增每边 3 像素透明留白。",
-    "补画普通不洗牌独立图标，并在离线审核页中比较普通不洗牌、两种癞子、经典和天劫场。"
+    "对照总控扩展玩法清单，补齐癞子角标底、两队队徽和剩牌警钟。",
+    "新增四席牌桌与扩展入口离线审核；复用现有牌面、角色、通用控件、11档玩法资源和赛事道具。",
+    "恢复批次的邮件、组队参考均比对到 11 月 23 日采用报告及同字节原版本。"
   ],
   "staticReports": [
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
@@ -79,8 +79,9 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
+    "审核扩展玩法的两套摆位、四张新增图以及旧图的小尺寸对照。",
+    "两张风格参考已用 11 月 23 日采用报告和归档图确认源版本，历史 API 回执未保留逐次上传载荷。",
     "审核普通不洗牌、两种癞子和天劫场图区分，以及六张透明留边修正版的小尺寸效果。",
-    "两张主参考保留实际历史绝对路径及同一位置的现存文件，仍缺当次附件的独立字节存档。",
     "用户审核春节招财候选的节庆构图、牌面留白、小尺寸辨识与无字板叠字布局。",
     "用户审核新增 18 项美术的画风、文字、服帖度、段位递进及缩小后的辨识度。",
     "用户审核 2026-11-28 整套画面与动作：60 界面、223 状态、两种横屏比例及动画。"
@@ -1072,7 +1073,9 @@
       "recoveredPrompts": 14,
       "recoveredHistoricalAttachmentPaths": 3,
       "contemporaneousReferenceImagesAvailable": 1,
-      "referenceBytesWithoutContemporaneousCopy": 2
+      "referenceBytesWithoutContemporaneousCopy": 2,
+      "preInvocationStyleReferenceCopiesVerified": 2,
+      "perInvocationUploadPayloadHashesAvailable": 0
     }
   },
   "fullArtReviewPage": "preview/review-20261128/index.html",
@@ -1537,6 +1540,16 @@
     "review": "preview/review-ui-gaps-20261206/index.html",
     "newCandidate": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
     "newApiImageRequests": 1,
+    "userArtApproval": false,
+    "published": false
+  },
+  "latestExtendedModeArt": {
+    "scopeReport": "docs/EXTENDED_MODE_ART_SCOPE_20261206.json",
+    "candidateArt": "assets/ui/runtime-kit/extended-table-20261206.json",
+    "tableReview": "preview/review-extended-table-20261206/index.html",
+    "lobbyReview": "preview/review-extended-lobby-20261206/index.html",
+    "newArt": 4,
+    "candidateAtlasFrames": 4,
     "userArtApproval": false,
     "published": false
   }

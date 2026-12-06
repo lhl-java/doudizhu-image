@@ -52,6 +52,10 @@ section { padding: 22px 0; border-bottom: 1px solid var(--rule); scroll-margin: 
 .links, .note { font-size: 14px; }
 .note { color: var(--muted); }
 footer { margin-top: 18px; }
+
+.edge-size-review { display: grid; gap: 5px; margin-top: 8px; }
+.edge-size-line { display: grid; grid-template-columns: 32px repeat(4, minmax(36px, 1fr)); gap: 4px; min-height: 46px; padding: 4px; align-items: center; justify-items: center; border-radius: 5px; font-size: 11px; }
+.edge-size-line img { object-fit: contain; }
 </style>
 </head>
 <body>
@@ -60,7 +64,7 @@ footer { margin-top: 18px; }
 <p>候选批次 · 2026-12-04 · 待目验</p>
 <h1>道友请出牌 · UI 图标审核</h1>
 <p>请审核这一批 14 张道家 Q 版春节图标。先对照浅纸绢与深玉绿两种底色，再检查 24、36 像素下不同玩法和权益是否容易分辨。</p>
-<p>已找回 14 张原生 PNG、原提示词与实际参考路径。六张 v2 独立图补了透明留边，卡片内可对照 v1 和 v2。两张风格参考保留同路径现存的文件副本，当次附件字节仍无同时期副本对照。</p>
+<p>已找回 14 张原生 PNG、原提示词与实际参考路径。六张 v2 独立图补了透明留边，卡片内可对照 v1 和 v2。两张风格参考的现存原路径文件与 11 月 23 日采用版本及归档副本同字节。历史回执未保存逐次上传载荷。</p>
 <div class="links"><a href="../review-current.html">返回美术审核入口</a>
   <a href="../../assets/ui/runtime-kit/ui-six-additions-20261204.json">12 月 4 日候选清单</a>
   <a href="../../docs/UI_SIX_PROVENANCE_20261206.json">原图、提示词与参考证据</a>
@@ -202,6 +206,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
     <article class="card" id="icon-mode-four-player">
@@ -233,6 +243,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
   </div>
@@ -331,6 +347,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
   </div>
@@ -367,6 +389,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
   </div>
@@ -403,6 +431,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
   </div>
@@ -439,6 +473,12 @@ footer { margin-top: 18px; }
           <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
         </figure>
         <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json">派生记录</a></p>
+        <div class="edge-size-review" aria-label="修前修后在实际小尺寸上的比较">
+          <div class="edge-size-line light" aria-label="浅底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line light" aria-label="浅底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v1"><span>v1</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+          <div class="edge-size-line dark" aria-label="深底 v2"><span>v2</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="" width="24" height="24" loading="lazy"><span>24 px</span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="" width="36" height="36" loading="lazy"><span>36 px</span></div>
+        </div>
       </details>
     </article>
   </div>

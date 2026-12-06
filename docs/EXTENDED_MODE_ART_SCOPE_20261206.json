@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06T06:27:35.116814+00:00",
+  "localOnly": true,
+  "userArtApproval": false,
+  "status": "candidate_pending_user_review",
+  "parentScope": {
+    "gameplaySourceAbsolute": "F:/game/doudizhu/README.md",
+    "gameplaySourceSha256": "54397eacc81d93df201c32f21beee86a3c31d40912de9dd56a5abf8806cf0b6c",
+    "heading": "欢乐斗地主全玩法接入清单",
+    "baseArtContract": "docs/FULL_GAME_ART_CONTRACT.md",
+    "scope": "总控列明玩法的本地美术候选、摆位及重用核对。客户端品质、完整玩法与消费功能验收不在此项。"
+  },
+  "candidateArt": "assets/ui/runtime-kit/extended-table-20261206.json",
+  "candidateAssets": [
+    "badge-card-laizi-base",
+    "badge-team-qinglong",
+    "badge-team-zhuque",
+    "icon-table-card-warning-bell"
+  ],
+  "reviewPages": [
+    "preview/review-extended-table-20261206/index.html",
+    "preview/review-extended-lobby-20261206/index.html",
+    "preview/review-ui-gaps-20261206/index.html"
+  ],
+  "fileAndPixelResults": {
+    "generatedNativePngs": 4,
+    "candidateStandalonePngs": 4,
+    "packedAtlasFramesExactRgba": 4,
+    "candidateAtlasPages": 1,
+    "referenceInputsInEachInvocation": 3,
+    "sourceMatchesInPriorBatches": "docs/UI_SIX_PROVENANCE_20261206.json"
+  },
+  "coverage": [
+    {
+      "id": "classic",
+      "label": "经典新手／进阶场",
+      "coverage": "四种经典入口铺位、叫分、明牌及底牌倍率示例。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/classic.png",
+        "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png"
+      ],
+      "previews": [
+        "preview/review-ui-gaps-20261206/index.html",
+        "preview/review-extended-table-20261206/index.html#feedback"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "ranked",
+      "label": "紫霄排位场",
+      "coverage": "八阶道境徽章按已有段位美术使用。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+        "assets/ui/runtime-kit/icons/rank-tier-8-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-lobby-20261206/index.html#modes",
+        "preview/review-20261130/index.html"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "noshuffle",
+      "label": "通用不洗牌与天劫场",
+      "coverage": "通用入口与高炸弹场保留独立造型。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png"
+      ],
+      "previews": [
+        "preview/review-ui-gaps-20261206/index.html",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "laizi",
+      "label": "仙符单癞子与天地双癞子",
+      "coverage": "独立普通与天地入口图标。两类手牌共用金角标，以原生「癞」字确认点数。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#laizi",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "grab",
+      "label": "欢乐抢地主",
+      "coverage": "已有入口；叫、抢、原叫主反抢采用同款按钮和独立阶段文字。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#feedback",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "duel",
+      "label": "二人极速让牌",
+      "coverage": "两席、去 3 和 4 后共 46 张牌、让牌数及农民判胜提示共用现成牌面和容器。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#duel",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "swap",
+      "label": "疯狂换三张",
+      "coverage": "复用牌面、选中样式和按钮，另以文字说明顺时针方向。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#swap",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "team",
+      "label": "2v2 组队开黑",
+      "coverage": "用青龙／朱雀队徽区分对座。同队私密可见、接风和双游反馈使用已有牌面及牌桌。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+        "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#team",
+        "preview/review-extended-table-20261206/index.html#feedback",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "four",
+      "label": "四人两副牌",
+      "coverage": "四席、八底牌和地主 33 张分行复用现有牌面。一名地主和三名农民沿用既有身份图，四王用两张大王、两张小王。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#four",
+        "preview/review-extended-table-20261206/index.html#feedback",
+        "preview/review-extended-lobby-20261206/index.html#modes"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "tournament",
+      "label": "仙门大奖赛、五关翻倍、定局杯赛",
+      "coverage": "复用门票、奖杯和共享面板，分别展示逐轮夹层和决赛。定局杯赛按打立出局与三强三副轮庄示范。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png"
+      ],
+      "previews": [
+        "preview/review-extended-lobby-20261206/index.html#tournaments"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "table_feedback",
+      "label": "报单报双、反加倍与互动",
+      "coverage": "报单、报双共用新警钟。反加倍与空中元宝复用先前候选，倍数与状态文字单独叠放。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+        "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png"
+      ],
+      "previews": [
+        "preview/review-extended-table-20261206/index.html#duel",
+        "preview/review-extended-table-20261206/index.html#feedback"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "friends",
+      "label": "多模式好友房",
+      "coverage": "复用同套模式入口图标以及现成好友房皮肤与通用控件。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/friend-room.png",
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png"
+      ],
+      "previews": [
+        "preview/review-extended-lobby-20261206/index.html#modes",
+        "preview/review-20261128/index.html"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "puzzle",
+      "label": "道门残局塔、复盘和观战",
+      "coverage": "已有塔、回放、观战图。20 关分别标号，四阶单列，悔牌与重开用共享按钮。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+        "assets/ui/runtime-kit/icons/replay.png",
+        "assets/ui/runtime-kit/icons/icon-spectate-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-lobby-20261206/index.html#puzzle",
+        "preview/review-20261128/index.html"
+      ],
+      "status": "candidate_pending_user_review"
+    },
+    {
+      "id": "benefits",
+      "label": "游历通行证、永久免广告与共享桌面",
+      "coverage": "沿用通行证、权益图标和已归档的春节场景。权益说明为分层文字。",
+      "iconFiles": [
+        "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png"
+      ],
+      "previews": [
+        "preview/review-extended-lobby-20261206/index.html#benefits",
+        "preview/review-cny-fortune-20261130/index.html"
+      ],
+      "status": "candidate_pending_user_review"
+    }
+  ],
+  "visualReview": [
+    "四席头像、队徽与剩牌信息的间距，青龙与朱雀在深浅底和缩小时能否辨识。",
+    "双行 33 张牌与八底牌的数字、花色、覆盖顺序，队友可见区域、癞子角标及报单报双警钟。",
+    "档位入口、20 关残局塔、三套不同赛制及权益状态摆位。"
+  ],
+  "reviewLinkAndStateQA": {
+    "localFileTargetsByPage": {
+      "preview/review-current.html": 8,
+      "preview/review-extended-table-20261206/index.html": 65,
+      "preview/review-extended-lobby-20261206/index.html": 23,
+      "preview/review-ui-gaps-20261206/index.html": 22,
+      "preview/review-ui-six-20261204/index.html": 74
+    },
+    "fourPlayerBottomCards": 8,
+    "fourPlayerLandlordCards": 33,
+    "teamSeats": 4,
+    "swapSelectedCards": 3,
+    "markedSampleCards": 3,
+    "fourJokerCards": 4,
+    "lobbyTierEntries": 9,
+    "puzzleStages": 20,
+    "fixedIconDisplaySizes": [
+      24,
+      36
+    ],
+    "verifiedAssetRgba": 4,
+    "matchedPreInvocationStyleSources": 2,
+    "liveBrowserOrClientUsed": false
+  }
+}

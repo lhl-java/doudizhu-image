@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "batch": "extended-table-20261206",
+  "updatedAt": "2026-12-06T06:25:47.331113+00:00",
+  "userArtApproval": false,
+  "status": "candidate_pending_user_review",
+  "review": "preview/review-extended-table-20261206/index.html",
+  "scopeReport": "docs/EXTENDED_MODE_ART_SCOPE_20261206.json",
+  "assets": [
+    {
+      "id": "badge-card-laizi-base",
+      "label": "手牌癞子金角标底",
+      "usage": "给命中癞子点数的手牌右上角加独立金色角标，叠加游戏文字「癞」。",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "width": 112,
+      "height": 112,
+      "review": "preview/review-extended-table-20261206/index.html#laizi",
+      "record": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.derivation.json",
+      "native": "designs/ui/extended-table-20261206/badge-card-laizi-base-v1.native.png",
+      "prompt": "prompts/extended-table-20261206/badge-card-laizi-base-v1.txt",
+      "receipt": "designs/ui/extended-table-20261206/badge-card-laizi-base-v1.native.png.generation.json"
+    },
+    {
+      "id": "badge-team-qinglong",
+      "label": "青龙身份徽记",
+      "usage": "2v2 的 0、2 号同队，用龙头轮廓与「青龙」并列识别。",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "sha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+      "width": 160,
+      "height": 160,
+      "review": "preview/review-extended-table-20261206/index.html#team",
+      "record": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.derivation.json",
+      "native": "designs/ui/extended-table-20261206/badge-team-qinglong-v1.native.png",
+      "prompt": "prompts/extended-table-20261206/badge-team-qinglong-v1.txt",
+      "receipt": "designs/ui/extended-table-20261206/badge-team-qinglong-v1.native.png.generation.json"
+    },
+    {
+      "id": "badge-team-zhuque",
+      "label": "朱雀身份徽记",
+      "usage": "2v2 的 1、3 号同队，用朱雀鸟冠轮廓与「朱雀」并列识别。",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "sha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+      "width": 160,
+      "height": 160,
+      "review": "preview/review-extended-table-20261206/index.html#team",
+      "record": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.derivation.json",
+      "native": "designs/ui/extended-table-20261206/badge-team-zhuque-v1.native.png",
+      "prompt": "prompts/extended-table-20261206/badge-team-zhuque-v1.txt",
+      "receipt": "designs/ui/extended-table-20261206/badge-team-zhuque-v1.native.png.generation.json"
+    },
+    {
+      "id": "icon-table-card-warning-bell",
+      "label": "报单、报双警钟",
+      "usage": "在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "width": 160,
+      "height": 160,
+      "review": "preview/review-extended-table-20261206/index.html#duel",
+      "record": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "native": "designs/ui/extended-table-20261206/icon-table-card-warning-bell-v1.native.png",
+      "prompt": "prompts/extended-table-20261206/icon-table-card-warning-bell-v1.txt",
+      "receipt": "designs/ui/extended-table-20261206/icon-table-card-warning-bell-v1.native.png.generation.json"
+    }
+  ],
+  "atlas": {
+    "file": "assets/game/atlases/atlas-extended-table-20261206.png",
+    "sha256": "5cb5aacf1866ce93d971a5540b669d299311422baf8b9ebb70f069e519a0dbe7",
+    "width": 512,
+    "height": 512,
+    "scale": 1,
+    "gutter": 4,
+    "coordinateSystem": "top-left pixel [x, y, width, height]",
+    "frames": [
+      {
+        "id": "badge-card-laizi-base",
+        "source": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+        "sourceAbsolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+        "sourceSha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+        "rect": [
+          4,
+          4,
+          112,
+          112
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "purpose": "同批候选独立 PNG 以原尺寸拼入图集"
+      },
+      {
+        "id": "badge-team-qinglong",
+        "source": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+        "sourceAbsolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+        "sourceSha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+        "rect": [
+          180,
+          4,
+          160,
+          160
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "purpose": "同批候选独立 PNG 以原尺寸拼入图集"
+      },
+      {
+        "id": "badge-team-zhuque",
+        "source": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+        "sourceAbsolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+        "sourceSha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+        "rect": [
+          4,
+          180,
+          160,
+          160
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "purpose": "同批候选独立 PNG 以原尺寸拼入图集"
+      },
+      {
+        "id": "icon-table-card-warning-bell",
+        "source": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "sourceAbsolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "sourceSha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+        "rect": [
+          180,
+          180,
+          160,
+          160
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "purpose": "同批候选独立 PNG 以原尺寸拼入图集"
+      }
+    ],
+    "exactRgbaCopiesVerified": 4
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "E:\\work\\doudizhu-image\\references\\style\\01-mail-event.png",
+    "E:\\work\\doudizhu-image\\references\\style\\team-ui-v2.png",
+    "E:\\work\\doudizhu-image\\assets\\ui\\runtime-kit\\icons\\badge-openhand-small-v1.png"
+  ],
+  "output_path": "E:\\work\\doudizhu-image\\designs\\ui\\extended-table-20261206\\badge-card-laizi-base-v1.native.png",
+  "sha256": "58551916cb3a32fbaa6497ae8af61c3744e0999fbb162c97eac06e2d75b29f6e",
+  "bytes": 955652,
+  "created_utc": "2026-12-06T06:25:06Z",
+  "usage": {
+    "input_tokens": 3523,
+    "input_tokens_details": {
+      "image_tokens": 3192,
+      "text_tokens": 331
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 10547
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "badge-card-laizi-base",
+  "label": "手牌癞子金角标底",
+  "usage": "给命中癞子点数的手牌右上角加独立金色角标，叠加游戏文字「癞」。",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+  "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+  "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+  "width": 112,
+  "height": 112,
+  "mode": "RGBA",
+  "transparentPerimeterPx": 8,
+  "source": {
+    "file": "designs/ui/extended-table-20261206/badge-card-laizi-base-v1.native.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/extended-table-20261206/badge-card-laizi-base-v1.native.png",
+    "sha256": "58551916cb3a32fbaa6497ae8af61c3744e0999fbb162c97eac06e2d75b29f6e",
+    "width": 1024,
+    "height": 1024,
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "receipt": "designs/ui/extended-table-20261206/badge-card-laizi-base-v1.native.png.generation.json",
+    "receiptSha256": "871eab79d3b0d62ed3e8a6a897ba937c3ec4f37b172058f738f078dee9184788"
+  },
+  "generation": {
+    "prompt": "prompts/extended-table-20261206/badge-card-laizi-base-v1.txt",
+    "promptSha256": "bf413da5f372ea3902871cbda2b65b2b3db84194eccaeb70441dfc1ec33101ef",
+    "generatedAt": "2026-12-06T06:25:06Z",
+    "apiKeyUsed": true,
+    "keySlot": 1,
+    "keyMask": "sk-proj-...crkA",
+    "modelRequested": "gpt-image-2.6-sunburst",
+    "qualityRequested": "max",
+    "modelDisclosedByResponse": null,
+    "qualityDisclosedByResponse": null,
+    "route": "openai_images_api",
+    "references": [
+      {
+        "file": "references/style/01-mail-event.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+        "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+        "purpose": "已确认邮件界面的暖金线、纸绢与克制高光"
+      },
+      {
+        "file": "references/style/team-ui-v2.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+        "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+        "purpose": "已确认组队界面的玉绿材质、圆形层级及剪影"
+      },
+      {
+        "file": "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+        "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-openhand-small-v1.png",
+        "sha256": "f06a5a50a3490fa495cce58319cde5dfea46882fbfca5517d00512e5a358a66d",
+        "purpose": "已采用牌面状态小徽章的轮廓、金边和留白"
+      }
+    ]
+  },
+  "operations": [
+    {
+      "type": "alpha_extent_crop",
+      "threshold": 2,
+      "sourceMarginPx": 8,
+      "sourceRect": [
+        165,
+        157,
+        853,
+        850
+      ]
+    },
+    {
+      "type": "lanczos_fit",
+      "longestSidePx": 96
+    },
+    {
+      "type": "copy_straight_rgba",
+      "destinationRect": [
+        8,
+        8,
+        103,
+        104
+      ]
+    }
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "review": "preview/review-extended-table-20261206/index.html#laizi",
+  "typesetLabel": "癞",
+  "labelPlacement": "center, warm dark ink"
+}

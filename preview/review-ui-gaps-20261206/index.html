@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 经典玩法入口美术审核</title>
+<style>
+  :root {
+    color-scheme: light;
+    --night-jade: #102d28;
+    --jade: #20433a;
+    --ink: #1f3e34;
+    --paper: #fff9e9;
+    --gold: #b38c54;
+    --dark-gold: #e8bc79;
+    font: 17px/1.55 "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: var(--night-jade);
+    color: var(--paper);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 1380px; margin: auto; padding: clamp(16px, 4vw, 54px); }
+  h1, h2, h3, p { margin: 0; }
+  h1, h2, h3, .table-title { font-family: "STKaiti", "KaiTi", "Kaiti SC", "Microsoft YaHei", serif; font-weight: 700; }
+  h1 { margin: 14px 0 8px; font-size: clamp(29px, 4.6vw, 54px); line-height: 1.2; }
+  h2 { font-size: clamp(23px, 3vw, 32px); line-height: 1.25; }
+  h3 { font-size: clamp(18px, 2.2vw, 25px); line-height: 1.25; }
+  a { color: #ffe5b9; text-underline-offset: 4px; }
+  a:focus-visible { outline: 2px solid #fff3cb; outline-offset: 4px; }
+  header > p { max-width: 46em; color: #dfebdf; }
+  nav { display: flex; gap: 12px 24px; flex-wrap: wrap; font-size: 15px; margin: 18px 0 24px; }
+  .table {
+    background: #d5d9bc url("../../assets/scenes/courtyard-lobby-cny-v1.png") center / cover;
+    border: 1px solid var(--dark-gold);
+    border-radius: 22px;
+    padding: 22px clamp(10px, 4vw, 54px) clamp(12px, 4vw, 48px);
+  }
+  .table-title {
+    display: grid;
+    position: relative;
+    width: min(100%, 330px);
+    height: clamp(78px, 13vw, 116px);
+    place-items: center;
+    margin: 0 auto -12px;
+    z-index: 1;
+    isolation: isolate;
+    background: url("../../assets/ui/controls/title-primary.png") center / contain no-repeat;
+    color: #fff1c1;
+    font-size: clamp(24px, 3.3vw, 37px);
+    text-shadow: 0 2px 3px #0e2414;
+  }
+  .sheet {
+    color: var(--ink); background: #faf1dd;
+    border: 1px solid #928358; border-radius: 16px;
+    box-shadow: 0 0 0 3px #eddbab, inset 0 0 0 4px #fff7e7;
+    padding: 28px clamp(9px, 2vw, 26px) 15px;
+  }
+  .modes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(3px, 1vw, 14px); }
+  .mode {
+    position: relative;
+    min-width: 0;
+    border: clamp(12px, 2.6vw, 36px) solid transparent;
+    border-image: url("../../assets/ui/runtime-kit/skins/item-normal.png") 64 fill stretch;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 5px;
+    min-height: clamp(155px, 23vw, 275px);
+    padding: 2px 0 6px;
+    text-align: center;
+  }
+  .mode.selected { border-image-source: url("../../assets/ui/runtime-kit/skins/item-selected.png"); }
+  .mode.selected h3, .mode.selected > p { color: #fff9e5; text-shadow: 0 1px 2px #21483b; }
+  .mode .mode-art {
+    width: clamp(52px, 10vw, 144px);
+    height: clamp(52px, 10vw, 144px);
+    max-width: 100%;
+    object-fit: contain;
+  }
+  .mode .selected-mark {
+    position: absolute;
+    top: -6px; right: -6px;
+    width: clamp(16px, 2.5vw, 30px);
+    height: clamp(16px, 2.5vw, 30px);
+    object-fit: contain;
+  }
+  .mode > p { color: #435549; font-size: clamp(12px, 1.6vw, 16px); }
+  .mode > a { color: #244d41; font-size: 13px; }
+  .mode > a:focus-visible { outline-color: #17483c; }
+  .table-base {
+    margin: 7px 6px 0;
+    padding-top: 5px;
+    display: flex;
+    gap: 4px 20px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .table-base strong { color: #175143; }
+  .control {
+    display: inline-grid; place-items: center;
+    width: 146px; height: 57px;
+    background: url("../../assets/ui/controls/primary-normal.png") center / contain no-repeat;
+    color: #fff8db; font-weight: 700;
+    text-shadow: 0 1px 3px #173c2c;
+  }
+  .control.disabled {
+    background-image: url("../../assets/ui/controls/primary-disabled.png");
+    color: #243e37; text-shadow: none;
+  }
+  .section-note {
+    color: #d6e3d8;
+    margin-top: 12px;
+    font-size: 15px;
+  }
+  .state-samples {
+    display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr);
+    margin-top: 28px; padding-top: 23px;
+    gap: 25px; border-top: 1px solid #587668;
+  }
+  .sample { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+  .sample > p { color: #d6e3d8; }
+  .lock-stack { display: flex; align-items: center; gap: 6px 18px; flex-wrap: wrap; }
+  .lock-card {
+    display: grid; place-items: center; align-content: center;
+    width: 124px; min-height: 122px; gap: 1px;
+    background: url("../../assets/ui/runtime-kit/skins/item-locked.png") center / contain no-repeat;
+    color: #172e27; padding: 14px 7px;
+    font-size: 14px;
+  }
+  .lock-card img { width: 44px; height: 44px; object-fit: contain; opacity: .55; }
+  .rules-card {
+    aspect-ratio: 572 / 308;
+    width: min(100%, 400px);
+    display: grid; justify-items: center; align-content: center;
+    gap: 2px; padding: 24px 22px 9px;
+    background: url("../../assets/ui/runtime-kit/skins/dialog.png") center / contain no-repeat;
+    color: #263d34; text-align: center;
+  }
+  .rules-card p { font-size: 14px; line-height: 1.4; }
+  .rules-card .control { width: 105px; height: 45px; font-size: 14px; }
+  .context {
+    display: flex;
+    align-items: center;
+    margin-top: 20px; padding: 13px 0;
+    border-block: 1px solid #587668;
+    gap: 14px;
+  }
+  .context a:first-child { flex: none; display: grid; place-items: center; }
+  .context img { display: block; width: 60px; height: 60px; object-fit: contain; }
+  .context p { color: #d6e3d8; font-size: 15px; }
+  footer { margin-top: 22px; }
+  @media (max-width: 720px) {
+    .modes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .mode .mode-art { width: 74px; height: 74px; }
+    .state-samples { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../review-current.html">返回美术审核</a>
+    <h1>经典玩法入口美术审核</h1>
+    <p>离线摆位候选。请比较四个入口在同一尺寸下的辨识度，重点看通用不洗牌图标是否容易与经典及天劫场区分。</p>
+    <nav aria-label="审核资料">
+      <a href="../../designs/ui/core/03-classic-select-v1.png">原设计整图</a>
+      <a href="../../designs/ui/core/03-classic-select.states.json">选中、锁定和规则提示规范</a>
+      <a href="../review-ui-six-20261204/index.html">前批 14 张候选</a>
+      <a href="../../docs/FULL_GAME_ART_CHECK_20261206.json">整套美术核对</a>
+    </nav>
+  </header>
+  <section class="table" aria-labelledby="board-title">
+    <h2 class="table-title" id="board-title">经典模式</h2>
+    <div class="sheet">
+      <div class="modes">
+        <article class="mode selected">
+          <img class="selected-mark" src="../../assets/ui/runtime-kit/icons/check.png" alt="已选中">
+          <h3>经典</h3>
+          <img class="mode-art" src="../../assets/ui/runtime-kit/icons/classic.png" alt="">
+          <p>标准规则</p>
+        </article>
+        <article class="mode">
+          <h3>不洗牌</h3>
+          <img class="mode-art" src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="">
+          <p>牌型丰富</p>
+          <a href="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json">新增图标来源</a>
+        </article>
+        <article class="mode">
+          <h3>癞子</h3>
+          <img class="mode-art" src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="">
+          <p>百变组合</p>
+        </article>
+        <article class="mode">
+          <h3>天地癞子</h3>
+          <img class="mode-art" src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="">
+          <p>双癞玩法</p>
+        </article>
+      </div>
+      <div class="table-base">
+        <p>已选择 <strong>经典</strong></p>
+        <span class="control">选择场次</span>
+      </div>
+    </div>
+  </section>
+  <p class="section-note">四种玩法的名称和说明沿用原设计。图标摆位及下方状态样式均待目验。</p>
+  <section class="state-samples" aria-label="共享状态样例">
+    <article class="sample">
+      <h2>锁定状态</h2>
+      <p>示例为不洗牌入口暂未开放。</p>
+      <div class="lock-stack">
+        <div class="lock-card">
+          <img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png" alt="">
+          <strong>暂未开放</strong>
+        </div>
+        <span class="control disabled">选择场次</span>
+      </div>
+    </article>
+    <article class="sample">
+      <h2>规则提示</h2>
+      <div class="rules-card">
+        <h3>玩法规则</h3>
+        <p>3人对局，地主20张、农民各17张，地主先出。</p>
+        <span class="control">知道了</span>
+      </div>
+    </article>
+  </section>
+  <aside class="context" aria-label="场次图标对照">
+    <a href="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" aria-label="查看天劫不洗牌场原尺寸图"><img src="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png" alt=""></a>
+    <div>
+      <h3>天劫不洗牌场</h3>
+      <p>现有大厅第四档高炸弹场次专用图，供比较。</p>
+      <a href="../../assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json">场次图标来源</a>
+    </div>
+  </aside>
+  <footer><a href="../../assets/ui/runtime-kit/control-metrics.json">共享控件与贴图度量</a></footer>
+</main>
+</body>
+</html>

@@ -46,6 +46,9 @@ section { padding: 22px 0; border-bottom: 1px solid var(--rule); scroll-margin: 
 .sample-bin { min-height: 60px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; padding: 4px; }
 .sample-bin > span { display: flex; align-items: center; gap: 3px; font-size: 11px; }
 .sample-bin img { width: var(--size); height: var(--size); object-fit: contain; }
+.edge-comparison { margin: 8px 0; }
+.edge-comparison figcaption { font-size: 13px; }
+.edge-comparison .board { height: 94px; }
 .links, .note { font-size: 14px; }
 .note { color: var(--muted); }
 footer { margin-top: 18px; }
@@ -57,9 +60,11 @@ footer { margin-top: 18px; }
 <p>候选批次 · 2026-12-04 · 待目验</p>
 <h1>道友请出牌 · UI 图标审核</h1>
 <p>请审核这一批 14 张道家 Q 版春节图标。先对照浅纸绢与深玉绿两种底色，再检查 24、36 像素下不同玩法和权益是否容易分辨。</p>
-<p>六张导出图靠近边缘，请留意是否有裁切感。原始生成图、提示词和两张风格附件的原件仍缺证据。</p>
+<p>已找回 14 张原生 PNG、原提示词与实际参考路径。六张 v2 独立图补了透明留边，卡片内可对照 v1 和 v2。两张风格参考保留同路径现存的文件副本，当次附件字节仍无同时期副本对照。</p>
 <div class="links"><a href="../review-current.html">返回美术审核入口</a>
-  <a href="../../assets/ui/runtime-kit/ui-six-additions-20261204.json">逐图清单与参考记录</a>
+  <a href="../../assets/ui/runtime-kit/ui-six-additions-20261204.json">12 月 4 日候选清单</a>
+  <a href="../../docs/UI_SIX_PROVENANCE_20261206.json">原图、提示词与参考证据</a>
+  <a href="../../assets/ui/runtime-kit/ui-six-edge-repair-20261205.json">六张透明留边修正版</a>
   <a href="../../docs/UI_SIX_ADDITIONS_VALIDATION_20261204.json">文件与图集核验</a></div>
 <nav aria-label="按图标用途查看">
   <a href="#modes">玩法入口（7）</a>
@@ -90,7 +95,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png">导出 PNG · 256 × 253</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png">导出 PNG · 256 × 253</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-laizi-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-laizi.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-mode-tiandi-laizi">
       <h3>天地癞子</h3>
@@ -109,7 +114,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png">导出 PNG · 256 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png">导出 PNG · 256 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-tiandi-laizi-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-tiandi-laizi.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-mode-grab">
       <h3>抢地主</h3>
@@ -128,7 +133,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png">导出 PNG · 256 × 248</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png">导出 PNG · 256 × 248</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-grab-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-grab.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-mode-two-player">
       <h3>双人斗地主</h3>
@@ -147,7 +152,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png">导出 PNG · 253 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png">导出 PNG · 253 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-two-player-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-two-player.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-mode-swap-three">
       <h3>换三张</h3>
@@ -166,7 +171,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png">导出 PNG · 255 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png">导出 PNG · 255 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-swap-three-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-swap-three.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-mode-team-2v2">
       <h3>2v2 组队</h3>
@@ -186,7 +191,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-team-2v2-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-team-2v2.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
     <article class="card" id="icon-mode-four-player">
       <h3>四人斗地主</h3>
@@ -206,7 +222,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png">导出 PNG · 242 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png">导出 PNG · 242 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-mode-four-player-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-mode-four-player.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
   </div>
 </section>
@@ -230,7 +257,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-journey-pass-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-journey-pass.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-ad-free-card">
       <h3>永久免广告卡</h3>
@@ -249,7 +276,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png">导出 PNG · 244 × 242</a> <a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png">导出 PNG · 244 × 242</a> <a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-ad-free-card-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-ad-free-card.txt">原提示词</a></p>
     </article>
   </div>
 </section>
@@ -273,7 +300,7 @@ footer { margin-top: 18px; }
           <span><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
         </div>
       </div>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png">导出 PNG · 236 × 230</a> <a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png">导出 PNG · 236 × 230</a> <a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-tournament-ticket-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-tournament-ticket.txt">原提示词</a></p>
     </article>
     <article class="card" id="icon-jj-swiss-cup">
       <h3>瑞士轮奖杯</h3>
@@ -293,7 +320,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png">导出 PNG · 238 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png">导出 PNG · 238 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-jj-swiss-cup-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-jj-swiss-cup.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
   </div>
 </section>
@@ -318,7 +356,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png">导出 PNG · 244 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png">导出 PNG · 244 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-redouble-counter-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-redouble-counter.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
   </div>
 </section>
@@ -343,7 +392,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-emote-ingot-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-emote-ingot.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
   </div>
 </section>
@@ -368,7 +428,18 @@ footer { margin-top: 18px; }
         </div>
       </div>
       <p class="note">独立图有贴边像素，请查看外轮廓。</p>
-      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json">生成回执</a></p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json">生成回执</a> <a href="../../designs/ui/ui-six-recovered-20261204/icon-puzzle-tower-v1-native.png">原生 1024×1024 PNG</a> <a href="../../prompts/ui-six-recovered-20261204/icon-puzzle-tower.txt">原提示词</a></p>
+      <details class="edge-comparison">
+        <summary>查看透明留边前后</summary>
+        <figure class="edge-comparison">
+          <div class="boards">
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="v1 导出" loading="lazy"></div>
+            <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png" alt="v2 加透明留边" loading="lazy"></div>
+          </div>
+          <figcaption>左 v1，右 v2。每边新增 3 像素透明留白，图案原像素保留。</figcaption>
+        </figure>
+        <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png">v2 导出 PNG</a> <a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json">派生记录</a></p>
+      </details>
     </article>
   </div>
 </section>

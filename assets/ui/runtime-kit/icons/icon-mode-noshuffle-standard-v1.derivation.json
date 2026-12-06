@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-mode-noshuffle-standard",
+  "label": "通用不洗牌",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "usage": "经典玩法选择页的普通不洗牌入口。复用卡片、选中标、锁定态及独立文字层。",
+  "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+  "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+  "sha256": "c926cd820ea757e106d20809d56c08efcda77c9cbc37503710baa255ae3eed7c",
+  "width": 256,
+  "height": 256,
+  "pixelMode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "maxPerimeterAlpha": 0,
+  "derivedFrom": {
+    "file": "designs/ui/ui-gaps-20261206/icon-mode-noshuffle-standard-v1.native.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-gaps-20261206/icon-mode-noshuffle-standard-v1.native.png",
+    "sha256": "be1f239b809dfd3af6e8ff2b6e2ba5f1113b499f3d1eb96e943fce005508604c",
+    "width": 1024,
+    "height": 1024,
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "record": "designs/ui/ui-gaps-20261206/icon-mode-noshuffle-standard-v1.native.png.generation.json",
+    "recordSha256": "4c82bfa6426f37f4c2c3a6133ff2e8952ab1ae43df2deee59d8b27cd364c586f"
+  },
+  "operation": {
+    "meaningfulAlphaThreshold": 2,
+    "measuredBounds": [
+      83,
+      94,
+      907,
+      889
+    ],
+    "cropRect": [
+      75,
+      86,
+      915,
+      897
+    ],
+    "cropRule": "8 native pixels outside alpha > 2 bounds; crop preserves the raw source unchanged.",
+    "resize": "Lanczos, longest edge at most 220 pixels",
+    "outputRect": [
+      18,
+      22,
+      238,
+      234
+    ],
+    "paste": "copy all four channels straight onto transparent 256×256 canvas",
+    "rectangleCoordinates": "left, top, rightExclusive, bottomExclusive"
+  },
+  "generation": {
+    "generatedAt": "2026-12-06T05:07:39Z",
+    "route": "openai_images_api",
+    "apiKeyUsed": true,
+    "keySlot": 1,
+    "keyMask": "sk-proj-...crkA",
+    "modelRequested": "gpt-image-2.6-sunburst",
+    "qualityRequested": "max",
+    "modelDisclosedByResponse": null,
+    "qualityDisclosedByResponse": null,
+    "prompt": "prompts/ui-gaps-20261206/icon-mode-noshuffle-standard-v1.txt",
+    "promptSha256": "d68537cd0996ed0511454e51414eaa4912a8c42481ea5daee36d6b5ac9ecb975",
+    "references": [
+      {
+        "file": "references/style/01-mail-event.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+        "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+        "purpose": "道家 Q 版的玉绿、象牙纸绢和暖金手绘材质"
+      },
+      {
+        "file": "references/style/team-ui-v2.png",
+        "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+        "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+        "purpose": "圆润形状、控件层级和克制金饰"
+      },
+      {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+        "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+        "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+        "purpose": "同项目天劫场图标的笔触、外轮廓力度和节庆造型层级"
+      },
+      {
+        "file": "designs/ui/core/03-classic-select-v1.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/core/03-classic-select-v1.png",
+        "sha256": "80af01c640dc92242ce3f0b9ec3e5efdba758109a423cf0ace21ad2843cf624a",
+        "purpose": "第二张普通不洗牌入口卡的扇牌、玉珠、花瓣母题"
+      }
+    ]
+  }
+}

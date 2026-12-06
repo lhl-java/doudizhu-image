@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "baseInventory": "assets/ui/runtime-kit/ui-six-additions-20261204.json",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "newImageGenerationRequests": 0,
+  "assets": [
+    {
+      "id": "icon-mode-team-2v2",
+      "label": "2v2 组队",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json",
+      "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+      "width": 249,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json",
+      "sourceSha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+      "sourceWidth": 243,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        246,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 77,
+      "outputMaximumPerimeterAlpha": 0
+    },
+    {
+      "id": "icon-mode-four-player",
+      "label": "四人斗地主",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json",
+      "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+      "width": 248,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json",
+      "sourceSha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+      "sourceWidth": 242,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        245,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 86,
+      "outputMaximumPerimeterAlpha": 0
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "label": "瑞士轮奖杯",
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "width": 244,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json",
+      "sourceSha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+      "sourceWidth": 238,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        241,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 4,
+      "outputMaximumPerimeterAlpha": 0
+    },
+    {
+      "id": "icon-redouble-counter",
+      "label": "反加倍",
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json",
+      "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+      "width": 250,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json",
+      "sourceSha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+      "sourceWidth": 244,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        247,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 5,
+      "outputMaximumPerimeterAlpha": 0
+    },
+    {
+      "id": "icon-emote-ingot",
+      "label": "招财元宝",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "width": 247,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json",
+      "sourceSha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+      "sourceWidth": 241,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        244,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 1,
+      "outputMaximumPerimeterAlpha": 0
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "label": "残局爬塔",
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "width": 247,
+      "height": 250,
+      "sourceFile": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json",
+      "sourceSha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+      "sourceWidth": 241,
+      "sourceHeight": 244,
+      "sourceRectInOutput": [
+        3,
+        3,
+        244,
+        247
+      ],
+      "sourceMaximumPerimeterAlpha": 51,
+      "outputMaximumPerimeterAlpha": 0
+    }
+  ]
+}

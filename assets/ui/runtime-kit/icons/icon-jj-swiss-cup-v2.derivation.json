@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-jj-swiss-cup",
+  "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 244,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    241,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json",
+    "recordSha256": "c10fad08c5adc5ef103782038e80f3763b2eb7540dc6f74e3048f1c9266ece7a",
+    "sha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+    "width": 238,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 4,
+  "outputMaximumPerimeterAlpha": 0
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T04:29:42.153459+00:00",
-  "userFacingDate": "2026-12-05",
+  "updatedAt": "2026-12-06T05:13:02.998046+00:00",
+  "userFacingDate": "2026-12-06",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
@@ -14,7 +14,7 @@
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "本批为离线 HTML 逐图审核页，展示 14 张候选图的深浅底与小尺寸。图集已完成文件和像素检查，画面待用户审核。",
+    "scope": "两份离线审核页分别展示 14 张可追溯的图标与通用不洗牌候选在 4 个经典玩法入口的摆位。画面待用户审核。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -57,12 +57,15 @@
     "newExportedPngsThisBatch": 8,
     "retainedNativePngsThisBatch": 9,
     "currentUiCandidatePngs": 14,
-    "currentUiCandidateAtlasTextures": 2
+    "currentUiCandidateAtlasTextures": 2,
+    "newArtGapCandidatePngs": 1,
+    "newTransparentMarginExports": 6,
+    "recoveredNativePngs": 14
   },
   "changes": [
-    "接续 12 月 1 至 4 日已生成的 14 张透明 UI 候选，按用途汇成六组人工审核。",
-    "重打包两张候选图集，修复二次混合及 atlas-04 底排越界。逐切片与独立 PNG 的 RGBA 完全相同。",
-    "候选图集坐标和逐图回执进入专项清单。当前图集和装载统计继续对应已有 269 项 PNG。"
+    "恢复 14 张原生 PNG 与逐字原提示词，逐图绑定成功调用、实际附件路径与导出链。",
+    "历史导出 14 项逐图重演，PNG SHA-256 全部一致。六张导出新增每边 3 像素透明留白。",
+    "补画普通不洗牌独立图标，并在离线审核页中比较普通不洗牌、两种癞子、经典和天劫场。"
   ],
   "staticReports": [
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
@@ -76,8 +79,8 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
-    "用户目验本批 14 张候选的轮廓、春节风格、深浅底和缩小后的可辨识度。",
-    "追溯本批生成 PNG、实际提示词和两张外部主参考附件的当次字节；原始记录可用时补齐候选来源链。",
+    "审核普通不洗牌、两种癞子和天劫场图区分，以及六张透明留边修正版的小尺寸效果。",
+    "两张主参考保留实际历史绝对路径及同一位置的现存文件，仍缺当次附件的独立字节存档。",
     "用户审核春节招财候选的节庆构图、牌面留白、小尺寸辨识与无字板叠字布局。",
     "用户审核新增 18 项美术的画风、文字、服帖度、段位递进及缩小后的辨识度。",
     "用户审核 2026-11-28 整套画面与动作：60 界面、223 状态、两种横屏比例及动画。"
@@ -1053,17 +1056,24 @@
     "boundary": "Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification."
   },
   "deliveryScope": {
-    "updatedOn": "2026-12-05",
+    "updatedOn": "2026-12-06",
     "source": "Direct user reply in this project chat",
     "userClarification": "不用管客户端",
-    "deliverable": "道家 Q 版游戏美术、来源记录、文件与像素检查、人工审核预览。按原合同核对三角色 2D 主体美术，本次另交接 14 张玩法与扩展 UI 候选。",
+    "deliverable": "三角色斗地主整套美术、来源记录、离线技术检查与人工审核预览。补交 14 张历史原图与提示词、6 个透明边缘修正版及通用不洗牌独立图标。",
     "clientIntegrationInScope": false,
     "targetClientAcceptanceRequiredForThisDelivery": false,
     "exactReferenceClientVersionRequiredForThisDelivery": false,
     "artFileSetComplete": true,
     "userVisualApprovalRequiredForFinalLabel": true,
     "artFileSetCompleteScope": "2026-11-28 原合同的三角色 2D 美术文件范围",
-    "latestCandidateFinalSourceComplete": false
+    "latestCandidateFinalSourceComplete": false,
+    "latestCandidateSourceArchive": {
+      "recoveredOriginals": 14,
+      "recoveredPrompts": 14,
+      "recoveredHistoricalAttachmentPaths": 3,
+      "contemporaneousReferenceImagesAvailable": 1,
+      "referenceBytesWithoutContemporaneousCopy": 2
+    }
   },
   "fullArtReviewPage": "preview/review-20261128/index.html",
   "uiAdditions": {
@@ -1495,7 +1505,7 @@
     },
     "coverage": "独立 UI 图标和候选图集；观察范围为用途清单所列状态和部位。",
     "priorPublishedCandidate": "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
-    "originalFilesAndPromptsVerified": 0,
+    "originalFilesAndPromptsVerified": 14,
     "apiRequestsThisHandoff": 0,
     "mainArtRegistryAdoption": false,
     "remoteBackup": {
@@ -1515,7 +1525,19 @@
       "originalAtlasLfsBytesVerified": 2,
       "correctedAtlasAndReviewPublished": false,
       "localCandidateCommit": "db8047bb5464a02eb4e913c8d6ec6046ffe95c58",
-      "localVerificationReceiptSha256": "4cde2c582af2757a621b83c22be98fa567e334708a32af7a9f6168ac3aa355d6"
-    }
+      "localVerificationReceiptSha256": "4cde2c582af2757a621b83c22be98fa567e334708a32af7a9f6168ac3aa355d6",
+      "latestInstruction": "2026-12-06 用户要求修正版仅保留本地，勿推公开仓库"
+    },
+    "recoveredProvenance": "docs/UI_SIX_PROVENANCE_20261206.json",
+    "edgeRepairInventory": "assets/ui/runtime-kit/ui-six-edge-repair-20261205.json"
+  },
+  "latestArtGapCheck": {
+    "date": "2026-12-06",
+    "scopeAudit": "docs/FULL_GAME_ART_CHECK_20261206.json",
+    "review": "preview/review-ui-gaps-20261206/index.html",
+    "newCandidate": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
+    "newApiImageRequests": 1,
+    "userArtApproval": false,
+    "published": false
   }
 }

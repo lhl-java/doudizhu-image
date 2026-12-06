@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-mode-team-2v2",
+  "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 249,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    246,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json",
+    "recordSha256": "71781e59f9875681204f158a7ec1df451143e77515cabfcdb8ce7b952752c030",
+    "sha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+    "width": 243,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 77,
+  "outputMaximumPerimeterAlpha": 0
+}

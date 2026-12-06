@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-puzzle-tower",
+  "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 247,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    244,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json",
+    "recordSha256": "4b9aa6da8c67ebf8c850240fad16245d983a1991a54bd2fd8c5b09da286ade30",
+    "sha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+    "width": 241,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 51,
+  "outputMaximumPerimeterAlpha": 0
+}

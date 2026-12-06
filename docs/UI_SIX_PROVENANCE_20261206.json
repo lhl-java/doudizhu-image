@@ -1,0 +1,1826 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-06",
+  "status": "source_records_recovered_pending_user_visual_review",
+  "baseInventory": "assets/ui/runtime-kit/ui-six-additions-20261204.json",
+  "edgeRepairInventory": "assets/ui/runtime-kit/ui-six-edge-repair-20261205.json",
+  "review": "preview/review-ui-six-20261204/index.html",
+  "historicalSourceLog": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/transcript_full.jsonl",
+  "userArtApproval": false,
+  "newGenerationOfHistoricalAssets": false,
+  "counts": {
+    "nativeHashMatched": 14,
+    "verbatimPromptsRecovered": 14,
+    "historicalAttachmentPathsPerAsset": 3,
+    "currentAttachmentsVerified": 3,
+    "historicalInputsWithMatchingContemporaneousImage": 1,
+    "historicalInputsDocumentedByPathAndCurrentBytes": 2,
+    "v2PerimeterRepairs": 6,
+    "byteExactHistoricalExportReplays": 14
+  },
+  "referenceEvidenceNotes": [
+    "逐图成功回执与原生归档 PNG 的 SHA-256、字节数均匹配。提示词从这些回执对应的成功命令提取。",
+    "三项附件路径来自成功的历史命令。邮件图与组队图保留同一绝对路径的现存字节副本，原请求未记录附件哈希，仍无同时期副本逐字节对照。",
+    "不洗牌场参考存在同时期浏览档案，字节与旧工程实际路径和现有项目副本完全一致。"
+  ],
+  "assets": [
+    {
+      "id": "icon-mode-laizi",
+      "label": "癞子场",
+      "usage": "癞子斗地主场次入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-laizi",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-laizi-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-laizi-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1167_media_0.png",
+        "archiveStep": 1167,
+        "sha256": "f9300e5a0b64bcda5421b591c2ce03df4ee2fd2d383804aacd1cb77d90c5fcb3",
+        "bytes": 1390763,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-laizi.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-laizi.txt",
+        "sha256": "7408195cbc3410f2403f24a21dd79104517d7272852df75d141bc5334d238a1b",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-laizi-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1160,
+        "logLine": 1157,
+        "toolCallIndex": 1,
+        "successResponseStep": 1164,
+        "successResponseLogLine": 1161,
+        "generatedAt": "2026-12-01T08:45:25Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json",
+        "receiptSha256": "1f40184f05994a097950837f7178512991937363621a04f87efc9a1934f2ffe9",
+        "width": 256,
+        "height": 253,
+        "historicalDerivation": {
+          "executionStep": 1189,
+          "executionLogLine": 1186,
+          "cropAlphaBounds": [
+            0,
+            15,
+            1023,
+            1024
+          ],
+          "lanczosInnerMaxPx": 240,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "label": "天地癞子",
+      "usage": "天地癞子场次入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-tiandi-laizi",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-tiandi-laizi-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-tiandi-laizi-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1181_media_0.png",
+        "archiveStep": 1181,
+        "sha256": "6581ce656406cb94fd37fd6efc6e8f868b277e7433d7e7bc65c8d9dba6fbdd95",
+        "bytes": 1516738,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-tiandi-laizi.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-tiandi-laizi.txt",
+        "sha256": "1ed5f2b8b7963347fc2dfbc0e6bc28e45957b6c2ae4ad18e5abf3e91a1ac223c",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-tiandi-laizi-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1165,
+        "logLine": 1162,
+        "toolCallIndex": 2,
+        "successResponseStep": 1176,
+        "successResponseLogLine": 1173,
+        "generatedAt": "2026-12-01T08:48:03Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json",
+        "receiptSha256": "ca0b08b8bf358685b34b6b766c19af0aa332dcab41ee6fad3c6f5eb32137b79c",
+        "width": 256,
+        "height": 256,
+        "historicalDerivation": {
+          "executionStep": 1189,
+          "executionLogLine": 1186,
+          "cropAlphaBounds": [
+            0,
+            21,
+            1002,
+            1024
+          ],
+          "lanczosInnerMaxPx": 240,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-mode-grab",
+      "label": "抢地主",
+      "usage": "抢地主玩法入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-grab",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-grab-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-grab-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1175_media_0.png",
+        "archiveStep": 1175,
+        "sha256": "c7e816136b2444589d6fd754bf94aa634329204baea16cab7892c77e82d6c0fb",
+        "bytes": 1501231,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-grab-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-grab.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-grab.txt",
+        "sha256": "72ed3c798fcd4ca8e3c27bb129ac0919e83abc361711a905108c04e584703726",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-grab-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1165,
+        "logLine": 1162,
+        "toolCallIndex": 3,
+        "successResponseStep": 1173,
+        "successResponseLogLine": 1170,
+        "generatedAt": "2026-12-01T08:47:59Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json",
+        "receiptSha256": "e0afc4bb12175e3642339284fcb3376e2cebd42100d64bd787e4303ff594822c",
+        "width": 256,
+        "height": 248,
+        "historicalDerivation": {
+          "executionStep": 1189,
+          "executionLogLine": 1186,
+          "cropAlphaBounds": [
+            0,
+            21,
+            1006,
+            992
+          ],
+          "lanczosInnerMaxPx": 240,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-mode-two-player",
+      "label": "双人斗地主",
+      "usage": "双人场次入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-two-player",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-two-player-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-two-player-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1182_media_0.png",
+        "archiveStep": 1182,
+        "sha256": "7eab5a6edb6aed39cb41bd330b27d19d098eed2d57296c87ffdb3838fc564a49",
+        "bytes": 1526077,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-two-player.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-two-player.txt",
+        "sha256": "8d7bc148791232217b3308b427947d492f4e40c80eb31d1392136b13fb457c4b",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-two-player-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1165,
+        "logLine": 1162,
+        "toolCallIndex": 4,
+        "successResponseStep": 1177,
+        "successResponseLogLine": 1174,
+        "generatedAt": "2026-12-01T08:48:18Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json",
+        "receiptSha256": "2aa066abfe9805f44d9a6b7b6caaf4b890d8d75156155df0e8ce88d39d27d81d",
+        "width": 253,
+        "height": 256,
+        "historicalDerivation": {
+          "executionStep": 1189,
+          "executionLogLine": 1186,
+          "cropAlphaBounds": [
+            0,
+            8,
+            1002,
+            1024
+          ],
+          "lanczosInnerMaxPx": 240,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "label": "换三张",
+      "usage": "换三张玩法入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-swap-three",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-swap-three-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-swap-three-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1183_media_0.png",
+        "archiveStep": 1183,
+        "sha256": "09c4464fe6d1dd20018ad7765d047513220f0f1e097588a289149f0d758836cc",
+        "bytes": 1406273,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-swap-three.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-swap-three.txt",
+        "sha256": "26b2449a2ca78640521afb52b425bc413c78d4609fb12412af2c13188a79a304",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-swap-three-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1165,
+        "logLine": 1162,
+        "toolCallIndex": 5,
+        "successResponseStep": 1178,
+        "successResponseLogLine": 1175,
+        "generatedAt": "2026-12-01T08:48:26Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+        "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json",
+        "receiptSha256": "fcc18d212b11f25fde156be3ee422590af5b84d8234e730513ddcd4bd30eba7f",
+        "width": 255,
+        "height": 256,
+        "historicalDerivation": {
+          "executionStep": 1189,
+          "executionLogLine": 1186,
+          "cropAlphaBounds": [
+            0,
+            19,
+            1002,
+            1024
+          ],
+          "lanczosInnerMaxPx": 240,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-journey-pass",
+      "label": "游历通行证",
+      "usage": "游历奖励进度和通行证入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-journey-pass",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-journey-pass-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-journey-pass-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1313_media_0.png",
+        "archiveStep": 1313,
+        "sha256": "6e71bd88a502c3eef68b6481334ac766e3e38654fc33addb8ae0c14a6af396c5",
+        "bytes": 1468162,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-journey-pass-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-journey-pass.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-journey-pass.txt",
+        "sha256": "d7db91ad79914bf8223582a9c4abc3fee5c5bfa41291a0b818e95958901315d8",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-journey-pass-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1305,
+        "logLine": 1302,
+        "toolCallIndex": 2,
+        "successResponseStep": 1311,
+        "successResponseLogLine": 1308,
+        "generatedAt": "2026-12-01T12:36:46Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+        "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+        "receipt": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json",
+        "receiptSha256": "d1bf8f312eeb458d21c864446132b3e0b7be8b655fb0364f1038091913b238f3",
+        "width": 243,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1318,
+          "executionLogLine": 1315,
+          "cropAlphaBounds": [
+            27,
+            21,
+            1024,
+            1024
+          ],
+          "lanczosInnerMaxPx": 228,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-ad-free-card",
+      "label": "永久免广告卡",
+      "usage": "永久免广告权益入口和权益标识",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-ad-free-card",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-ad-free-card-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-ad-free-card-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1317_media_0.png",
+        "archiveStep": 1317,
+        "sha256": "cd19e51ef03bb6c615f2428ffd4587d81dbddf7cae170b219e79ba5ce1a88e1b",
+        "bytes": 1498348,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-ad-free-card.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-ad-free-card.txt",
+        "sha256": "70925b312b4014509dd17af474604f4b3efd98cedf98cfef8e44eaebad39b300",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-ad-free-card-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1305,
+        "logLine": 1302,
+        "toolCallIndex": 3,
+        "successResponseStep": 1315,
+        "successResponseLogLine": 1312,
+        "generatedAt": "2026-12-01T12:37:07Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+        "receipt": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json",
+        "receiptSha256": "fe9d87c9ec347710a32f1cebf66049ce0009e8cba35597e354ac23185cca4b80",
+        "width": 244,
+        "height": 242,
+        "historicalDerivation": {
+          "executionStep": 1318,
+          "executionLogLine": 1315,
+          "cropAlphaBounds": [
+            0,
+            17,
+            990,
+            998
+          ],
+          "lanczosInnerMaxPx": 228,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "label": "赛事门票",
+      "usage": "赛事报名门票标识",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-tournament-ticket",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-tournament-ticket-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-tournament-ticket-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1414_media_0.png",
+        "archiveStep": 1414,
+        "sha256": "4f7efb56c170e12628f56ff67334797a3552845e6443e39ba708e288c138a6b8",
+        "bytes": 1314825,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-tournament-ticket.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-tournament-ticket.txt",
+        "sha256": "9e5e1d5084b4e3e13ac44b8d646d65b2b75c408b084c6c67990c554e27717c3e",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-tournament-ticket-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1409,
+        "logLine": 1406,
+        "toolCallIndex": 0,
+        "successResponseStep": 1412,
+        "successResponseLogLine": 1409,
+        "generatedAt": "2026-12-01T13:17:54Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+        "receipt": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+        "receiptSha256": "51ea15108cc253c11e01dc47cf21451dd0f0b980e297ce4b76a7c9c3a5ce750b",
+        "width": 236,
+        "height": 230,
+        "historicalDerivation": {
+          "executionStep": 1415,
+          "executionLogLine": 1412,
+          "cropAlphaBounds": [
+            0,
+            17,
+            1010,
+            1000
+          ],
+          "lanczosInnerMaxPx": 220,
+          "transparentBorderPx": 8,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS resize; mask-paste onto transparent RGBA canvas; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      }
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "label": "2v2 组队",
+      "usage": "2v2 组队场次入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-team-2v2",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-team-2v2-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-team-2v2-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1598_media_0.png",
+        "archiveStep": 1598,
+        "sha256": "8baed500c4658727092966cd552b98ed73bda9a0abebf2899896302839317e04",
+        "bytes": 1606731,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-team-2v2.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-team-2v2.txt",
+        "sha256": "b2f4fd9b20e2f2da3e300159f1f424245df5864192d6eed36aaa61960993806a",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-team-2v2-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1576,
+        "logLine": 1573,
+        "toolCallIndex": 0,
+        "successResponseStep": 1595,
+        "successResponseLogLine": 1592,
+        "generatedAt": "2026-12-02T11:17:36Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+        "sha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json",
+        "receiptSha256": "71781e59f9875681204f158a7ec1df451143e77515cabfcdb8ce7b952752c030",
+        "width": 243,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1602,
+          "executionLogLine": 1599,
+          "cropAlphaBounds": [
+            35,
+            2,
+            1006,
+            976
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-mode-team-2v2",
+        "label": "2v2 组队",
+        "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json",
+        "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+        "width": 249,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json",
+        "sourceSha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+        "sourceWidth": 243,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          246,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 77,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    },
+    {
+      "id": "icon-mode-four-player",
+      "label": "四人斗地主",
+      "usage": "四人场次入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-mode-four-player",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-mode-four-player-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-mode-four-player-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1599_media_0.png",
+        "archiveStep": 1599,
+        "sha256": "55894f5f2ae9c2e4990597eca15d8d555eff88f9e85e045ade892817f6ad5224",
+        "bytes": 1846307,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-mode-four-player.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-mode-four-player.txt",
+        "sha256": "f2ef01ec37242d3f13406c128a15ec3e21d2341f70662f6936c8f692647755d5",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-four-player-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1576,
+        "logLine": 1573,
+        "toolCallIndex": 0,
+        "successResponseStep": 1595,
+        "successResponseLogLine": 1592,
+        "generatedAt": "2026-12-02T11:20:05Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+        "sha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+        "receipt": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json",
+        "receiptSha256": "3e49f94082e00bb51e3fca303b534d3dcf4489c6befbf92a047d8c959894ed17",
+        "width": 242,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1602,
+          "executionLogLine": 1599,
+          "cropAlphaBounds": [
+            0,
+            0,
+            1015,
+            1024
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-mode-four-player",
+        "label": "四人斗地主",
+        "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json",
+        "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+        "width": 248,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json",
+        "sourceSha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+        "sourceWidth": 242,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          245,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 86,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "label": "瑞士轮奖杯",
+      "usage": "瑞士轮赛事入口和荣誉标识",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-jj-swiss-cup",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-jj-swiss-cup-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-jj-swiss-cup-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1865_media_0.png",
+        "archiveStep": 1865,
+        "sha256": "a6c2d0f07067242a4271af1b9ab61efdd1063ec2e3eca283bef043b37faec4cb",
+        "bytes": 1499129,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-jj-swiss-cup.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-jj-swiss-cup.txt",
+        "sha256": "af986dc9a74eb69fe057431b90dc9111c7c50e27fbd856a6af3e3bf4636008ea",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-jj-swiss-cup-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1848,
+        "logLine": 1845,
+        "toolCallIndex": 3,
+        "successResponseStep": 1881,
+        "successResponseLogLine": 1878,
+        "generatedAt": "2026-12-04T06:04:15Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+        "sha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+        "receipt": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json",
+        "receiptSha256": "c10fad08c5adc5ef103782038e80f3763b2eb7540dc6f74e3048f1c9266ece7a",
+        "width": 238,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1906,
+          "executionLogLine": 1903,
+          "cropAlphaBounds": [
+            25,
+            23,
+            1000,
+            1024
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-jj-swiss-cup",
+        "label": "瑞士轮奖杯",
+        "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+        "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+        "width": 244,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json",
+        "sourceSha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+        "sourceWidth": 238,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          241,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 4,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    },
+    {
+      "id": "icon-redouble-counter",
+      "label": "反加倍",
+      "usage": "牌局反加倍动作标识",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-redouble-counter",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-redouble-counter-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-redouble-counter-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1878_media_0.png",
+        "archiveStep": 1878,
+        "sha256": "eaeeea05e852911065b76e60aeb91fac9f4538a5ee4b4ae150a0052e288b5e97",
+        "bytes": 1544055,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-redouble-counter.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-redouble-counter.txt",
+        "sha256": "c13ecf36fd2dded14dad9f454f34c2409f9dab52051833220036068d00a4a3f3",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-redouble-counter-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1848,
+        "logLine": 1845,
+        "toolCallIndex": 3,
+        "successResponseStep": 1881,
+        "successResponseLogLine": 1878,
+        "generatedAt": "2026-12-04T06:08:03Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+        "sha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+        "receipt": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json",
+        "receiptSha256": "f4cba62aa26a02fa38c9050f2f082c7d993495f4811542e018b77a88bca75f99",
+        "width": 244,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1906,
+          "executionLogLine": 1903,
+          "cropAlphaBounds": [
+            0,
+            17,
+            1008,
+            1024
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-redouble-counter",
+        "label": "反加倍",
+        "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json",
+        "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+        "width": 250,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json",
+        "sourceSha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+        "sourceWidth": 244,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          247,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 5,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    },
+    {
+      "id": "icon-emote-ingot",
+      "label": "招财元宝",
+      "usage": "快捷互动面板招财元宝表情",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-emote-ingot",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-emote-ingot-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-emote-ingot-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1879_media_0.png",
+        "archiveStep": 1879,
+        "sha256": "ff4947f0c3fdb880b98fe1748c0ddb2b489f54373517ec95ff067d08cda43013",
+        "bytes": 1506569,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-emote-ingot.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-emote-ingot.txt",
+        "sha256": "b315292e52244811c659856db7ce96b89b2d7a897279adccafd904eb528a7e08",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-emote-ingot-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1848,
+        "logLine": 1845,
+        "toolCallIndex": 3,
+        "successResponseStep": 1881,
+        "successResponseLogLine": 1878,
+        "generatedAt": "2026-12-04T06:10:22Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+        "sha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+        "receipt": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json",
+        "receiptSha256": "7d676b4b902159c4ef82ffa41e3a738cbf76514d4a63f556269fd397ac5029ee",
+        "width": 241,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1906,
+          "executionLogLine": 1903,
+          "cropAlphaBounds": [
+            0,
+            0,
+            1010,
+            1024
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-emote-ingot",
+        "label": "招财元宝",
+        "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+        "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+        "width": 247,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json",
+        "sourceSha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+        "sourceWidth": 241,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          244,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 1,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "label": "残局爬塔",
+      "usage": "残局爬塔入口",
+      "stage": "candidate_pending_user_review",
+      "native": {
+        "id": "icon-puzzle-tower",
+        "file": "designs/ui/ui-six-recovered-20261204/icon-puzzle-tower-v1-native.png",
+        "absolutePath": "E:/work/doudizhu-image/designs/ui/ui-six-recovered-20261204/icon-puzzle-tower-v1-native.png",
+        "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1905_media_0.png",
+        "archiveStep": 1905,
+        "sha256": "0fc1463ae112b147ed001c8c7a99fb4bff5e536b4c4eac0c77deb1dd6492dd4a",
+        "bytes": 1475761,
+        "width": 1024,
+        "height": 1024,
+        "format": "PNG",
+        "pixelMode": "RGBA",
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "historicalExportPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png"
+      },
+      "prompt": {
+        "file": "prompts/ui-six-recovered-20261204/icon-puzzle-tower.txt",
+        "absolutePath": "E:/work/doudizhu-image/prompts/ui-six-recovered-20261204/icon-puzzle-tower.txt",
+        "sha256": "9d2c429153baf4d1c77d06bcd76e0d4657390ceb811f84d84d46cc8981e79c4f",
+        "evidence": "historical_successful_command_evaluated_prompt"
+      },
+      "invocation": {
+        "historicalAbsoluteOutput": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-puzzle-tower-v1.png",
+        "workingDirectory": null,
+        "workingDirectoryEvidence": "Tool call records no explicit working directory. All three inputs and generated output were supplied as absolute paths.",
+        "step": 1893,
+        "logLine": 1890,
+        "toolCallIndex": 0,
+        "successResponseStep": 1903,
+        "successResponseLogLine": 1900,
+        "generatedAt": "2026-12-04T06:28:58Z",
+        "apiKeyUsed": true,
+        "apiKeySlot": 1,
+        "keyMask": "sk-proj-...crkA",
+        "modelRequested": "gpt-image-2.6-sunburst",
+        "modelDisclosedByResponse": null,
+        "qualityRequested": "max",
+        "qualityDisclosedByResponse": null,
+        "backgroundRequested": "transparent",
+        "sizeRequested": "1024x1024",
+        "references": [
+          {
+            "historicalPath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+            "file": "references/ui-six-recovered-20261204/01-mail-event.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/01-mail-event.png",
+            "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+            "bytes": 2135907,
+            "purpose": "道家 Q 版邮件界面的玉绿与纸绢层级、暖金描边和云纹质感",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:32:23.775174+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+            "file": "references/ui-six-recovered-20261204/team-ui-v2.png",
+            "absolutePath": "E:/work/doudizhu-image/references/ui-six-recovered-20261204/team-ui-v2.png",
+            "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+            "bytes": 1840225,
+            "purpose": "道家 Q 版组队界面的卡片、按钮、留白与圆润装饰风格",
+            "evidence": "historical_command_path_current_bytes_timestamp_predates_run",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-27T08:46:20.746104+00:00",
+            "historicalArgumentPath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+            "historicalContentSha256": null
+          },
+          {
+            "historicalPath": "F:/game/doudizhu/art/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "bytes": 80413,
+            "archivePath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png",
+            "archiveStep": 1143,
+            "purpose": "本项目不洗牌入口图标的同用途剪影、牌饰纹理、线条与春节挂饰",
+            "evidence": "current_and_contemporaneous_archive_match",
+            "historicalAttachmentHash": null,
+            "observedSourceLastModifiedUtc": "2026-11-30T08:53:12.238683+00:00",
+            "historicalArgumentPath": "f:\\game\\doudizhu\\art\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+            "historicalContentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "historicalReadStep": 1142,
+            "historicalMediaPath": "C:/Users/luyua/.gemini/antigravity/brain/7c1b9cc9-e999-4ecc-b056-a8c9fc751024/.system_generated/logs/media/step_1143_media_0.png"
+          }
+        ]
+      },
+      "v1Export": {
+        "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+        "sha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+        "receipt": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json",
+        "receiptSha256": "4b9aa6da8c67ebf8c850240fad16245d983a1991a54bd2fd8c5b09da286ade30",
+        "width": 241,
+        "height": 244,
+        "historicalDerivation": {
+          "executionStep": 1906,
+          "executionLogLine": 1903,
+          "cropAlphaBounds": [
+            0,
+            0,
+            1010,
+            1024
+          ],
+          "lanczosInnerMaxPx": 244,
+          "transparentBorderPx": 0,
+          "resampler": "Pillow Image.Resampling.LANCZOS",
+          "operation": "Alpha bbox crop; LANCZOS thumbnail; optimize PNG.",
+          "cropAndExportReplayRgbaExact": true,
+          "cropAndExportReplayPngSha256Exact": true
+        }
+      },
+      "v2Export": {
+        "id": "icon-puzzle-tower",
+        "label": "残局爬塔",
+        "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+        "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+        "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+        "width": 247,
+        "height": 250,
+        "sourceFile": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+        "sourceRecord": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json",
+        "sourceSha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+        "sourceWidth": 241,
+        "sourceHeight": 244,
+        "sourceRectInOutput": [
+          3,
+          3,
+          244,
+          247
+        ],
+        "sourceMaximumPerimeterAlpha": 51,
+        "outputMaximumPerimeterAlpha": 0
+      }
+    }
+  ]
+}

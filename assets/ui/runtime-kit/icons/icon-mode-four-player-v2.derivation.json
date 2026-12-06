@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-mode-four-player",
+  "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 248,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    245,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json",
+    "recordSha256": "3e49f94082e00bb51e3fca303b534d3dcf4489c6befbf92a047d8c959894ed17",
+    "sha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+    "width": 242,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 86,
+  "outputMaximumPerimeterAlpha": 0
+}

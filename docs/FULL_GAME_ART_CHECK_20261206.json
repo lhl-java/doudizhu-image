@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06T05:13:05.852880+00:00",
+  "userFacingDate": "2026-12-06",
+  "status": "offline_candidates_pending_user_review",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "contract": "docs/FULL_GAME_ART_CONTRACT.md",
+  "uiScope": "docs/UI_SCOPE.json",
+  "review": "preview/review-ui-gaps-20261206/index.html",
+  "recoveredProvenance": "docs/UI_SIX_PROVENANCE_20261206.json",
+  "coverage": {
+    "indexedPngHashesDimensionsAndRecordPaths": 269,
+    "indexedPngByKind": {
+      "ui-controls": 24,
+      "ui-cards-source": 16,
+      "ui-cards": 54,
+      "icon": 71,
+      "skin": 16,
+      "actor": 9,
+      "portrait": 24,
+      "costume": 5,
+      "costume-pose": 10,
+      "background": 5,
+      "foreground": 3,
+      "fx": 12,
+      "title": 1,
+      "app-icon": 1,
+      "event-banner": 3,
+      "actor-preview-sheet": 15
+    },
+    "scopeScreensWithDesignAndSource": 60,
+    "explicitStatesByCoverage": {
+      "rendered": 122,
+      "shared_component": 101
+    },
+    "baseMotionClips": 15,
+    "fxFrameHashes": 192,
+    "deckEntries": 54
+  },
+  "confirmedFindings": [
+    {
+      "page": "03-classic-select",
+      "type": "missing_distinct_general_asset",
+      "label": "通用不洗牌",
+      "evidence": "整屏设计有牌扇和玉珠，已有独立不洗牌徽章对应含炸弹和闪电的天劫场。",
+      "candidate": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
+      "status": "new_candidate_pending_user_review"
+    },
+    {
+      "page": "03-classic-select",
+      "type": "existing_icons_missing_in_local_layout",
+      "labels": [
+        "不洗牌",
+        "癞子",
+        "天地癞子"
+      ],
+      "status": "offline_candidate_placement_ready_for_user_review",
+      "scope": "同一套选中、锁定、规则提示控件的静态摆位演示。"
+    },
+    {
+      "type": "standalone_perimeter_export",
+      "count": 6,
+      "status": "pixel_verified_candidate_pending_user_review",
+      "inventory": "assets/ui/runtime-kit/ui-six-edge-repair-20261205.json"
+    }
+  ],
+  "remaining": [
+    "请目验通用不洗牌、天劫场与两种癞子的小尺寸辨识度。",
+    "原合同的画面、状态与角色动作仍为用户目验范围。",
+    "外部邮件、组队参考已确认历史路径，两张附件的当次文件字节缺独立存档。"
+  ],
+  "otherConfirmedImageGapsWithinContract": 0,
+  "approvalBoundary": "项目整套文件、历史来源和候选离线页面检查。界面目验和目标客户端不列为通过。",
+  "offlineReviewLocalLinks": {
+    "preview/review-current.html": 6,
+    "preview/review-ui-gaps-20261206/index.html": 22,
+    "preview/review-ui-six-20261204/index.html": 79
+  }
+}

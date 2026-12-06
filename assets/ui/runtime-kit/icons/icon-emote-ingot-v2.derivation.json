@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-emote-ingot",
+  "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 247,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    244,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json",
+    "recordSha256": "7d676b4b902159c4ef82ffa41e3a738cbf76514d4a63f556269fd397ac5029ee",
+    "sha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+    "width": 241,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 1,
+  "outputMaximumPerimeterAlpha": 0
+}

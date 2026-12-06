@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "E:\\work\\doudizhu-image\\references\\style\\01-mail-event.png",
+    "E:\\work\\doudizhu-image\\references\\style\\team-ui-v2.png",
+    "E:\\work\\doudizhu-image\\assets\\ui\\runtime-kit\\icons\\icon-mode-noshuffle-v1.png",
+    "E:\\work\\doudizhu-image\\designs\\ui\\core\\03-classic-select-v1.png"
+  ],
+  "output_path": "E:\\work\\doudizhu-image\\designs\\ui\\ui-gaps-20261206\\icon-mode-noshuffle-standard-v1.native.png",
+  "sha256": "be1f239b809dfd3af6e8ff2b6e2ba5f1113b499f3d1eb96e943fce005508604c",
+  "bytes": 1404094,
+  "created_utc": "2026-12-06T05:07:39Z",
+  "usage": {
+    "input_tokens": 5223,
+    "input_tokens_details": {
+      "image_tokens": 4755,
+      "text_tokens": 468
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 12247
+  }
+}

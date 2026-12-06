@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-redouble-counter",
+  "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+  "recordedAt": "2026-12-06T05:00:55+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "width": 250,
+  "height": 250,
+  "pixelMode": "RGBA",
+  "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+  "operation": "center_existing_rgba_on_transparent_canvas",
+  "purpose": "Add a three-pixel fully transparent perimeter to the standalone candidate.",
+  "marginPx": 3,
+  "appliedScale": 1,
+  "sourceRectInOutput": [
+    3,
+    3,
+    247,
+    247
+  ],
+  "rectConvention": "left, top, rightExclusive, bottomExclusive",
+  "source": {
+    "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+    "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json",
+    "recordSha256": "f4cba62aa26a02fa38c9050f2f082c7d993495f4811542e018b77a88bca75f99",
+    "sha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+    "width": 244,
+    "height": 244,
+    "purpose": "Copy all RGBA pixels of the displayed v1 candidate without alteration."
+  },
+  "newImageGenerationRequests": 0,
+  "sourcePixelsIdenticalInOutput": true,
+  "sourceMaximumPerimeterAlpha": 5,
+  "outputMaximumPerimeterAlpha": 0
+}

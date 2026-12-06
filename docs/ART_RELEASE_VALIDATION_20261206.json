@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-06T07:02:19.967784+00:00",
+  "verifiedAt": "2026-12-06T15:03:26.759960+00:00",
   "status": "technically_verified_art_release_candidate_pending_visual_acceptance",
   "userArtApproval": false,
   "productionClientAcceptanceVerified": false,
   "browserOrGuiUsed": false,
   "review": "preview/release-art-20261206/index.html",
   "counts": {
-    "sourcePngs": 288,
-    "productionSourcePngs": 273,
+    "sourcePngs": 291,
+    "productionSourcePngs": 276,
     "reviewPreviewSheets": 15,
     "atlasCoveredSources": 236,
-    "productionStandaloneSources": 37,
+    "productionStandaloneSources": 40,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
@@ -25,13 +25,18 @@
     "characterMotionClips": 15,
     "extendedMotionClips": {
       "flying-ingot": 720,
-      "card-warning-bell": 640
+      "card-warning-bell": 640,
+      "wildcard-bomb-soft": 520,
+      "wildcard-bomb-hard": 640,
+      "wildcard-bomb-pure": 800
     },
     "requiredTextCodepoints": 899
   },
   "reviewLocalFiles": {
-    "preview/review-current.html": 9,
-    "preview/release-art-20261206/index.html": 54,
+    "preview/review-current.html": 14,
+    "preview/release-art-20261206/index.html": 55,
+    "preview/release-mode-art/index.html": 108,
+    "preview/wildcard-bomb-feedback/index.html": 26,
     "preview/review-extended-table-20261206/index.html": 72,
     "preview/review-extended-lobby-20261206/index.html": 23,
     "preview/release-extended-motion-20261206/index.html": 11,
@@ -41,7 +46,7 @@
   "nodeMockChecks": {
     "tools/verify_art_runtime.mjs": {
       "status": "passed_static_and_mock_execution",
-      "validatedAt": "2026-12-06T07:02:20.500Z",
+      "validatedAt": "2026-12-06T15:03:28.125Z",
       "sourceFile": "runtime/art-preview.js",
       "sourceSha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc",
       "rootSourceUnchangedDuringTest": true,
@@ -56,7 +61,7 @@
       "pathChecks": [
         {
           "file": "assets/game/runtime-index.json",
-          "uniqueReferences": 622,
+          "uniqueReferences": 631,
           "missing": 0
         },
         {

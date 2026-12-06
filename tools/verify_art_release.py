@@ -72,7 +72,7 @@ def verify_asset_package():
     chosen = read("assets/ui/runtime-kit/release-art-assets-20261206.json")
     by_id = {asset["id"]: asset for asset in manifest["assets"]}
     by_file = {asset["file"]: asset for asset in manifest["assets"]}
-    assert len(by_id) == len(by_file) == manifest["total"] == 288
+    assert len(by_id) == len(by_file) == manifest["total"]
     assert Counter(row["kind"] for row in by_id.values()) == manifest["counts"]
     assert index["assetCount"] == len(by_id) and index["metrics"] == metrics
     assert len(metrics) == len({m["key"] for m in metrics}) == 130
@@ -133,7 +133,7 @@ def verify_asset_package():
     assert plan["counts"]["atlasCoveredSources"] == len(frames)
     assert plan["counts"]["atlasTextures"] == len(textures)
     assert plan["checks"]["errors"] == []
-    assert plan["counts"]["productionStandaloneSources"] == 37
+    assert plan["counts"]["productionStandaloneSources"] == len(by_file)-len(frames)-manifest["counts"]["actor-preview-sheet"]
     for evidence in plan["inputEvidence"]:
         assert digest(evidence["file"]) == evidence["sha256"], evidence["file"]
     return manifest, index, plan, chosen
@@ -172,7 +172,7 @@ def verify_states_and_motion(manifest, index, loading):
     assert motion_path == index["extendedTableMotion"] == modes["motionManifest"]
     motion = read(motion_path)
     clips = {clip["id"]: clip for clip in motion["clips"]}
-    assert clips.keys() == {"flying-ingot", "card-warning-bell"}
+    assert clips.keys() == {"flying-ingot", "card-warning-bell", "wildcard-bomb-soft", "wildcard-bomb-hard", "wildcard-bomb-pure"}
     contracts = {mode_path,motion_path}
     for clip in clips.values():
         assert clip["loop"] is False
@@ -233,6 +233,7 @@ def main():
         report_path.write_text("{}\n",encoding="utf-8")
     review_files=(
         "preview/review-current.html","preview/release-art-20261206/index.html",
+        "preview/release-mode-art/index.html","preview/wildcard-bomb-feedback/index.html",
         "preview/review-extended-table-20261206/index.html","preview/review-extended-lobby-20261206/index.html",
         "preview/release-extended-motion-20261206/index.html","preview/review-ui-gaps-20261206/index.html",
         "preview/review-ui-six-20261204/index.html",

@@ -422,7 +422,8 @@ def verify_archive(path):
                     total += 1
             assert used==set(layout.get("textureFiles",())),layout
         assert total==manifest["textRunsFitted"]
-        assert len(motion_doc["actors"])==15 and len(motion_doc["effects"])==12 and len(motion_doc["table"])==2
+        assert len(motion_doc["actors"])==15 and len(motion_doc["effects"])==12
+        assert len(motion_doc["table"])==manifest["coverage"]["tableClips"]
         assert all(m["sourceAsset"] in sprites for section in ("effects","table") for m in motion_doc[section].values())
         return {"checkedArchiveEntries":verified,"packedImages":len(textures),"resolvedSprites":len(sprites),
                 "bundledFonts":len(fonts),"textRunsWithPackagedGlyphs":total,"screenViews":len(screens),

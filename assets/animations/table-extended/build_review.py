@@ -1,4 +1,4 @@
-"""Render and verify the two opt-in table-motion review clips with Pillow."""
+"""Render and independently verify transparent table-motion review clips."""
 
 from hashlib import sha256
 import json
@@ -98,7 +98,9 @@ def frame(art, timeline, pose):
         x = start[0] + (finish[0] - start[0]) * t
         y = start[1] + (finish[1] - start[1]) * t - 4 * timeline["path"]["arcLiftViewportHeight"] * t * (1 - t)
     else:
-        x, y = anchors["seatWarning"]
+        if len(anchors) != 1:
+            raise ValueError("A fixed effect needs exactly one preview anchor")
+        (x, y), = anchors.values()
     scale = h * timeline["baseSizeViewportHeight"] * pose["scale"] / max(art.size)
     scaled = art.resize(tuple(round(length * scale) for length in art.size), Image.Resampling.LANCZOS)
     turned = scaled.rotate(-pose["rotationDeg"], Image.Resampling.BICUBIC, expand=True)
@@ -145,7 +147,7 @@ def inspect(output, frames, wanted_durations, timeline):
 
 def build(spec):
     name = spec["id"]
-    asset = ROOT / f"{ART_DIR}{spec['source']}.png"
+    asset = ROOT / spec.get("sourceFile", f"{ART_DIR}{spec.get('source')}.png")
     source_record = asset.with_suffix(".derivation.json")
     origin = json.loads(source_record.read_bytes())
     assert origin["sha256"] == digest(asset)
@@ -263,7 +265,14 @@ def build(spec):
 
 def main():
     clips = [build(spec) for spec in VARIANTS]
-    write(HERE / "manifest.json", {
+    target = HERE / "manifest.json"
+    current = {}
+    if target.is_file():
+        current = json.loads(target.read_bytes())
+        base_ids = {clip["id"] for clip in clips}
+        clips.extend(clip for clip in current["clips"] if clip["id"] not in base_ids)
+    write(target, {
+        **current,
         "schemaVersion": 1, "status": STATUS, "userArtApproval": False,
         "deliveryMode": "source_png_and_adapter_free_timeline",
         "review": "preview/release-extended-motion-20261206/index.html",

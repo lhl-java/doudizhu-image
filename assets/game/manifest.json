@@ -4593,6 +4593,51 @@
       "transparentPerimeterPx": 11,
       "recordSha256": "923a740592ddf44b9b1e1f588dabf7eed2be6d852fefb84d1619dfe5a2de3fe2",
       "review": "preview/review-extended-table-20261206/index.html#duel"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/soft-v1.png",
+      "record": "assets/fx/wildcard-bombs/soft-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-soft",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/hard-v1.png",
+      "record": "assets/fx/wildcard-bombs/hard-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-hard",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/pure-v1.png",
+      "record": "assets/fx/wildcard-bombs/pure-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-pure",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "8c407040d9554a2644a55da25164dbd21c22d5941751ad793a07b4d94f06a53a"
     }
   ],
   "counts": {
@@ -4611,9 +4656,10 @@
     "title": 1,
     "app-icon": 1,
     "event-banner": 3,
-    "actor-preview-sheet": 15
+    "actor-preview-sheet": 15,
+    "table-fx": 3
   },
-  "total": 288,
+  "total": 291,
   "atlas": "assets/game/atlas.json",
   "runtimeIndex": "assets/game/runtime-index.json",
   "screens": "runtime/screens.json",

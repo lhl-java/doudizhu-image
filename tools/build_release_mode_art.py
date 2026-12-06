@@ -10,7 +10,10 @@ from PIL import Image
 from render_launch_art import ROOT, VIEWS, digest, publish
 
 OUT = Path("preview/release-mode-art")
-MODULES = ("release_table_states", "release_mode_feedback", "release_results")
+MODULES = (
+    "release_table_states", "release_mode_feedback", "release_results", "release_bombs",
+    "release_expert_table", "release_drag", "release_benefits",
+)
 
 
 def gallery(compositions):
@@ -46,7 +49,7 @@ figcaption {{ padding:12px 16px }} h2 {{ font-size:1.1rem;margin:0 0 .35em }} a 
 </style></head>
 <body>
 <header><div class="wrap"><h1>道友请出牌 · 扩展牌局成图</h1><p>三种横屏比例，逐图附图层与来源。</p>
-<nav aria-label="审核入口"><a href="../full-launch-art/index.html">全界面审核</a><a href="../launch-visuals-20261206/index.html">其他玩法成图</a><a href="manifest.json">逐图文件清单</a></nav>
+<nav aria-label="审核入口"><a href="../full-launch-art/index.html">全界面审核</a><a href="../wildcard-bomb-feedback/index.html">癞子炸弹动效</a><a href="../launch-visuals-20261206/index.html">其他玩法成图</a><a href="manifest.json">逐图文件清单</a></nav>
 </div></header>
 <main class="wrap">{all_cards}</main>
 </body></html>
@@ -77,6 +80,13 @@ def verify(result):
         if row["case"]=="table-four-jokers-played":
             played=[layer for layer in layers if layer.get("purpose", "").startswith("本次公开打出的四张王第")]
             assert len(played)==4 and "剩余 29 张" in text
+        if row["case"].startswith("table-wildcard-bomb-"):
+            phase=row["case"].split("-")[-1]
+            actual=[layer for layer in layers if layer.get("file", "").startswith("assets/ui/cards/")
+                    and layer["purpose"].startswith("已打出的四张公开牌第")]
+            wild=sum(layer["file"].endswith("-7.png") for layer in actual)
+            assert len(actual)==4 and wild=={"soft":1,"hard":0,"pure":4}[phase]
+            assert any(layer.get("file")==f"assets/fx/wildcard-bombs/{phase}-v1.png" for layer in layers)
     assert all(views==VIEWS.keys() for views in formats.values())
     return len(formats)
 

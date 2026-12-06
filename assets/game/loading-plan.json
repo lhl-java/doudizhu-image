@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:00:47.139876+00:00",
+  "generatedAt": "2026-12-06T15:03:22.442126+00:00",
   "generator": {
     "file": "tools/build_loading_plan.py",
     "sha256": "970a4579cb29f4a106dbeab752687328a8a785ad1272a0f8103e34c27a25a377"
@@ -27,27 +27,27 @@
     "mipmapEstimate": "A complete 2D mip chain tends toward 4/3 of base-level texels; neither mipmaps nor their import settings are asserted here."
   },
   "counts": {
-    "sourcePngs": 288,
-    "productionSourcePngs": 273,
+    "sourcePngs": 291,
+    "productionSourcePngs": 276,
     "reviewPreviewSheets": 15,
     "atlasCoveredSources": 236,
-    "productionStandaloneSources": 37,
+    "productionStandaloneSources": 40,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
   "totals": {
     "allManifestSourcePngs": {
-      "files": 288,
-      "diskBytes": 83592088,
-      "rgba8Bytes": 290705484,
-      "rgba8MiB": 277.238354
+      "files": 291,
+      "diskBytes": 84188808,
+      "rgba8Bytes": 293851212,
+      "rgba8MiB": 280.238354
     },
     "productionSourcePngs": {
-      "files": 273,
-      "diskBytes": 75861573,
-      "rgba8Bytes": 259985484,
-      "rgba8MiB": 247.941479
+      "files": 276,
+      "diskBytes": 76458293,
+      "rgba8Bytes": 263131212,
+      "rgba8MiB": 250.941479
     },
     "reviewPreviewSheets": {
       "files": 15,
@@ -62,10 +62,10 @@
       "rgba8MiB": 68.407795
     },
     "productionStandalonePngs": {
-      "files": 37,
-      "diskBytes": 53681376,
-      "rgba8Bytes": 188254712,
-      "rgba8MiB": 179.533684
+      "files": 40,
+      "diskBytes": 54278096,
+      "rgba8Bytes": 191400440,
+      "rgba8MiB": 182.533684
     },
     "atlasTextures": {
       "files": 6,
@@ -369,29 +369,38 @@
         "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
         "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
         "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "assets/fx/wildcard-bombs/soft-v1.png",
+        "assets/fx/wildcard-bombs/hard-v1.png",
+        "assets/fx/wildcard-bombs/pure-v1.png",
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 277,
-        "diskBytes": 75875481,
-        "rgba8Bytes": 259985484,
-        "rgba8MiB": 247.941479
+        "files": 283,
+        "diskBytes": 76481438,
+        "rgba8Bytes": 263131212,
+        "rgba8MiB": 250.941479
       },
       "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation.",
       "textureTotal": {
-        "files": 273,
-        "diskBytes": 75861573,
-        "rgba8Bytes": 259985484,
-        "rgba8MiB": 247.941479
+        "files": 276,
+        "diskBytes": 76458293,
+        "rgba8Bytes": 263131212,
+        "rgba8MiB": 250.941479
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ]
     },
     {
@@ -440,29 +449,38 @@
         "assets/scenes/courtyard-lobby-cny-v1.png",
         "assets/scenes/courtyard-table-cny-v1.png",
         "assets/scenes/cny-fortune-table-runtime.png",
+        "assets/fx/wildcard-bombs/soft-v1.png",
+        "assets/fx/wildcard-bombs/hard-v1.png",
+        "assets/fx/wildcard-bombs/pure-v1.png",
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 47,
-        "diskBytes": 71911976,
-        "rgba8Bytes": 278956536,
-        "rgba8MiB": 266.033684
+        "files": 53,
+        "diskBytes": 72517933,
+        "rgba8Bytes": 282102264,
+        "rgba8MiB": 269.033684
       },
-      "strategy": "Use 6 atlas textures for 236 sprites and standalone files for the other 37 production assets. Each AtlasTexture region shares its parent texture.",
+      "strategy": "Use 6 atlas textures for 236 sprites and standalone files for the other 40 production assets. Each AtlasTexture region shares its parent texture.",
       "textureTotal": {
-        "files": 43,
-        "diskBytes": 71898068,
-        "rgba8Bytes": 278956536,
-        "rgba8MiB": 266.033684
+        "files": 46,
+        "diskBytes": 72494788,
+        "rgba8Bytes": 282102264,
+        "rgba8MiB": 269.033684
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ]
     },
     {
@@ -729,6 +747,9 @@
         "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
         "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
         "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "assets/fx/wildcard-bombs/soft-v1.png",
+        "assets/fx/wildcard-bombs/hard-v1.png",
+        "assets/fx/wildcard-bombs/pure-v1.png",
         "assets/fx/frames/deal-trail/000.png",
         "assets/fx/frames/deal-trail/001.png",
         "assets/fx/frames/deal-trail/002.png",
@@ -924,26 +945,32 @@
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 457,
-        "diskBytes": 83633894,
-        "rgba8Bytes": 360648780,
-        "rgba8MiB": 343.941479
+        "files": 463,
+        "diskBytes": 84239851,
+        "rgba8Bytes": 363794508,
+        "rgba8MiB": 346.941479
       },
       "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not.",
       "textureTotal": {
-        "files": 453,
-        "diskBytes": 83619986,
-        "rgba8Bytes": 360648780,
-        "rgba8MiB": 343.941479
+        "files": 456,
+        "diskBytes": 84216706,
+        "rgba8Bytes": 363794508,
+        "rgba8MiB": 346.941479
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
-        "assets/animations/table-extended/card-warning-bell.timeline.json"
+        "assets/animations/table-extended/card-warning-bell.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+        "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ]
     }
   ],
@@ -952,10 +979,10 @@
     "bakedFxExtraVsStaticSourcesRGBA8Bytes": 100663296,
     "bakedFxAddedToAtlasRouteRGBA8Bytes": 113246208,
     "allSourceAtlasAndFxFramesAccidentallyResident": {
-      "files": 486,
-      "diskBytes": 111404952,
-      "rgba8Bytes": 494653516,
-      "rgba8MiB": 471.738354
+      "files": 489,
+      "diskBytes": 112001672,
+      "rgba8Bytes": 497799244,
+      "rgba8MiB": 474.738354
     },
     "notes": [
       "These are all-files-resident comparison scenarios, not recommended simultaneous loading sets or device budgets.",
@@ -8684,6 +8711,51 @@
         "godotAtlasTexture": "assets/game/godot/sprite-234.tres",
         "requiresWholeTextureAllocation": true
       }
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/soft-v1.png",
+      "width": 512,
+      "height": 512,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 162704,
+      "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3",
+      "rgba8Bytes": 1048576,
+      "id": "wildcard-bomb-soft",
+      "kind": "table-fx",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/hard-v1.png",
+      "width": 512,
+      "height": 512,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 184463,
+      "sha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0",
+      "rgba8Bytes": 1048576,
+      "id": "wildcard-bomb-hard",
+      "kind": "table-fx",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/pure-v1.png",
+      "width": 512,
+      "height": 512,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 249553,
+      "sha256": "8c407040d9554a2644a55da25164dbd21c22d5941751ad793a07b4d94f06a53a",
+      "rgba8Bytes": 1048576,
+      "id": "wildcard-bomb-pure",
+      "kind": "table-fx",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
     }
   ],
   "atlasTextures": [
@@ -11351,8 +11423,8 @@
   "inputEvidence": [
     {
       "file": "assets/game/manifest.json",
-      "bytes": 144245,
-      "sha256": "7ad1a86e71bdb2498a6e2758415be535ff6f13f81034b49c3ddddb80e92105cd"
+      "bytes": 145585,
+      "sha256": "672ebd04e9e27ece18a66078b94a01fefea7cdf09686b8da832d6a71819f4be0"
     },
     {
       "file": "assets/game/atlas.json",
@@ -11386,13 +11458,13 @@
     },
     {
       "file": "assets/ui/runtime-kit/extended-mode-bindings.json",
-      "bytes": 6983,
-      "sha256": "8b7a7d894e605afb74859fb612783933dff07dd200893dd5e39a45575cfedf92"
+      "bytes": 7281,
+      "sha256": "62d805ca03422a2ab354a09d39a5dd239d424057192ecb23995a89209303c188"
     },
     {
       "file": "assets/animations/table-extended/manifest.json",
-      "bytes": 2723,
-      "sha256": "5bf42b547a5cfb314789981ce6f8c8bc5b11176e95a6eb7d7630c058ebcd71f7"
+      "bytes": 6314,
+      "sha256": "3ffa70ab7d563ddbca95ca7236c0bac86ff696cccbadb9eeb2c72ff99d0db5b8"
     },
     {
       "file": "assets/animations/table-extended/flying-ingot.timeline.json",
@@ -11403,6 +11475,21 @@
       "file": "assets/animations/table-extended/card-warning-bell.timeline.json",
       "bytes": 2113,
       "sha256": "f0ee87e9bd45517b92e00f115c35c538427c1388c5d1dd5eaf53c218cbd27fbd"
+    },
+    {
+      "file": "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+      "bytes": 1704,
+      "sha256": "30f7ad5e706f13d8d431e97faf7b00ef52f076e1f19d5883686ba0e86c151d93"
+    },
+    {
+      "file": "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+      "bytes": 1817,
+      "sha256": "3d7e3bee11ab4db21f3d5991a8150217534b2e6d90bd0d7d0594c9b7cc8c8954"
+    },
+    {
+      "file": "assets/animations/table-extended/wildcard-bomb-pure.timeline.json",
+      "bytes": 1827,
+      "sha256": "8eaa5ac4464bbf96414cd264fa25596009a7c17e5367bbb2dd6175f1761885a0"
     },
     {
       "file": "assets/fx/frames/deal-trail/frames.json",
@@ -11526,7 +11613,7 @@
     }
   ],
   "checks": {
-    "sourceDimensionsAndHashes": 288,
+    "sourceDimensionsAndHashes": 291,
     "atlasTextureDimensionsAndHashes": 6,
     "godotResourceTextureAndRegionPaths": 236,
     "fxFrameDimensionsAndHashes": 192,

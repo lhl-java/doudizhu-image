@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/wildcard-bomb-hard.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "ebbb83c14196bd716dfe0cdf925316dc2d0ea8c613cf3a45a824b4f3a2afda1b",
+  "derivedFrom": [
+    {
+      "file": "assets/fx/wildcard-bombs/hard-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/hard-v1.png",
+      "record": "assets/fx/wildcard-bombs/hard-v1.derivation.json",
+      "recordSha256": "7e71887e2882a80bca23d6764cc017218678f2bd5514a0d6a8cb4ecb3befc47a",
+      "sha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0",
+      "purpose": "朱砂剪纸四瓣和暖金云心，用于四张自然同点的硬炸"
+    }
+  ],
+  "operations": [
+    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
+    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+  "timelineSha256": "3d7e3bee11ab4db21f3d5991a8150217534b2e6d90bd0d7d0594c9b7cc8c8954",
+  "nativeDurationMs": 640,
+  "reviewDurationMs": 800,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "startAndEndTransparent": true,
+    "interiorSamplesVisible": 9,
+    "motionDirectionOrPivotVerified": true,
+    "frameCount": 11,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          154,
+          66,
+          246,
+          152
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          143,
+          53,
+          257,
+          161
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          145,
+          55,
+          253,
+          159
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 280,
+        "alphaBounds": [
+          149,
+          59,
+          252,
+          158
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          147,
+          57,
+          252,
+          158
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          147,
+          57,
+          254,
+          160
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 40,
+        "alphaBounds": [
+          146,
+          56,
+          254,
+          160
+        ]
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          147,
+          57,
+          252,
+          160
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          147,
+          57,
+          253,
+          159
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

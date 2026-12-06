@@ -20,7 +20,7 @@ python tools/export_launch_art.py --verify-only
 | art/manifest.json | 文件字节数、SHA-256、图像与界面覆盖 |
 | art/assets.json | 稳定美术 ID、文件映射、图集切片、九宫格、交互尺寸、角色和装扮 |
 | art/layouts.json | 正式界面、状态和扩展场景的图层顺序、图片槽、文字、字体、画布和安全边 |
-| art/motion.json | 角色关键帧、15 段角色动作、12 种特效及桌上事件 |
+| art/motion.json | 15 段角色动作、12 种常规特效和 5 段牌桌专用动效 |
 | art/scenes.json | 背景和透明牌桌的裁切、对齐与层级 |
 | art/modes.json | 玩法图标、各模式标识与相关规则界面 |
 | art/locale-zh-CN.json | 简体中文界面和状态文案 |

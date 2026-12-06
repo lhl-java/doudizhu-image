@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/release-mode-art/reward-ad-free-direct-standard.webp",
+  "sha256": "8487031778509049e744c451aa9ffd3cfa8e68981fe6a9e3a4186243f315fdba",
+  "title": "游历奖励 · 永久免广告直接领取",
+  "case": "reward-ad-free-direct",
+  "section": "release_benefits",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 89
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "免广告领奖纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        128,
+        204,
+        499,
+        424
+      ],
+      "fit": "nine-slice",
+      "purpose": "游历外观奖励纸绢卡"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/gift.png",
+      "rect": [
+        270,
+        224,
+        216,
+        184
+      ],
+      "fit": "contain",
+      "purpose": "游历奖励礼物主图"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        156,
+        424,
+        443,
+        58
+      ],
+      "purpose": "领奖类别"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        156,
+        494,
+        443,
+        46
+      ],
+      "purpose": "当前奖励可用状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        152,
+        551,
+        451,
+        52
+      ],
+      "fit": "nine-slice",
+      "purpose": "游历外观奖励归属底条"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        164,
+        555,
+        427,
+        44
+      ],
+      "purpose": "领取奖励后查看路径"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        651,
+        204,
+        661,
+        424
+      ],
+      "fit": "nine-slice",
+      "purpose": "可选领取方式纸绢卡"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "rect": [
+        886,
+        227,
+        192,
+        166
+      ],
+      "fit": "contain",
+      "purpose": "当前领取方式图标"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        675,
+        407,
+        613,
+        53
+      ],
+      "purpose": "当前领取方式标题"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        675,
+        467,
+        613,
+        39
+      ],
+      "purpose": "当前领取方式说明"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        675,
+        514,
+        613,
+        35
+      ],
+      "purpose": "当前领取方式边界"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        828,
+        556,
+        308,
+        54
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "选择当前领取方式",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 39
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        845,
+        559,
+        274,
+        48
+      ],
+      "purpose": "选择当前领取方式文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        599,
+        654,
+        242,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "不领取并继续游历",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 41
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        616,
+        657,
+        208,
+        52
+      ],
+      "purpose": "不领取并继续游历文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "免广告领奖",
+      "fontRole": "title",
+      "fontPx": 40,
+      "color": "#fff4d6",
+      "inkRect": [
+        620,
+        94,
+        820,
+        132
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回游历",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        70,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "游历奖励",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#235548",
+      "inkRect": [
+        299,
+        435,
+        455,
+        471
+      ],
+      "box": [
+        156,
+        424,
+        443,
+        58
+      ],
+      "purpose": "领奖类别"
+    },
+    {
+      "text": "本次激励奖励可领取",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#4c6758",
+      "inkRect": [
+        260,
+        504,
+        494,
+        530
+      ],
+      "box": [
+        156,
+        494,
+        443,
+        46
+      ],
+      "purpose": "当前奖励可用状态"
+    },
+    {
+      "text": "领取后可在背包中查看",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#235548",
+      "inkRect": [
+        267,
+        565,
+        487,
+        588
+      ],
+      "box": [
+        164,
+        555,
+        427,
+        44
+      ],
+      "purpose": "领取奖励后查看路径"
+    },
+    {
+      "text": "永久免广告特权已启用",
+      "fontRole": "title",
+      "fontPx": 34,
+      "color": "#235548",
+      "inkRect": [
+        811,
+        417,
+        1151,
+        449
+      ],
+      "box": [
+        675,
+        407,
+        613,
+        53
+      ],
+      "purpose": "当前领取方式标题"
+    },
+    {
+      "text": "使用已有权益即可领取本次奖励",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#4c6758",
+      "inkRect": [
+        806,
+        474,
+        1156,
+        499
+      ],
+      "box": [
+        675,
+        467,
+        613,
+        39
+      ],
+      "purpose": "当前领取方式说明"
+    },
+    {
+      "text": "直接到账 · 无需等待视频",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#235548",
+      "inkRect": [
+        856,
+        519,
+        1106,
+        543
+      ],
+      "box": [
+        675,
+        514,
+        613,
+        35
+      ],
+      "purpose": "当前领取方式边界"
+    },
+    {
+      "text": "免广告直接领取",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#fff3d2",
+      "inkRect": [
+        894,
+        570,
+        1069,
+        595
+      ],
+      "box": [
+        845,
+        559,
+        274,
+        48
+      ],
+      "purpose": "选择当前领取方式文案"
+    },
+    {
+      "text": "稍后再说",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        666,
+        669,
+        774,
+        696
+      ],
+      "box": [
+        616,
+        657,
+        208,
+        52
+      ],
+      "purpose": "不领取并继续游历文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        620,
+        94,
+        820,
+        132
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        70,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "领奖类别",
+      "rect": [
+        299,
+        435,
+        455,
+        471
+      ]
+    },
+    {
+      "purpose": "当前奖励可用状态",
+      "rect": [
+        260,
+        504,
+        494,
+        530
+      ]
+    },
+    {
+      "purpose": "领取奖励后查看路径",
+      "rect": [
+        267,
+        565,
+        487,
+        588
+      ]
+    },
+    {
+      "purpose": "当前领取方式标题",
+      "rect": [
+        811,
+        417,
+        1151,
+        449
+      ]
+    },
+    {
+      "purpose": "当前领取方式说明",
+      "rect": [
+        806,
+        474,
+        1156,
+        499
+      ]
+    },
+    {
+      "purpose": "当前领取方式边界",
+      "rect": [
+        856,
+        519,
+        1106,
+        543
+      ]
+    },
+    {
+      "purpose": "选择当前领取方式",
+      "rect": [
+        828,
+        556,
+        1136,
+        610
+      ]
+    },
+    {
+      "purpose": "选择当前领取方式文案",
+      "rect": [
+        894,
+        570,
+        1069,
+        595
+      ]
+    },
+    {
+      "purpose": "不领取并继续游历",
+      "rect": [
+        599,
+        654,
+        841,
+        712
+      ]
+    },
+    {
+      "purpose": "不领取并继续游历文案",
+      "rect": [
+        666,
+        669,
+        774,
+        696
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "免广告领奖纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页",
+        "不领取并继续游历"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "游历外观奖励纸绢卡",
+        "可选领取方式纸绢卡"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/gift.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/gift.png",
+      "sha256": "977ac5669ae728347fda21c6783a9623d0b27ba01ce10b933c995ac36e6e2f03",
+      "nativeSize": [
+        285,
+        260
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/gift.derivation.json",
+      "purposes": [
+        "游历奖励礼物主图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "游历外观奖励归属底条"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "nativeSize": [
+        244,
+        242
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json",
+      "purposes": [
+        "当前领取方式图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "选择当前领取方式"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

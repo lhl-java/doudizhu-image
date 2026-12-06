@@ -22,7 +22,7 @@
   "counts": {
     "screens": 60,
     "requiredStates": 223,
-    "sourcePngs": 147,
+    "sourcePngs": 150,
     "stateAtlasPages": 28,
     "baseViews": 180,
     "newBaseScreens": 53,
@@ -31,7 +31,7 @@
     "baseEquivalentStates": 40,
     "safeStatePlacements": 531,
     "stateLayers": 177,
-    "stateTextRuns": 666,
+    "stateTextRuns": 669,
     "directContextStates": 6
   },
   "checks": [

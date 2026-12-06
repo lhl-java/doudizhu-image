@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/wildcard-bomb-soft.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "628c75e403842eba167884364dd7daf9a7a023c405d69f60865b247c13bf43dc",
+  "derivedFrom": [
+    {
+      "file": "assets/fx/wildcard-bombs/soft-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/soft-v1.png",
+      "record": "assets/fx/wildcard-bombs/soft-v1.derivation.json",
+      "recordSha256": "8dad5d95be12457e0117a67bd533537babc801416d8e17061b0c1716d3b71f7a",
+      "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3",
+      "purpose": "两道青玉云绸和米白卷云，用于混合自然牌与癞子的软炸"
+    }
+  ],
+  "operations": [
+    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
+    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+  "timelineSha256": "30f7ad5e706f13d8d431e97faf7b00ef52f076e1f19d5883686ba0e86c151d93",
+  "nativeDurationMs": 520,
+  "reviewDurationMs": 680,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "startAndEndTransparent": true,
+    "interiorSamplesVisible": 12,
+    "motionDirectionOrPivotVerified": true,
+    "frameCount": 14,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          158,
+          69,
+          243,
+          145
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          154,
+          66,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          153,
+          65,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          153,
+          66,
+          246,
+          150
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          153,
+          66,
+          248,
+          151
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          65,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          65,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          65,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          66,
+          247,
+          151
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          65,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          65,
+          248,
+          151
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          67,
+          247,
+          150
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

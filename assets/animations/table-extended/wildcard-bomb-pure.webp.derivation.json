@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/wildcard-bomb-pure.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "8cbffca6258b41001f0692cbb9ceb2cc7f383fae33efb31727e615d4c78b9e23",
+  "derivedFrom": [
+    {
+      "file": "assets/fx/wildcard-bombs/pure-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/pure-v1.png",
+      "record": "assets/fx/wildcard-bombs/pure-v1.derivation.json",
+      "recordSha256": "89f43bafc7890b376e743f1ae928367399cfbb58311775017f959b4fe83771ad",
+      "sha256": "8c407040d9554a2644a55da25164dbd21c22d5941751ad793a07b4d94f06a53a",
+      "purpose": "紫金双环与四枚无字符印，用于四张癞子构成的纯癞子炸"
+    }
+  ],
+  "operations": [
+    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
+    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/wildcard-bomb-pure.timeline.json",
+  "timelineSha256": "8eaa5ac4464bbf96414cd264fa25596009a7c17e5367bbb2dd6175f1761885a0",
+  "nativeDurationMs": 800,
+  "reviewDurationMs": 960,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "startAndEndTransparent": true,
+    "interiorSamplesVisible": 19,
+    "motionDirectionOrPivotVerified": true,
+    "frameCount": 21,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          152,
+          61,
+          247,
+          154
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          146,
+          56,
+          255,
+          161
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          139,
+          49,
+          261,
+          167
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          140,
+          49,
+          259,
+          166
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          51,
+          259,
+          166
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          52,
+          258,
+          164
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          143,
+          53,
+          257,
+          163
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          143,
+          52,
+          256,
+          163
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          143,
+          53,
+          257,
+          163
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          52,
+          257,
+          163
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          52,
+          257,
+          163
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          52,
+          258,
+          164
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          51,
+          257,
+          164
+        ]
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          51,
+          258,
+          165
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          142,
+          51,
+          258,
+          165
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 40,
+        "alphaBounds": [
+          141,
+          50,
+          258,
+          165
+        ]
+      },
+      {
+        "atMs": 680,
+        "durationMs": 40,
+        "alphaBounds": [
+          141,
+          50,
+          258,
+          165
+        ]
+      },
+      {
+        "atMs": 720,
+        "durationMs": 40,
+        "alphaBounds": [
+          141,
+          50,
+          259,
+          164
+        ]
+      },
+      {
+        "atMs": 760,
+        "durationMs": 40,
+        "alphaBounds": [
+          140,
+          51,
+          259,
+          163
+        ]
+      },
+      {
+        "atMs": 800,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

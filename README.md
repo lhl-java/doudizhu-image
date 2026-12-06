@@ -6,7 +6,7 @@
 
 请直接审核 60 个正式界面和 223 个对应状态，均可切换 16:9、16:10 与超宽画面。每张成图和状态层附真实来源、图层坐标和独立文字位置。[全界面上线美术](preview/full-launch-art/index.html) · [全量核对报告](docs/FULL_LAUNCH_ART_VALIDATION.json) · [扩展玩法成图](preview/launch-visuals-20261206/index.html)
 
-全套资源包含 288 张索引 PNG、236 个原尺寸图集切片、60 套界面与 223 项状态，并附角色换装、飞行元宝和报单报双动效。[全套资源与动作](preview/release-art-20261206/index.html) · [装载说明](assets/game/README.md) · [资源完整性验证](docs/ART_RELEASE_VALIDATION_20261206.json)
+全套资源包含 291 张索引 PNG、236 个原尺寸图集切片、60 套界面与 223 项状态，附角色换装和牌桌动效。软炸、硬炸与纯癞子炸各有独立透明原画、倍率文字和时序。[癞子炸弹动效](preview/wildcard-bomb-feedback/index.html) · [全套资源与动作](preview/release-art-20261206/index.html) · [装载说明](assets/game/README.md)
 
 独立美术 ZIP 把纹理、图层坐标、各档牌局、动画和随包简中字体汇为同一份接入资料。支持按界面取图，也可重新导出逐 PNG 路线。[独立交付包说明](assets/game/LAUNCH_ART_HANDOFF.md) · [归档校验](docs/ART_HANDOFF_PACKAGE_VALIDATION.json) · [观战与特殊玩法成图](preview/release-mode-art/index.html)
 

@@ -530,6 +530,726 @@
       "actualTextRuns": 14,
       "actualLayerCount": 60,
       "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-soft-wide.webp",
+      "sha256": "4b2aebfc2abb2642b33a76cd8e63190e409ba5093faa49c0e0dbd7916e330f05",
+      "title": "仙符单癞子 · 软炸反馈",
+      "case": "table-wildcard-bomb-soft",
+      "section": "release_bombs",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-soft-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 58,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-soft-standard.webp",
+      "sha256": "728e8337713e74a07d15c5cd2c0198fca3ecc2e3094806d781a1f00276a4bf91",
+      "title": "仙符单癞子 · 软炸反馈",
+      "case": "table-wildcard-bomb-soft",
+      "section": "release_bombs",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-soft-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 58,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-soft-desktop.webp",
+      "sha256": "96353d6f6f78648c156a7271c0032cebd3f8a3ad2ee71b5ebb7391a60a825510",
+      "title": "仙符单癞子 · 软炸反馈",
+      "case": "table-wildcard-bomb-soft",
+      "section": "release_bombs",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-soft-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 58,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-hard-wide.webp",
+      "sha256": "4c7e883d7c7389af084a77286b2b0dc522d0c8dd581da5cc80c2ed2ca88dc095",
+      "title": "仙符单癞子 · 硬炸反馈",
+      "case": "table-wildcard-bomb-hard",
+      "section": "release_bombs",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-hard-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 56,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-hard-standard.webp",
+      "sha256": "34c589444b7b9fc24345a44a84827566dbfc2a6f47057ed103b87cf1040b9200",
+      "title": "仙符单癞子 · 硬炸反馈",
+      "case": "table-wildcard-bomb-hard",
+      "section": "release_bombs",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-hard-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 56,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-hard-desktop.webp",
+      "sha256": "2ac2e7bba17fe6c84800259dd7af6524dd93de2a405ac468ce6a794b4f9387fc",
+      "title": "仙符单癞子 · 硬炸反馈",
+      "case": "table-wildcard-bomb-hard",
+      "section": "release_bombs",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-hard-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 56,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-pure-wide.webp",
+      "sha256": "e9d31b9493a622e15a14b9fc5eb55c3efcbe176a9117f5b02f5fd1f8b04e1d03",
+      "title": "仙符单癞子 · 纯癞子炸反馈",
+      "case": "table-wildcard-bomb-pure",
+      "section": "release_bombs",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-pure-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-pure-standard.webp",
+      "sha256": "98def183cfcbe1de04deb80780191346545ec2bb4883758f1a7d3a90fecdbe77",
+      "title": "仙符单癞子 · 纯癞子炸反馈",
+      "case": "table-wildcard-bomb-pure",
+      "section": "release_bombs",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-pure-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-wildcard-bomb-pure-desktop.webp",
+      "sha256": "72eed0e73888b8b401c7e452a7c5eea984e6dd8840d4ad05297f2867ea6a7cab",
+      "title": "仙符单癞子 · 纯癞子炸反馈",
+      "case": "table-wildcard-bomb-pure",
+      "section": "release_bombs",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-wildcard-bomb-pure-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-armed-wide.webp",
+      "sha256": "28a23d83a0b9235279fd42098d35dde8d30c2c5607cdcb65a3a0b4ed7dd9b897",
+      "title": "等待开局 · 明牌开始 ×5 已预约",
+      "case": "table-openhand-start-armed",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-armed-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 36,
+      "checkedBounds": 19
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-armed-standard.webp",
+      "sha256": "81cff126c2140896e0ffed301e6610c90f616667956adc253d1f2c06475f56ca",
+      "title": "等待开局 · 明牌开始 ×5 已预约",
+      "case": "table-openhand-start-armed",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-armed-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 36,
+      "checkedBounds": 19
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-armed-desktop.webp",
+      "sha256": "4da42689a44e9756ce4fc4f399db49772864d31823be89c0fd5630ff43bd93b4",
+      "title": "等待开局 · 明牌开始 ×5 已预约",
+      "case": "table-openhand-start-armed",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-armed-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 36,
+      "checkedBounds": 19
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-dealt-wide.webp",
+      "sha256": "7415da035a9207eef0eadbafe5d8224cef38dabd6efac8c3eca3696ffc97ded1",
+      "title": "发牌后 · 预约明牌已经公开 ×5",
+      "case": "table-openhand-start-dealt",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-dealt-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-dealt-standard.webp",
+      "sha256": "e44258ef8da76ac758509f3223e1c88b1d5a2ca9967aa2a0489644e2ff4e37c3",
+      "title": "发牌后 · 预约明牌已经公开 ×5",
+      "case": "table-openhand-start-dealt",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-dealt-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-start-dealt-desktop.webp",
+      "sha256": "20a264df524eb8d9773e2fb47c07b39a05d75d08ee224dddbab8848cbc378608",
+      "title": "发牌后 · 预约明牌已经公开 ×5",
+      "case": "table-openhand-start-dealt",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-start-dealt-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-bid-wide.webp",
+      "sha256": "57b7db7505d3b9e8913dfe42271a207f414d84b3c6bed2c0b984da55d371e9c1",
+      "title": "叫分阶段 · 明牌抢攻 ×3",
+      "case": "table-openhand-bid",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-bid-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-bid-standard.webp",
+      "sha256": "959ecc7301bc7d24716fe2390bb63d74a75f75a849a9fcc45b8f8171afc62218",
+      "title": "叫分阶段 · 明牌抢攻 ×3",
+      "case": "table-openhand-bid",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-bid-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-openhand-bid-desktop.webp",
+      "sha256": "489947593a8b98e215348b556dd9bfa1ae6df44f88cda74533ac198cb74e2c23",
+      "title": "叫分阶段 · 明牌抢攻 ×3",
+      "case": "table-openhand-bid",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-openhand-bid-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 75,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-choice-wide.webp",
+      "sha256": "bfdeb8b0b995bd482531add26d08d2aa22448b549c31290f8faae8ad9cc1fcd7",
+      "title": "欢乐抢地主 · 原叫主终局反抢",
+      "case": "table-landlord-regrab-choice",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-choice-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-choice-standard.webp",
+      "sha256": "e2eed59830724fc62857d20f34ed80ee49b123c4d444db769eb84881e2e2450c",
+      "title": "欢乐抢地主 · 原叫主终局反抢",
+      "case": "table-landlord-regrab-choice",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-choice-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-choice-desktop.webp",
+      "sha256": "a1c612a525903a3a9b33660f1c0e7ed91e84192453075b6a7862195c1afa98f6",
+      "title": "欢乐抢地主 · 原叫主终局反抢",
+      "case": "table-landlord-regrab-choice",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-choice-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-confirmed-wide.webp",
+      "sha256": "6827018c7cac588db6590e0b8b3cd1159877a7cb7a9455a2fe482e7ca0e9c255",
+      "title": "欢乐抢地主 · 反抢成功与地主确认",
+      "case": "table-landlord-regrab-confirmed",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-confirmed-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-confirmed-standard.webp",
+      "sha256": "079d469c65696c7ceeae14022b3ac0c053940beb0610965ba0814e41818d700d",
+      "title": "欢乐抢地主 · 反抢成功与地主确认",
+      "case": "table-landlord-regrab-confirmed",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-confirmed-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-regrab-confirmed-desktop.webp",
+      "sha256": "c50ebc0b429aa1ad502b58ea24eb5d4c326da7659c259d6ad716cfa306c8056d",
+      "title": "欢乐抢地主 · 反抢成功与地主确认",
+      "case": "table-landlord-regrab-confirmed",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-regrab-confirmed-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-no-shuffle-landlord-wide.webp",
+      "sha256": "85e9d8457a1df14d739aa6938847f2429461d0c0b33aed3112d020197c4b0d1d",
+      "title": "天劫不洗牌 · 地主四张 K 炸弹与场次倍率",
+      "case": "table-no-shuffle-landlord",
+      "section": "release_expert_table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-no-shuffle-landlord-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/release-mode-art/table-no-shuffle-landlord-standard.webp",
+      "sha256": "eb7f6562dfa708993c269b96061cc236c3a60565bc2837746b6feebc6aba0661",
+      "title": "天劫不洗牌 · 地主四张 K 炸弹与场次倍率",
+      "case": "table-no-shuffle-landlord",
+      "section": "release_expert_table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-no-shuffle-landlord-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/release-mode-art/table-no-shuffle-landlord-desktop.webp",
+      "sha256": "a7c5e96f0dc45c19e0a1ee556850b60c39e1955e5a3d2433ca52b5e4704e82f5",
+      "title": "天劫不洗牌 · 地主四张 K 炸弹与场次倍率",
+      "case": "table-no-shuffle-landlord",
+      "section": "release_expert_table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-no-shuffle-landlord-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/release-mode-art/table-sort-by-rank-wide.webp",
+      "sha256": "b3317cfff61a6fe45f4e2e05123ffa2215108b11c7b93f32f4b0e6a05a62713b",
+      "title": "智能理牌 · 按点数排序",
+      "case": "table-sort-by-rank",
+      "section": "release_drag",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-sort-by-rank-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-sort-by-rank-standard.webp",
+      "sha256": "f3caa2bd12945f4de113016d33a152d9a2cb960f679e2e07e490a68fa3fcc3e8",
+      "title": "智能理牌 · 按点数排序",
+      "case": "table-sort-by-rank",
+      "section": "release_drag",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-sort-by-rank-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-sort-by-rank-desktop.webp",
+      "sha256": "a1dfb63dddb5030d717edd533c47de3b8d1f91cd13cd7fc417be9946942cbaac",
+      "title": "智能理牌 · 按点数排序",
+      "case": "table-sort-by-rank",
+      "section": "release_drag",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-sort-by-rank-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-straight-wide.webp",
+      "sha256": "7b4e56e6d15e7ba51e44f7d571a4f5771381a095f0eeacb28a73270d5a4c9f07",
+      "title": "智能拖选 · 成顺",
+      "case": "table-drag-straight",
+      "section": "release_drag",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-straight-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 78,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-straight-standard.webp",
+      "sha256": "df8e252a38e238e0fda6f4aa40a79f061e4a3bfef2e313622cbff00e6a8a62f8",
+      "title": "智能拖选 · 成顺",
+      "case": "table-drag-straight",
+      "section": "release_drag",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-straight-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 78,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-straight-desktop.webp",
+      "sha256": "a8aedbb246f354c7a314bdbc66b7765936cab61f7b1ec308c17d21d0de99459c",
+      "title": "智能拖选 · 成顺",
+      "case": "table-drag-straight",
+      "section": "release_drag",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-straight-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 78,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-consecutive-pairs-wide.webp",
+      "sha256": "e3b05dad2f691728a8f3d119340c959d017a27e50f0e1763ffee821f3a7737ae",
+      "title": "智能拖选 · 成连对",
+      "case": "table-drag-consecutive-pairs",
+      "section": "release_drag",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-consecutive-pairs-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 80,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-consecutive-pairs-standard.webp",
+      "sha256": "59caceb96385a4e82894d5f8643bd9878cd167b7270178615c9f777eefecc5cc",
+      "title": "智能拖选 · 成连对",
+      "case": "table-drag-consecutive-pairs",
+      "section": "release_drag",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-consecutive-pairs-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 80,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/table-drag-consecutive-pairs-desktop.webp",
+      "sha256": "bad5a2f7bb88f5c88a01454ca9f82520585e0106c7ff8539ba2c4dc6ee62ac50",
+      "title": "智能拖选 · 成连对",
+      "case": "table-drag-consecutive-pairs",
+      "section": "release_drag",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-drag-consecutive-pairs-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 80,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/reward-video-opt-in-wide.webp",
+      "sha256": "5abb036b01690ef931713601c64ae8597432dc416887735615c7348119cd164b",
+      "title": "游历奖励 · 自愿观看激励视频",
+      "case": "reward-video-opt-in",
+      "section": "release_benefits",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-video-opt-in-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/reward-video-opt-in-standard.webp",
+      "sha256": "d57744ade8454bf32ae26aac41da2c215c32d9fe356894acd11ab8a6973966c9",
+      "title": "游历奖励 · 自愿观看激励视频",
+      "case": "reward-video-opt-in",
+      "section": "release_benefits",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-video-opt-in-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/reward-video-opt-in-desktop.webp",
+      "sha256": "20056c6475301a1e323912be6e7556887e2bb34bfe0cdaf81654b74ba4f48acf",
+      "title": "游历奖励 · 自愿观看激励视频",
+      "case": "reward-video-opt-in",
+      "section": "release_benefits",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-video-opt-in-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/reward-ad-free-direct-wide.webp",
+      "sha256": "d7abc997c03d9732d6e02996a0ea8ec71d5939fecdc6a904f34b0ae410f614d6",
+      "title": "游历奖励 · 永久免广告直接领取",
+      "case": "reward-ad-free-direct",
+      "section": "release_benefits",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-ad-free-direct-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/reward-ad-free-direct-standard.webp",
+      "sha256": "8487031778509049e744c451aa9ffd3cfa8e68981fe6a9e3a4186243f315fdba",
+      "title": "游历奖励 · 永久免广告直接领取",
+      "case": "reward-ad-free-direct",
+      "section": "release_benefits",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-ad-free-direct-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/reward-ad-free-direct-desktop.webp",
+      "sha256": "ba2b62214745d096ad78b6a0ab9fddcf77625c9c4656ac21e4b4f5e1a569e5cb",
+      "title": "游历奖励 · 永久免广告直接领取",
+      "case": "reward-ad-free-direct",
+      "section": "release_benefits",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/reward-ad-free-direct-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/release-mode-art/shared-cny-table-wide.webp",
+      "sha256": "9ab567b4f3e3ae5be1eeae94f6d5d0eef533a562ed6719e1e5cf99cc26b6d985",
+      "title": "全桌共享 · 春节招财牌桌",
+      "case": "shared-cny-table",
+      "section": "release_benefits",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/shared-cny-table-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 57,
+      "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/shared-cny-table-standard.webp",
+      "sha256": "55fad604d7fb9f1465bfc4f6bd94c2057fe40ee135528495889d8397a4f63629",
+      "title": "全桌共享 · 春节招财牌桌",
+      "case": "shared-cny-table",
+      "section": "release_benefits",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/shared-cny-table-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 57,
+      "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/shared-cny-table-desktop.webp",
+      "sha256": "e2db87bc4213c1852d06f43295f8bba665bac10b95cf97163c2166ed5c3e506b",
+      "title": "全桌共享 · 春节招财牌桌",
+      "case": "shared-cny-table",
+      "section": "release_benefits",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/shared-cny-table-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 57,
+      "checkedBounds": 31
     }
   ]
 }

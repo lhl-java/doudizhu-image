@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 癞子炸弹动效</title>
+<style>
+:root {font:18px/1.55 system-ui,"Microsoft YaHei",sans-serif;background:#f5ead4;color:#223f36}
+body,h1,h2,p {margin:0} header {background:#1f493a;color:#fff4d8;border-bottom:4px solid #b39156}
+.wrap {width:min(1170px,100%);margin:auto;padding:25px;box-sizing:border-box}
+h1 {font:700 clamp(2rem,4vw,3rem)/1.2 KaiTi,serif;margin-bottom:8px}
+article {background:#fff9ee;border:1px solid #c7ab76;border-radius:11px;margin-bottom:17px;padding:17px}
+.images {display:grid;grid-template-columns:1fr 2fr;gap:10px;margin:10px 0;background:#225042;border-radius:8px;padding:7px}
+img {display:block;width:100%;height:auto;max-height:280px;object-fit:contain} a {color:#1a624b}
+.links {display:flex;flex-wrap:wrap;gap:8px 20px}
+button {font:inherit;color:#fff4d8;background:#1c4b3b;border:1px solid #d2af70;border-radius:6px;padding:4px 12px;cursor:pointer}
+:focus-visible {outline:3px solid #bc6745;outline-offset:2px} header a {color:#f6d395}
+</style></head><body>
+<header><div class="wrap"><h1>道友请出牌 · 癞子炸弹动效</h1>
+<p>三种牌型使用独立透明素材。牌型和倍率由单独的文字层显示。</p>
+<a href="../review-current.html">全套审核</a></div></header>
+<main class="wrap">
+<article id="wildcard-bomb-soft"><h2>软炸 ×2</h2>
+<div class="images"><img src="../../assets/fx/wildcard-bombs/soft-v1.png" width="512" height="512" alt="软炸透明图">
+<div><img src="../../assets/animations/table-extended/wildcard-bomb-soft.webp" width="400" height="225" alt="软炸动画" data-play="../../assets/animations/table-extended/wildcard-bomb-soft.webp">
+<button type="button" data-replay>重播动效</button></div></div>
+<div class="links"><a href="../release-mode-art/index.html#table-wildcard-bomb-soft">牌桌画面</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-soft.timeline.json">时序</a>
+<a href="../../designs/fx/launch-wildcard/soft-native-v1.png">原画</a>
+<a href="../../prompts/fx/launch-wildcard/soft-v1.txt">提示词</a>
+<a href="../../designs/fx/launch-wildcard/soft-native-v1.png.generation.json">实际参考与生成记录</a>
+<a href="../../assets/fx/wildcard-bombs/soft-v1.derivation.json">透明导出记录</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-soft.webp.derivation.json">逐帧核对</a></div></article>
+<article id="wildcard-bomb-hard"><h2>硬炸 ×2</h2>
+<div class="images"><img src="../../assets/fx/wildcard-bombs/hard-v1.png" width="512" height="512" alt="硬炸透明图">
+<div><img src="../../assets/animations/table-extended/wildcard-bomb-hard.webp" width="400" height="225" alt="硬炸动画" data-play="../../assets/animations/table-extended/wildcard-bomb-hard.webp">
+<button type="button" data-replay>重播动效</button></div></div>
+<div class="links"><a href="../release-mode-art/index.html#table-wildcard-bomb-hard">牌桌画面</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-hard.timeline.json">时序</a>
+<a href="../../designs/fx/launch-wildcard/hard-native-v1.png">原画</a>
+<a href="../../prompts/fx/launch-wildcard/hard-v1.txt">提示词</a>
+<a href="../../designs/fx/launch-wildcard/hard-native-v1.png.generation.json">实际参考与生成记录</a>
+<a href="../../assets/fx/wildcard-bombs/hard-v1.derivation.json">透明导出记录</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-hard.webp.derivation.json">逐帧核对</a></div></article>
+<article id="wildcard-bomb-pure"><h2>纯癞子炸 ×4</h2>
+<div class="images"><img src="../../assets/fx/wildcard-bombs/pure-v1.png" width="512" height="512" alt="纯癞子炸透明图">
+<div><img src="../../assets/animations/table-extended/wildcard-bomb-pure.webp" width="400" height="225" alt="纯癞子炸动画" data-play="../../assets/animations/table-extended/wildcard-bomb-pure.webp">
+<button type="button" data-replay>重播动效</button></div></div>
+<div class="links"><a href="../release-mode-art/index.html#table-wildcard-bomb-pure">牌桌画面</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-pure.timeline.json">时序</a>
+<a href="../../designs/fx/launch-wildcard/pure-native-v1.png">原画</a>
+<a href="../../prompts/fx/launch-wildcard/pure-v1.txt">提示词</a>
+<a href="../../designs/fx/launch-wildcard/pure-native-v1.png.generation.json">实际参考与生成记录</a>
+<a href="../../assets/fx/wildcard-bombs/pure-v1.derivation.json">透明导出记录</a>
+<a href="../../assets/animations/table-extended/wildcard-bomb-pure.webp.derivation.json">逐帧核对</a></div></article></main>
+<script>
+document.addEventListener('click', event => {
+  const button = event.target.closest('[data-replay]');
+  if (!button) return;
+  const image = button.parentElement.querySelector('[data-play]');
+  image.src = image.dataset.play + '?play=' + Date.now();
+});
+</script></body></html>

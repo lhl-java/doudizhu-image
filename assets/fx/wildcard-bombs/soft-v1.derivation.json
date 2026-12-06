@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/fx/wildcard-bombs/soft-v1.png",
+  "kind": "table-fx",
+  "id": "wildcard-bomb-soft",
+  "width": 512,
+  "height": 512,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3",
+  "userArtApproval": false,
+  "derivedFrom": [
+    {
+      "file": "designs/fx/launch-wildcard/soft-native-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/designs/fx/launch-wildcard/soft-native-v1.png",
+      "sha256": "20bb954df96c4dd160e0d775b07dc9da87b6a5ed2ad062c60066990d3f643ff3",
+      "record": "designs/fx/launch-wildcard/soft-native-v1.png.generation.json",
+      "recordSha256": "f572866799b1f4dcf4d64e36dcb5479ea9a35395c8edd0bc12dd5f9019b1a46c",
+      "purpose": "两道青玉云绸和米白卷云，用于混合自然牌与癞子的软炸"
+    }
+  ],
+  "referenceUse": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "项目主参考，米白纸绢、圆润金边和青玉层次"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "项目主参考，春节暖金、玉色与日景照明"
+    },
+    {
+      "file": "assets/fx/bomb-burst.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/bomb-burst.png",
+      "sha256": "62487a340e47072ee3ca163f9af2d9570e46ae005502ada5ed7f6f771107ed0a",
+      "purpose": "同用途的既有道家牌型祥云特效"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "purpose": "癞子金牌的纹样细节与无字留白"
+    }
+  ],
+  "operation": "Remove the low-alpha outer veil with a linear opacity remap, crop the remaining alpha envelope, then center a downsampled sprite on a transparent canvas.",
+  "alphaFloor": 52,
+  "sourceCropXYXY": [
+    177,
+    237,
+    1059,
+    1019
+  ],
+  "placementXY": [
+    60,
+    82
+  ],
+  "outputAlphaBoundsXYXY": [
+    60,
+    82,
+    452,
+    430
+  ],
+  "outputPixels": [
+    392,
+    348
+  ]
+}

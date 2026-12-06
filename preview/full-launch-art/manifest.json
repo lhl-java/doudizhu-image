@@ -49921,7 +49921,7 @@
         {
           "file": "assets/ui/runtime-kit/icons/bomb.png",
           "rect": [
-            531,
+            388,
             256,
             100,
             121
@@ -49932,7 +49932,7 @@
         {
           "textIndex": 1,
           "rect": [
-            516,
+            372,
             382,
             130,
             32
@@ -49942,7 +49942,7 @@
         {
           "file": "assets/ui/runtime-kit/icons/rocket.png",
           "rect": [
-            670,
+            500,
             256,
             100,
             121
@@ -49953,7 +49953,7 @@
         {
           "textIndex": 2,
           "rect": [
-            655,
+            486,
             382,
             130,
             32
@@ -49963,7 +49963,7 @@
         {
           "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
           "rect": [
-            809,
+            614,
             256,
             100,
             121
@@ -49974,12 +49974,75 @@
         {
           "textIndex": 3,
           "rect": [
-            794,
+            598,
             382,
             130,
             32
           ],
           "purpose": "报单报双独立标签"
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/soft-v1.png",
+          "rect": [
+            726,
+            256,
+            100,
+            121
+          ],
+          "fit": "contain",
+          "purpose": "软炸"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            712,
+            382,
+            130,
+            32
+          ],
+          "purpose": "软炸独立标签"
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/hard-v1.png",
+          "rect": [
+            840,
+            256,
+            100,
+            121
+          ],
+          "fit": "contain",
+          "purpose": "硬炸"
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            824,
+            382,
+            130,
+            32
+          ],
+          "purpose": "硬炸独立标签"
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/pure-v1.png",
+          "rect": [
+            952,
+            256,
+            100,
+            121
+          ],
+          "fit": "contain",
+          "purpose": "纯癞子炸"
+        },
+        {
+          "textIndex": 6,
+          "rect": [
+            938,
+            382,
+            130,
+            32
+          ],
+          "purpose": "纯癞子炸独立标签"
         },
         {
           "file": "assets/ui/controls/secondary-normal.png",
@@ -50001,7 +50064,7 @@
           "displayedSlice": 44
         },
         {
-          "textIndex": 4,
+          "textIndex": 7,
           "rect": [
             633,
             567,
@@ -50037,13 +50100,13 @@
           "fontPx": 21,
           "color": "#234438",
           "inkRect": [
-            560,
+            416,
             388,
-            602,
+            458,
             407
           ],
           "box": [
-            516,
+            372,
             382,
             130,
             32
@@ -50056,13 +50119,13 @@
           "fontPx": 21,
           "color": "#234438",
           "inkRect": [
-            699,
+            530,
             388,
-            741,
+            572,
             407
           ],
           "box": [
-            655,
+            486,
             382,
             130,
             32
@@ -50075,18 +50138,75 @@
           "fontPx": 21,
           "color": "#234438",
           "inkRect": [
-            817,
+            621,
             388,
-            901,
+            705,
             407
           ],
           "box": [
-            794,
+            598,
             382,
             130,
             32
           ],
           "purpose": "报单报双独立标签"
+        },
+        {
+          "text": "软炸",
+          "fontRole": "body",
+          "fontPx": 21,
+          "color": "#234438",
+          "inkRect": [
+            756,
+            388,
+            798,
+            408
+          ],
+          "box": [
+            712,
+            382,
+            130,
+            32
+          ],
+          "purpose": "软炸独立标签"
+        },
+        {
+          "text": "硬炸",
+          "fontRole": "body",
+          "fontPx": 21,
+          "color": "#234438",
+          "inkRect": [
+            868,
+            388,
+            910,
+            407
+          ],
+          "box": [
+            824,
+            382,
+            130,
+            32
+          ],
+          "purpose": "硬炸独立标签"
+        },
+        {
+          "text": "纯癞子炸",
+          "fontRole": "body",
+          "fontPx": 21,
+          "color": "#234438",
+          "inkRect": [
+            961,
+            387,
+            1045,
+            409
+          ],
+          "box": [
+            938,
+            382,
+            130,
+            32
+          ],
+          "purpose": "纯癞子炸独立标签"
         },
         {
           "text": "关闭",
@@ -50121,28 +50241,55 @@
         {
           "purpose": "炸弹独立标签",
           "rect": [
-            560,
+            416,
             388,
-            602,
+            458,
             407
           ]
         },
         {
           "purpose": "王炸独立标签",
           "rect": [
-            699,
+            530,
             388,
-            741,
+            572,
             407
           ]
         },
         {
           "purpose": "报单报双独立标签",
           "rect": [
-            817,
+            621,
             388,
-            901,
+            705,
             407
+          ]
+        },
+        {
+          "purpose": "软炸独立标签",
+          "rect": [
+            756,
+            388,
+            798,
+            408
+          ]
+        },
+        {
+          "purpose": "硬炸独立标签",
+          "rect": [
+            868,
+            388,
+            910,
+            407
+          ]
+        },
+        {
+          "purpose": "纯癞子炸独立标签",
+          "rect": [
+            961,
+            387,
+            1045,
+            409
           ]
         },
         {
@@ -50228,6 +50375,45 @@
           "provenanceRecord": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
           "purposes": [
             "报单报双"
+          ]
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/soft-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/soft-v1.png",
+          "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3",
+          "nativeSize": [
+            512,
+            512
+          ],
+          "provenanceRecord": "assets/fx/wildcard-bombs/soft-v1.derivation.json",
+          "purposes": [
+            "软炸"
+          ]
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/hard-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/hard-v1.png",
+          "sha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0",
+          "nativeSize": [
+            512,
+            512
+          ],
+          "provenanceRecord": "assets/fx/wildcard-bombs/hard-v1.derivation.json",
+          "purposes": [
+            "硬炸"
+          ]
+        },
+        {
+          "file": "assets/fx/wildcard-bombs/pure-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/fx/wildcard-bombs/pure-v1.png",
+          "sha256": "8c407040d9554a2644a55da25164dbd21c22d5941751ad793a07b4d94f06a53a",
+          "nativeSize": [
+            512,
+            512
+          ],
+          "provenanceRecord": "assets/fx/wildcard-bombs/pure-v1.derivation.json",
+          "purposes": [
+            "纯癞子炸"
           ]
         },
         {
@@ -59154,7 +59340,7 @@
         1584,
         1732
       ],
-      "sha256": "d5cab8f80d55fa9aada1e116b2f3237f1cdc9c58856b42c865a1e2afcdeae2dd",
+      "sha256": "10180d9028cb95cc7350d9f495fcf798bc93cab441c94668b4bfc1263ab14ea9",
       "crops": 6
     },
     {

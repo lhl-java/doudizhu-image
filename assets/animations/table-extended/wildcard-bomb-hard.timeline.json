@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "wildcard-bomb-hard",
+  "status": "candidate_pending_user_review",
+  "durationMs": 640,
+  "loop": false,
+  "timeUnit": "ms",
+  "interpolation": "piecewise_linear",
+  "blend": "normal",
+  "spritePivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": "assets/fx/wildcard-bombs/hard-v1.png",
+  "sourceId": "wildcard-bomb-hard",
+  "sourceSha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0",
+  "triggers": {
+    "type": "wildcardBombPlayed",
+    "variant": "hard",
+    "multiplier": 2
+  },
+  "textSeparate": [
+    "硬炸",
+    "×2"
+  ],
+  "anchors": {
+    "coordinates": "normalized to the usable table rectangle; x right, y down",
+    "keys": [
+      "effectCenter"
+    ],
+    "previewDefaults": {
+      "effectCenter": [
+        0.5,
+        0.48
+      ]
+    },
+    "safeInset": "Keep interpolated sprite bounds inside the usable table rectangle. Use a lower base size for closer-to-edge seats if necessary."
+  },
+  "baseSizeViewportHeight": 0.56,
+  "path": {
+    "basis": "fixed_point",
+    "arcLiftViewportHeight": 0,
+    "quadraticArc": null
+  },
+  "keyframes": [
+    {
+      "atMs": 0,
+      "progress": 0,
+      "alpha": 0,
+      "scale": 0.68,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 80,
+      "progress": 0,
+      "alpha": 1,
+      "scale": 1.13,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 160,
+      "progress": 0,
+      "alpha": 1,
+      "scale": 1.02,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 400,
+      "progress": 0,
+      "alpha": 1,
+      "scale": 1.025,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 560,
+      "progress": 0,
+      "alpha": 0.46,
+      "scale": 1.08,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 640,
+      "progress": 0,
+      "alpha": 0,
+      "scale": 1.11,
+      "rotationDeg": 0
+    }
+  ]
+}

@@ -242,7 +242,17 @@
         "纯癞子炸 ×4"
       ],
       "icon": "badge-card-laizi-base",
-      "review": "preview/review-extended-table-20261206/index.html#combo-hints"
+      "review": "preview/wildcard-bomb-feedback/index.html",
+      "motionByBombType": {
+        "soft": "wildcard-bomb-soft",
+        "hard": "wildcard-bomb-hard",
+        "pure": "wildcard-bomb-pure"
+      },
+      "stagesByBombType": {
+        "soft": "table-wildcard-bomb-soft",
+        "hard": "table-wildcard-bomb-hard",
+        "pure": "table-wildcard-bomb-pure"
+      }
     },
     {
       "key": "drag-sort-hints",

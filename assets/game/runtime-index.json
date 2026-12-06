@@ -6341,7 +6341,7 @@
       "record": "assets/animations/characters/hulu_lose.derivation.json"
     }
   ],
-  "assetCount": 288,
+  "assetCount": 291,
   "previewAssets": [
     {
       "id": "ui.controls.primary-normal.png",
@@ -10933,6 +10933,51 @@
       "transparentPerimeterPx": 11,
       "recordSha256": "923a740592ddf44b9b1e1f588dabf7eed2be6d852fefb84d1619dfe5a2de3fe2",
       "review": "preview/review-extended-table-20261206/index.html#duel"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/soft-v1.png",
+      "record": "assets/fx/wildcard-bombs/soft-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-soft",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "f6a53f16a926849eaf2fdfcea33a23f1b5d05fac28862b43030b38a09543edf3"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/hard-v1.png",
+      "record": "assets/fx/wildcard-bombs/hard-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-hard",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "097c48d9f8830631fca6dff689ef11e09e6a771d3c5f132fa9b3c7a62203e2d0"
+    },
+    {
+      "file": "assets/fx/wildcard-bombs/pure-v1.png",
+      "record": "assets/fx/wildcard-bombs/pure-v1.derivation.json",
+      "kind": "table-fx",
+      "id": "wildcard-bomb-pure",
+      "width": 512,
+      "height": 512,
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "8c407040d9554a2644a55da25164dbd21c22d5941751ad793a07b4d94f06a53a"
     }
   ],
   "branding": {
@@ -10956,5 +11001,34 @@
     "assets/ui/runtime-kit/release-art-assets-20261206.json"
   ],
   "extendedTableMotion": "assets/animations/table-extended/manifest.json",
-  "modeArtBindings": "assets/ui/runtime-kit/extended-mode-bindings.json"
+  "modeArtBindings": "assets/ui/runtime-kit/extended-mode-bindings.json",
+  "tableEffects": {
+    "wildcard-bomb-soft": {
+      "source": "assets/fx/wildcard-bombs/soft-v1.png",
+      "timeline": "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
+      "durationMs": 520,
+      "independentText": [
+        "软炸",
+        "×2"
+      ]
+    },
+    "wildcard-bomb-hard": {
+      "source": "assets/fx/wildcard-bombs/hard-v1.png",
+      "timeline": "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
+      "durationMs": 640,
+      "independentText": [
+        "硬炸",
+        "×2"
+      ]
+    },
+    "wildcard-bomb-pure": {
+      "source": "assets/fx/wildcard-bombs/pure-v1.png",
+      "timeline": "assets/animations/table-extended/wildcard-bomb-pure.timeline.json",
+      "durationMs": 800,
+      "independentText": [
+        "纯癞子炸",
+        "×4"
+      ]
+    }
+  }
 }

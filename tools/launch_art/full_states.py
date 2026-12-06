@@ -1,6 +1,8 @@
 """Paint the actual state layers over the authored base screens."""
 import re
 
+from launch_art.wildcard_bomb_spec import SPECS, sprite_path
+
 
 JADE = '#244438'
 CREAM = '#fff3d4'
@@ -164,6 +166,7 @@ def cards(a,state,cx,y):
                 (a.index['icons']['card-back-cny'],'春节牌背')]
     elif variant == 'static-fx':
         assets=[(a.index['icons'][key], label) for key,label in (('bomb','炸弹'),('rocket','王炸'),('icon-table-card-warning-bell','报单报双'))]
+        assets.extend((sprite_path(key),spec['label']) for key,spec in SPECS.items())
     elif variant == 'counter':
         values=('大王','小王','2','A','K','Q','J','10','9','8','7','6','5','4','3')
         for i,value in enumerate(values):
@@ -175,7 +178,7 @@ def cards(a,state,cx,y):
     else:
         assets=[(a.index['cards'][key],label) for key,label in (('spades-A','黑桃 A'),('hearts-K','红桃 K'),('clubs-10','梅花 10'),('diamonds-7','方片 7'))]
     for i,(file,label) in enumerate(assets):
-        x=cx+(i-(len(assets)-1)/2)*139-50
+        x=cx+(i-(len(assets)-1)/2)*(113 if len(assets)>4 else 139)-50
         if variant == 'selection' and i == 1:
             a.sprite('assets/ui/cards-source/selection.png',(x-6,y-13,112,132),'抬高牌选中边框')
         a.sprite(file,(x,y-8 if variant=='selection' and i==1 else y,100,121),label)

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T13:51:19.745430+00:00",
+  "updatedAt": "2026-12-06T15:00:19.060466+00:00",
   "userFacingDate": "2026-12-06",
-  "status": "portable_launch_art_candidate_pending_user_review",
+  "status": "launch_art_with_wildcard_effects_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
@@ -41,7 +41,7 @@
     "computerUseAllowed": false
   },
   "scope": {
-    "adoptedPngFiles": 288,
+    "adoptedPngFiles": 291,
     "screens": 60,
     "states": 223,
     "actors": 3,
@@ -50,7 +50,7 @@
     "costumeActionCases": 30,
     "fx": 12,
     "existingArtImageBytesChanged": false,
-    "newDerivedMotionPreviews": 0,
+    "newDerivedMotionPreviews": 3,
     "nativePngKeys": 120,
     "newExportedUiPngsThisBatch": 5,
     "newExportedScenePngsThisBatch": 3,
@@ -61,11 +61,14 @@
     "newArtGapCandidatePngs": 1,
     "newTransparentMarginExports": 6,
     "recoveredNativePngs": 14,
-    "productionPngFiles": 273,
+    "productionPngFiles": 276,
     "productionAtlasSprites": 236,
-    "productionAtlasPages": 6
+    "productionAtlasPages": 6,
+    "tableMotionClips": 5
   },
   "changes": [
+    "补齐软炸、硬炸和纯癞子炸的独立无字原画、透明导出及三段动效，并在实牌画面展示牌型和倍率。",
+    "补齐明牌 ×5/×3、终局反抢、天劫场、智能拖选、两种领奖及共享牌桌，共 15 案三种横屏比例。",
     "新增实时观战、正式明牌、地主反加倍、单癞子、换牌流转、四王炸，以及二人、2v2、四人结算和底牌奇缘，共 11 案三比例。",
     "实现独立上线美术 ZIP。汇总实际图层、切片、时间线与字体，验证归档所有实际资源路径。",
     "补齐其余正式界面，统一状态的币种与可交互样式，含单机对局、重连、回放、房间、社交及工具页面。",
@@ -75,6 +78,7 @@
     "完成飞行元宝与报单报双警钟时间线、离线播放预览，以及玩法状态、图集、字体字符需求验证。"
   ],
   "staticReports": [
+    "docs/WILDCARD_BOMB_FEEDBACK_VALIDATION.json",
     "docs/ART_HANDOFF_PACKAGE_VALIDATION.json",
     "docs/FULL_LAUNCH_ART_VALIDATION.json",
     "docs/ART_VISUAL_COMPLETION_20261206.json",
@@ -1613,10 +1617,12 @@
     "validation": "docs/ART_HANDOFF_PACKAGE_VALIDATION.json",
     "exportTool": "tools/export_launch_art.py",
     "licensedFontManifest": "assets/fonts/ui-release/manifest.json",
-    "sourceRoute": "273 张独立 PNG，可从同一提交导出",
-    "atlasRoute": "6 张共享图集与 37 张独立纹理，解析全部 273 个生产美术 ID",
-    "addedGameStages": 11,
-    "addedGameStageViews": 33,
-    "userArtApproval": false
+    "sourceRoute": "276 张独立生产 PNG，可从同一提交导出",
+    "atlasRoute": "6 张共享图集与 40 张独立纹理，解析全部 276 个生产美术 ID",
+    "addedGameStages": 15,
+    "addedGameStageViews": 45,
+    "userArtApproval": false,
+    "totalExtendedStages": 49,
+    "wildcardBombFeedback": "preview/wildcard-bomb-feedback/index.html"
   }
 }

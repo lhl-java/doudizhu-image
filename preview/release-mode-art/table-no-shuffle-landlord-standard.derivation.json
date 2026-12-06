@@ -1,0 +1,1804 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/release-mode-art/table-no-shuffle-landlord-standard.webp",
+  "sha256": "eb7f6562dfa708993c269b96061cc236c3a60565bc2837746b6feebc6aba0661",
+  "title": "天劫不洗牌 · 地主四张 K 炸弹与场次倍率",
+  "case": "table-no-shuffle-landlord",
+  "section": "release_expert_table",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 89
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节版庭院牌局日景",
+      "cropCenter": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        42,
+        35,
+        35
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "rect": [
+        36,
+        152,
+        1368,
+        556
+      ],
+      "fit": "contain",
+      "purpose": "独立春节招财玉面牌桌与牌桌木边"
+    },
+    {
+      "rect": [
+        0,
+        551,
+        1440,
+        259
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        43,
+        33,
+        155
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        59,
+        48,
+        134,
+        53
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "退出当前牌桌",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 37
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        76,
+        51,
+        100,
+        47
+      ],
+      "purpose": "退出当前牌桌文案"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        501,
+        17,
+        438,
+        123
+      ],
+      "fit": "contain",
+      "purpose": "春节牌桌玩法标题框"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        586,
+        58,
+        268,
+        51
+      ],
+      "purpose": "牌桌玩法名"
+    },
+    {
+      "rect": [
+        1130,
+        46,
+        252,
+        59
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 24
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        1140,
+        55,
+        42,
+        41
+      ],
+      "fit": "contain",
+      "purpose": "当前底分标识"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        1186,
+        51,
+        104,
+        49
+      ],
+      "purpose": "当前牌桌底分"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        1295,
+        51,
+        72,
+        49
+      ],
+      "purpose": "当前牌桌动态倍数"
+    },
+    {
+      "file": "assets/characters/taohua/master.png",
+      "rect": [
+        65,
+        213,
+        195,
+        218
+      ],
+      "fit": "contain",
+      "purpose": "left座位全身角色"
+    },
+    {
+      "rect": [
+        58,
+        408,
+        208,
+        78
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 25
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "rect": [
+        66,
+        414,
+        70,
+        63
+      ],
+      "fit": "contain",
+      "purpose": "农民身份牌"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        137,
+        416,
+        115,
+        30
+      ],
+      "purpose": "left座位角色名"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        136,
+        449,
+        119,
+        27
+      ],
+      "purpose": "left座位剩牌数量"
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "rect": [
+        1180,
+        213,
+        195,
+        218
+      ],
+      "fit": "contain",
+      "purpose": "right座位全身角色"
+    },
+    {
+      "rect": [
+        1173,
+        408,
+        208,
+        78
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 25
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "rect": [
+        1181,
+        414,
+        70,
+        63
+      ],
+      "fit": "contain",
+      "purpose": "农民身份牌"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        1252,
+        416,
+        115,
+        30
+      ],
+      "purpose": "right座位角色名"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        1251,
+        449,
+        119,
+        27
+      ],
+      "purpose": "right座位剩牌数量"
+    },
+    {
+      "rect": [
+        53,
+        598,
+        187,
+        164
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 25
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/portrait-selected.png",
+      "rect": [
+        64,
+        603,
+        89,
+        89
+      ],
+      "fit": "contain",
+      "purpose": "本方头像选中框"
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "rect": [
+        67,
+        603,
+        83,
+        81
+      ],
+      "fit": "contain",
+      "purpose": "本方玉绿道童头像"
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "rect": [
+        150,
+        621,
+        78,
+        56
+      ],
+      "fit": "contain",
+      "purpose": "地主身份牌"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        66,
+        692,
+        160,
+        27
+      ],
+      "purpose": "本方座位角色名"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        66,
+        724,
+        160,
+        28
+      ],
+      "purpose": "本方剩牌数量"
+    },
+    {
+      "rect": [
+        640,
+        133,
+        160,
+        35
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 17
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        644,
+        135,
+        152,
+        31
+      ],
+      "purpose": "公开底牌数量"
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "rect": [
+        634,
+        172,
+        57,
+        74
+      ],
+      "fit": "contain",
+      "purpose": "公开底牌第1张 spades-10"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-6.png",
+      "rect": [
+        691,
+        172,
+        57,
+        74
+      ],
+      "fit": "contain",
+      "purpose": "公开底牌第2张 diamonds-6"
+    },
+    {
+      "file": "assets/ui/cards/spades-4.png",
+      "rect": [
+        748,
+        172,
+        57,
+        74
+      ],
+      "fit": "contain",
+      "purpose": "公开底牌第3张 spades-4"
+    },
+    {
+      "rect": [
+        1127,
+        118,
+        246,
+        45
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 20
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1135,
+        123,
+        230,
+        34
+      ],
+      "purpose": "天劫场倍数上限"
+    },
+    {
+      "rect": [
+        440,
+        254,
+        560,
+        218
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 29
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "rect": [
+        465,
+        267,
+        75,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "天劫不洗牌玩法图标"
+    },
+    {
+      "file": "assets/fx/bomb-burst.png",
+      "rect": [
+        569,
+        270,
+        302,
+        159
+      ],
+      "fit": "contain",
+      "purpose": "现有炸弹冲击特效在公开牌面后"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        556,
+        268,
+        328,
+        44
+      ],
+      "purpose": "天劫场地主公开炸弹"
+    },
+    {
+      "file": "assets/ui/cards/spades-K.png",
+      "rect": [
+        572,
+        323,
+        66,
+        88
+      ],
+      "fit": "contain",
+      "purpose": "天劫场已打出的炸弹第1张 spades-K"
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "rect": [
+        649,
+        323,
+        66,
+        88
+      ],
+      "fit": "contain",
+      "purpose": "天劫场已打出的炸弹第2张 hearts-K"
+    },
+    {
+      "file": "assets/ui/cards/clubs-K.png",
+      "rect": [
+        726,
+        323,
+        66,
+        88
+      ],
+      "fit": "contain",
+      "purpose": "天劫场已打出的炸弹第3张 clubs-K"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-K.png",
+      "rect": [
+        803,
+        323,
+        66,
+        88
+      ],
+      "fit": "contain",
+      "purpose": "天劫场已打出的炸弹第4张 diamonds-K"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        482,
+        425,
+        476,
+        33
+      ],
+      "purpose": "本次炸弹前后倍数"
+    },
+    {
+      "rect": [
+        562,
+        490,
+        316,
+        56
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 28
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "rect": [
+        575,
+        495,
+        46,
+        46
+      ],
+      "fit": "contain",
+      "purpose": "地主出牌后下一座可操作图标"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        608,
+        494,
+        260,
+        48
+      ],
+      "purpose": "地主出牌后下一座可操作"
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "rect": [
+        288,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第1张 spades-10"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-10.png",
+      "rect": [
+        348,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第2张 diamonds-10"
+    },
+    {
+      "file": "assets/ui/cards/spades-9.png",
+      "rect": [
+        408,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第3张 spades-9"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-9.png",
+      "rect": [
+        468,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第4张 diamonds-9"
+    },
+    {
+      "file": "assets/ui/cards/hearts-8.png",
+      "rect": [
+        528,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第5张 hearts-8"
+    },
+    {
+      "file": "assets/ui/cards/clubs-8.png",
+      "rect": [
+        588,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第6张 clubs-8"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-8.png",
+      "rect": [
+        648,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第7张 diamonds-8"
+    },
+    {
+      "file": "assets/ui/cards/spades-6.png",
+      "rect": [
+        708,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第8张 spades-6"
+    },
+    {
+      "file": "assets/ui/cards/clubs-6.png",
+      "rect": [
+        768,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第9张 clubs-6"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-6.png",
+      "rect": [
+        828,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第10张 diamonds-6"
+    },
+    {
+      "file": "assets/ui/cards/spades-5.png",
+      "rect": [
+        888,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第11张 spades-5"
+    },
+    {
+      "file": "assets/ui/cards/hearts-5.png",
+      "rect": [
+        948,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第12张 hearts-5"
+    },
+    {
+      "file": "assets/ui/cards/clubs-5.png",
+      "rect": [
+        1008,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第13张 clubs-5"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-5.png",
+      "rect": [
+        1068,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第14张 diamonds-5"
+    },
+    {
+      "file": "assets/ui/cards/spades-4.png",
+      "rect": [
+        1128,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第15张 spades-4"
+    },
+    {
+      "file": "assets/ui/cards/hearts-4.png",
+      "rect": [
+        1188,
+        615,
+        99,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "打出四张 K 后地主余牌第16张 hearts-4"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        63,
+        150,
+        86
+      ],
+      "box": [
+        76,
+        51,
+        100,
+        47
+      ],
+      "purpose": "退出当前牌桌文案"
+    },
+    {
+      "text": "天劫不洗牌",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#fff5d6",
+      "inkRect": [
+        637,
+        67,
+        802,
+        99
+      ],
+      "box": [
+        586,
+        58,
+        268,
+        51
+      ],
+      "purpose": "牌桌玩法名"
+    },
+    {
+      "text": "底分 300",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff5d6",
+      "inkRect": [
+        1192,
+        64,
+        1284,
+        86
+      ],
+      "box": [
+        1186,
+        51,
+        104,
+        49
+      ],
+      "purpose": "当前牌桌底分"
+    },
+    {
+      "text": "×4",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#f0c879",
+      "inkRect": [
+        1311,
+        64,
+        1350,
+        86
+      ],
+      "box": [
+        1295,
+        51,
+        72,
+        49
+      ],
+      "purpose": "当前牌桌动态倍数"
+    },
+    {
+      "text": "桃花女修",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff5d6",
+      "inkRect": [
+        148,
+        419,
+        240,
+        442
+      ],
+      "box": [
+        137,
+        416,
+        115,
+        30
+      ],
+      "purpose": "left座位角色名"
+    },
+    {
+      "text": "剩余 17 张",
+      "fontRole": "body",
+      "fontPx": 21,
+      "color": "#f0c879",
+      "inkRect": [
+        146,
+        452,
+        245,
+        472
+      ],
+      "box": [
+        136,
+        449,
+        119,
+        27
+      ],
+      "purpose": "left座位剩牌数量"
+    },
+    {
+      "text": "葫芦长者",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff5d6",
+      "inkRect": [
+        1263,
+        420,
+        1355,
+        442
+      ],
+      "box": [
+        1252,
+        416,
+        115,
+        30
+      ],
+      "purpose": "right座位角色名"
+    },
+    {
+      "text": "剩余 17 张",
+      "fontRole": "body",
+      "fontPx": 21,
+      "color": "#f0c879",
+      "inkRect": [
+        1261,
+        452,
+        1360,
+        472
+      ],
+      "box": [
+        1251,
+        449,
+        119,
+        27
+      ],
+      "purpose": "right座位剩牌数量"
+    },
+    {
+      "text": "玉绿道童",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#fff5d6",
+      "inkRect": [
+        98,
+        693,
+        194,
+        717
+      ],
+      "box": [
+        66,
+        692,
+        160,
+        27
+      ],
+      "purpose": "本方座位角色名"
+    },
+    {
+      "text": "剩余 16 张",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#f0c879",
+      "inkRect": [
+        93,
+        727,
+        199,
+        749
+      ],
+      "box": [
+        66,
+        724,
+        160,
+        28
+      ],
+      "purpose": "本方剩牌数量"
+    },
+    {
+      "text": "3 张底牌",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#fff5d6",
+      "inkRect": [
+        677,
+        140,
+        763,
+        161
+      ],
+      "box": [
+        644,
+        135,
+        152,
+        31
+      ],
+      "purpose": "公开底牌数量"
+    },
+    {
+      "text": "场次封顶 ×2048",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#f0c879",
+      "inkRect": [
+        1166,
+        129,
+        1334,
+        151
+      ],
+      "box": [
+        1135,
+        123,
+        230,
+        34
+      ],
+      "purpose": "天劫场倍数上限"
+    },
+    {
+      "text": "地主打出四张 K",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff5d6",
+      "inkRect": [
+        619,
+        276,
+        821,
+        304
+      ],
+      "box": [
+        556,
+        268,
+        328,
+        44
+      ],
+      "purpose": "天劫场地主公开炸弹"
+    },
+    {
+      "text": "炸弹 ×2 · 总倍数 ×2 → ×4",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#f0c879",
+      "inkRect": [
+        576,
+        430,
+        864,
+        453
+      ],
+      "box": [
+        482,
+        425,
+        476,
+        33
+      ],
+      "purpose": "本次炸弹前后倍数"
+    },
+    {
+      "text": "轮到桃花女修",
+      "fontRole": "title",
+      "fontPx": 28,
+      "color": "#fff5d6",
+      "inkRect": [
+        654,
+        505,
+        822,
+        531
+      ],
+      "box": [
+        608,
+        494,
+        260,
+        48
+      ],
+      "purpose": "地主出牌后下一座可操作"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "退出当前牌桌",
+      "rect": [
+        59,
+        48,
+        193,
+        101
+      ]
+    },
+    {
+      "purpose": "退出当前牌桌文案",
+      "rect": [
+        102,
+        63,
+        150,
+        86
+      ]
+    },
+    {
+      "purpose": "牌桌玩法名",
+      "rect": [
+        637,
+        67,
+        802,
+        99
+      ]
+    },
+    {
+      "purpose": "当前牌桌底分",
+      "rect": [
+        1192,
+        64,
+        1284,
+        86
+      ]
+    },
+    {
+      "purpose": "当前牌桌动态倍数",
+      "rect": [
+        1311,
+        64,
+        1350,
+        86
+      ]
+    },
+    {
+      "purpose": "left座位角色名",
+      "rect": [
+        148,
+        419,
+        240,
+        442
+      ]
+    },
+    {
+      "purpose": "left座位剩牌数量",
+      "rect": [
+        146,
+        452,
+        245,
+        472
+      ]
+    },
+    {
+      "purpose": "right座位角色名",
+      "rect": [
+        1263,
+        420,
+        1355,
+        442
+      ]
+    },
+    {
+      "purpose": "right座位剩牌数量",
+      "rect": [
+        1261,
+        452,
+        1360,
+        472
+      ]
+    },
+    {
+      "purpose": "本方座位角色名",
+      "rect": [
+        98,
+        693,
+        194,
+        717
+      ]
+    },
+    {
+      "purpose": "本方剩牌数量",
+      "rect": [
+        93,
+        727,
+        199,
+        749
+      ]
+    },
+    {
+      "purpose": "公开底牌数量",
+      "rect": [
+        677,
+        140,
+        763,
+        161
+      ]
+    },
+    {
+      "purpose": "天劫场倍数上限",
+      "rect": [
+        1166,
+        129,
+        1334,
+        151
+      ]
+    },
+    {
+      "purpose": "天劫场地主公开炸弹",
+      "rect": [
+        619,
+        276,
+        821,
+        304
+      ]
+    },
+    {
+      "purpose": "本次炸弹前后倍数",
+      "rect": [
+        576,
+        430,
+        864,
+        453
+      ]
+    },
+    {
+      "purpose": "地主出牌后下一座可操作",
+      "rect": [
+        654,
+        505,
+        822,
+        531
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第1张无遮挡左上角点数花色 spades-10",
+      "rect": [
+        292,
+        619,
+        329,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第2张无遮挡左上角点数花色 diamonds-10",
+      "rect": [
+        352,
+        619,
+        389,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第3张无遮挡左上角点数花色 spades-9",
+      "rect": [
+        412,
+        619,
+        449,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第4张无遮挡左上角点数花色 diamonds-9",
+      "rect": [
+        472,
+        619,
+        509,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第5张无遮挡左上角点数花色 hearts-8",
+      "rect": [
+        532,
+        619,
+        569,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第6张无遮挡左上角点数花色 clubs-8",
+      "rect": [
+        592,
+        619,
+        629,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第7张无遮挡左上角点数花色 diamonds-8",
+      "rect": [
+        652,
+        619,
+        689,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第8张无遮挡左上角点数花色 spades-6",
+      "rect": [
+        712,
+        619,
+        749,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第9张无遮挡左上角点数花色 clubs-6",
+      "rect": [
+        772,
+        619,
+        809,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第10张无遮挡左上角点数花色 diamonds-6",
+      "rect": [
+        832,
+        619,
+        869,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第11张无遮挡左上角点数花色 spades-5",
+      "rect": [
+        892,
+        619,
+        929,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第12张无遮挡左上角点数花色 hearts-5",
+      "rect": [
+        952,
+        619,
+        989,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第13张无遮挡左上角点数花色 clubs-5",
+      "rect": [
+        1012,
+        619,
+        1049,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第14张无遮挡左上角点数花色 diamonds-5",
+      "rect": [
+        1072,
+        619,
+        1109,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第15张无遮挡左上角点数花色 spades-4",
+      "rect": [
+        1132,
+        619,
+        1169,
+        668
+      ]
+    },
+    {
+      "purpose": "打出四张 K 后地主余牌第16张无遮挡左上角点数花色 hearts-4",
+      "rect": [
+        1192,
+        619,
+        1229,
+        668
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-table-cny-v1.png",
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "purposes": [
+        "春节版庭院牌局日景"
+      ]
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+      "nativeSize": [
+        2060,
+        942
+      ],
+      "provenanceRecord": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "purposes": [
+        "独立春节招财玉面牌桌与牌桌木边"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "退出当前牌桌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "春节牌桌玩法标题框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "当前底分标识"
+      ]
+    },
+    {
+      "file": "assets/characters/taohua/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/taohua/master.png",
+      "sha256": "06bec073cdcec9d47c9da586168e229c74f2d3c72deb5ae91e1509db378cace3",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/taohua/master.derivation.json",
+      "purposes": [
+        "left座位全身角色"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/farmer.png",
+      "sha256": "5cbe5643a0150da3710b0aba32952610644235020db7ba62250a49e19652763a",
+      "nativeSize": [
+        309,
+        234
+      ],
+      "provenanceRecord": "assets/ui/cards-source/farmer.derivation.json",
+      "purposes": [
+        "农民身份牌"
+      ]
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/hulu/master.derivation.json",
+      "purposes": [
+        "right座位全身角色"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/portrait-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/portrait-selected.png",
+      "sha256": "97d4eb2b67addd49fc5049063009cbb52158ef5641b689f2d13f536cace96a87",
+      "nativeSize": [
+        420,
+        401
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/portrait-selected.derivation.json",
+      "purposes": [
+        "本方头像选中框"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/expressions/smile.png",
+      "sha256": "613d2dbb615ff1ecc5a7cb76725b611e0ad1be0fda3cccf5487c9d8139f949cc",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/daotong/expressions/smile.derivation.json",
+      "purposes": [
+        "本方玉绿道童头像"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93",
+      "nativeSize": [
+        338,
+        246
+      ],
+      "provenanceRecord": "assets/ui/cards-source/landlord.derivation.json",
+      "purposes": [
+        "地主身份牌"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-10.png",
+      "sha256": "48a01e6644e7f99c44210dd61daddee68bfc20396dcd809343ea08fdfdd715ca",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-10.derivation.json",
+      "purposes": [
+        "公开底牌第1张 spades-10",
+        "打出四张 K 后地主余牌第1张 spades-10"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-6.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-6.png",
+      "sha256": "9c21d0bd859f11696d616e9e31e0da526074dab62e1e04a2cb51d622928669f4",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-6.derivation.json",
+      "purposes": [
+        "公开底牌第2张 diamonds-6",
+        "打出四张 K 后地主余牌第10张 diamonds-6"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-4.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-4.png",
+      "sha256": "0d10930522f6c82d54d45bb6324de1d4aa53e5bb101cd402143c3db719f53ec7",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-4.derivation.json",
+      "purposes": [
+        "公开底牌第3张 spades-4",
+        "打出四张 K 后地主余牌第15张 spades-4"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+      "sha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+      "nativeSize": [
+        269,
+        239
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.derivation.json",
+      "purposes": [
+        "天劫不洗牌玩法图标"
+      ]
+    },
+    {
+      "file": "assets/fx/bomb-burst.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/bomb-burst.png",
+      "sha256": "62487a340e47072ee3ca163f9af2d9570e46ae005502ada5ed7f6f771107ed0a",
+      "nativeSize": [
+        512,
+        512
+      ],
+      "provenanceRecord": "assets/fx/bomb-burst.png.generation.json",
+      "purposes": [
+        "现有炸弹冲击特效在公开牌面后"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-K.png",
+      "sha256": "8819cddcd6e1cec6bf483cfa1fae20332b4b30b9ba93d444276971643f16b4dc",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-K.derivation.json",
+      "purposes": [
+        "天劫场已打出的炸弹第1张 spades-K"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-K.png",
+      "sha256": "2a6cc03073e56fdf610f93f0e9a9d7587a3375d7114a4bd02fdff9a236825ae5",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-K.derivation.json",
+      "purposes": [
+        "天劫场已打出的炸弹第2张 hearts-K"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-K.png",
+      "sha256": "5bec4838332f10707a11f251ae36b995b3206b73a3125fe51f87fb3f14fd0a53",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-K.derivation.json",
+      "purposes": [
+        "天劫场已打出的炸弹第3张 clubs-K"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-K.png",
+      "sha256": "f0bca3a5649a8b56ae7ee9b65b7233d743662ede72b37a1c823841a464f01941",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-K.derivation.json",
+      "purposes": [
+        "天劫场已打出的炸弹第4张 diamonds-K"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/timer.png",
+      "sha256": "49c332a1c9ae0f321ddc819029b014235ea5070df9cc9d79eaabeee1d38ebb14",
+      "nativeSize": [
+        243,
+        259
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/timer.derivation.json",
+      "purposes": [
+        "地主出牌后下一座可操作图标"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-10.png",
+      "sha256": "7c03ec5c6a26fc65c363e5f4250eef61313a468e83fb9b816a817d2f529528be",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-10.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第2张 diamonds-10"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-9.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-9.png",
+      "sha256": "f972070bc30e3ce972a0f29d5aac3a71d9120e0d2ab5e5f355b137147d5b3901",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-9.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第3张 spades-9"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-9.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-9.png",
+      "sha256": "2d8af0d754a0c7d7c38748ed87698d67cf32a50c29de250f3d72a9340b1ef614",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-9.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第4张 diamonds-9"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-8.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-8.png",
+      "sha256": "070257e2b734ec206b2a91402952abe25e6fd17b8b7d28b904dfe86f3fcf3912",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-8.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第5张 hearts-8"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-8.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-8.png",
+      "sha256": "a6bcc5121332146f022c6f5b9301f1580860d40fa56f898412ade91abdb26cb4",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-8.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第6张 clubs-8"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-8.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-8.png",
+      "sha256": "4b63c595e7457f508ee4ec92c78136f3c4d9d7d4b51b7f6689962e703b7947ab",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-8.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第7张 diamonds-8"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-6.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-6.png",
+      "sha256": "d482d85f2175507391cc5105faae6c12147df72b3a1fb918ce1e30274815633f",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-6.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第8张 spades-6"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-6.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-6.png",
+      "sha256": "3f44df12a4fc174c248d8f9f6333e2a7295be8840a847daa9c4f3530e6c19746",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-6.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第9张 clubs-6"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-5.png",
+      "sha256": "e890b180516ec511ea4ef971ec44e21839baed1d3c310477759f2434b9f3ddcf",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-5.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第11张 spades-5"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-5.png",
+      "sha256": "b9fdf4a64a4e8f52a0f2a914aa9ac2e0b1f99ab1c091d689b79d27505b21f9c3",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-5.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第12张 hearts-5"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-5.png",
+      "sha256": "4cdd70a7d75fd87b02c93338946b04497f10b98215d306488446b538120ee8e0",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-5.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第13张 clubs-5"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-5.png",
+      "sha256": "fe4d1214b61ab92beb5214f378efac01bb2576a3655326b1c2b9df46bb7fb2c4",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-5.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第14张 diamonds-5"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-4.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-4.png",
+      "sha256": "55686b0a0348834780919f1d36a3434acdc188bf7e9044e7eb82b0f260a41b8e",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-4.derivation.json",
+      "purposes": [
+        "打出四张 K 后地主余牌第16张 hearts-4"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

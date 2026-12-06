@@ -484,9 +484,105 @@
       "checkedBounds": 22
     },
     {
+      "file": "preview/release-mode-art/bottom-dual-joker-fortune-wide.webp",
+      "sha256": "e012d4380007268ef6a99a1600d3faa495875fa1eefa7f8b18dfad1c5174c37d",
+      "title": "经典底牌奇缘 · 双王",
+      "case": "bottom-dual-joker-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-dual-joker-fortune-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-dual-joker-fortune-standard.webp",
+      "sha256": "4e9a2ff2b4d11a00383a77c3bbe4009102788939d9d2105f7d19f95be474b0c9",
+      "title": "经典底牌奇缘 · 双王",
+      "case": "bottom-dual-joker-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-dual-joker-fortune-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-dual-joker-fortune-desktop.webp",
+      "sha256": "581fa6fa74daa36e173009afd337a5907d319a94074778115a9d0183912c9d18",
+      "title": "经典底牌奇缘 · 双王",
+      "case": "bottom-dual-joker-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-dual-joker-fortune-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-trips-fortune-wide.webp",
+      "sha256": "ce077431b4823d04ae59c80ef8e769ba0f4bb0862eea3a331ed7a9f5a88fbcf2",
+      "title": "经典底牌奇缘 · 豹子",
+      "case": "bottom-trips-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-trips-fortune-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-trips-fortune-standard.webp",
+      "sha256": "3bb4d131c6390812b1140a566b10029a8e0cceaf5ab2cf0df2d6b1c38114790a",
+      "title": "经典底牌奇缘 · 豹子",
+      "case": "bottom-trips-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-trips-fortune-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-trips-fortune-desktop.webp",
+      "sha256": "0e0886b2d787bcb8f8338a32a8fad492d8a63c7108033f53ef68ff02cc4e8e4c",
+      "title": "经典底牌奇缘 · 豹子",
+      "case": "bottom-trips-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-trips-fortune-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
       "file": "preview/release-mode-art/bottom-flush-fortune-wide.webp",
-      "sha256": "b225709a290845511dc14e2308b611adb5fee65ed5de29de892ef1ccebb087f1",
-      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "sha256": "4ad7da29037ffca52b0eb146457455d06dfa102ff2abbafcfce06d28ca4b0a15",
+      "title": "经典底牌奇缘 · 同花顺",
       "case": "bottom-flush-fortune",
       "section": "release_results",
       "layout": "wide",
@@ -495,14 +591,14 @@
         810
       ],
       "record": "preview/release-mode-art/bottom-flush-fortune-wide.derivation.json",
-      "actualTextRuns": 14,
-      "actualLayerCount": 60,
-      "checkedBounds": 36
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
     },
     {
       "file": "preview/release-mode-art/bottom-flush-fortune-standard.webp",
-      "sha256": "c339be38981b00c32e1c5a48cd80aa7d3dd05efba3f4e104e1ff7671168e3399",
-      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "sha256": "5a2fe1d25a2e7070a09c478cdfdd436526b5cc2f3059a5095c11ae356743de82",
+      "title": "经典底牌奇缘 · 同花顺",
       "case": "bottom-flush-fortune",
       "section": "release_results",
       "layout": "standard",
@@ -511,14 +607,14 @@
         810
       ],
       "record": "preview/release-mode-art/bottom-flush-fortune-standard.derivation.json",
-      "actualTextRuns": 14,
-      "actualLayerCount": 60,
-      "checkedBounds": 36
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
     },
     {
       "file": "preview/release-mode-art/bottom-flush-fortune-desktop.webp",
-      "sha256": "7c22ee0d5185de1b5d86e59e0d58959b8ae2d08403dca5339e7e4e5ca60d410f",
-      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "sha256": "077f7e04602004f2fd536feb2ba191720619a699b726a59f033a2d9ed7089902",
+      "title": "经典底牌奇缘 · 同花顺",
       "case": "bottom-flush-fortune",
       "section": "release_results",
       "layout": "desktop",
@@ -527,9 +623,441 @@
         810
       ],
       "record": "preview/release-mode-art/bottom-flush-fortune-desktop.derivation.json",
-      "actualTextRuns": 14,
-      "actualLayerCount": 60,
-      "checkedBounds": 36
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-same-suit-fortune-wide.webp",
+      "sha256": "89dfde9ed6fc79d89aa42152600aae644efd50072bed9f2c3f39be59ccb52293",
+      "title": "经典底牌奇缘 · 同花",
+      "case": "bottom-same-suit-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-same-suit-fortune-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-same-suit-fortune-standard.webp",
+      "sha256": "aa29c09be78c2bc79111c69cfa5b83f52ed0f3d309dabea4345bccd0f2dd373a",
+      "title": "经典底牌奇缘 · 同花",
+      "case": "bottom-same-suit-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-same-suit-fortune-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-same-suit-fortune-desktop.webp",
+      "sha256": "88f0fd28c56fe04bad9008fc691838cac87c38ea76ab80e833c6595b17919100",
+      "title": "经典底牌奇缘 · 同花",
+      "case": "bottom-same-suit-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-same-suit-fortune-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-straight-fortune-wide.webp",
+      "sha256": "6e34e60fdf6c4d893a9163049282dd6041f7ab726e5cbe4bf891938aabc04a01",
+      "title": "经典底牌奇缘 · 顺子",
+      "case": "bottom-straight-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-straight-fortune-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-straight-fortune-standard.webp",
+      "sha256": "e6d2d776b41c8048ed45e02f3bb28f24a6caf299bdfab1a6fa79d4b0e390913f",
+      "title": "经典底牌奇缘 · 顺子",
+      "case": "bottom-straight-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-straight-fortune-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-straight-fortune-desktop.webp",
+      "sha256": "ef4e9da221e07ca60a0f35acf5cb1f33109b93c5c92257354541d1f7b601e75f",
+      "title": "经典底牌奇缘 · 顺子",
+      "case": "bottom-straight-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-straight-fortune-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-single-joker-fortune-wide.webp",
+      "sha256": "f80f27a966d972adef522636d32f6a73e28f5782b5555827f6d6f2a5b8face7a",
+      "title": "经典底牌奇缘 · 单王",
+      "case": "bottom-single-joker-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-single-joker-fortune-wide.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-single-joker-fortune-standard.webp",
+      "sha256": "9c16b64c7e4f648c43dbfbf01094d7f8df6113c3e621c0de1d7bf50f7f839efd",
+      "title": "经典底牌奇缘 · 单王",
+      "case": "bottom-single-joker-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-single-joker-fortune-standard.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-single-joker-fortune-desktop.webp",
+      "sha256": "8c28d7f927611691f23196395f50bc7fd2171866d7091b7ba47083a0614e6f63",
+      "title": "经典底牌奇缘 · 单王",
+      "case": "bottom-single-joker-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-single-joker-fortune-desktop.derivation.json",
+      "actualTextRuns": 16,
+      "actualLayerCount": 64,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/bottom-three-no-bonus-wide.webp",
+      "sha256": "83ca5b067ebb2374a53e8bd3d38d3b7121892ea2530886a7db1873751a6ea04a",
+      "title": "经典 · 普通底牌",
+      "case": "bottom-three-no-bonus",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-three-no-bonus-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/bottom-three-no-bonus-standard.webp",
+      "sha256": "633e2f21e71b0b3b8ab6f3ea950443df72fd3c27ddacd80b5c2e44c122b450b9",
+      "title": "经典 · 普通底牌",
+      "case": "bottom-three-no-bonus",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-three-no-bonus-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/bottom-three-no-bonus-desktop.webp",
+      "sha256": "190fdf6f8c0aa64a91b4869e69a9e0f6538f7248f9dcd519b9f231408ffadb89",
+      "title": "经典 · 普通底牌",
+      "case": "bottom-three-no-bonus",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-three-no-bonus-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-heaven-jokers-wide.webp",
+      "sha256": "53349e761f64de81e81f97805986a4b977a992cfcd7a57515305f8e51ec0da3a",
+      "title": "四人两副牌底牌奇缘 · 天降四王",
+      "case": "bottom-four-heaven-jokers",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-heaven-jokers-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-heaven-jokers-standard.webp",
+      "sha256": "2f141c4482bc11c129034dd70a5518d4fd7197d28c1b6c21ab581ba3b1de433c",
+      "title": "四人两副牌底牌奇缘 · 天降四王",
+      "case": "bottom-four-heaven-jokers",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-heaven-jokers-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-heaven-jokers-desktop.webp",
+      "sha256": "34401f5ec35a8456b1a1801fc89d4c54b0306db8ecd5a1e271889ebbb1965d2c",
+      "title": "四人两副牌底牌奇缘 · 天降四王",
+      "case": "bottom-four-heaven-jokers",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-heaven-jokers-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-three-jokers-wide.webp",
+      "sha256": "fb99a030679f9dde02d4a5de42d33842e6636663804117796406ab7b6a472614",
+      "title": "四人两副牌底牌奇缘 · 天赐三王",
+      "case": "bottom-four-three-jokers",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-three-jokers-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-three-jokers-standard.webp",
+      "sha256": "e0e340e66f00bc3964656f6b84e5612f0ce5c5bf838497d0d92b30d49285324b",
+      "title": "四人两副牌底牌奇缘 · 天赐三王",
+      "case": "bottom-four-three-jokers",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-three-jokers-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-three-jokers-desktop.webp",
+      "sha256": "ed2d4de6933601ef465ff8b68a7fd933d6835fc476cf0a7adbbac30ef27af53b",
+      "title": "四人两副牌底牌奇缘 · 天赐三王",
+      "case": "bottom-four-three-jokers",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-three-jokers-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-hidden-bomb-wide.webp",
+      "sha256": "989e85b31c50afc3e88f1fe3a0737ea3e42de92f6b68901e08785393d25cf842",
+      "title": "四人两副牌底牌奇缘 · 底牌藏炸",
+      "case": "bottom-four-hidden-bomb",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-hidden-bomb-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-hidden-bomb-standard.webp",
+      "sha256": "7dffedd02ad7a1badcd134e08a0e7de73a466c0b680fa9ea3cc0a2866e90e8f0",
+      "title": "四人两副牌底牌奇缘 · 底牌藏炸",
+      "case": "bottom-four-hidden-bomb",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-hidden-bomb-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-hidden-bomb-desktop.webp",
+      "sha256": "c8a87581b722dc01b272e983acd2bd0cb4a13514f0bc3918ebbc962f9f0d6be4",
+      "title": "四人两副牌底牌奇缘 · 底牌藏炸",
+      "case": "bottom-four-hidden-bomb",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-hidden-bomb-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-dual-joker-wide.webp",
+      "sha256": "bbebde7bd3e75fb3ecbc2e6ecd6182a5cbc42a67bced324ea0a1ec8cff3364ca",
+      "title": "四人两副牌底牌奇缘 · 双王",
+      "case": "bottom-four-dual-joker",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-dual-joker-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-dual-joker-standard.webp",
+      "sha256": "aa77d695f2d71d416975c2e0ccb791df81861b85a8b67beaf00c386bb23b0781",
+      "title": "四人两副牌底牌奇缘 · 双王",
+      "case": "bottom-four-dual-joker",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-dual-joker-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-dual-joker-desktop.webp",
+      "sha256": "2f739b2de938b1c0fe7de4effae4ef80056b6a0ff70d963858bfffdeb1f9ddef",
+      "title": "四人两副牌底牌奇缘 · 双王",
+      "case": "bottom-four-dual-joker",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-dual-joker-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 87,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-no-bonus-wide.webp",
+      "sha256": "0f713b0d69e7db3f8fbaa86c198dbcc3fa72fb364234f45d03abb3ecb8f489a3",
+      "title": "四人两副牌 · 普通底牌",
+      "case": "bottom-four-no-bonus",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-no-bonus-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 84,
+      "checkedBounds": 54
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-no-bonus-standard.webp",
+      "sha256": "2f58831ab4458b702086f99f425a325aeb3973a49df2520b65c6039ba01fdffa",
+      "title": "四人两副牌 · 普通底牌",
+      "case": "bottom-four-no-bonus",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-no-bonus-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 84,
+      "checkedBounds": 54
+    },
+    {
+      "file": "preview/release-mode-art/bottom-four-no-bonus-desktop.webp",
+      "sha256": "85faaa92a3b3474878da304e15abdf29e8dfa285b7d360562c26f0cf0add3916",
+      "title": "四人两副牌 · 普通底牌",
+      "case": "bottom-four-no-bonus",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-four-no-bonus-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 84,
+      "checkedBounds": 54
     },
     {
       "file": "preview/release-mode-art/table-wildcard-bomb-soft-wide.webp",
@@ -1250,6 +1778,630 @@
       "actualTextRuns": 17,
       "actualLayerCount": 57,
       "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/table-play-single-wide.webp",
+      "sha256": "f56b5698103dab8fb07f05d3b2fd600e84a382d206290b420679de866c06328c",
+      "title": "经典出牌 · 单张",
+      "case": "table-play-single",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-single-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 59,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-play-single-standard.webp",
+      "sha256": "5a7953a7e9863af63fa6b2e0b0225802083d90599c00420fc07bcc19b51b819a",
+      "title": "经典出牌 · 单张",
+      "case": "table-play-single",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-single-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 59,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-play-single-desktop.webp",
+      "sha256": "4875c28f42d31aef9fe4f4cd049bb8c80b7a75f096d10421fca0c4aa179c2e99",
+      "title": "经典出牌 · 单张",
+      "case": "table-play-single",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-single-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 59,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-play-pair-wide.webp",
+      "sha256": "3768c9b0c6ab035003c2c5d92b937f34d2ad1196f922853386b414eaaf53241a",
+      "title": "经典出牌 · 对子",
+      "case": "table-play-pair",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-pair-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-play-pair-standard.webp",
+      "sha256": "da7facbb3b57dbe772751a9f3a9267a89c6ac1692884ee7c9a258105c3cce6b9",
+      "title": "经典出牌 · 对子",
+      "case": "table-play-pair",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-pair-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-play-pair-desktop.webp",
+      "sha256": "9b0c9178f26cdcf8b04ce41c6dd3793baf17d3e730dc168726b90cb50bb88c85",
+      "title": "经典出牌 · 对子",
+      "case": "table-play-pair",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-pair-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-wide.webp",
+      "sha256": "bbb89f44374fcadcdda8accd48ac1ea9a73a97dc2ab68591821d09b92a6e7926",
+      "title": "经典出牌 · 三张",
+      "case": "table-play-triple",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-standard.webp",
+      "sha256": "93a2428642014852902ab7b53da02ae900ccf24083cfb1959801ac151149f9e2",
+      "title": "经典出牌 · 三张",
+      "case": "table-play-triple",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-desktop.webp",
+      "sha256": "dc7ac9cfae99a484179eed80c66a4ed299c828f65f42d6858a5eeb6a7c0e618f",
+      "title": "经典出牌 · 三张",
+      "case": "table-play-triple",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-single-wide.webp",
+      "sha256": "de98056b52a918e4da34fffe899ef7f2d48fd38317ab2fcb9691b39700f17128",
+      "title": "经典出牌 · 三带一",
+      "case": "table-play-triple-single",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-single-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-single-standard.webp",
+      "sha256": "057b88f4ae621ad0edcf627060d33b42380f0a59fae924f5659185a2fe1ad09a",
+      "title": "经典出牌 · 三带一",
+      "case": "table-play-triple-single",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-single-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-single-desktop.webp",
+      "sha256": "88d8ef83b377b3f335d9485c66b6b1bfd8979984e7690aa3d1c218cf37008077",
+      "title": "经典出牌 · 三带一",
+      "case": "table-play-triple-single",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-single-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 62,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-pair-wide.webp",
+      "sha256": "0bbddea6288f1960d0406b3d780168b7c027c065048c9abe7229d93b002a128a",
+      "title": "经典出牌 · 三带二",
+      "case": "table-play-triple-pair",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-pair-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-pair-standard.webp",
+      "sha256": "32cacb4f208dfbb911ee3b94b4d8b0ce9c5857d494626f5ebded1f14b4b270a8",
+      "title": "经典出牌 · 三带二",
+      "case": "table-play-triple-pair",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-pair-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-triple-pair-desktop.webp",
+      "sha256": "00aa1867079f642ce29f62fc8a29d2f77c4841b8563cac7d6e702511ca774905",
+      "title": "经典出牌 · 三带二",
+      "case": "table-play-triple-pair",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-triple-pair-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-straight-wide.webp",
+      "sha256": "83bf7ff5f1915ad99890c6bf02387bfa2724c3637237f170ad4f9d50decd4e1c",
+      "title": "经典出牌 · 顺子",
+      "case": "table-play-straight",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-straight-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-straight-standard.webp",
+      "sha256": "c68812cf22106675cad455a6148b2ba9146023e18717e463616d6be97d0ff390",
+      "title": "经典出牌 · 顺子",
+      "case": "table-play-straight",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-straight-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-straight-desktop.webp",
+      "sha256": "bdf881713bea637b2a1920538785e9446897164f025a55319f4956cd9a72e70f",
+      "title": "经典出牌 · 顺子",
+      "case": "table-play-straight",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-straight-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 63,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/table-play-consecutive-pairs-wide.webp",
+      "sha256": "3f99390e773afb120911f7d0b11dc4f5babcd6f9a6f5047b9191eaa6cea899ff",
+      "title": "经典出牌 · 连对",
+      "case": "table-play-consecutive-pairs",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-consecutive-pairs-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-consecutive-pairs-standard.webp",
+      "sha256": "bc621d8e341dc82f9de68819d15616a1af03bc7ad42e0265403055c55954e8ec",
+      "title": "经典出牌 · 连对",
+      "case": "table-play-consecutive-pairs",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-consecutive-pairs-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-consecutive-pairs-desktop.webp",
+      "sha256": "97cd02568a2f31ec4000992cc5665bc41273700a9a9ea5ac8273c22bc77b9812",
+      "title": "经典出牌 · 连对",
+      "case": "table-play-consecutive-pairs",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-consecutive-pairs-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-wide.webp",
+      "sha256": "bb9a776453dd0e1702d0e815e0293fccb8b346df972f2c915a31c1b883e9ee9a",
+      "title": "经典出牌 · 飞机",
+      "case": "table-play-airplane",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-standard.webp",
+      "sha256": "2a88850c5683b7c3bdce0d50dc492e4a445e17e1aa4be8d061550d926e6fe8cc",
+      "title": "经典出牌 · 飞机",
+      "case": "table-play-airplane",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-desktop.webp",
+      "sha256": "296c6a7daf270c39e7f4c0bb435d3c53ddc79486dfe0eda86856532630f3c6d3",
+      "title": "经典出牌 · 飞机",
+      "case": "table-play-airplane",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-singles-wide.webp",
+      "sha256": "03097ee2ddd65268ac49cd2358b0196917ab7a4007708080709814970fcea3f1",
+      "title": "经典出牌 · 飞机带单",
+      "case": "table-play-airplane-singles",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-singles-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-singles-standard.webp",
+      "sha256": "61a327dc8ed5236f3eb03349379c5103fef5940b31c111a97bedc72a6f59fa04",
+      "title": "经典出牌 · 飞机带单",
+      "case": "table-play-airplane-singles",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-singles-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-singles-desktop.webp",
+      "sha256": "b05f925e8a61656dcec7f9644646b4c18284ef3891b0eed77917cbf5ef3adb84",
+      "title": "经典出牌 · 飞机带单",
+      "case": "table-play-airplane-singles",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-singles-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-pairs-wide.webp",
+      "sha256": "08b26b81e5740619427f2c48b9a1e6d8bc66a4f0d7ea5fbf99b26bdca71737b1",
+      "title": "经典出牌 · 飞机带对",
+      "case": "table-play-airplane-pairs",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-pairs-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 73,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-pairs-standard.webp",
+      "sha256": "b8fede97239f8166712f2cdad57dc8ad0fbc1cec77650a32a1598f9011e8cd05",
+      "title": "经典出牌 · 飞机带对",
+      "case": "table-play-airplane-pairs",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-pairs-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 73,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/table-play-airplane-pairs-desktop.webp",
+      "sha256": "1f4b0ed8ccc46de4f2c068e22b0d1fdeb15d556f92aa0a927866c2919aa840bb",
+      "title": "经典出牌 · 飞机带对",
+      "case": "table-play-airplane-pairs",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-airplane-pairs-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 73,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-singles-wide.webp",
+      "sha256": "fbfe003489593707936d850a5ab711d2d7fb671f3205c2075a1f927852dafc84",
+      "title": "经典出牌 · 四带二",
+      "case": "table-play-four-two-singles",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-singles-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-singles-standard.webp",
+      "sha256": "568b4e0efe78fefed0196b789eda9a2f3ea339436e5b8193ed41a2dd45ed6b77",
+      "title": "经典出牌 · 四带二",
+      "case": "table-play-four-two-singles",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-singles-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-singles-desktop.webp",
+      "sha256": "e108fc59eeda5b7378f224e6e3b457336be8ba675549a45422abcbab5759bcd8",
+      "title": "经典出牌 · 四带二",
+      "case": "table-play-four-two-singles",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-singles-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 64,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-pairs-wide.webp",
+      "sha256": "32df43bbaec3f76624c2a6da1438b070787ecbd82899545ed5f94487e1a8a9a4",
+      "title": "经典出牌 · 四带两对",
+      "case": "table-play-four-two-pairs",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-pairs-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-pairs-standard.webp",
+      "sha256": "a77ba04c8663fb16e14b17e45a93913435d88e48cbe064046411df44c6c0b4f8",
+      "title": "经典出牌 · 四带两对",
+      "case": "table-play-four-two-pairs",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-pairs-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-four-two-pairs-desktop.webp",
+      "sha256": "8d29fc51132fe4e9e2ee5ab5f777a5023f34f2a99822104c4dab02451d4ad771",
+      "title": "经典出牌 · 四带两对",
+      "case": "table-play-four-two-pairs",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-four-two-pairs-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 66,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-play-rocket-wide.webp",
+      "sha256": "06e469bed68ebf49199c7f5d3f02c048bef047450c49a07370047d026b39af4c",
+      "title": "经典出牌 · 王炸",
+      "case": "table-play-rocket",
+      "section": "release_hand_patterns",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-rocket-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-play-rocket-standard.webp",
+      "sha256": "ba114c1efd3fa2691ae052020d77bf58717e83d5c97b6a97eed0b212d1b3194e",
+      "title": "经典出牌 · 王炸",
+      "case": "table-play-rocket",
+      "section": "release_hand_patterns",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-rocket-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-play-rocket-desktop.webp",
+      "sha256": "36836ea6ddd9fa0deed12dec6694b4dd77c47afc7dcce55239e913642c903e8c",
+      "title": "经典出牌 · 王炸",
+      "case": "table-play-rocket",
+      "section": "release_hand_patterns",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-play-rocket-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 61,
+      "checkedBounds": 34
     }
   ]
 }

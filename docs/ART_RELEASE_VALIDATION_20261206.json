@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-06T15:03:26.759960+00:00",
+  "verifiedAt": "2026-12-06T16:02:03.037958+00:00",
   "status": "technically_verified_art_release_candidate_pending_visual_acceptance",
   "userArtApproval": false,
   "productionClientAcceptanceVerified": false,
@@ -33,9 +33,9 @@
     "requiredTextCodepoints": 899
   },
   "reviewLocalFiles": {
-    "preview/review-current.html": 14,
+    "preview/review-current.html": 15,
     "preview/release-art-20261206/index.html": 55,
-    "preview/release-mode-art/index.html": 108,
+    "preview/release-mode-art/index.html": 205,
     "preview/wildcard-bomb-feedback/index.html": 26,
     "preview/review-extended-table-20261206/index.html": 72,
     "preview/review-extended-lobby-20261206/index.html": 23,
@@ -46,7 +46,7 @@
   "nodeMockChecks": {
     "tools/verify_art_runtime.mjs": {
       "status": "passed_static_and_mock_execution",
-      "validatedAt": "2026-12-06T15:03:28.125Z",
+      "validatedAt": "2026-12-06T16:02:04.067Z",
       "sourceFile": "runtime/art-preview.js",
       "sourceSha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc",
       "rootSourceUnchangedDuringTest": true,

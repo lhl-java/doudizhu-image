@@ -1,0 +1,6 @@
+{
+  "layered-image": {
+    "background": "$media:daoyou_background",
+    "foreground": "$media:daoyou_foreground"
+  }
+}

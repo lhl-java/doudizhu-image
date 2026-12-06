@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "file": "assets/brand/app-icon.png",
+    "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+    "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+    "role": "existing launcher artwork",
+    "record": "assets/brand/app-icon.generation.json"
+  },
+  "exports": [
+    {
+      "file": "assets/brand/exports/platform/windows/DaoYou.ico",
+      "platform": "windows",
+      "role": "desktop launcher and executable icon",
+      "sha256": "4bf9bdc4bc9d975bee5be87905a2e88828fe9dcf1debcb266582be6cb18188d5",
+      "bytes": 277581,
+      "format": "ICO",
+      "width": 256,
+      "height": 256,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      },
+      "sizes": [
+        16,
+        20,
+        24,
+        32,
+        40,
+        48,
+        64,
+        96,
+        128,
+        256
+      ]
+    },
+    {
+      "file": "assets/brand/exports/platform/macos/DaoYou.icns",
+      "platform": "macos",
+      "role": "desktop launcher and bundle Resources icon",
+      "sha256": "8286f341f48202292fe1bf7676cb39c57f393fe6679e0e2e0ab899199385ca71",
+      "bytes": 2488316,
+      "format": "ICNS",
+      "width": 1024,
+      "height": 1024,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      },
+      "sizes": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ]
+    },
+    {
+      "file": "assets/brand/exports/platform/ios/AppIcon.appiconset/AppIcon-1024.png",
+      "platform": "ios",
+      "role": "opaque iOS and iPadOS universal icon",
+      "sha256": "55ca47f98a0201e4af22132e3c0b478e7f3e3855be20452d99ff4a40ae97ab1a",
+      "bytes": 1772160,
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/ios/AppIcon.appiconset/Contents.json",
+      "platform": "ios",
+      "role": "Xcode asset catalog entry",
+      "sha256": "3c6addf3f20972a12a0c33e6f6fe9e0857a0bdb512dce5d59f4bd007b236c157",
+      "bytes": 208,
+      "format": "JSON",
+      "width": null,
+      "height": null,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/drawable-xxxhdpi/ic_launcher_foreground.png",
+      "platform": "android",
+      "role": "adaptive foreground, 108 dp canvas at 4x, 66 dp centered artwork",
+      "sha256": "6b608ce4df07d8ea14a3dd864dc72dc1dd9f24161421eac608b9d45d0f4bb20f",
+      "bytes": 193590,
+      "format": "PNG",
+      "width": 432,
+      "height": 432,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/drawable-xxxhdpi/ic_launcher_background.png",
+      "platform": "android",
+      "role": "opaque adaptive background, 108 dp canvas at 4x",
+      "sha256": "b5f352af3cecd0b29c9d3ab6d85d74de1735c6d8358e213f49f5169a49f3e681",
+      "bytes": 1337,
+      "format": "PNG",
+      "width": 432,
+      "height": 432,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "platform": "android",
+      "role": "API 26+ adaptive launcher",
+      "sha256": "1c832bf194d8eecd439a92bcced0df144c9f566b934b3d7865e983d8ee8dbdeb",
+      "bytes": 273,
+      "format": "XML",
+      "width": null,
+      "height": null,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-mdpi/ic_launcher.png",
+      "platform": "android",
+      "role": "mdpi legacy icon",
+      "sha256": "6173f2c7ad9a1e481badf4b738b628cf2ec30ab953ee8825a61f5d77053a241e",
+      "bytes": 6412,
+      "format": "PNG",
+      "width": 48,
+      "height": 48,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-hdpi/ic_launcher.png",
+      "platform": "android",
+      "role": "hdpi legacy icon",
+      "sha256": "371266a950fe66a937b95cb539a344927c5a1c273cc066481fa1d73da157389f",
+      "bytes": 13888,
+      "format": "PNG",
+      "width": 72,
+      "height": 72,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-xhdpi/ic_launcher.png",
+      "platform": "android",
+      "role": "xhdpi legacy icon",
+      "sha256": "2e7cbba32b52b484a97a6073abb79f392b695172bdb1d0a6520e7288ce66b271",
+      "bytes": 24074,
+      "format": "PNG",
+      "width": 96,
+      "height": 96,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-xxhdpi/ic_launcher.png",
+      "platform": "android",
+      "role": "xxhdpi legacy icon",
+      "sha256": "e46650089206b56772ef8a73dbcf4a01bf91bb33b56a74639a518c5cbe40db0c",
+      "bytes": 51833,
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/android/res/mipmap-xxxhdpi/ic_launcher.png",
+      "platform": "android",
+      "role": "xxxhdpi legacy icon",
+      "sha256": "e765b9b98210ba0ed5efdfd11e04e1440c9e69620f01f4fdfd4e458cb18dc3db",
+      "bytes": 88360,
+      "format": "PNG",
+      "width": 192,
+      "height": 192,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/harmonyos/AppScope/resources/base/media/daoyou_foreground.png",
+      "platform": "harmonyos",
+      "role": "transparent launcher layer",
+      "sha256": "8eb715dee054e002b75dcf34e0ac18b78eef3b4e3eb7144e0403ff527fe3b285",
+      "bytes": 1266320,
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/harmonyos/AppScope/resources/base/media/daoyou_background.png",
+      "platform": "harmonyos",
+      "role": "opaque launcher layer",
+      "sha256": "5826f86c0b38bc1bccbf58709c263e6c4921bc17059569bda02c609f16e61aaa",
+      "bytes": 5339,
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/harmonyos/AppScope/resources/base/media/daoyou_launcher.json",
+      "platform": "harmonyos",
+      "role": "launcher layer resource",
+      "sha256": "8ba7c9122a4258f50940c231f59c32b23dcf615e25860e34205cdbf644bdf34a",
+      "bytes": 120,
+      "format": "JSON",
+      "width": null,
+      "height": null,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/harmonyos/entry/src/main/resources/base/media/daoyou_start.png",
+      "platform": "harmonyos",
+      "role": "centered start window emblem",
+      "sha256": "fe9fd924d7850d7aab067530a3fc102da6a1e95086c52a36592945adae49cbe1",
+      "bytes": 122036,
+      "format": "PNG",
+      "width": 216,
+      "height": 216,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/harmonyos/entry/src/main/resources/base/element/color.json",
+      "platform": "harmonyos",
+      "role": "opaque start window color",
+      "sha256": "b6c8229c56a904baf4f71238384181d79ac2bca2985f22c73c9fdf5f6fa2fa1e",
+      "bytes": 99,
+      "format": "JSON",
+      "width": null,
+      "height": null,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    },
+    {
+      "file": "assets/brand/exports/platform/web/favicon.ico",
+      "platform": "web",
+      "role": "browser tab icon",
+      "sha256": "64296f237acb9d3a0a1a382f6fdccc29ee286dfbed527d99aaf0f229e6b6bc4f",
+      "bytes": 11648,
+      "format": "ICO",
+      "width": 48,
+      "height": 48,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      },
+      "sizes": [
+        16,
+        32,
+        48
+      ]
+    },
+    {
+      "file": "assets/brand/exports/platform/web/apple-touch-icon.png",
+      "platform": "web",
+      "role": "mobile bookmark icon",
+      "sha256": "5e91c41b4fd4b9ccd639cc33e9a19629bfe70e39acb10bf175e4981c155ae485",
+      "bytes": 78477,
+      "format": "PNG",
+      "width": 180,
+      "height": 180,
+      "route": "derived",
+      "derivedFrom": [
+        {
+          "file": "assets/brand/app-icon.png",
+          "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+          "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+          "role": "existing launcher artwork",
+          "record": "assets/brand/app-icon.generation.json"
+        }
+      ],
+      "record": "assets/brand/exports/platform/manifest.json",
+      "verification": {
+        "technical": "passed",
+        "userVisualReview": "pending"
+      }
+    }
+  ],
+  "review": {
+    "file": "assets/brand/exports/platform/review.png",
+    "width": 1120,
+    "height": 505,
+    "format": "PNG",
+    "sha256": "16c9a10f60d96ffc5230017c40c4c3933b61ce8e134bf41ab9607c0979a650d9",
+    "bytes": 199617,
+    "route": "derived",
+    "derivedFrom": [
+      {
+        "file": "assets/brand/app-icon.png",
+        "pathUsed": "E:/work/doudizhu-image/assets/brand/app-icon.png",
+        "sha256": "b89da0957cfdd0ea50fa8de17e8b3ed195e6ff076b0afd633b2c9dad929a68a2",
+        "role": "existing launcher artwork",
+        "record": "assets/brand/app-icon.generation.json"
+      }
+    ],
+    "record": "assets/brand/exports/platform/manifest.json",
+    "verification": {
+      "technical": "passed",
+      "userVisualReview": "pending"
+    }
+  }
+}

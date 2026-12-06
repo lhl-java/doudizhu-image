@@ -9,11 +9,13 @@ from io import BytesIO
 from pathlib import Path, PurePosixPath
 import json
 import os
+from xml.etree import ElementTree
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 
+from export_platform_icons import validate_raster as validate_platform_icon
 from launch_art.full_states import clean, copy_for
 from render_launch_art import ROOT, VIEWS, intersects
 
@@ -23,6 +25,9 @@ INDEX = "assets/game/runtime-index.json"
 FULL = "preview/full-launch-art/manifest.json"
 EXTENSIONS = ("preview/launch-visuals-20261206/manifest.json", "preview/release-mode-art/manifest.json")
 FONTS = "assets/fonts/ui-release/manifest.json"
+BRAND = "assets/brand/exports/manifest.json"
+PLATFORM_BRAND = "assets/brand/exports/platform/manifest.json"
+PLATFORM_BRAND_GUIDE = "assets/brand/exports/platform/README.md"
 REPORT = Path("docs/ART_HANDOFF_PACKAGE_VALIDATION.json")
 DEFAULT_ZIP = Path(".work/delivery/daoyou-doudizhu-launch-art.zip")
 ZIP_TIME = (2026, 12, 6, 0, 0, 0)
@@ -284,11 +289,28 @@ def scene_contract(catalog):
     return {"schemaVersion":1,"logicalViewport":doc["logicalViewport"],"scenes":rows}
 
 
+def brand_catalog(resources):
+    manifest = read(BRAND)
+    platform = read(PLATFORM_BRAND)
+    source = manifest["source"]
+    assert platform["source"]["file"] == source
+    source_id = resources.asset_aliases[source]
+    source_record = "assets/brand/app-icon.generation.json"
+    exports = manifest["exports"] + platform["exports"]
+    catalog = {"schemaVersion": 1, "sourceAsset": source_id, "sourceFile": source,
+               "sourceRecord": source_record, "platformGuide": PLATFORM_BRAND_GUIDE, "exports": exports}
+    files = {BRAND, PLATFORM_BRAND, PLATFORM_BRAND_GUIDE, source, source_record}
+    for export in exports:
+        files.update((export["file"], export["record"]))
+    return catalog, {name: file_path(name) for name in files}
+
+
 def files_to_archive(route):
     resources = ResourceCatalog(route)
     fonts = read(FONTS)["roles"]
     compiler = LayoutCompiler(resources,fonts)
     layouts = compiler.all()
+    brand, brand_files = brand_catalog(resources)
     info = {
         "art/assets.json": resources.ready_metadata(),
         "art/layouts.json": layouts,
@@ -296,9 +318,10 @@ def files_to_archive(route):
         "art/modes.json": mode_catalog(resources),
         "art/locale-zh-CN.json": locale_catalog(resources),
         "art/scenes.json": scene_contract(resources),
+        "art/brand.json": brand,
         "art/fonts.json": {"schemaVersion":1,"roles":fonts,"fixedLanguage":"zh-CN"},
     }
-    files = {**resources.files,**{file:json_bytes(body) for file,body in info.items()}}
+    files = {**resources.files, **brand_files, **{file:json_bytes(body) for file,body in info.items()}}
     for font in fonts.values():
         for key in ("file","licenseFile"):
             files[font[key]] = file_path(font[key])
@@ -311,6 +334,7 @@ def files_to_archive(route):
             "extendedStages":len(layouts["extendedStages"]),"texturePngs":len(resources.textures),
             "spriteIds":len(resources.visuals),"actorClips":len(info["art/motion.json"]["actors"]),
             "fxClips":len(info["art/motion.json"]["effects"]),"tableClips":len(info["art/motion.json"]["table"]),
+            "brandIconExports":len(brand["exports"]),
         },
     }
 
@@ -342,7 +366,7 @@ def member(archive, name, data):
 
 
 def write_archive(output, files, report, route):
-    manifest = {"schemaVersion":1,"loadingRoute":route,**report,"files":{}}
+    manifest = {"schemaVersion":2,"loadingRoute":route,**report,"files":{}}
     temp = output.with_suffix(output.suffix+".tmp")
     try:
         with ZipFile(temp,"w",allowZip64=True) as archive:
@@ -359,6 +383,45 @@ def write_archive(output, files, report, route):
     return checked
 
 
+def verify_brand(archive, sprites):
+    brand = json.loads(archive.read("art/brand.json"))
+    source = brand["sourceFile"]
+    source_checksum = hash_bytes(archive.read(source))
+    source_record = json.loads(archive.read(brand["sourceRecord"]))
+    assert source_record["sha256"] == source_checksum and brand["sourceAsset"] in sprites
+    standard = json.loads(archive.read(BRAND))["exports"]
+    platform = json.loads(archive.read(PLATFORM_BRAND))["exports"]
+    assert standard + platform == brand["exports"]
+    checked = set()
+    for row in brand["exports"]:
+        name = row["file"]
+        data = archive.read(name)
+        assert name not in checked and hash_bytes(data) == row["sha256"], name
+        if row["record"] != PLATFORM_BRAND:
+            proof = json.loads(archive.read(row["record"]))
+            assert proof == {key: value for key, value in row.items() if key != "record"}, name
+        if "bytes" in row:
+            assert row["bytes"] == len(data), name
+        assert any(entry["file"] == source and entry["sha256"] == source_checksum for entry in row["derivedFrom"]), name
+        if name.endswith(".json"):
+            json.loads(data)
+        elif name.endswith(".xml"):
+            ElementTree.fromstring(data)
+        elif row.get("format") in {"ICNS", "ICO"}:
+            validate_platform_icon(data, row["format"], row["width"], row["sizes"])
+        else:
+            with Image.open(BytesIO(data)) as image:
+                image.load()
+                assert image.format == row.get("format", "PNG"), name
+                assert image.size == (row["width"], row["height"]), name
+                if row in standard:
+                    assert image.mode == "RGB", name
+                if row.get("platform") == "ios" and image.format == "PNG":
+                    assert image.mode == "RGB", name
+        checked.add(name)
+    return len(checked)
+
+
 def verify_archive(path):
     with ZipFile(path) as archive:
         all_members = archive.namelist()
@@ -366,6 +429,7 @@ def verify_archive(path):
             safe_archive_name(name)
         assert len(all_members)==len(set(all_members)), "Duplicate archive member"
         manifest = json.loads(archive.read("art/manifest.json"))
+        assert manifest["schemaVersion"] in (1, 2)
         assert set(all_members)-{"art/manifest.json"}==manifest["files"].keys()
         verified = 0
         for name,entry in manifest["files"].items():
@@ -380,6 +444,8 @@ def verify_archive(path):
         fonts = json.loads(archive.read("art/fonts.json"))["roles"]
         textures = asset_doc["textures"]
         sprites = asset_doc["assets"]
+        if manifest["schemaVersion"] == 2:
+            assert verify_brand(archive, sprites) == manifest["coverage"]["brandIconExports"]
         resolved = set(asset_doc["byRepositoryPath"].values())
         assert resolved==sprites.keys()
         grouped = {name:[] for name in textures}

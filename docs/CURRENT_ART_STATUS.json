@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:00:19.060466+00:00",
+  "updatedAt": "2026-12-06T15:59:36+00:00",
   "userFacingDate": "2026-12-06",
-  "status": "launch_art_with_wildcard_effects_pending_user_review",
+  "status": "launch_art_delivered_pending_user_visual_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
@@ -1579,7 +1579,7 @@
     "motion": "assets/animations/table-extended/manifest.json",
     "destination": "https://github.com/lhl-java/doudizhu-image",
     "destinationConfirmedByUser": true,
-    "indexedPngFiles": 288
+    "indexedPngFiles": 291
   },
   "artVisualCompletion": {
     "candidate": "preview/launch-visuals-20261206/index.html",
@@ -1619,10 +1619,14 @@
     "licensedFontManifest": "assets/fonts/ui-release/manifest.json",
     "sourceRoute": "276 张独立生产 PNG，可从同一提交导出",
     "atlasRoute": "6 张共享图集与 40 张独立纹理，解析全部 276 个生产美术 ID",
-    "addedGameStages": 15,
-    "addedGameStageViews": 45,
+    "addedGameStages": 24,
+    "addedGameStageViews": 72,
     "userArtApproval": false,
-    "totalExtendedStages": 49,
-    "wildcardBombFeedback": "preview/wildcard-bomb-feedback/index.html"
+    "totalExtendedStages": 73,
+    "wildcardBombFeedback": "preview/wildcard-bomb-feedback/index.html",
+    "bottomCardFeedback": "preview/release-mode-art/index.html#bottom-cards",
+    "ordinaryPlayPatternsAndRocket": "preview/release-mode-art/index.html#card-patterns",
+    "platformIcons": "assets/brand/exports/platform/manifest.json",
+    "offlineReview": {"entry": "review-launch-art.html", "exportTool": "tools/export_art_review.py", "validation": "docs/ART_OFFLINE_REVIEW_VALIDATION.json"}
   }
 }

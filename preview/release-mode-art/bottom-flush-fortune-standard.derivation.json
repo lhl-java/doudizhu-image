@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "file": "preview/release-mode-art/bottom-flush-fortune-standard.webp",
-  "sha256": "c339be38981b00c32e1c5a48cd80aa7d3dd05efba3f4e104e1ff7671168e3399",
-  "title": "经典底牌奇缘 · 同花顺翻倍",
+  "sha256": "5a2fe1d25a2e7070a09c478cdfdd436526b5cc2f3059a5095c11ae356743de82",
+  "title": "经典底牌奇缘 · 同花顺",
   "case": "bottom-flush-fortune",
   "section": "release_results",
   "layout": "standard",
@@ -424,47 +424,10 @@
     },
     {
       "rect": [
-        565,
-        271,
-        310,
-        65
-      ],
-      "fit": "solid",
-      "fill": [
-        15,
-        47,
-        39,
-        236
-      ],
-      "radiusPx": 32
-    },
-    {
-      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
-      "rect": [
-        578,
-        276,
-        55,
-        55
-      ],
-      "fit": "contain",
-      "purpose": "正面展示底牌同花顺图标"
-    },
-    {
-      "textIndex": 11,
-      "rect": [
-        617,
-        275,
-        248,
-        57
-      ],
-      "purpose": "正面展示底牌同花顺"
-    },
-    {
-      "rect": [
-        464,
-        365,
-        512,
-        55
+        471,
+        284,
+        498,
+        147
       ],
       "fit": "solid",
       "fill": [
@@ -476,25 +439,86 @@
       "radiusPx": 28
     },
     {
+      "file": "assets/fx/reward-sparkle.png",
+      "rect": [
+        481,
+        293,
+        135,
+        129
+      ],
+      "fit": "contain",
+      "purpose": "掀底牌奇缘的既有庆贺光效"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "rect": [
+        507,
+        318,
+        85,
+        85
+      ],
+      "fit": "contain",
+      "purpose": "底牌翻倍奖励标识"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        614,
+        303,
+        323,
+        61
+      ],
+      "purpose": "底牌奇缘与本次倍率"
+    },
+    {
       "textIndex": 12,
       "rect": [
-        474,
-        369,
-        492,
-        47
+        614,
+        366,
+        323,
+        43
       ],
-      "purpose": "底牌结算倍率反馈"
+      "purpose": "叫分倍率与底牌结算后总倍数"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        490,
+        469,
+        135,
+        60
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "跳过加倍",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 42
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        507,
+        472,
+        101,
+        54
+      ],
+      "purpose": "跳过加倍文案"
     },
     {
       "file": "assets/ui/controls/primary-normal.png",
       "rect": [
-        618,
-        487,
-        204,
-        62
+        639,
+        469,
+        143,
+        60
       ],
       "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "收起底牌倍率反馈",
+      "purpose": "加倍两倍",
       "sourceCrop": [
         31,
         62,
@@ -502,17 +526,46 @@
         161
       ],
       "sourceSlice": 72,
-      "displayedSlice": 45
+      "displayedSlice": 44
     },
     {
-      "textIndex": 13,
+      "textIndex": 14,
       "rect": [
-        635,
-        490,
-        170,
-        56
+        656,
+        472,
+        109,
+        54
       ],
-      "purpose": "收起底牌倍率反馈文案"
+      "purpose": "加倍两倍文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        796,
+        469,
+        172,
+        60
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "超级加倍四倍",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        813,
+        472,
+        138,
+        54
+      ],
+      "purpose": "超级加倍四倍文案"
     },
     {
       "file": "assets/ui/cards/joker-big.png",
@@ -625,7 +678,7 @@
       "purpose": "本方手牌第10张 clubs-10"
     },
     {
-      "file": "assets/ui/cards/hearts-9.png",
+      "file": "assets/ui/cards/diamonds-10.png",
       "rect": [
         764,
         615,
@@ -633,10 +686,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第11张 hearts-9"
+      "purpose": "本方手牌第11张 diamonds-10"
     },
     {
-      "file": "assets/ui/cards/spades-8.png",
+      "file": "assets/ui/cards/hearts-9.png",
       "rect": [
         814,
         615,
@@ -644,10 +697,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第12张 spades-8"
+      "purpose": "本方手牌第12张 hearts-9"
     },
     {
-      "file": "assets/ui/cards/clubs-8.png",
+      "file": "assets/ui/cards/diamonds-9.png",
       "rect": [
         864,
         615,
@@ -655,10 +708,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第13张 clubs-8"
+      "purpose": "本方手牌第13张 diamonds-9"
     },
     {
-      "file": "assets/ui/cards/diamonds-7.png",
+      "file": "assets/ui/cards/spades-8.png",
       "rect": [
         914,
         615,
@@ -666,10 +719,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第14张 diamonds-7"
+      "purpose": "本方手牌第14张 spades-8"
     },
     {
-      "file": "assets/ui/cards/hearts-6.png",
+      "file": "assets/ui/cards/clubs-8.png",
       "rect": [
         964,
         615,
@@ -677,10 +730,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第15张 hearts-6"
+      "purpose": "本方手牌第15张 clubs-8"
     },
     {
-      "file": "assets/ui/cards/spades-4.png",
+      "file": "assets/ui/cards/diamonds-8.png",
       "rect": [
         1014,
         615,
@@ -688,10 +741,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第16张 spades-4"
+      "purpose": "本方手牌第16张 diamonds-8"
     },
     {
-      "file": "assets/ui/cards/clubs-3.png",
+      "file": "assets/ui/cards/diamonds-7.png",
       "rect": [
         1064,
         615,
@@ -699,10 +752,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第17张 clubs-3"
+      "purpose": "本方手牌第17张 diamonds-7"
     },
     {
-      "file": "assets/ui/cards/diamonds-8.png",
+      "file": "assets/ui/cards/hearts-6.png",
       "rect": [
         1114,
         615,
@@ -710,10 +763,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第18张 diamonds-8"
+      "purpose": "本方手牌第18张 hearts-6"
     },
     {
-      "file": "assets/ui/cards/diamonds-9.png",
+      "file": "assets/ui/cards/spades-4.png",
       "rect": [
         1164,
         615,
@@ -721,10 +774,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第19张 diamonds-9"
+      "purpose": "本方手牌第19张 spades-4"
     },
     {
-      "file": "assets/ui/cards/diamonds-10.png",
+      "file": "assets/ui/cards/clubs-3.png",
       "rect": [
         1214,
         615,
@@ -732,7 +785,7 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第20张 diamonds-10"
+      "purpose": "本方手牌第20张 clubs-3"
     }
   ],
   "typesetText": [
@@ -756,15 +809,15 @@
       "purpose": "退出当前牌桌文案"
     },
     {
-      "text": "经典 · 底牌奇缘",
+      "text": "经典斗地主",
       "fontRole": "title",
       "fontPx": 33,
       "color": "#fff5d6",
       "inkRect": [
-        587,
+        637,
         67,
-        852,
-        100
+        802,
+        99
       ],
       "box": [
         586,
@@ -946,61 +999,99 @@
       "purpose": "公开底牌数量"
     },
     {
-      "text": "底牌同花顺",
+      "text": "同花顺底牌 ×4",
       "fontRole": "title",
-      "fontPx": 36,
-      "color": "#fff5d6",
+      "fontPx": 39,
+      "color": "#f0c879",
       "inkRect": [
-        651,
-        286,
-        831,
-        321
+        638,
+        314,
+        912,
+        352
       ],
       "box": [
-        617,
-        275,
-        248,
-        57
+        614,
+        303,
+        323,
+        61
       ],
-      "purpose": "正面展示底牌同花顺"
+      "purpose": "底牌奇缘与本次倍率"
     },
     {
-      "text": "底分 100 · 倍数 ×1 → ×4",
-      "fontRole": "title",
-      "fontPx": 28,
-      "color": "#fff5d6",
-      "inkRect": [
-        531,
-        379,
-        909,
-        405
-      ],
-      "box": [
-        474,
-        369,
-        492,
-        47
-      ],
-      "purpose": "底牌结算倍率反馈"
-    },
-    {
-      "text": "知道了",
+      "text": "总倍数 ×1 → ×4",
       "fontRole": "body",
-      "fontPx": 29,
+      "fontPx": 26,
+      "color": "#fff5d6",
+      "inkRect": [
+        677,
+        374,
+        873,
+        400
+      ],
+      "box": [
+        614,
+        366,
+        323,
+        43
+      ],
+      "purpose": "叫分倍率与底牌结算后总倍数"
+    },
+    {
+      "text": "不加倍",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        515,
+        485,
+        599,
+        512
+      ],
+      "box": [
+        507,
+        472,
+        101,
+        54
+      ],
+      "purpose": "跳过加倍文案"
+    },
+    {
+      "text": "加倍 ×2",
+      "fontRole": "body",
+      "fontPx": 28,
       "color": "#fff3d2",
       "inkRect": [
-        676,
-        504,
-        763,
-        532
+        660,
+        485,
+        761,
+        512
       ],
       "box": [
-        635,
-        490,
-        170,
-        56
+        656,
+        472,
+        109,
+        54
       ],
-      "purpose": "收起底牌倍率反馈文案"
+      "purpose": "加倍两倍文案"
+    },
+    {
+      "text": "超级加倍 ×4",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#fff3d2",
+      "inkRect": [
+        814,
+        487,
+        949,
+        511
+      ],
+      "box": [
+        813,
+        472,
+        138,
+        54
+      ],
+      "purpose": "超级加倍四倍文案"
     }
   ],
   "checkedBounds": [
@@ -1025,10 +1116,10 @@
     {
       "purpose": "牌桌玩法名",
       "rect": [
-        587,
+        637,
         67,
-        852,
-        100
+        802,
+        99
       ]
     },
     {
@@ -1113,39 +1204,75 @@
       ]
     },
     {
-      "purpose": "正面展示底牌同花顺",
+      "purpose": "底牌奇缘与本次倍率",
       "rect": [
-        651,
-        286,
-        831,
-        321
+        638,
+        314,
+        912,
+        352
       ]
     },
     {
-      "purpose": "底牌结算倍率反馈",
+      "purpose": "叫分倍率与底牌结算后总倍数",
       "rect": [
-        531,
-        379,
-        909,
-        405
+        677,
+        374,
+        873,
+        400
       ]
     },
     {
-      "purpose": "收起底牌倍率反馈",
+      "purpose": "跳过加倍",
       "rect": [
-        618,
+        490,
+        469,
+        625,
+        529
+      ]
+    },
+    {
+      "purpose": "跳过加倍文案",
+      "rect": [
+        515,
+        485,
+        599,
+        512
+      ]
+    },
+    {
+      "purpose": "加倍两倍",
+      "rect": [
+        639,
+        469,
+        782,
+        529
+      ]
+    },
+    {
+      "purpose": "加倍两倍文案",
+      "rect": [
+        660,
+        485,
+        761,
+        512
+      ]
+    },
+    {
+      "purpose": "超级加倍四倍",
+      "rect": [
+        796,
+        469,
+        968,
+        529
+      ]
+    },
+    {
+      "purpose": "超级加倍四倍文案",
+      "rect": [
+        814,
         487,
-        822,
-        549
-      ]
-    },
-    {
-      "purpose": "收起底牌倍率反馈文案",
-      "rect": [
-        676,
-        504,
-        763,
-        532
+        949,
+        511
       ]
     },
     {
@@ -1239,7 +1366,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第11张无遮挡左上角点数花色 hearts-9",
+      "purpose": "本方手牌第11张无遮挡左上角点数花色 diamonds-10",
       "rect": [
         768,
         619,
@@ -1248,7 +1375,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第12张无遮挡左上角点数花色 spades-8",
+      "purpose": "本方手牌第12张无遮挡左上角点数花色 hearts-9",
       "rect": [
         818,
         619,
@@ -1257,7 +1384,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第13张无遮挡左上角点数花色 clubs-8",
+      "purpose": "本方手牌第13张无遮挡左上角点数花色 diamonds-9",
       "rect": [
         868,
         619,
@@ -1266,7 +1393,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第14张无遮挡左上角点数花色 diamonds-7",
+      "purpose": "本方手牌第14张无遮挡左上角点数花色 spades-8",
       "rect": [
         918,
         619,
@@ -1275,7 +1402,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第15张无遮挡左上角点数花色 hearts-6",
+      "purpose": "本方手牌第15张无遮挡左上角点数花色 clubs-8",
       "rect": [
         968,
         619,
@@ -1284,7 +1411,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第16张无遮挡左上角点数花色 spades-4",
+      "purpose": "本方手牌第16张无遮挡左上角点数花色 diamonds-8",
       "rect": [
         1018,
         619,
@@ -1293,7 +1420,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第17张无遮挡左上角点数花色 clubs-3",
+      "purpose": "本方手牌第17张无遮挡左上角点数花色 diamonds-7",
       "rect": [
         1068,
         619,
@@ -1302,7 +1429,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第18张无遮挡左上角点数花色 diamonds-8",
+      "purpose": "本方手牌第18张无遮挡左上角点数花色 hearts-6",
       "rect": [
         1118,
         619,
@@ -1311,7 +1438,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第19张无遮挡左上角点数花色 diamonds-9",
+      "purpose": "本方手牌第19张无遮挡左上角点数花色 spades-4",
       "rect": [
         1168,
         619,
@@ -1320,7 +1447,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第20张无遮挡左上角点数花色 diamonds-10",
+      "purpose": "本方手牌第20张无遮挡左上角点数花色 clubs-3",
       "rect": [
         1218,
         619,
@@ -1378,7 +1505,8 @@
       ],
       "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
       "purposes": [
-        "退出当前牌桌"
+        "退出当前牌桌",
+        "跳过加倍"
       ]
     },
     {
@@ -1496,7 +1624,7 @@
       "provenanceRecord": "assets/ui/cards/diamonds-8.derivation.json",
       "purposes": [
         "公开底牌第1张 diamonds-8",
-        "本方手牌第18张 diamonds-8"
+        "本方手牌第16张 diamonds-8"
       ]
     },
     {
@@ -1510,7 +1638,7 @@
       "provenanceRecord": "assets/ui/cards/diamonds-9.derivation.json",
       "purposes": [
         "公开底牌第2张 diamonds-9",
-        "本方手牌第19张 diamonds-9"
+        "本方手牌第13张 diamonds-9"
       ]
     },
     {
@@ -1524,20 +1652,33 @@
       "provenanceRecord": "assets/ui/cards/diamonds-10.derivation.json",
       "purposes": [
         "公开底牌第3张 diamonds-10",
-        "本方手牌第20张 diamonds-10"
+        "本方手牌第11张 diamonds-10"
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
-      "sha256": "7244ea830fd8cd8e31a4423ee52427364555176d414406a829a51840d1aff739",
+      "file": "assets/fx/reward-sparkle.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/reward-sparkle.png",
+      "sha256": "2354c13d7174a6499bd2c0f01faebf2a3e3a2d3cc7d5aa65f0ce9889290a35c5",
       "nativeSize": [
-        288,
-        256
+        512,
+        512
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.derivation.json",
+      "provenanceRecord": "assets/fx/reward-sparkle.png.generation.json",
       "purposes": [
-        "正面展示底牌同花顺图标"
+        "掀底牌奇缘的既有庆贺光效"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+      "sha256": "add7452cb840281ae1209fe9ff0a21c88711e4045f18a68fae377550abeeb9d7",
+      "nativeSize": [
+        320,
+        240
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.derivation.json",
+      "purposes": [
+        "底牌翻倍奖励标识"
       ]
     },
     {
@@ -1550,7 +1691,8 @@
       ],
       "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
       "purposes": [
-        "收起底牌倍率反馈"
+        "加倍两倍",
+        "超级加倍四倍"
       ]
     },
     {
@@ -1693,7 +1835,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/hearts-9.derivation.json",
       "purposes": [
-        "本方手牌第11张 hearts-9"
+        "本方手牌第12张 hearts-9"
       ]
     },
     {
@@ -1706,7 +1848,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/spades-8.derivation.json",
       "purposes": [
-        "本方手牌第12张 spades-8"
+        "本方手牌第14张 spades-8"
       ]
     },
     {
@@ -1719,7 +1861,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/clubs-8.derivation.json",
       "purposes": [
-        "本方手牌第13张 clubs-8"
+        "本方手牌第15张 clubs-8"
       ]
     },
     {
@@ -1732,7 +1874,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/diamonds-7.derivation.json",
       "purposes": [
-        "本方手牌第14张 diamonds-7"
+        "本方手牌第17张 diamonds-7"
       ]
     },
     {
@@ -1745,7 +1887,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/hearts-6.derivation.json",
       "purposes": [
-        "本方手牌第15张 hearts-6"
+        "本方手牌第18张 hearts-6"
       ]
     },
     {
@@ -1758,7 +1900,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/spades-4.derivation.json",
       "purposes": [
-        "本方手牌第16张 spades-4"
+        "本方手牌第19张 spades-4"
       ]
     },
     {
@@ -1771,7 +1913,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/clubs-3.derivation.json",
       "purposes": [
-        "本方手牌第17张 clubs-3"
+        "本方手牌第20张 clubs-3"
       ]
     }
   ],

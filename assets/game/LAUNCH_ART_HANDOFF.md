@@ -13,6 +13,8 @@ python tools/export_launch_art.py --verify-only
 
 默认生成到 .work/delivery/daoyou-doudizhu-launch-art.zip。默认使用图集路线。需要逐个 PNG 的工作流可选 --route source，并使用 --out 写到另一个文件。导出每次校验 SHA-256、PNG 解码、图集坐标和引用；两个路线均按同一组稳定资源 ID 取图。
 
+线下审核使用 `python tools/export_art_review.py`。解压 `.work/delivery/daoyou-doudizhu-art-review.zip`，打开包内 `index.html`。它汇集三个比例的正式画面、状态、玩法示例、动图和逐图来源。
+
 ## 文件
 
 | 文件 | 用途 |
@@ -25,6 +27,7 @@ python tools/export_launch_art.py --verify-only
 | art/modes.json | 玩法图标、各模式标识与相关规则界面 |
 | art/locale-zh-CN.json | 简体中文界面和状态文案 |
 | art/fonts.json | 随包字体、授权、哈希和缺字回退 |
+| art/brand.json | 应用图标原图、导出档位、平台文件与派生记录 |
 | assets/ | 实际纹理、简体中文字体及原始授权文件 |
 
 ## 坐标与读取

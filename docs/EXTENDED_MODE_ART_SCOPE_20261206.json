@@ -35,14 +35,15 @@
     {
       "id": "classic",
       "label": "经典新手／进阶场",
-      "coverage": "四种经典入口铺位、叫分、明牌及底牌倍率示例。",
+      "coverage": "四种经典入口铺位、叫分与明牌。三底牌按正式规则逐项展示双王、豹子、同花顺 ×4，同花、顺子 ×3，单王 ×2，以及普通底牌的常规反馈。",
       "iconFiles": [
         "assets/ui/runtime-kit/icons/classic.png",
         "assets/ui/runtime-kit/icons/badge-openhand-small-v1.png"
       ],
       "previews": [
         "preview/review-ui-gaps-20261206/index.html",
-        "preview/review-extended-table-20261206/index.html#feedback"
+        "preview/review-extended-table-20261206/index.html#feedback",
+        "preview/release-mode-art/index.html#bottom-dual-joker-fortune"
       ],
       "status": "candidate_pending_user_review"
     },
@@ -154,14 +155,15 @@
     {
       "id": "four",
       "label": "四人两副牌",
-      "coverage": "四席、八底牌和地主 33 张分行复用现有牌面。一名地主和三名农民沿用既有身份图，四王用两张大王、两张小王。",
+      "coverage": "四席、八底牌和地主 33 张分行复用现有牌面。一名地主和三名农民沿用既有身份图，四王用两张大王、两张小王。八底牌逐项展示天降四王 ×4、天赐三王 ×3、底牌藏炸与双王 ×2，以及普通底牌的常规反馈。",
       "iconFiles": [
         "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png"
       ],
       "previews": [
         "preview/review-extended-table-20261206/index.html#four",
         "preview/review-extended-table-20261206/index.html#feedback",
-        "preview/review-extended-lobby-20261206/index.html#modes"
+        "preview/review-extended-lobby-20261206/index.html#modes",
+        "preview/release-mode-art/index.html#bottom-four-heaven-jokers"
       ],
       "status": "candidate_pending_user_review"
     },
@@ -247,6 +249,7 @@
   "visualReview": [
     "四席头像、队徽与剩牌信息的间距，青龙与朱雀在深浅底和缩小时能否辨识。",
     "双行 33 张牌与八底牌的数字、花色、覆盖顺序，队友可见区域、癞子角标及报单报双警钟。",
+    "三张与八张底牌的奇缘牌型、奖励标识与总倍率，以及普通底牌时的常规反馈。",
     "档位入口、20 关残局塔、三套不同赛制及权益状态摆位。"
   ],
   "reviewLinkAndStateQA": {

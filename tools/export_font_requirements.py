@@ -5,7 +5,7 @@ import hashlib,json
 ROOT=Path(__file__).resolve().parents[1]
 contract_file='assets/ui/runtime-kit/font-contract.json'
 contract=json.loads((ROOT/contract_file).read_text(encoding='utf-8-sig'))
-sources=[contract_file,'runtime/screens.json','runtime/copy.zh-CN.json','runtime/state-art.json','runtime/art-preview.js','runtime/state-art.mjs','runtime/table-art.mjs']
+sources=[contract_file,'runtime/screens.json','runtime/copy.zh-CN.json','runtime/state-art.json','runtime/art-preview.js','runtime/state-art.mjs','runtime/table-art.mjs','assets/ui/runtime-kit/extended-mode-bindings.json']
 css=['/* Derived from assets/ui/runtime-kit/font-contract.json. No font bytes bundled. */',':root{']
 for role,stack in contract['stacks'].items():
     fonts=','.join(v if v in ['serif','sans-serif','monospace'] else json.dumps(v,ensure_ascii=False) for v in stack)

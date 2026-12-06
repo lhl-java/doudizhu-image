@@ -196,6 +196,21 @@
             "id": "help",
             "file": "assets/ui/runtime-kit/icons/help.png",
             "record": "assets/ui/runtime-kit/icons/help.derivation.json"
+          },
+          {
+            "id": "icon-mode-noshuffle-standard",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+            "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json"
+          },
+          {
+            "id": "icon-mode-laizi",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+            "record": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json"
+          },
+          {
+            "id": "icon-mode-tiandi-laizi",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+            "record": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json"
           }
         ],
         "listRow": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -2754,6 +2769,16 @@
             "id": "puzzle",
             "file": "assets/ui/runtime-kit/icons/puzzle.png",
             "record": "assets/ui/runtime-kit/icons/puzzle.derivation.json"
+          },
+          {
+            "id": "icon-mode-noshuffle-standard",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+            "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json"
+          },
+          {
+            "id": "icon-mode-laizi",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+            "record": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json"
           }
         ],
         "listRow": "assets/ui/runtime-kit/skins/list-row-normal.png",

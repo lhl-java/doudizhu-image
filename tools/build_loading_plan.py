@@ -60,6 +60,20 @@ def total(rows: list[dict]) -> dict:
     }
 
 
+def runtime_contracts(manifest: dict) -> list[dict]:
+    paths = []
+    if bindings := manifest.get("modeArtBindings"):
+        read(bindings)
+        paths.append(bindings)
+    if motion := manifest.get("extendedTableMotion"):
+        paths.append(motion)
+        for clip in read(motion)["clips"]:
+            timeline = clip["timeline"]
+            read(timeline)
+            paths.append(timeline)
+    return [inputs[path] for path in dict.fromkeys(paths)]
+
+
 def main() -> None:
     manifest = read("assets/game/manifest.json")
     atlas = read("assets/game/atlas.json")
@@ -68,6 +82,7 @@ def main() -> None:
     screens = read("runtime/screens.json")["screens"]
     metrics = read("assets/ui/runtime-kit/control-metrics.json")
     font = read("assets/ui/runtime-kit/font-contract.json")
+    contracts = runtime_contracts(manifest)
     atlas_sources = {row["source"]: (i, row) for i, row in enumerate(atlas["frames"])}
     if len(atlas_sources) != len(atlas["frames"]):
         raise ValueError("Duplicate atlas source files")
@@ -182,7 +197,7 @@ def main() -> None:
         },
         "loadingRoutes": [
             {"id": "production-source-timelines", "files": [row["file"] for row in production], "total": total(production), "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation."},
-            {"id": "production-atlas-timelines", "files": [row["file"] for row in atlas_files + standalone], "total": total(atlas_files + standalone), "strategy": "Use two complete atlas textures for the 194 covered sprites and standalone files for the remaining 34 production assets. Do not load the 194 duplicate source PNGs. AtlasTexture resources share their parent texture; every region does not allocate another copy."},
+            {"id": "production-atlas-timelines", "files": [row["file"] for row in atlas_files + standalone], "total": total(atlas_files + standalone), "strategy": f"Use {len(atlas_files)} atlas textures for {len(packed)} sprites and standalone files for the other {len(standalone)} production assets. Each AtlasTexture region shares its parent texture."},
             {"id": "production-source-baked-fx", "files": [row["file"] for row in production if row["kind"] != "fx"] + [row["file"] for row in baked_frames], "total": total([row for row in production if row["kind"] != "fx"] + baked_frames), "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not."},
         ],
         "routeComparison": {
@@ -215,6 +230,13 @@ def main() -> None:
         "inputEvidence": list(inputs.values()),
         "checks": {"sourceDimensionsAndHashes": len(source_files), "atlasTextureDimensionsAndHashes": len(atlas_files), "godotResourceTextureAndRegionPaths": len(packed), "fxFrameDimensionsAndHashes": len(baked_frames), "fxContiguousTimingAndSentinels": len(fx_rows), "coordinateCanvasUniformity": len(screens), "errors": []},
     }
+    for route in doc["loadingRoutes"]:
+        route["textureTotal"] = route["total"].copy()
+        route["contractFiles"] = [row["file"] for row in contracts]
+        route["files"].extend(route["contractFiles"])
+        route["total"]["files"] += len(contracts)
+        route["total"]["diskBytes"] += sum(row["bytes"] for row in contracts)
+
     OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"file": OUT.relative_to(ROOT).as_posix(), "counts": doc["counts"], "sourceRGBA8": doc["totals"]["productionSourcePngs"], "atlasRGBA8": doc["totals"]["atlasTextures"], "bakedFxRGBA8": doc["totals"]["bakedFxFrames"], "errors": doc["checks"]["errors"]}, ensure_ascii=False, indent=2))
 

@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "inputs": [
+    "assets/ui/runtime-kit/ui-six-additions-20261204.json",
+    "assets/ui/runtime-kit/ui-six-edge-repair-20261205.json",
+    "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
+    "assets/ui/runtime-kit/extended-table-20261206.json"
+  ],
+  "assets": [
+    {
+      "id": "icon-mode-laizi",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json",
+      "width": 256,
+      "height": 253,
+      "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "label": "癞子场",
+      "usage": "癞子斗地主场次入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 24,
+      "recordSha256": "1f40184f05994a097950837f7178512991937363621a04f87efc9a1934f2ffe9",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-laizi",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json",
+      "width": 256,
+      "height": 256,
+      "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "label": "天地癞子",
+      "usage": "天地癞子场次入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 14,
+      "recordSha256": "ca0b08b8bf358685b34b6b766c19af0aa332dcab41ee6fad3c6f5eb32137b79c",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-tiandi-laizi",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-grab",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json",
+      "width": 256,
+      "height": 248,
+      "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "label": "抢地主",
+      "usage": "抢地主玩法入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 12,
+      "recordSha256": "e0afc4bb12175e3642339284fcb3376e2cebd42100d64bd787e4303ff594822c",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-grab",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-two-player",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json",
+      "width": 253,
+      "height": 256,
+      "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "label": "双人斗地主",
+      "usage": "双人场次入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 18,
+      "recordSha256": "2aa066abfe9805f44d9a6b7b6caaf4b890d8d75156155df0e8ce88d39d27d81d",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-two-player",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json",
+      "width": 255,
+      "height": 256,
+      "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "label": "换三张",
+      "usage": "换三张玩法入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 28,
+      "recordSha256": "fcc18d212b11f25fde156be3ee422590af5b84d8234e730513ddcd4bd30eba7f",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-swap-three",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-journey-pass",
+      "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json",
+      "width": 243,
+      "height": 244,
+      "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "label": "游历通行证",
+      "usage": "游历奖励进度和通行证入口",
+      "status": "candidate_pending_user_review",
+      "group": "游历与权益",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 24,
+      "recordSha256": "d1bf8f312eeb458d21c864446132b3e0b7be8b655fb0364f1038091913b238f3",
+      "review": "preview/review-ui-six-20261204/index.html#icon-journey-pass",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-ad-free-card",
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json",
+      "width": 244,
+      "height": 242,
+      "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "label": "永久免广告卡",
+      "usage": "永久免广告权益入口和权益标识",
+      "status": "candidate_pending_user_review",
+      "group": "游历与权益",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 13,
+      "recordSha256": "fe9d87c9ec347710a32f1cebf66049ce0009e8cba35597e354ac23185cca4b80",
+      "review": "preview/review-ui-six-20261204/index.html#icon-ad-free-card",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "width": 236,
+      "height": 230,
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "label": "赛事门票",
+      "usage": "赛事报名门票标识",
+      "status": "candidate_pending_user_review",
+      "group": "赛事",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 34,
+      "recordSha256": "51ea15108cc253c11e01dc47cf21451dd0f0b980e297ce4b76a7c9c3a5ce750b",
+      "review": "preview/review-ui-six-20261204/index.html#icon-tournament-ticket",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json",
+      "width": 249,
+      "height": 250,
+      "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+      "label": "2v2 组队",
+      "usage": "2v2 组队场次入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "a206afc7c0b9ca21de8587e0e395f67bcee0b94c6ff5397114b8ebb955ee977c",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-team-2v2",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-four-player",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json",
+      "width": 248,
+      "height": 250,
+      "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+      "label": "四人斗地主",
+      "usage": "四人场次入口",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "3b593aeb464e440fb3f7e24d94025ad9866ee2054eb23e3515fc89dc31ea713a",
+      "review": "preview/review-ui-six-20261204/index.html#icon-mode-four-player",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+      "width": 244,
+      "height": 250,
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "label": "瑞士轮奖杯",
+      "usage": "瑞士轮赛事入口和荣誉标识",
+      "status": "candidate_pending_user_review",
+      "group": "赛事",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "b0e941ee18206264b61f250fb966a1ef659dd36b1d53ea1009b325f629959897",
+      "review": "preview/review-ui-six-20261204/index.html#icon-jj-swiss-cup",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-redouble-counter",
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json",
+      "width": 250,
+      "height": 250,
+      "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+      "label": "反加倍",
+      "usage": "牌局反加倍动作标识",
+      "status": "candidate_pending_user_review",
+      "group": "牌桌操作",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "e9248093ad5754174baf8967c5efb2e5a22e6732ec91b3c0c9eb457e1d0fa215",
+      "review": "preview/review-ui-six-20261204/index.html#icon-redouble-counter",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-emote-ingot",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+      "width": 247,
+      "height": 250,
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "label": "招财元宝",
+      "usage": "快捷互动面板招财元宝表情",
+      "status": "candidate_pending_user_review",
+      "group": "快捷表情",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "08e80ff40d0ee84561bfa58283e6f92f850cc677b7bcc4288d745be18e94d05e",
+      "review": "preview/review-ui-six-20261204/index.html#icon-emote-ingot",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+      "width": 247,
+      "height": 250,
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "label": "残局爬塔",
+      "usage": "残局爬塔入口",
+      "status": "candidate_pending_user_review",
+      "group": "残局挑战",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 3,
+      "recordSha256": "e538798adcd0b18dc933960664712fce872839d00edcaef9fbb2797db9ff30f9",
+      "review": "preview/review-ui-six-20261204/index.html#icon-puzzle-tower",
+      "provenance": "docs/UI_SIX_PROVENANCE_20261206.json"
+    },
+    {
+      "id": "icon-mode-noshuffle-standard",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
+      "width": 256,
+      "height": 256,
+      "sha256": "c926cd820ea757e106d20809d56c08efcda77c9cbc37503710baa255ae3eed7c",
+      "label": "通用不洗牌",
+      "usage": "经典玩法选择页的普通不洗牌入口。复用卡片、选中标、锁定态及独立文字层。",
+      "status": "candidate_pending_user_review",
+      "group": "玩法入口",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 18,
+      "recordSha256": "3c7e609bbe20dc47b43be933b258c5a63a46c3875512074d9dc8b2594acaf9ce",
+      "review": "preview/review-ui-gaps-20261206/index.html"
+    },
+    {
+      "id": "badge-card-laizi-base",
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.derivation.json",
+      "width": 112,
+      "height": 112,
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "label": "手牌癞子金角标底",
+      "usage": "给命中癞子点数的手牌右上角加独立金色角标，叠加游戏文字「癞」。",
+      "status": "candidate_pending_user_review",
+      "group": "牌局标识",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 8,
+      "recordSha256": "cb934f74a4e6d7f8a0612a7054332d042ab8a6ff1cba6bd1cc1b8223d0f49238",
+      "review": "preview/review-extended-table-20261206/index.html#laizi"
+    },
+    {
+      "id": "badge-team-qinglong",
+      "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.derivation.json",
+      "width": 160,
+      "height": 160,
+      "sha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+      "label": "青龙身份徽记",
+      "usage": "2v2 的 0、2 号同队，用龙头轮廓与「青龙」并列识别。",
+      "status": "candidate_pending_user_review",
+      "group": "牌局标识",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 11,
+      "recordSha256": "fc345c4306c87b5c3fbd7c6146a914aad3b8360cf45ac0fae5c341fd9637b2e7",
+      "review": "preview/review-extended-table-20261206/index.html#team"
+    },
+    {
+      "id": "badge-team-zhuque",
+      "file": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "record": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.derivation.json",
+      "width": 160,
+      "height": 160,
+      "sha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+      "label": "朱雀身份徽记",
+      "usage": "2v2 的 1、3 号同队，用朱雀鸟冠轮廓与「朱雀」并列识别。",
+      "status": "candidate_pending_user_review",
+      "group": "牌局标识",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 11,
+      "recordSha256": "aecd73c1af88dd55984ceeed023d9fa3b2be2d3881430ffc2c332acc2daa5ae6",
+      "review": "preview/review-extended-table-20261206/index.html#team"
+    },
+    {
+      "id": "icon-table-card-warning-bell",
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "width": 160,
+      "height": 160,
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "label": "报单、报双警钟",
+      "usage": "在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
+      "status": "candidate_pending_user_review",
+      "group": "牌局标识",
+      "kind": "icon",
+      "format": "PNG",
+      "pixelMode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPerimeterPx": 11,
+      "recordSha256": "923a740592ddf44b9b1e1f588dabf7eed2be6d852fefb84d1619dfe5a2de3fe2",
+      "review": "preview/review-extended-table-20261206/index.html#duel"
+    }
+  ],
+  "atlasPages": [
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "placements": [
+        {
+          "id": "icon-mode-noshuffle-standard",
+          "origin": [
+            4,
+            4
+          ]
+        },
+        {
+          "id": "icon-mode-tiandi-laizi",
+          "origin": [
+            264,
+            4
+          ]
+        },
+        {
+          "id": "icon-mode-swap-three",
+          "origin": [
+            524,
+            4
+          ]
+        },
+        {
+          "id": "icon-mode-two-player",
+          "origin": [
+            4,
+            264
+          ]
+        },
+        {
+          "id": "icon-mode-laizi",
+          "origin": [
+            4,
+            524
+          ]
+        },
+        {
+          "id": "icon-redouble-counter",
+          "origin": [
+            261,
+            264
+          ]
+        },
+        {
+          "id": "icon-mode-team-2v2",
+          "origin": [
+            264,
+            518
+          ]
+        },
+        {
+          "id": "icon-mode-four-player",
+          "origin": [
+            515,
+            264
+          ]
+        },
+        {
+          "id": "icon-emote-ingot",
+          "origin": [
+            767,
+            264
+          ]
+        },
+        {
+          "id": "icon-puzzle-tower",
+          "origin": [
+            517,
+            518
+          ]
+        },
+        {
+          "id": "icon-jj-swiss-cup",
+          "origin": [
+            768,
+            518
+          ]
+        },
+        {
+          "id": "icon-mode-grab",
+          "origin": [
+            264,
+            772
+          ]
+        },
+        {
+          "id": "icon-journey-pass",
+          "origin": [
+            524,
+            772
+          ]
+        },
+        {
+          "id": "icon-ad-free-card",
+          "origin": [
+            771,
+            772
+          ]
+        },
+        {
+          "id": "icon-tournament-ticket",
+          "origin": [
+            783,
+            4
+          ]
+        },
+        {
+          "id": "badge-card-laizi-base",
+          "origin": [
+            4,
+            781
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+      "size": [
+        512,
+        256
+      ],
+      "placements": [
+        {
+          "id": "badge-team-zhuque",
+          "origin": [
+            4,
+            4
+          ]
+        },
+        {
+          "id": "icon-table-card-warning-bell",
+          "origin": [
+            168,
+            4
+          ]
+        },
+        {
+          "id": "badge-team-qinglong",
+          "origin": [
+            332,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

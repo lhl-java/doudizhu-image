@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/flying-ingot.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "e02aeb64c11ac2e5efdd6d588fd7a8ff05af4a8f739826e90185df6d33832add",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+      "recordSha256": "08e80ff40d0ee84561bfa58283e6f92f850cc677b7bcc4288d745be18e94d05e",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "purpose": "现有招财元宝表情沿座位之间的轨迹移动。"
+    }
+  ],
+  "operations": [
+    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
+    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/flying-ingot.timeline.json",
+  "timelineSha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4",
+  "nativeDurationMs": 720,
+  "reviewDurationMs": 880,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "startAndEndTransparent": true,
+    "interiorSamplesVisible": 17,
+    "motionDirectionOrPivotVerified": true,
+    "frameCount": 19,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          62,
+          113,
+          112,
+          160
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          74,
+          101,
+          127,
+          152
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          91,
+          90,
+          145,
+          142
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          109,
+          80,
+          162,
+          132
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          124,
+          71,
+          180,
+          125
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          141,
+          64,
+          198,
+          119
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          159,
+          58,
+          217,
+          115
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          178,
+          52,
+          236,
+          108
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          197,
+          49,
+          255,
+          104
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 40,
+        "alphaBounds": [
+          217,
+          46,
+          274,
+          100
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          237,
+          45,
+          294,
+          99
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          256,
+          46,
+          312,
+          100
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 40,
+        "alphaBounds": [
+          276,
+          47,
+          336,
+          105
+        ]
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          296,
+          50,
+          360,
+          111
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          297,
+          52,
+          358,
+          110
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 40,
+        "alphaBounds": [
+          299,
+          54,
+          357,
+          109
+        ]
+      },
+      {
+        "atMs": 680,
+        "durationMs": 40,
+        "alphaBounds": [
+          299,
+          54,
+          357,
+          108
+        ]
+      },
+      {
+        "atMs": 720,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

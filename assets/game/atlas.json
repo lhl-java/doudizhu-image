@@ -24,6 +24,18 @@
       "width": 1024,
       "height": 512,
       "sha256": "a35bcc955acd51f7da6cafa989657a1f395606b394daf1f1fd1eaa39bfb78075"
+    },
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "3479f9a86798c7b904c4cb7a95ba0ab19ad8d0bb2cdc50631c6b406e6094d44d"
+    },
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+      "width": 512,
+      "height": 256,
+      "sha256": "443e78761262695e6ae0782c744f7ba51478210f1fbbee69a040de89ab9a325a"
     }
   ],
   "frames": [
@@ -4795,6 +4807,424 @@
       "sourceSize": [
         320,
         240
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-noshuffle-standard",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "sourceSha256": "c926cd820ea757e106d20809d56c08efcda77c9cbc37503710baa255ae3eed7c",
+      "texture": 4,
+      "rect": [
+        4,
+        4,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "sourceSha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "texture": 4,
+      "rect": [
+        264,
+        4,
+        256,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "sourceSha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "texture": 4,
+      "rect": [
+        524,
+        4,
+        255,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        255,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-two-player",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "sourceSha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "texture": 4,
+      "rect": [
+        4,
+        264,
+        253,
+        256
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        253,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-laizi",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "sourceSha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "texture": 4,
+      "rect": [
+        4,
+        524,
+        256,
+        253
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        253
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-redouble-counter",
+      "source": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "sourceSha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+      "texture": 4,
+      "rect": [
+        261,
+        264,
+        250,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        250,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "sourceSha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+      "texture": 4,
+      "rect": [
+        264,
+        518,
+        249,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        249,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-four-player",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "sourceSha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+      "texture": 4,
+      "rect": [
+        515,
+        264,
+        248,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        248,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-emote-ingot",
+      "source": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sourceSha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "texture": 4,
+      "rect": [
+        767,
+        264,
+        247,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        247,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "source": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "sourceSha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "texture": 4,
+      "rect": [
+        517,
+        518,
+        247,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        247,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "source": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "sourceSha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "texture": 4,
+      "rect": [
+        768,
+        518,
+        244,
+        250
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        244,
+        250
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-mode-grab",
+      "source": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "sourceSha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "texture": 4,
+      "rect": [
+        264,
+        772,
+        256,
+        248
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        256,
+        248
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-journey-pass",
+      "source": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "sourceSha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "texture": 4,
+      "rect": [
+        524,
+        772,
+        243,
+        244
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        243,
+        244
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-ad-free-card",
+      "source": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "sourceSha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "texture": 4,
+      "rect": [
+        771,
+        772,
+        244,
+        242
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        244,
+        242
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "source": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sourceSha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "texture": 4,
+      "rect": [
+        783,
+        4,
+        236,
+        230
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        236,
+        230
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-card-laizi-base",
+      "source": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sourceSha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "texture": 4,
+      "rect": [
+        4,
+        781,
+        112,
+        112
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        112,
+        112
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-team-zhuque",
+      "source": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "sourceSha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+      "texture": 5,
+      "rect": [
+        4,
+        4,
+        160,
+        160
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        160,
+        160
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "icon-table-card-warning-bell",
+      "source": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "sourceSha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "texture": 5,
+      "rect": [
+        168,
+        4,
+        160,
+        160
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        160,
+        160
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "badge-team-qinglong",
+      "source": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "sourceSha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+      "texture": 5,
+      "rect": [
+        332,
+        4,
+        160,
+        160
+      ],
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": [
+        160,
+        160
       ],
       "pivot": [
         0.5,

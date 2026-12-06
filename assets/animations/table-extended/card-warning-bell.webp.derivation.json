@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/card-warning-bell.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "d81dd2294ce157a7af635291eea78a530e1a7df5e09ee6ac3abd46d3ff2f567f",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "recordSha256": "923a740592ddf44b9b1e1f588dabf7eed2be6d852fefb84d1619dfe5a2de3fe2",
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "purpose": "已有警钟轻摆两次，适用于其余手牌为一或两张的降档提醒。"
+    }
+  ],
+  "operations": [
+    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
+    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/card-warning-bell.timeline.json",
+  "timelineSha256": "f0ee87e9bd45517b92e00f115c35c538427c1388c5d1dd5eaf53c218cbd27fbd",
+  "nativeDurationMs": 640,
+  "reviewDurationMs": 800,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "startAndEndTransparent": true,
+    "interiorSamplesVisible": 12,
+    "motionDirectionOrPivotVerified": true,
+    "frameCount": 14,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          168,
+          75,
+          234,
+          146
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          165,
+          70,
+          238,
+          151
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          162,
+          72,
+          237,
+          149
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          160,
+          74,
+          238,
+          148
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          163,
+          73,
+          236,
+          147
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          166,
+          73,
+          235,
+          148
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          164,
+          74,
+          235,
+          147
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          162,
+          74,
+          236,
+          147
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          164,
+          74,
+          237,
+          147
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 160,
+        "alphaBounds": [
+          165,
+          74,
+          236,
+          147
+        ]
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          164,
+          74,
+          236,
+          146
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          165,
+          75,
+          234,
+          146
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

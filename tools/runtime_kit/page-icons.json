@@ -21,7 +21,10 @@
   ],
   "03-classic-select": [
     "classic",
-    "help"
+    "help",
+    "icon-mode-noshuffle-standard",
+    "icon-mode-laizi",
+    "icon-mode-tiandi-laizi"
   ],
   "04-stakes-select": [
     "coin",
@@ -266,7 +269,9 @@
   "48-help-rules": [
     "help",
     "classic",
-    "puzzle"
+    "puzzle",
+    "icon-mode-noshuffle-standard",
+    "icon-mode-laizi"
   ],
   "49-support-notices": [
     "help",

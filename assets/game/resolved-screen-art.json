@@ -1,6 +1,6 @@
 {
   "source": "assets/ui/runtime-kit/mapping.json",
-  "sourceSha256": "ef20a71b202c9e63769d209c1558a75644a0df271301cfae35d6e880459c3eba",
+  "sourceSha256": "69a4ad7c94c302c4fe5e43dc3af322497a12b8f8863d37b8e89c684095dcd090",
   "backgroundLogicalIds": {
     "lobby": "assets/scenes/courtyard-lobby.png",
     "day": "assets/scenes/courtyard-day.png",

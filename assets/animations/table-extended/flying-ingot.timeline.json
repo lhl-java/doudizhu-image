@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "flying-ingot",
+  "status": "candidate_pending_user_review",
+  "durationMs": 720,
+  "loop": false,
+  "timeUnit": "ms",
+  "interpolation": "piecewise_linear",
+  "blend": "normal",
+  "spritePivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+  "sourceId": "icon-emote-ingot",
+  "sourceSha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+  "triggers": {
+    "type": "emote",
+    "id": "icon-emote-ingot"
+  },
+  "textSeparate": [],
+  "anchors": {
+    "coordinates": "normalized to the usable table rectangle; x right, y down",
+    "keys": [
+      "fromSeat",
+      "toSeat"
+    ],
+    "previewDefaults": {
+      "fromSeat": [
+        0.18,
+        0.66
+      ],
+      "toSeat": [
+        0.82,
+        0.36
+      ]
+    },
+    "safeInset": "Keep interpolated sprite bounds inside the usable table rectangle. Use a lower base size for closer-to-edge seats if necessary."
+  },
+  "baseSizeViewportHeight": 0.26,
+  "path": {
+    "basis": "quadratic_arc",
+    "arcLiftViewportHeight": 0.15,
+    "quadraticArc": "P = (1-progress)*fromSeat + progress*toSeat, subtract 4*arcLiftViewportHeight*progress*(1-progress) from y"
+  },
+  "keyframes": [
+    {
+      "atMs": 0,
+      "progress": 0.0,
+      "alpha": 0.0,
+      "scale": 0.73,
+      "rotationDeg": -12
+    },
+    {
+      "atMs": 80,
+      "progress": 0.11,
+      "alpha": 1.0,
+      "scale": 0.88,
+      "rotationDeg": -7
+    },
+    {
+      "atMs": 280,
+      "progress": 0.45,
+      "alpha": 1.0,
+      "scale": 1.02,
+      "rotationDeg": 4
+    },
+    {
+      "atMs": 480,
+      "progress": 0.83,
+      "alpha": 1.0,
+      "scale": 0.97,
+      "rotationDeg": -3
+    },
+    {
+      "atMs": 560,
+      "progress": 1.0,
+      "alpha": 1.0,
+      "scale": 1.11,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 640,
+      "progress": 1.0,
+      "alpha": 0.74,
+      "scale": 1.01,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 720,
+      "progress": 1.0,
+      "alpha": 0.0,
+      "scale": 0.98,
+      "rotationDeg": 0
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "file": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+  "width": 1024,
+  "height": 1024,
+  "sha256": "3479f9a86798c7b904c4cb7a95ba0ab19ad8d0bb2cdc50631c6b406e6094d44d",
+  "operation": "Source-sized straight RGBA at 1:1 with four fully transparent pixels between rects",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "sha256": "c926cd820ea757e106d20809d56c08efcda77c9cbc37503710baa255ae3eed7c",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.derivation.json",
+      "purpose": "经典玩法选择页的普通不洗牌入口。复用卡片、选中标、锁定态及独立文字层。",
+      "rect": [
+        4,
+        4,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json",
+      "purpose": "天地癞子场次入口",
+      "rect": [
+        264,
+        4,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json",
+      "purpose": "换三张玩法入口",
+      "rect": [
+        524,
+        4,
+        255,
+        256
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json",
+      "purpose": "双人场次入口",
+      "rect": [
+        4,
+        264,
+        253,
+        256
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json",
+      "purpose": "癞子斗地主场次入口",
+      "rect": [
+        4,
+        524,
+        256,
+        253
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+      "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.derivation.json",
+      "purpose": "牌局反加倍动作标识",
+      "rect": [
+        261,
+        264,
+        250,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.derivation.json",
+      "purpose": "2v2 组队场次入口",
+      "rect": [
+        264,
+        518,
+        249,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.derivation.json",
+      "purpose": "四人场次入口",
+      "rect": [
+        515,
+        264,
+        248,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+      "purpose": "快捷互动面板招财元宝表情",
+      "rect": [
+        767,
+        264,
+        247,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+      "purpose": "残局爬塔入口",
+      "rect": [
+        517,
+        518,
+        247,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+      "purpose": "瑞士轮赛事入口和荣誉标识",
+      "rect": [
+        768,
+        518,
+        244,
+        250
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json",
+      "purpose": "抢地主玩法入口",
+      "rect": [
+        264,
+        772,
+        256,
+        248
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "record": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json",
+      "purpose": "游历奖励进度和通行证入口",
+      "rect": [
+        524,
+        772,
+        243,
+        244
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "record": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json",
+      "purpose": "永久免广告权益入口和权益标识",
+      "rect": [
+        771,
+        772,
+        244,
+        242
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "record": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "purpose": "赛事报名门票标识",
+      "rect": [
+        783,
+        4,
+        236,
+        230
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "record": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.derivation.json",
+      "purpose": "给命中癞子点数的手牌右上角加独立金色角标，叠加游戏文字「癞」。",
+      "rect": [
+        4,
+        781,
+        112,
+        112
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false
+}

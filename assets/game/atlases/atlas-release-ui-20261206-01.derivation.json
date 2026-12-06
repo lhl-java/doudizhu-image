@@ -1,0 +1,50 @@
+{
+  "file": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+  "width": 512,
+  "height": 256,
+  "sha256": "443e78761262695e6ae0782c744f7ba51478210f1fbbee69a040de89ab9a325a",
+  "operation": "Source-sized straight RGBA at 1:1 with four fully transparent pixels between rects",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "sha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+      "record": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.derivation.json",
+      "purpose": "2v2 的 1、3 号同队，用朱雀鸟冠轮廓与「朱雀」并列识别。",
+      "rect": [
+        4,
+        4,
+        160,
+        160
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "record": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "purpose": "在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
+      "rect": [
+        168,
+        4,
+        160,
+        160
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "sha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+      "record": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.derivation.json",
+      "purpose": "2v2 的 0、2 号同队，用龙头轮廓与「青龙」并列识别。",
+      "rect": [
+        332,
+        4,
+        160,
+        160
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false
+}

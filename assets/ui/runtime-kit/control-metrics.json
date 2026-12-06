@@ -4465,6 +4465,736 @@
         179
       ],
       "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels"
+    },
+    {
+      "id": "icon-mode-laizi",
+      "key": "icon/icon-mode-laizi",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "nativeSize": [
+        256,
+        253
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 癞子斗地主场次入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "key": "icon/icon-mode-tiandi-laizi",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 天地癞子场次入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-grab",
+      "key": "icon/icon-mode-grab",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "nativeSize": [
+        256,
+        248
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 抢地主玩法入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-two-player",
+      "key": "icon/icon-mode-two-player",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "nativeSize": [
+        253,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 双人场次入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "key": "icon/icon-mode-swap-three",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "nativeSize": [
+        255,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 换三张玩法入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-journey-pass",
+      "key": "icon/icon-journey-pass",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "nativeSize": [
+        243,
+        244
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 游历奖励进度和通行证入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-ad-free-card",
+      "key": "icon/icon-ad-free-card",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "nativeSize": [
+        244,
+        242
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 永久免广告权益入口和权益标识",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "key": "icon/icon-tournament-ticket",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "nativeSize": [
+        236,
+        230
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 赛事报名门票标识",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "key": "icon/icon-mode-team-2v2",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "nativeSize": [
+        249,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 2v2 组队场次入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-four-player",
+      "key": "icon/icon-mode-four-player",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "nativeSize": [
+        248,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 四人场次入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "key": "icon/icon-jj-swiss-cup",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "nativeSize": [
+        244,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 瑞士轮赛事入口和荣誉标识",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-redouble-counter",
+      "key": "icon/icon-redouble-counter",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "nativeSize": [
+        250,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 牌局反加倍动作标识",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-emote-ingot",
+      "key": "icon/icon-emote-ingot",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "nativeSize": [
+        247,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 快捷互动面板招财元宝表情",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "key": "icon/icon-puzzle-tower",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "nativeSize": [
+        247,
+        250
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 残局爬塔入口",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-mode-noshuffle-standard",
+      "key": "icon/icon-mode-noshuffle-standard",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        36,
+        36
+      ],
+      "recommendedLogicalSize": [
+        84,
+        84
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 经典玩法选择页的普通不洗牌入口。复用卡片、选中标、锁定态及独立文字层。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "badge-card-laizi-base",
+      "key": "icon/badge-card-laizi-base",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "nativeSize": [
+        112,
+        112
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 给命中癞子点数的手牌右上角加独立金色角标，叠加游戏文字「癞」。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review.",
+      "textSafetyRectPx": [
+        32,
+        32,
+        80,
+        80
+      ],
+      "textSafetyRectCoordinateSystem": "left, top, right, bottom in source PNG pixels",
+      "textExample": "癞"
+    },
+    {
+      "id": "badge-team-qinglong",
+      "key": "icon/badge-team-qinglong",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "nativeSize": [
+        160,
+        160
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        17,
+        17
+      ],
+      "recommendedLogicalSize": [
+        28,
+        28
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 2v2 的 0、2 号同队，用龙头轮廓与「青龙」并列识别。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "badge-team-zhuque",
+      "key": "icon/badge-team-zhuque",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "nativeSize": [
+        160,
+        160
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        17,
+        17
+      ],
+      "recommendedLogicalSize": [
+        28,
+        28
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 2v2 的 1、3 号同队，用朱雀鸟冠轮廓与「朱雀」并列识别。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-table-card-warning-bell",
+      "key": "icon/icon-table-card-warning-bell",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "nativeSize": [
+        160,
+        160
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
     }
   ]
 }

@@ -467,7 +467,7 @@
         {
           "id": "03-classic-select.control.1",
           "label": "不洗牌",
-          "icon": null,
+          "icon": "icon-mode-noshuffle-standard",
           "art": "secondary-normal",
           "hitMin": [
             48,
@@ -478,7 +478,7 @@
         {
           "id": "03-classic-select.control.2",
           "label": "癞子",
-          "icon": null,
+          "icon": "icon-mode-laizi",
           "art": "secondary-normal",
           "hitMin": [
             48,
@@ -489,7 +489,7 @@
         {
           "id": "03-classic-select.control.3",
           "label": "天地癞子",
-          "icon": null,
+          "icon": "icon-mode-tiandi-laizi",
           "art": "secondary-normal",
           "hitMin": [
             48,
@@ -519,19 +519,19 @@
         {
           "id": "03-classic-select.item.1",
           "label": "不洗牌",
-          "icon": null,
+          "icon": "icon-mode-noshuffle-standard",
           "nativeText": true
         },
         {
           "id": "03-classic-select.item.2",
           "label": "癞子",
-          "icon": null,
+          "icon": "icon-mode-laizi",
           "nativeText": true
         },
         {
           "id": "03-classic-select.item.3",
           "label": "天地癞子",
-          "icon": null,
+          "icon": "icon-mode-tiandi-laizi",
           "nativeText": true
         }
       ],
@@ -7541,7 +7541,7 @@
         {
           "id": "48-help-rules.control.3",
           "label": "癞子",
-          "icon": null,
+          "icon": "icon-mode-laizi",
           "art": "secondary-normal",
           "hitMin": [
             48,
@@ -7552,7 +7552,7 @@
         {
           "id": "48-help-rules.control.4",
           "label": "不洗牌",
-          "icon": null,
+          "icon": "icon-mode-noshuffle-standard",
           "art": "secondary-normal",
           "hitMin": [
             48,
@@ -7594,7 +7594,7 @@
         {
           "id": "48-help-rules.item.3",
           "label": "不洗牌",
-          "icon": null,
+          "icon": "icon-mode-noshuffle-standard",
           "nativeText": true
         },
         {

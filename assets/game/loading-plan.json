@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:57:47.907585+00:00",
+  "generatedAt": "2026-12-06T07:00:47.139876+00:00",
   "generator": {
     "file": "tools/build_loading_plan.py",
-    "sha256": "d96c59ed93800dc2bcb37e49bb1982d412aae64db8c8846176b97818637b4594"
+    "sha256": "970a4579cb29f4a106dbeab752687328a8a785ad1272a0f8103e34c27a25a377"
   },
   "status": "calculated_loading_plan_pending_target_client_measurement",
   "method": "Project-local JSON, PNG IHDR dimensions, disk bytes, SHA256, frame timing and Godot AtlasTexture path/region checks. No renderer, browser, GUI, image generation or client execution.",
@@ -27,27 +27,27 @@
     "mipmapEstimate": "A complete 2D mip chain tends toward 4/3 of base-level texels; neither mipmaps nor their import settings are asserted here."
   },
   "counts": {
-    "sourcePngs": 269,
-    "productionSourcePngs": 254,
+    "sourcePngs": 288,
+    "productionSourcePngs": 273,
     "reviewPreviewSheets": 15,
-    "atlasCoveredSources": 217,
+    "atlasCoveredSources": 236,
     "productionStandaloneSources": 37,
-    "atlasTextures": 4,
+    "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
   "totals": {
     "allManifestSourcePngs": {
-      "files": 269,
-      "diskBytes": 82329849,
-      "rgba8Bytes": 286615124,
-      "rgba8MiB": 273.337482
+      "files": 288,
+      "diskBytes": 83592088,
+      "rgba8Bytes": 290705484,
+      "rgba8MiB": 277.238354
     },
     "productionSourcePngs": {
-      "files": 254,
-      "diskBytes": 74599334,
-      "rgba8Bytes": 255895124,
-      "rgba8MiB": 244.040607
+      "files": 273,
+      "diskBytes": 75861573,
+      "rgba8Bytes": 259985484,
+      "rgba8MiB": 247.941479
     },
     "reviewPreviewSheets": {
       "files": 15,
@@ -56,10 +56,10 @@
       "rgba8MiB": 29.296875
     },
     "atlasCoveredSourcePngs": {
-      "files": 217,
-      "diskBytes": 20917958,
-      "rgba8Bytes": 67640412,
-      "rgba8MiB": 64.506924
+      "files": 236,
+      "diskBytes": 22180197,
+      "rgba8Bytes": 71730772,
+      "rgba8MiB": 68.407795
     },
     "productionStandalonePngs": {
       "files": 37,
@@ -68,10 +68,10 @@
       "rgba8MiB": 179.533684
     },
     "atlasTextures": {
-      "files": 4,
-      "diskBytes": 16944579,
-      "rgba8Bytes": 85983232,
-      "rgba8MiB": 82.0
+      "files": 6,
+      "diskBytes": 18216692,
+      "rgba8Bytes": 90701824,
+      "rgba8MiB": 86.5
     },
     "staticFxSourcePngs": {
       "files": 12,
@@ -349,15 +349,50 @@
         "assets/ui/runtime-kit/icons/icon-cny-treasure-bowl-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
-        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png"
+        "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+        "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+        "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+        "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+        "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+        "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+        "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+        "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+        "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+        "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
       ],
       "total": {
-        "files": 254,
-        "diskBytes": 74599334,
-        "rgba8Bytes": 255895124,
-        "rgba8MiB": 244.040607
+        "files": 277,
+        "diskBytes": 75875481,
+        "rgba8Bytes": 259985484,
+        "rgba8MiB": 247.941479
       },
-      "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation."
+      "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation.",
+      "textureTotal": {
+        "files": 273,
+        "diskBytes": 75861573,
+        "rgba8Bytes": 259985484,
+        "rgba8MiB": 247.941479
+      },
+      "contractFiles": [
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
+      ]
     },
     {
       "id": "production-atlas-timelines",
@@ -366,6 +401,8 @@
         "assets/game/atlases/atlas-01.png",
         "assets/game/atlases/atlas-02.png",
         "assets/game/atlases/atlas-03.png",
+        "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "assets/game/atlases/atlas-release-ui-20261206-01.png",
         "assets/characters/daotong/master.png",
         "assets/characters/daotong/win.png",
         "assets/characters/daotong/lose.png",
@@ -402,15 +439,31 @@
         "assets/events/spring-festival.png",
         "assets/scenes/courtyard-lobby-cny-v1.png",
         "assets/scenes/courtyard-table-cny-v1.png",
-        "assets/scenes/cny-fortune-table-runtime.png"
+        "assets/scenes/cny-fortune-table-runtime.png",
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
       ],
       "total": {
-        "files": 41,
-        "diskBytes": 70625955,
-        "rgba8Bytes": 274237944,
-        "rgba8MiB": 261.533684
+        "files": 47,
+        "diskBytes": 71911976,
+        "rgba8Bytes": 278956536,
+        "rgba8MiB": 266.033684
       },
-      "strategy": "Use 4 atlas textures for 217 sprites and standalone files for the other 37 production assets. Each AtlasTexture region shares its parent texture."
+      "strategy": "Use 6 atlas textures for 236 sprites and standalone files for the other 37 production assets. Each AtlasTexture region shares its parent texture.",
+      "textureTotal": {
+        "files": 43,
+        "diskBytes": 71898068,
+        "rgba8Bytes": 278956536,
+        "rgba8MiB": 266.033684
+      },
+      "contractFiles": [
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
+      ]
     },
     {
       "id": "production-source-baked-fx",
@@ -657,6 +710,25 @@
         "assets/ui/runtime-kit/icons/badge-cny-pot-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-win-v1.png",
         "assets/ui/runtime-kit/icons/badge-cny-pot-claim-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+        "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+        "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+        "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+        "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+        "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+        "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+        "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+        "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+        "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+        "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+        "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+        "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
         "assets/fx/frames/deal-trail/000.png",
         "assets/fx/frames/deal-trail/001.png",
         "assets/fx/frames/deal-trail/002.png",
@@ -848,26 +920,42 @@
         "assets/fx/frames/loading-ring/012.png",
         "assets/fx/frames/loading-ring/013.png",
         "assets/fx/frames/loading-ring/014.png",
-        "assets/fx/frames/loading-ring/015.png"
+        "assets/fx/frames/loading-ring/015.png",
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
       ],
       "total": {
-        "files": 434,
-        "diskBytes": 82357747,
-        "rgba8Bytes": 356558420,
-        "rgba8MiB": 340.040607
+        "files": 457,
+        "diskBytes": 83633894,
+        "rgba8Bytes": 360648780,
+        "rgba8MiB": 343.941479
       },
-      "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not."
+      "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not.",
+      "textureTotal": {
+        "files": 453,
+        "diskBytes": 83619986,
+        "rgba8Bytes": 360648780,
+        "rgba8MiB": 343.941479
+      },
+      "contractFiles": [
+        "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/animations/table-extended/manifest.json",
+        "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/card-warning-bell.timeline.json"
+      ]
     }
   ],
   "routeComparison": {
-    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 18342820,
+    "atlasPaddingOverCoveredSourcesRGBA8Bytes": 18971052,
     "bakedFxExtraVsStaticSourcesRGBA8Bytes": 100663296,
     "bakedFxAddedToAtlasRouteRGBA8Bytes": 113246208,
     "allSourceAtlasAndFxFramesAccidentallyResident": {
-      "files": 465,
-      "diskBytes": 108870600,
-      "rgba8Bytes": 485844564,
-      "rgba8MiB": 463.337482
+      "files": 486,
+      "diskBytes": 111404952,
+      "rgba8Bytes": 494653516,
+      "rgba8MiB": 471.738354
     },
     "notes": [
       "These are all-files-resident comparison scenarios, not recommended simultaneous loading sets or device budgets.",
@@ -8102,6 +8190,500 @@
         "godotAtlasTexture": "assets/game/godot/sprite-216.tres",
         "requiresWholeTextureAllocation": true
       }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "width": 256,
+      "height": 253,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 58618,
+      "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "rgba8Bytes": 259072,
+      "id": "icon-mode-laizi",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 221,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          4,
+          524,
+          256,
+          253
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-221.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 70603,
+      "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "rgba8Bytes": 262144,
+      "id": "icon-mode-tiandi-laizi",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 218,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          264,
+          4,
+          256,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-218.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "width": 256,
+      "height": 248,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 73338,
+      "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "rgba8Bytes": 253952,
+      "id": "icon-mode-grab",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 228,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          264,
+          772,
+          256,
+          248
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-228.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "width": 253,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 73971,
+      "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "rgba8Bytes": 259072,
+      "id": "icon-mode-two-player",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 220,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          4,
+          264,
+          253,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-220.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "width": 255,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 61584,
+      "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "rgba8Bytes": 261120,
+      "id": "icon-mode-swap-three",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 219,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          524,
+          4,
+          255,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-219.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "width": 243,
+      "height": 244,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 63372,
+      "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "rgba8Bytes": 237168,
+      "id": "icon-journey-pass",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 229,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          524,
+          772,
+          243,
+          244
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-229.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "width": 244,
+      "height": 242,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 70309,
+      "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "rgba8Bytes": 236192,
+      "id": "icon-ad-free-card",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 230,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          771,
+          772,
+          244,
+          242
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-230.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "width": 236,
+      "height": 230,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 48152,
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "rgba8Bytes": 217120,
+      "id": "icon-tournament-ticket",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 231,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          783,
+          4,
+          236,
+          230
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-231.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v2.png",
+      "width": 249,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 99122,
+      "sha256": "19bcf81b7ba7a615e19f6653c70da4b71a1c2cd1f84f2882ea532fd923ee06fc",
+      "rgba8Bytes": 249000,
+      "id": "icon-mode-team-2v2",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 223,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          264,
+          518,
+          249,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-223.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v2.png",
+      "width": 248,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 117539,
+      "sha256": "ffd258edb95336a49ed98dc3769d29523d87d02e78a923e2a871be223de3dde8",
+      "rgba8Bytes": 248000,
+      "id": "icon-mode-four-player",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 224,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          515,
+          264,
+          248,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-224.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "width": 244,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 82335,
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "rgba8Bytes": 244000,
+      "id": "icon-jj-swiss-cup",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 227,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          768,
+          518,
+          244,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-227.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v2.png",
+      "width": 250,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 87025,
+      "sha256": "085836d8ecb29e473bb9ef8873e286bbe6405bfc2cf4387c2e01f609e2045422",
+      "rgba8Bytes": 250000,
+      "id": "icon-redouble-counter",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 222,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          261,
+          264,
+          250,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-222.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "width": 247,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 84755,
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "rgba8Bytes": 247000,
+      "id": "icon-emote-ingot",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 225,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          767,
+          264,
+          247,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-225.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "width": 247,
+      "height": 250,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 79391,
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "rgba8Bytes": 247000,
+      "id": "icon-puzzle-tower",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 226,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          517,
+          518,
+          247,
+          250
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-226.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-standard-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 81706,
+      "sha256": "c926cd820ea757e106d20809d56c08efcda77c9cbc37503710baa255ae3eed7c",
+      "rgba8Bytes": 262144,
+      "id": "icon-mode-noshuffle-standard",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 217,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          4,
+          4,
+          256,
+          256
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-217.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "width": 112,
+      "height": 112,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 12506,
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "rgba8Bytes": 50176,
+      "id": "badge-card-laizi-base",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 232,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+        "rect": [
+          4,
+          781,
+          112,
+          112
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-232.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-team-qinglong-v1.png",
+      "width": 160,
+      "height": 160,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 32423,
+      "sha256": "1da0c75fd7ef9ab8cf4cd8dbb7535a77cdcd3081832381cb55ef993355ed434b",
+      "rgba8Bytes": 102400,
+      "id": "badge-team-qinglong",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 235,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+        "rect": [
+          332,
+          4,
+          160,
+          160
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-235.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-team-zhuque-v1.png",
+      "width": 160,
+      "height": 160,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 33330,
+      "sha256": "17768c05019c6c2de01fd8096780e17d4758dee09dad6465354f18fbe44caa01",
+      "rgba8Bytes": 102400,
+      "id": "badge-team-zhuque",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 233,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+        "rect": [
+          4,
+          4,
+          160,
+          160
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-233.tres",
+        "requiresWholeTextureAllocation": true
+      }
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "width": 160,
+      "height": 160,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 32160,
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "rgba8Bytes": 102400,
+      "id": "icon-table-card-warning-bell",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "atlas-or-source-exclusive",
+      "atlasSpriteIndex": 234,
+      "atlasAlternative": {
+        "texture": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+        "rect": [
+          168,
+          4,
+          160,
+          160
+        ],
+        "godotAtlasTexture": "assets/game/godot/sprite-234.tres",
+        "requiresWholeTextureAllocation": true
+      }
     }
   ],
   "atlasTextures": [
@@ -8155,6 +8737,32 @@
       "rgba8Bytes": 2097152,
       "index": 3,
       "spriteCount": 5,
+      "allocation": "whole-texture"
+    },
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-00.png",
+      "width": 1024,
+      "height": 1024,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 1173426,
+      "sha256": "3479f9a86798c7b904c4cb7a95ba0ab19ad8d0bb2cdc50631c6b406e6094d44d",
+      "rgba8Bytes": 4194304,
+      "index": 4,
+      "spriteCount": 16,
+      "allocation": "whole-texture"
+    },
+    {
+      "file": "assets/game/atlases/atlas-release-ui-20261206-01.png",
+      "width": 512,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 98687,
+      "sha256": "443e78761262695e6ae0782c744f7ba51478210f1fbbee69a040de89ab9a325a",
+      "rgba8Bytes": 524288,
+      "index": 5,
+      "spriteCount": 3,
       "allocation": "whole-texture"
     }
   ],
@@ -10743,13 +11351,13 @@
   "inputEvidence": [
     {
       "file": "assets/game/manifest.json",
-      "bytes": 126829,
-      "sha256": "91828915608aa7c70ec785810049460ee8d9400c5b1f156be8316f8427224500"
+      "bytes": 144245,
+      "sha256": "7ad1a86e71bdb2498a6e2758415be535ff6f13f81034b49c3ddddb80e92105cd"
     },
     {
       "file": "assets/game/atlas.json",
-      "bytes": 101881,
-      "sha256": "1814a96871b071df81e7a76b5a5e528edc174b87dec21163fd0c0cc79c9c0ee9"
+      "bytes": 111499,
+      "sha256": "64f5114ba2bf082bff1fe89b3ec2f98293afd5aef86181c2fb9f4db4e9ee42c9"
     },
     {
       "file": "assets/fx/manifest.json",
@@ -10763,18 +11371,38 @@
     },
     {
       "file": "runtime/screens.json",
-      "bytes": 263994,
-      "sha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595"
+      "bytes": 264177,
+      "sha256": "0e18272022adff01797ef013c7baf9f4233bff3b4e464a24544143aeb4706cf5"
     },
     {
       "file": "assets/ui/runtime-kit/control-metrics.json",
-      "bytes": 131147,
-      "sha256": "e32dcbbc521f0389e998c4b2194bc099b1e7b17896845b1ba77da4f1158a48c2"
+      "bytes": 152709,
+      "sha256": "95570cd050a81a016f66d2289d340b28fa7a92b4aea14288615ea126a22abd8d"
     },
     {
       "file": "assets/ui/runtime-kit/font-contract.json",
       "bytes": 3154,
       "sha256": "800299bee935008fff0de8e5f9e3eaed0426768f47523f9565ec6261ff4ed33e"
+    },
+    {
+      "file": "assets/ui/runtime-kit/extended-mode-bindings.json",
+      "bytes": 6983,
+      "sha256": "8b7a7d894e605afb74859fb612783933dff07dd200893dd5e39a45575cfedf92"
+    },
+    {
+      "file": "assets/animations/table-extended/manifest.json",
+      "bytes": 2723,
+      "sha256": "5bf42b547a5cfb314789981ce6f8c8bc5b11176e95a6eb7d7630c058ebcd71f7"
+    },
+    {
+      "file": "assets/animations/table-extended/flying-ingot.timeline.json",
+      "bytes": 2089,
+      "sha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4"
+    },
+    {
+      "file": "assets/animations/table-extended/card-warning-bell.timeline.json",
+      "bytes": 2113,
+      "sha256": "f0ee87e9bd45517b92e00f115c35c538427c1388c5d1dd5eaf53c218cbd27fbd"
     },
     {
       "file": "assets/fx/frames/deal-trail/frames.json",
@@ -10898,9 +11526,9 @@
     }
   ],
   "checks": {
-    "sourceDimensionsAndHashes": 269,
-    "atlasTextureDimensionsAndHashes": 4,
-    "godotResourceTextureAndRegionPaths": 217,
+    "sourceDimensionsAndHashes": 288,
+    "atlasTextureDimensionsAndHashes": 6,
+    "godotResourceTextureAndRegionPaths": 236,
     "fxFrameDimensionsAndHashes": 192,
     "fxContiguousTimingAndSentinels": 12,
     "coordinateCanvasUniformity": 60,

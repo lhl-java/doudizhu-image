@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 牌桌动效审核</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #102c26;
+    --felt: #234e40;
+    --gold: #edcc8b;
+    --paper: #fff0d0;
+    --soft: #d6e3d8;
+    background: var(--background);
+    color: var(--paper);
+    font: 16px/1.55 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  main { width: min(1160px,100%); margin-inline: auto; padding: clamp(16px,4vw,48px); }
+  h1, h2 { font-family: "STKaiti", "KaiTi", "Microsoft YaHei", serif; line-height: 1.16; margin: 0; }
+  h1 { margin-block: 16px 10px; font-size: clamp(35px,6vw,65px); }
+  h2 { font-size: 26px; }
+  p { margin-block: 7px; color: var(--soft); }
+  a { color: var(--gold); text-underline-offset: 4px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #fff1bb; outline-offset: 4px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,360px),1fr)); gap: 18px; margin-block: 24px; }
+  .clip { display: grid; align-content: start; gap: 8px; min-width: 0; padding: 14px; border: 1px solid #9c8a5d; border-radius: 12px; background: #183b31; }
+  .stage { position: relative; isolation: isolate; display: grid; place-items: center; margin: 0; min-width: 0; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 9px; border: 1px solid #b7975d; background: var(--felt); }
+  .stage img.animation { z-index: 2; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
+  .stage img.still { max-width: 38%; max-height: 57%; width: auto; height: auto; }
+  .stage.is-playing img.still { visibility: hidden; }
+  .anchor { position: absolute; display: grid; place-items: center; min-width: 22px; aspect-ratio: 1; transform: translate(-50%,-50%); border: 1px dashed #ecd09b; border-radius: 50%; color: #f6dfa9; font-size: 11px; }
+  .from { left: 18%; top: 66%; }
+  .to { left: 82%; top: 36%; }
+  .warning-copy { position: absolute; inset: auto 0 8% 0; text-align: center; color: #ffe4a6; font-weight: 700; }
+  .clip-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+  button { min-height: 43px; cursor: pointer; padding: 6px 18px; font: inherit; border: 1px solid #ebcb80; border-radius: 6px; color: #16392e; background: #ecd092; }
+  output { font-size: 14px; color: #e5e1cf; }
+  .links { display: flex; gap: 9px 15px; flex-wrap: wrap; font-size: 14px; }
+  footer { padding-top: 14px; border-top: 1px solid #6a7d6a; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../review-current.html">返回美术审核</a>
+    <h1>牌桌动效审核</h1>
+    <p>点击播放后，每段只播一次。请看元宝是否沿两座之间清楚移动，警钟轻摆时旁边的报单、报双文字是否易读。</p>
+  </header>
+  <section class="cards" aria-label="动效样例">
+    <article class="clip" id="flying-ingot">
+      <h2>飞行元宝表情</h2>
+      <p>720 毫秒，越过桌面后在目标座位短暂停留。</p>
+      <figure class="stage" aria-label="飞行路线样例">
+        <span class="anchor from" aria-label="起点">起</span><span class="anchor to" aria-label="终点">终</span>
+        <img class="still" src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="招财元宝表情" width="247" height="250">
+      </figure>
+      <div class="clip-controls">
+        <button type="button" data-review="../../assets/animations/table-extended/flying-ingot.webp" data-duration="880">播放一次</button>
+        <output aria-live="polite">待播放</output>
+      </div>
+      <p class="links">
+        <a href="../../assets/animations/table-extended/flying-ingot.webp">直接打开动图</a>
+        <a href="../../assets/animations/table-extended/flying-ingot.timeline.json">动效数据</a>
+        <a href="../../assets/animations/table-extended/flying-ingot.webp.derivation.json">来源与像素验证</a>
+      </p>
+    </article>
+    <article class="clip" id="card-warning-bell">
+      <h2>报单、报双警钟</h2>
+      <p>640 毫秒，警钟短摆后停稳。两种提醒共用一段动效。</p>
+      <figure class="stage" aria-label="警钟与独立状态文字样例">
+        <img class="still" src="../../assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png" alt="青玉提环金色警钟" width="160" height="160">
+        <strong class="warning-copy">报单　·　报双</strong>
+      </figure>
+      <div class="clip-controls">
+        <button type="button" data-review="../../assets/animations/table-extended/card-warning-bell.webp" data-duration="800">播放一次</button>
+        <output aria-live="polite">待播放</output>
+      </div>
+      <p class="links">
+        <a href="../../assets/animations/table-extended/card-warning-bell.webp">直接打开动图</a>
+        <a href="../../assets/animations/table-extended/card-warning-bell.timeline.json">动效数据</a>
+        <a href="../../assets/animations/table-extended/card-warning-bell.webp.derivation.json">来源与像素验证</a>
+      </p>
+    </article>
+  </section>
+  <footer class="links">
+    <a href="../../assets/animations/table-extended/manifest.json">全部动作清单</a>
+    <a href="../review-extended-table-20261206/index.html#feedback">返回扩展牌桌</a>
+  </footer>
+</main>
+<script>
+  let revision = 0;
+  for (const clip of document.querySelectorAll(".clip")) {
+    const play = clip.querySelector("button");
+    const stage = clip.querySelector(".stage");
+    const status = clip.querySelector("output");
+    let playing;
+    let timer;
+    play.addEventListener("click", () => {
+      window.clearTimeout(timer);
+      playing?.remove();
+      const image = document.createElement("img");
+      playing = image;
+      image.className = "animation";
+      image.alt = "";
+      image.onload = () => {
+        if (playing !== image) return;
+        stage.classList.add("is-playing");
+        status.textContent = "播放中";
+        timer = window.setTimeout(() => {
+          playing = undefined;
+          image.remove();
+          stage.classList.remove("is-playing");
+          status.textContent = "已结束，可重播";
+        }, Number(play.dataset.duration));
+      };
+      image.onerror = () => {
+        if (playing !== image) return;
+        playing = undefined;
+        image.remove();
+        stage.classList.remove("is-playing");
+        status.textContent = "动图未读取，请直接打开动图";
+      };
+      status.textContent = "读取动图";
+      stage.append(image);
+      image.src = play.dataset.review + "?replay=" + ++revision;
+    });
+  }
+</script>
+</body>
+</html>

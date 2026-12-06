@@ -29,8 +29,8 @@
   },
   "characterSet": {
     "file": "assets/game/font-characters.txt",
-    "sha256": "4a944fb8fa4d8130ef09ee8ade83fe28d90f2c1e0c98a341529d43fe2c738adb",
-    "uniqueCodepoints": 878,
+    "sha256": "bdd0df86df2e2200670379702f071a40cbb78b21b6ab580b35eed4a538fa3b34",
+    "uniqueCodepoints": 899,
     "method": "Superset of UTF-8 JSON and source text codepoints, including source punctuation. Not a font glyph-coverage pass."
   },
   "inputEvidence": [
@@ -40,7 +40,7 @@
     },
     {
       "file": "runtime/screens.json",
-      "sha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595"
+      "sha256": "0e18272022adff01797ef013c7baf9f4233bff3b4e464a24544143aeb4706cf5"
     },
     {
       "file": "runtime/copy.zh-CN.json",
@@ -61,6 +61,10 @@
     {
       "file": "runtime/table-art.mjs",
       "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4"
+    },
+    {
+      "file": "assets/ui/runtime-kit/extended-mode-bindings.json",
+      "sha256": "8b7a7d894e605afb74859fb612783933dff07dd200893dd5e39a45575cfedf92"
     }
   ],
   "targetOperatingSystem": null,

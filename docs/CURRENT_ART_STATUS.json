@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T06:27:35.118312+00:00",
+  "updatedAt": "2026-12-06T07:02:05.111626+00:00",
   "userFacingDate": "2026-12-06",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/review-ui-six-20261204/index.html",
+  "reviewPage": "preview/release-art-20261206/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "两份离线审核页分别展示 14 张可追溯的图标与通用不洗牌候选在 4 个经典玩法入口的摆位。画面待用户审核。",
+    "scope": "统一审核页、各玩法画面与角色、动效预览均备齐。只进行了离线文件、像素、时序和模拟状态检查。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -41,7 +41,7 @@
     "computerUseAllowed": false
   },
   "scope": {
-    "adoptedPngFiles": 269,
+    "adoptedPngFiles": 288,
     "screens": 60,
     "states": 223,
     "actors": 3,
@@ -60,12 +60,15 @@
     "currentUiCandidateAtlasTextures": 2,
     "newArtGapCandidatePngs": 1,
     "newTransparentMarginExports": 6,
-    "recoveredNativePngs": 14
+    "recoveredNativePngs": 14,
+    "productionPngFiles": 273,
+    "productionAtlasSprites": 236,
+    "productionAtlasPages": 6
   },
   "changes": [
-    "对照总控扩展玩法清单，补齐癞子角标底、两队队徽和剩牌警钟。",
-    "新增四席牌桌与扩展入口离线审核；复用现有牌面、角色、通用控件、11档玩法资源和赛事道具。",
-    "恢复批次的邮件、组队参考均比对到 11 月 23 日采用报告及同字节原版本。"
+    "19 张阶段候选统一选择正版本，六张留边修正导出进入生产备用图集。",
+    "保持已有 217 个 atlas 区域，新增 19 区域与 19 条控件度量，完成扩展 art ID 和经典选择页摆位。",
+    "完成飞行元宝与报单报双警钟时间线、离线播放预览，以及玩法状态、图集、字体字符需求验证。"
   ],
   "staticReports": [
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
@@ -1060,13 +1063,13 @@
     "updatedOn": "2026-12-06",
     "source": "Direct user reply in this project chat",
     "userClarification": "不用管客户端",
-    "deliverable": "三角色斗地主整套美术、来源记录、离线技术检查与人工审核预览。补交 14 张历史原图与提示词、6 个透明边缘修正版及通用不洗牌独立图标。",
+    "deliverable": "完整三角色斗地主与总控扩展玩法美术包、来源记录、离线技术检查和人工审核预览。",
     "clientIntegrationInScope": false,
     "targetClientAcceptanceRequiredForThisDelivery": false,
     "exactReferenceClientVersionRequiredForThisDelivery": false,
     "artFileSetComplete": true,
     "userVisualApprovalRequiredForFinalLabel": true,
-    "artFileSetCompleteScope": "2026-11-28 原合同的三角色 2D 美术文件范围",
+    "artFileSetCompleteScope": "原合同与总控已确认的扩展玩法美术资源及分层摆位",
     "latestCandidateFinalSourceComplete": false,
     "latestCandidateSourceArchive": {
       "recoveredOriginals": 14,
@@ -1510,7 +1513,7 @@
     "priorPublishedCandidate": "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
     "originalFilesAndPromptsVerified": 14,
     "apiRequestsThisHandoff": 0,
-    "mainArtRegistryAdoption": false,
+    "mainArtRegistryAdoption": true,
     "remoteBackup": {
       "target": "https://github.com/lhl-java/doudizhu-image",
       "checkedOn": "2026-12-05",
@@ -1529,7 +1532,7 @@
       "correctedAtlasAndReviewPublished": false,
       "localCandidateCommit": "db8047bb5464a02eb4e913c8d6ec6046ffe95c58",
       "localVerificationReceiptSha256": "4cde2c582af2757a621b83c22be98fa567e334708a32af7a9f6168ac3aa355d6",
-      "latestInstruction": "2026-12-06 用户要求修正版仅保留本地，勿推公开仓库"
+      "latestInstruction": "2026-12-06 用户明确允许推送公开 origin lhl-java/doudizhu-image"
     },
     "recoveredProvenance": "docs/UI_SIX_PROVENANCE_20261206.json",
     "edgeRepairInventory": "assets/ui/runtime-kit/ui-six-edge-repair-20261205.json"
@@ -1552,5 +1555,17 @@
     "candidateAtlasFrames": 4,
     "userArtApproval": false,
     "published": false
+  },
+  "latestArtRelease": {
+    "phase": "import_ready_art_release_candidate_pending_user_visual_review",
+    "visualApproval": false,
+    "review": "preview/release-art-20261206/index.html",
+    "validation": "docs/ART_RELEASE_VALIDATION_20261206.json",
+    "selection": "assets/ui/runtime-kit/release-art-assets-20261206.json",
+    "modeBind": "assets/ui/runtime-kit/extended-mode-bindings.json",
+    "motion": "assets/animations/table-extended/manifest.json",
+    "destination": "https://github.com/lhl-java/doudizhu-image",
+    "destinationConfirmedByUser": true,
+    "indexedPngFiles": 288
   }
 }

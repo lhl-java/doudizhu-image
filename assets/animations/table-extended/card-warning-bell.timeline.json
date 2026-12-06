@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "card-warning-bell",
+  "status": "candidate_pending_user_review",
+  "durationMs": 640,
+  "loop": false,
+  "timeUnit": "ms",
+  "interpolation": "piecewise_linear",
+  "blend": "normal",
+  "spritePivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+  "sourceId": "icon-table-card-warning-bell",
+  "sourceSha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+  "triggers": {
+    "type": "remainingCardsChanged",
+    "counts": [
+      1,
+      2
+    ]
+  },
+  "textSeparate": [
+    "报单",
+    "报双"
+  ],
+  "anchors": {
+    "coordinates": "normalized to the usable table rectangle; x right, y down",
+    "keys": [
+      "seatWarning"
+    ],
+    "previewDefaults": {
+      "seatWarning": [
+        0.5,
+        0.49
+      ]
+    },
+    "safeInset": "Keep interpolated sprite bounds inside the usable table rectangle. Use a lower base size for closer-to-edge seats if necessary."
+  },
+  "baseSizeViewportHeight": 0.36,
+  "path": {
+    "basis": "fixed_point",
+    "arcLiftViewportHeight": 0.0,
+    "quadraticArc": null
+  },
+  "keyframes": [
+    {
+      "atMs": 0,
+      "progress": 0.0,
+      "alpha": 0.0,
+      "scale": 0.87,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 80,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.06,
+      "rotationDeg": -11
+    },
+    {
+      "atMs": 160,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.03,
+      "rotationDeg": 10
+    },
+    {
+      "atMs": 240,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.0,
+      "rotationDeg": -6
+    },
+    {
+      "atMs": 320,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.0,
+      "rotationDeg": 4
+    },
+    {
+      "atMs": 400,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.0,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 520,
+      "progress": 0.0,
+      "alpha": 1.0,
+      "scale": 1.0,
+      "rotationDeg": 0
+    },
+    {
+      "atMs": 640,
+      "progress": 0.0,
+      "alpha": 0.0,
+      "scale": 0.97,
+      "rotationDeg": 0
+    }
+  ]
+}

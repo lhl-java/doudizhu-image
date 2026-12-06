@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "deliveryMode": "source_png_and_adapter_free_timeline",
+  "review": "preview/release-extended-motion-20261206/index.html",
+  "reviewRasters": "lossless animated WebP, for the offline approval preview",
+  "clips": [
+    {
+      "id": "flying-ingot",
+      "label": "飞行元宝表情",
+      "source": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sourceId": "icon-emote-ingot",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
+      "sourceSha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "timeline": "assets/animations/table-extended/flying-ingot.timeline.json",
+      "timelineSha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4",
+      "durationMs": 720,
+      "loop": false,
+      "playback": {
+        "anchors": [
+          "fromSeat",
+          "toSeat"
+        ],
+        "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
+        "textSeparate": []
+      },
+      "review": {
+        "image": "assets/animations/table-extended/flying-ingot.webp",
+        "sha256": "e02aeb64c11ac2e5efdd6d588fd7a8ff05af4a8f739826e90185df6d33832add",
+        "record": "assets/animations/table-extended/flying-ingot.webp.derivation.json",
+        "durationMs": 880,
+        "loopCount": 1,
+        "frameCount": 19
+      }
+    },
+    {
+      "id": "card-warning-bell",
+      "label": "报单、报双警钟",
+      "source": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "sourceId": "icon-table-card-warning-bell",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "sourceSha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "timeline": "assets/animations/table-extended/card-warning-bell.timeline.json",
+      "timelineSha256": "f0ee87e9bd45517b92e00f115c35c538427c1388c5d1dd5eaf53c218cbd27fbd",
+      "durationMs": 640,
+      "loop": false,
+      "playback": {
+        "anchors": [
+          "seatWarning"
+        ],
+        "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
+        "textSeparate": [
+          "报单",
+          "报双"
+        ]
+      },
+      "review": {
+        "image": "assets/animations/table-extended/card-warning-bell.webp",
+        "sha256": "d81dd2294ce157a7af635291eea78a530e1a7df5e09ee6ac3abd46d3ff2f567f",
+        "record": "assets/animations/table-extended/card-warning-bell.webp.derivation.json",
+        "durationMs": 800,
+        "loopCount": 1,
+        "frameCount": 14
+      }
+    }
+  ]
+}

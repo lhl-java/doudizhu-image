@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "modeTiles": [
+    {
+      "tier": 1,
+      "mode": "经典",
+      "icon": "classic",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 2,
+      "mode": "经典",
+      "icon": "classic",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 3,
+      "mode": "紫霄排位",
+      "icon": "rank",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 4,
+      "mode": "天劫不洗牌",
+      "icon": "icon-mode-noshuffle",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 5,
+      "mode": "仙符单癞子",
+      "icon": "icon-mode-laizi",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 6,
+      "mode": "天地双癞子",
+      "icon": "icon-mode-tiandi-laizi",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 7,
+      "mode": "欢乐抢地主",
+      "icon": "icon-mode-grab",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 8,
+      "mode": "二人极速让牌",
+      "icon": "icon-mode-two-player",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 9,
+      "mode": "疯狂换三张",
+      "icon": "icon-mode-swap-three",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 10,
+      "mode": "2v2 组队开黑",
+      "icon": "icon-mode-team-2v2",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    },
+    {
+      "tier": 11,
+      "mode": "四人两副牌",
+      "icon": "icon-mode-four-player",
+      "review": "preview/review-extended-lobby-20261206/index.html#modes"
+    }
+  ],
+  "modeSelect": "03-classic-select",
+  "baseStyles": {
+    "scene": "cny-table",
+    "table": "cny-fortune",
+    "button": "primary-normal",
+    "disabledButton": "primary-disabled",
+    "panelSkin": "dialog",
+    "selectionSkin": "item-selected",
+    "lockedSkin": "item-locked",
+    "roleMarkerFiles": {
+      "landlord": "assets/ui/cards-source/landlord.png",
+      "farmer": "assets/ui/cards-source/farmer.png"
+    }
+  },
+  "tableStates": [
+    {
+      "key": "team-2v2",
+      "seats": 4,
+      "deckSize": 54,
+      "teams": [
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "icon": "badge-team-qinglong",
+          "label": "青龙"
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "icon": "badge-team-zhuque",
+          "label": "朱雀"
+        }
+      ],
+      "teammateCardTreatment": {
+        "label": "仅队友可见",
+        "icon": "lock",
+        "privateArea": "render only for the authorized seat"
+      },
+      "labels": [
+        "接风",
+        "双游完胜 ×2"
+      ],
+      "review": "preview/review-extended-table-20261206/index.html#team"
+    },
+    {
+      "key": "four-player",
+      "seats": 4,
+      "deckSize": 108,
+      "bottomCount": 8,
+      "landlordHandRows": [
+        17,
+        16
+      ],
+      "roleCounts": {
+        "landlord": 1,
+        "farmer": 3
+      },
+      "labels": [
+        "八张底牌",
+        "四王天王炸 ×4"
+      ],
+      "review": "preview/review-extended-table-20261206/index.html#four"
+    },
+    {
+      "key": "swap-three",
+      "seats": 3,
+      "deckSize": 54,
+      "selectedCards": 3,
+      "direction": "clockwise",
+      "icon": "icon-mode-swap-three",
+      "labels": [
+        "选择三张",
+        "等待其他玩家"
+      ],
+      "review": "preview/review-extended-table-20261206/index.html#swap"
+    },
+    {
+      "key": "two-player",
+      "seats": 2,
+      "deckSize": 46,
+      "omittedRanks": [
+        "3",
+        "4"
+      ],
+      "maxYieldedCards": 4,
+      "icon": "icon-mode-two-player",
+      "review": "preview/review-extended-table-20261206/index.html#duel"
+    },
+    {
+      "key": "wildcard",
+      "icon": "badge-card-laizi-base",
+      "position": "card-top-right",
+      "label": "癞",
+      "avoidCovering": [
+        "rank",
+        "suit"
+      ],
+      "variants": [
+        "单癞子",
+        "天癞",
+        "地癞"
+      ],
+      "review": "preview/review-extended-table-20261206/index.html#laizi"
+    },
+    {
+      "key": "remaining-card-warning",
+      "icon": "icon-table-card-warning-bell",
+      "labelsByCount": {
+        "1": "报单",
+        "2": "报双"
+      },
+      "anchor": "seat-info",
+      "review": "preview/review-extended-table-20261206/index.html#duel",
+      "motion": "card-warning-bell"
+    },
+    {
+      "key": "redouble",
+      "icon": "icon-redouble-counter",
+      "label": "反加倍 ×2",
+      "review": "preview/review-extended-table-20261206/index.html#feedback"
+    },
+    {
+      "key": "flying-emote",
+      "icon": "icon-emote-ingot",
+      "from": "sendingSeat",
+      "to": "targetSeat",
+      "review": "preview/review-extended-table-20261206/index.html#feedback",
+      "motion": "flying-ingot"
+    }
+  ],
+  "supportingScreens": [
+    {
+      "key": "tournaments",
+      "icons": [
+        "tournament",
+        "icon-tournament-ticket",
+        "icon-jj-swiss-cup"
+      ],
+      "preview": "preview/review-extended-lobby-20261206/index.html#tournaments"
+    },
+    {
+      "key": "puzzle-tower",
+      "icons": [
+        "icon-puzzle-tower",
+        "replay",
+        "refresh"
+      ],
+      "preview": "preview/review-extended-lobby-20261206/index.html#puzzle"
+    },
+    {
+      "key": "permanent-benefits",
+      "icons": [
+        "icon-journey-pass",
+        "icon-ad-free-card"
+      ],
+      "preview": "preview/review-extended-lobby-20261206/index.html#benefits"
+    }
+  ],
+  "motionManifest": "assets/animations/table-extended/manifest.json",
+  "additionalStates": [
+    {
+      "key": "wildcard-bombs",
+      "labels": [
+        "软炸 ×2",
+        "硬炸 ×2",
+        "纯癞子炸 ×4"
+      ],
+      "icon": "badge-card-laizi-base",
+      "review": "preview/review-extended-table-20261206/index.html#combo-hints"
+    },
+    {
+      "key": "drag-sort-hints",
+      "labels": [
+        "成顺",
+        "成连对"
+      ],
+      "icon": "icon-sort-combo",
+      "review": "preview/review-extended-table-20261206/index.html#combo-hints"
+    },
+    {
+      "key": "next-round-or-claim",
+      "labels": [
+        "晋级续战",
+        "见好就收落袋"
+      ],
+      "review": "preview/review-extended-lobby-20261206/index.html#variant-outcomes"
+    },
+    {
+      "key": "rewarded-video-or-ad-free",
+      "labels": [
+        "自愿看视频领取",
+        "免广告直接领取"
+      ],
+      "icon": "icon-ad-free-card",
+      "review": "preview/review-extended-lobby-20261206/index.html#variant-outcomes"
+    }
+  ]
+}

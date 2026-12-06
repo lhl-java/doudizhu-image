@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:43:31.584962+00:00",
+  "updatedAt": "2026-12-06T13:51:19.745430+00:00",
   "userFacingDate": "2026-12-06",
-  "status": "full_launch_art_candidate_pending_user_review",
+  "status": "portable_launch_art_candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
@@ -66,6 +66,8 @@
     "productionAtlasPages": 6
   },
   "changes": [
+    "新增实时观战、正式明牌、地主反加倍、单癞子、换牌流转、四王炸，以及二人、2v2、四人结算和底牌奇缘，共 11 案三比例。",
+    "实现独立上线美术 ZIP。汇总实际图层、切片、时间线与字体，验证归档所有实际资源路径。",
     "补齐其余正式界面，统一状态的币种与可交互样式，含单机对局、重连、回放、房间、社交及工具页面。",
     "按完整画面重排正式品牌、大厅、角色、手牌、结算和赛事入口，覆盖 16:9、16:10 与超宽画面。",
     "19 张阶段候选统一选择正版本，六张留边修正导出进入生产备用图集。",
@@ -73,6 +75,7 @@
     "完成飞行元宝与报单报双警钟时间线、离线播放预览，以及玩法状态、图集、字体字符需求验证。"
   ],
   "staticReports": [
+    "docs/ART_HANDOFF_PACKAGE_VALIDATION.json",
     "docs/FULL_LAUNCH_ART_VALIDATION.json",
     "docs/ART_VISUAL_COMPLETION_20261206.json",
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
@@ -1600,6 +1603,20 @@
     ],
     "visualCoverage": "每个正式界面均有实际分层成图，每个状态有对应的分层画面或已显示该状态的成图。",
     "specialGameplayAndMotion": "preview/launch-visuals-20261206/index.html",
+    "userArtApproval": false,
+    "layoutCoverageVerified": true,
+    "gameplayStatesAddedThisBatch": "preview/release-mode-art/index.html"
+  },
+  "launchArtHandoff": {
+    "description": "可独立解包的上线美术交付资料",
+    "readme": "assets/game/LAUNCH_ART_HANDOFF.md",
+    "validation": "docs/ART_HANDOFF_PACKAGE_VALIDATION.json",
+    "exportTool": "tools/export_launch_art.py",
+    "licensedFontManifest": "assets/fonts/ui-release/manifest.json",
+    "sourceRoute": "273 张独立 PNG，可从同一提交导出",
+    "atlasRoute": "6 张共享图集与 37 张独立纹理，解析全部 273 个生产美术 ID",
+    "addedGameStages": 11,
+    "addedGameStageViews": 33,
     "userArtApproval": false
   }
 }

@@ -13,6 +13,7 @@ from render_launch_art import Artwork, FONT_FILES, ROOT, VIEWS, digest, intersec
 
 OUT = Path('preview/full-launch-art')
 CURRENT = Path('preview/launch-visuals-20261206/manifest.json')
+EXTENDED_RELEASE = Path('preview/release-mode-art/manifest.json')
 STATE_FILE = Path('runtime/state-art.json')
 SCOPE = Path('runtime/screens.json')
 COPY = Path('runtime/copy.zh-CN.json')
@@ -66,14 +67,22 @@ def context_painters():
     extra.update((key,(title,fn)) for key,title,fn in STATE_CONTEXTS.values())
     direct = {key: spec[0] for key,spec in STATE_CONTEXTS.items()}
     direct['56-offline.state.1'] = 'offline-table'
+    if (ROOT / EXTENDED_RELEASE).is_file():
+        direct['13-double.state.3'] = 'table-open-hand-confirmed'
     return extra,direct
 
 
 def paint_contexts(extra):
-    return {key:{view: publish(ROOT / OUT / 'screens','56-active-table' if key=='offline-table' else key,
-                               title,'state-context',view,fn,
-                               quality=QUALITY,method=3) for view in VIEWS}
-            for key,(title,fn) in extra.items()}
+    rendered = {key:{view: publish(ROOT / OUT / 'screens','56-active-table' if key=='offline-table' else key,
+                                   title,'state-context',view,fn,
+                                   quality=QUALITY,method=3) for view in VIEWS}
+                for key,(title,fn) in extra.items()}
+    if (ROOT / EXTENDED_RELEASE).is_file():
+        key = 'table-open-hand-confirmed'
+        rendered[key] = {entry['layout']:entry for entry in read(EXTENDED_RELEASE)['compositions']
+                         if entry['case']==key}
+        assert rendered[key].keys()==VIEWS.keys()
+    return rendered
 
 
 def paint_base(screens, painter_by_id, reused):

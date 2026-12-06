@@ -1,5 +1,7 @@
 # 完整美术接入
 
+[上线美术交付包](LAUNCH_ART_HANDOFF.md)汇总可搬迁的 ZIP、三比例图层、动画、美术 ID、九宫格与随包简中字体。可先查看[归档校验](../../docs/ART_HANDOFF_PACKAGE_VALIDATION.json)。
+
 本版[素材总清单](manifest.json)核对 288 张 PNG，其中 273 张用于界面、角色、场景与牌桌，15 张为动画预览图板。本次补入早先待审核的 19 张独立 UI 图，包含六张透明留边修正版，并整理扩展玩法摆位与两段可按时间线播放的动效。
 
 2026-11-30 春节招财候选新增 8 张 PNG。两张庭院背景和透明牌桌独立装载，五项牌背、图标和徽章收录于第四张图集。前三张图集和 212 个切片坐标沿用。[春节招财资源 ID 与来源](../ui/runtime-kit/cny-fortune-20261130.json) · [春节招财审核预览](../../preview/review-cny-fortune-20261130/index.html)
@@ -13,7 +15,7 @@
 - `runtime-index.json`：稳定逻辑ID到文件的映射、角色/装扮、54牌、背景与牌桌、皮肤、图标、15角色clip及12FX。
 - `atlas.json`：236 个切片、6 张 RGBA 图集；左上为原点，像素矩形`[x,y,w,h]`，原图1:1，无旋转、无裁边，4像素透明间隔。`godot/sprite-*.tres` 使用 `res://assets/...`，保持目录结构即可导入Godot4。
 - `../ui/runtime-kit/control-metrics.json`：130 条尺寸、内距、最小尺寸与 hitbox。`uniform_contain` 的流苏/雕饰框整体等比显示；仅标为九宫格的控件使用 `nineSliceInsets`。画板不能按任意宽高直接拉伸。
-- `../ui/runtime-kit/font-contract.json`：文字层样式、颜色与系统字体fallback。不分发字体二进制；客户端按目标平台选择可用字体并实测字形与溢出。
+- `../ui/runtime-kit/font-contract.json`：原生预览的文字层样式与系统字体参考。独立交付 ZIP 另附两套已验证字形的简中字体和 OFL 授权，按目标平台实测文字排版。
 - `../ui/runtime-kit/extended-mode-bindings.json`：11 档入口，四席、二人让牌、换三张、癞子牌角标、赛事、残局塔与权益。保留独立的牌面、身份徽记、控件和本地化文字。
 - `../animations/table-extended/manifest.json`：可动态指定起终点的飞行元宝（720 ms）及相对座位摆放的剩牌警钟（640 ms）。两者在生产装载路线中使用 PNG 与时间线，WebP 用于离线审核。
 - `../../runtime/screens.json` 与 `copy.zh-CN.json`：60项页面和223状态的语义绑定，铜钱/玉牌文案。设计图中的旧示意数据不作为真实账户与定价数据。
@@ -24,7 +26,7 @@
 
 源码实际尺寸见manifest；角色最终画布1024×1024、脚底锚点`[512,920]`，表情256×256、底部锚点`[128,244]`。atlas的通用`pivot=[0.5,0.5]`是切片几何中心，不能替代角色/头像锚点。所有图像使用straight RGBA；混色、纹理过滤、mipmap及GPU压缩由目标引擎导入设置管理，当前不宣称已完成引擎/手机验证。
 
-字体合同列出Windows、iOS及Noto CJK候选字体栈，但不分发字体文件；字体名存在于配置不等于目标手机已具备字形。运行时与客户端需落实字体选择、缺字/字体不可用诊断，并按实际字体测量中文、数字、金额与状态文案的边界；字体可用性、换行与溢出仍待目标端审核。不要静默下载字体或把当前Windows探测当Android/iOS通过。
+原生预览字体合同列出 Windows、iOS 及 Noto CJK 候选字体栈。独立交付包通过实际字体文件核对当前文案字形和字宽，目录 `assets/fonts/ui-release` 保留开放授权与来源。动态昵称、其他语言和目标端的换行及字形落地留待平台实测。
 
 ## 装载选择与纹理成本
 

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "roles": {
+    "body": {
+      "file": "assets/fonts/ui-release/DaoyouUIBody-Regular.otf",
+      "family": "Daoyou UI Body",
+      "upstreamVersionPage": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
+      "originalFileName": "NotoSansCJKsc-Regular.otf",
+      "originalSha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "sha256": "e2817435b8f6365d179ca2942b30d33ab6f755ef40c164f4254bbdc5b467dafd",
+      "size": 3428112,
+      "license": "OFL-1.1",
+      "licenseSource": "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+      "originalLicenseSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "licenseFile": "assets/fonts/ui-release/Noto-CJK-OFL.txt",
+      "licenseSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "supportedCodepoints": 7555,
+      "requiredCodepoints": 987,
+      "bodyFallback": []
+    },
+    "title": {
+      "file": "assets/fonts/ui-release/DaoyouUITitle-Regular.ttf",
+      "family": "Daoyou UI Title",
+      "upstreamVersionPage": "https://github.com/lxgw/LxgwWenKai/releases/tag/v1.520",
+      "originalFileName": "LXGWWenKai-Regular.ttf",
+      "originalSha256": "8d6ba638ac9553413354cfaab97637c1cd778444e259441ea1e5f8fb2c697fba",
+      "sha256": "770d155e926c63b2750689621c53292456c07a9c469a94e01d1ba371533ac0aa",
+      "size": 211208,
+      "license": "OFL-1.1",
+      "licenseSource": "https://github.com/lxgw/LxgwWenKai/blob/v1.520/OFL.txt",
+      "originalLicenseSha256": "5c0f0d98a8b71a401063c9a9e814e608fef6824fefab0c2ab73fe0955a5551b1",
+      "licenseFile": "assets/fonts/ui-release/LXGW-OFL.txt",
+      "licenseSha256": "b746544f6d858ab3aff6203ee58111065d8fd313c78561f6a23435f06c5768fc",
+      "supportedCodepoints": 548,
+      "requiredCodepoints": 548,
+      "bodyFallback": []
+    }
+  }
+}

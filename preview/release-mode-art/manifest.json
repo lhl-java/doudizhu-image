@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "status": "release_art_pending_user_review",
+  "userArtApproval": false,
+  "compositions": [
+    {
+      "file": "preview/release-mode-art/table-public-spectator-wide.webp",
+      "sha256": "1dd36b6a0490f843ba4691370a4e14b22b05dd4425bf75396e5f5775fb61c3bf",
+      "title": "2v2 实时观战 · 仅公开出牌",
+      "case": "table-public-spectator",
+      "section": "release_table_states",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-public-spectator-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 41,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/table-public-spectator-standard.webp",
+      "sha256": "6ef2c73a7d6c21e3cdd5d7428bd60db74f655181e9f44bff751369264fac2445",
+      "title": "2v2 实时观战 · 仅公开出牌",
+      "case": "table-public-spectator",
+      "section": "release_table_states",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-public-spectator-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 41,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/table-public-spectator-desktop.webp",
+      "sha256": "4c7e3baf6e26c02cddaad39baadcc562421670678c7b4c7928dfcc97d847f8ff",
+      "title": "2v2 实时观战 · 仅公开出牌",
+      "case": "table-public-spectator",
+      "section": "release_table_states",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-public-spectator-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 41,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/table-open-hand-confirmed-wide.webp",
+      "sha256": "65bd27350968c8b6efa6dddebf1a53a880daedd7e775efff0dae97abd5eaca07",
+      "title": "经典明牌 · 对手手牌公开",
+      "case": "table-open-hand-confirmed",
+      "section": "release_table_states",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-open-hand-confirmed-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-open-hand-confirmed-standard.webp",
+      "sha256": "fecef3a0307585360d571cf8441c183e661a0d32cab658be42a7532854359f9d",
+      "title": "经典明牌 · 对手手牌公开",
+      "case": "table-open-hand-confirmed",
+      "section": "release_table_states",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-open-hand-confirmed-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-open-hand-confirmed-desktop.webp",
+      "sha256": "babf544dce49b8f5f5fa8e35f2d7f9389bbf08524368619dc342dfdd984b79f2",
+      "title": "经典明牌 · 对手手牌公开",
+      "case": "table-open-hand-confirmed",
+      "section": "release_table_states",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-open-hand-confirmed-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 61,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-redouble-wide.webp",
+      "sha256": "f18e5ac20b03459d6f81bb767aae3e591e7260a5c3a3749fbd09b3510a15eabd",
+      "title": "农民加倍后 · 地主反加倍",
+      "case": "table-landlord-redouble",
+      "section": "release_table_states",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-redouble-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 65,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-redouble-standard.webp",
+      "sha256": "036b312717867679956a5eca4cdb147b399ffd58709f13fd089dfe7a814447da",
+      "title": "农民加倍后 · 地主反加倍",
+      "case": "table-landlord-redouble",
+      "section": "release_table_states",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-redouble-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 65,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-landlord-redouble-desktop.webp",
+      "sha256": "5d3d6c005cb88e575a19fadfc0d83077457a03af89425790ce176be6969a2746",
+      "title": "农民加倍后 · 地主反加倍",
+      "case": "table-landlord-redouble",
+      "section": "release_table_states",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-landlord-redouble-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 65,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-single-wildcard-wide.webp",
+      "sha256": "c949eeecb9c7051d11980aab126fe0814bf57d257fae4889f3c0cd3689bf6e87",
+      "title": "仙符单癞子 · 公开翻牌与本方角标",
+      "case": "table-single-wildcard",
+      "section": "release_mode_feedback",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-single-wildcard-wide.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 67,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-single-wildcard-standard.webp",
+      "sha256": "4e3739898eee066b7a2819903eb025dd0021c0dfb99a53a82da810e9bbb3f7d8",
+      "title": "仙符单癞子 · 公开翻牌与本方角标",
+      "case": "table-single-wildcard",
+      "section": "release_mode_feedback",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-single-wildcard-standard.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 67,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-single-wildcard-desktop.webp",
+      "sha256": "9fd639f852b062a6d90ee9ea427ed6fcfc1be13ec4fc56ad21cd448defe83d86",
+      "title": "仙符单癞子 · 公开翻牌与本方角标",
+      "case": "table-single-wildcard",
+      "section": "release_mode_feedback",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-single-wildcard-desktop.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 67,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-waiting-wide.webp",
+      "sha256": "026c2b87e4f3c96943448479fa0f4d3b366ff83b8e4aff610b9b59b7fe62d831",
+      "title": "疯狂换三张 · 确认后等待",
+      "case": "table-swap-waiting",
+      "section": "release_mode_feedback",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-waiting-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 62,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-waiting-standard.webp",
+      "sha256": "aa7091f44f637e5c859a51fed31fbe4445858b4004a32246846f9433a27bd860",
+      "title": "疯狂换三张 · 确认后等待",
+      "case": "table-swap-waiting",
+      "section": "release_mode_feedback",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-waiting-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 62,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-waiting-desktop.webp",
+      "sha256": "a36ce7838253955a608a0c5b83b4e810bc6da6f7f4b71c28f869979778357a7e",
+      "title": "疯狂换三张 · 确认后等待",
+      "case": "table-swap-waiting",
+      "section": "release_mode_feedback",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-waiting-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 62,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-received-wide.webp",
+      "sha256": "3c3d98bb22b3232cd26f9932589f4f3fc16e23c0f8a21fe5098baaac47b1bfbd",
+      "title": "疯狂换三张 · 私密收牌",
+      "case": "table-swap-received",
+      "section": "release_mode_feedback",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-received-wide.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 58,
+      "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-received-standard.webp",
+      "sha256": "4f4a3e2b3310dded2acc8a3e6ad779fdeef43bcd1243089d6a04786d8cd8d544",
+      "title": "疯狂换三张 · 私密收牌",
+      "case": "table-swap-received",
+      "section": "release_mode_feedback",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-received-standard.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 58,
+      "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/table-swap-received-desktop.webp",
+      "sha256": "f770f53d8d12c4e1af5f07641aaa315c8e51953734ca5a687586e2bf6a24b0da",
+      "title": "疯狂换三张 · 私密收牌",
+      "case": "table-swap-received",
+      "section": "release_mode_feedback",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-swap-received-desktop.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 58,
+      "checkedBounds": 31
+    },
+    {
+      "file": "preview/release-mode-art/table-four-jokers-played-wide.webp",
+      "sha256": "01ba5b96467c846c6cc6ceb36a29b08fc873179f4c98c81d2d0bb7134c1d0ee4",
+      "title": "四人两副牌 · 四王天王炸已打出",
+      "case": "table-four-jokers-played",
+      "section": "release_mode_feedback",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-jokers-played-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/table-four-jokers-played-standard.webp",
+      "sha256": "803a8c4e5f33a2d0f76e7978542cf8735fe3d4600dc22e59c3a5012d1a7c7042",
+      "title": "四人两副牌 · 四王天王炸已打出",
+      "case": "table-four-jokers-played",
+      "section": "release_mode_feedback",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-jokers-played-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/table-four-jokers-played-desktop.webp",
+      "sha256": "c985508ef3c9a243c4cccbd9a793b2e224504932fd7e173f4480ac05f438046b",
+      "title": "四人两副牌 · 四王天王炸已打出",
+      "case": "table-four-jokers-played",
+      "section": "release_mode_feedback",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-jokers-played-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/duel-yield-settlement-wide.webp",
+      "sha256": "558acbecd8282cad1e338e6ca7ab408d77a96a2ec4b390d45f82a8f8260454e9",
+      "title": "二人极速 · 让牌直接判定农民胜",
+      "case": "duel-yield-settlement",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/duel-yield-settlement-wide.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 26,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/duel-yield-settlement-standard.webp",
+      "sha256": "43f1bedb253c2ee5274e235685469990933a75365361542b8edaff4191688441",
+      "title": "二人极速 · 让牌直接判定农民胜",
+      "case": "duel-yield-settlement",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/duel-yield-settlement-standard.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 26,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/duel-yield-settlement-desktop.webp",
+      "sha256": "b2f6b96b43c7be0c86e9e7edee73e504b18cdbd12537a6381f99a9a571ddbb5d",
+      "title": "二人极速 · 让牌直接判定农民胜",
+      "case": "duel-yield-settlement",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/duel-yield-settlement-desktop.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 26,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/team-double-clear-settlement-wide.webp",
+      "sha256": "972b0f2b65a5fce428ed0e51028f347cb862031945ed30f36fffaedb8e3b0624",
+      "title": "2v2 · 双游完胜结算",
+      "case": "team-double-clear-settlement",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/team-double-clear-settlement-wide.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/team-double-clear-settlement-standard.webp",
+      "sha256": "ddcb28e225509029063eacb402bb74d236ae6af3216f2b903b4edc04ac8686e0",
+      "title": "2v2 · 双游完胜结算",
+      "case": "team-double-clear-settlement",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/team-double-clear-settlement-standard.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/team-double-clear-settlement-desktop.webp",
+      "sha256": "d661f482b49c5b9c08864c3c2cf7ffd52dd645e5715d0f68b1ca94632e888236",
+      "title": "2v2 · 双游完胜结算",
+      "case": "team-double-clear-settlement",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/team-double-clear-settlement-desktop.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/four-player-settlement-wide.webp",
+      "sha256": "77d822a71ad79806e8f8e8faded2aefbc061d6e1156c85e38dc0da3c6b671ed1",
+      "title": "四人两副牌 · 三倍零和结算",
+      "case": "four-player-settlement",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/four-player-settlement-wide.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/four-player-settlement-standard.webp",
+      "sha256": "31c039e335f6a7f63b07cda1599866ddcaa7475233ed4aa7c6b38c00514d2efb",
+      "title": "四人两副牌 · 三倍零和结算",
+      "case": "four-player-settlement",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/four-player-settlement-standard.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/four-player-settlement-desktop.webp",
+      "sha256": "d81225572e697bbf7fb757813bdd5e4c4c2f0a8e8ad7f0c12d0f0631ab0c23b8",
+      "title": "四人两副牌 · 三倍零和结算",
+      "case": "four-player-settlement",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/four-player-settlement-desktop.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 36,
+      "checkedBounds": 22
+    },
+    {
+      "file": "preview/release-mode-art/bottom-flush-fortune-wide.webp",
+      "sha256": "b225709a290845511dc14e2308b611adb5fee65ed5de29de892ef1ccebb087f1",
+      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "case": "bottom-flush-fortune",
+      "section": "release_results",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-flush-fortune-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/bottom-flush-fortune-standard.webp",
+      "sha256": "c339be38981b00c32e1c5a48cd80aa7d3dd05efba3f4e104e1ff7671168e3399",
+      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "case": "bottom-flush-fortune",
+      "section": "release_results",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-flush-fortune-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 36
+    },
+    {
+      "file": "preview/release-mode-art/bottom-flush-fortune-desktop.webp",
+      "sha256": "7c22ee0d5185de1b5d86e59e0d58959b8ae2d08403dca5339e7e4e5ca60d410f",
+      "title": "经典底牌奇缘 · 同花顺翻倍",
+      "case": "bottom-flush-fortune",
+      "section": "release_results",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/bottom-flush-fortune-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 60,
+      "checkedBounds": 36
+    }
+  ]
+}

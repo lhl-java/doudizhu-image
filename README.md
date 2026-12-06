@@ -8,6 +8,8 @@
 
 全套资源包含 288 张索引 PNG、236 个原尺寸图集切片、60 套界面与 223 项状态，并附角色换装、飞行元宝和报单报双动效。[全套资源与动作](preview/release-art-20261206/index.html) · [装载说明](assets/game/README.md) · [资源完整性验证](docs/ART_RELEASE_VALIDATION_20261206.json)
 
+独立美术 ZIP 把纹理、图层坐标、各档牌局、动画和随包简中字体汇为同一份接入资料。支持按界面取图，也可重新导出逐 PNG 路线。[独立交付包说明](assets/game/LAUNCH_ART_HANDOFF.md) · [归档校验](docs/ART_HANDOFF_PACKAGE_VALIDATION.json) · [观战与特殊玩法成图](preview/release-mode-art/index.html)
+
 ## 2026-12-06 · 扩展玩法美术
 
 新增癞子金角标底、青龙和朱雀队徽、报单报双警钟，逐图保存原图、提示词、实际参考与透明导出。请检查四席、33 张双行手牌、队友牌可见提示、角标和警钟，再看九个扩展场次入口、赛事和 20 关残局塔。[扩展牌桌](preview/review-extended-table-20261206/index.html) · [扩展入口](preview/review-extended-lobby-20261206/index.html) · [扩展玩法美术核对](docs/EXTENDED_MODE_ART_SCOPE_20261206.json)

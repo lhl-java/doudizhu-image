@@ -1,0 +1,1735 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/table-duel-wide.webp",
+  "sha256": "92d6ddefba26c8bc5abf02de7eca508245908af45d0974b60d476c2642f14b94",
+  "title": "二人极速让牌",
+  "case": "table-duel",
+  "section": "table",
+  "layout": "wide",
+  "canvas": [
+    1920,
+    810
+  ],
+  "safeRect": [
+    48,
+    32,
+    1872,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节版庭院牌局日景",
+      "cropCenter": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        42,
+        35,
+        35
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "rect": [
+        36,
+        152,
+        1848,
+        556
+      ],
+      "fit": "contain",
+      "purpose": "独立春节招财玉面牌桌与牌桌木边"
+    },
+    {
+      "rect": [
+        0,
+        551,
+        1920,
+        259
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        43,
+        33,
+        155
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        59,
+        48,
+        134,
+        53
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "退出当前牌桌",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 37
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        76,
+        51,
+        100,
+        47
+      ],
+      "purpose": "退出当前牌桌文案"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        741,
+        17,
+        438,
+        123
+      ],
+      "fit": "contain",
+      "purpose": "春节牌桌玩法标题框"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        826,
+        58,
+        268,
+        51
+      ],
+      "purpose": "牌桌玩法名"
+    },
+    {
+      "rect": [
+        1610,
+        46,
+        252,
+        59
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 24
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        1620,
+        55,
+        42,
+        41
+      ],
+      "fit": "contain",
+      "purpose": "当前底分标识"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        1666,
+        51,
+        104,
+        49
+      ],
+      "purpose": "当前牌桌底分"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        1775,
+        51,
+        72,
+        49
+      ],
+      "purpose": "当前牌桌动态倍数"
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "rect": [
+        1660,
+        213,
+        195,
+        218
+      ],
+      "fit": "contain",
+      "purpose": "right座位全身角色"
+    },
+    {
+      "rect": [
+        1653,
+        408,
+        208,
+        78
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 25
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "rect": [
+        1661,
+        414,
+        70,
+        63
+      ],
+      "fit": "contain",
+      "purpose": "地主身份牌"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        1732,
+        416,
+        115,
+        30
+      ],
+      "purpose": "right座位角色名"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        1731,
+        449,
+        119,
+        27
+      ],
+      "purpose": "right座位剩牌数量"
+    },
+    {
+      "rect": [
+        1700,
+        493,
+        112,
+        45
+      ],
+      "fit": "solid",
+      "fill": [
+        92,
+        46,
+        24,
+        245
+      ],
+      "radiusPx": 21
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "rect": [
+        1704,
+        494,
+        43,
+        41
+      ],
+      "fit": "contain",
+      "purpose": "报双警钟"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        1746,
+        499,
+        61,
+        34
+      ],
+      "purpose": "报双提示"
+    },
+    {
+      "rect": [
+        53,
+        598,
+        187,
+        164
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 25
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/portrait-selected.png",
+      "rect": [
+        64,
+        603,
+        89,
+        89
+      ],
+      "fit": "contain",
+      "purpose": "本方头像选中框"
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "rect": [
+        67,
+        603,
+        83,
+        81
+      ],
+      "fit": "contain",
+      "purpose": "本方玉绿道童头像"
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "rect": [
+        150,
+        621,
+        78,
+        56
+      ],
+      "fit": "contain",
+      "purpose": "农民身份牌"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        66,
+        692,
+        160,
+        27
+      ],
+      "purpose": "本方座位角色名"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        66,
+        724,
+        160,
+        28
+      ],
+      "purpose": "本方剩牌数量"
+    },
+    {
+      "rect": [
+        848,
+        207,
+        224,
+        47
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 24
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "rect": [
+        861,
+        212,
+        37,
+        37
+      ],
+      "fit": "contain",
+      "purpose": "对局让牌数量图标"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        889,
+        211,
+        173,
+        39
+      ],
+      "purpose": "对局让牌数量"
+    },
+    {
+      "rect": [
+        780,
+        263,
+        360,
+        46
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 23
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        790,
+        267,
+        340,
+        38
+      ],
+      "purpose": "让牌后的农民判胜条件"
+    },
+    {
+      "file": "assets/ui/cards/hearts-J.png",
+      "rect": [
+        882,
+        334,
+        82,
+        112
+      ],
+      "fit": "contain",
+      "purpose": "对手最后一手对子第1张 hearts-J"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-J.png",
+      "rect": [
+        957,
+        334,
+        82,
+        112
+      ],
+      "fit": "contain",
+      "purpose": "对手最后一手对子第2张 diamonds-J"
+    },
+    {
+      "rect": [
+        646,
+        499,
+        102,
+        50
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 23
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "rect": [
+        649,
+        502,
+        43,
+        43
+      ],
+      "fit": "contain",
+      "purpose": "当前回合计时器"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        695,
+        502,
+        42,
+        44
+      ],
+      "purpose": "当前回合剩余秒数"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        765,
+        495,
+        132,
+        59
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "本回合不出牌",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 42
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        782,
+        498,
+        98,
+        53
+      ],
+      "purpose": "本回合不出牌文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        911,
+        495,
+        136,
+        59
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "请求当前可选牌提示",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 42
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        928,
+        498,
+        102,
+        53
+      ],
+      "purpose": "请求当前可选牌提示文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        1062,
+        495,
+        172,
+        59
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "确认当前手牌操作",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        1079,
+        498,
+        138,
+        53
+      ],
+      "purpose": "确认当前手牌操作文案"
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "rect": [
+        554,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第1张 joker-small"
+    },
+    {
+      "file": "assets/ui/cards/hearts-2.png",
+      "rect": [
+        614,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第2张 hearts-2"
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "rect": [
+        674,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第3张 spades-A"
+    },
+    {
+      "file": "assets/ui/cards/clubs-A.png",
+      "rect": [
+        734,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第4张 clubs-A"
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "rect": [
+        794,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第5张 hearts-K"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-K.png",
+      "rect": [
+        854,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第6张 diamonds-K"
+    },
+    {
+      "file": "assets/ui/cards/spades-Q.png",
+      "rect": [
+        914,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第7张 spades-Q"
+    },
+    {
+      "file": "assets/ui/cards/clubs-Q.png",
+      "rect": [
+        974,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第8张 clubs-Q"
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "rect": [
+        1034,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第9张 spades-10"
+    },
+    {
+      "file": "assets/ui/cards/hearts-9.png",
+      "rect": [
+        1094,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第10张 hearts-9"
+    },
+    {
+      "file": "assets/ui/cards/spades-8.png",
+      "rect": [
+        1154,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第11张 spades-8"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-8.png",
+      "rect": [
+        1214,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第12张 diamonds-8"
+    },
+    {
+      "file": "assets/ui/cards/clubs-7.png",
+      "rect": [
+        1274,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第13张 clubs-7"
+    },
+    {
+      "file": "assets/ui/cards/hearts-6.png",
+      "rect": [
+        1334,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第14张 hearts-6"
+    },
+    {
+      "file": "assets/ui/cards/spades-5.png",
+      "rect": [
+        1394,
+        615,
+        108,
+        148
+      ],
+      "fit": "contain",
+      "purpose": "本方手牌第15张 spades-5"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        63,
+        150,
+        86
+      ],
+      "box": [
+        76,
+        51,
+        100,
+        47
+      ],
+      "purpose": "退出当前牌桌文案"
+    },
+    {
+      "text": "二人极速让牌",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#fff5d6",
+      "inkRect": [
+        861,
+        67,
+        1059,
+        99
+      ],
+      "box": [
+        826,
+        58,
+        268,
+        51
+      ],
+      "purpose": "牌桌玩法名"
+    },
+    {
+      "text": "底分 100",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff5d6",
+      "inkRect": [
+        1672,
+        64,
+        1764,
+        86
+      ],
+      "box": [
+        1666,
+        51,
+        104,
+        49
+      ],
+      "purpose": "当前牌桌底分"
+    },
+    {
+      "text": "×4",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#f0c879",
+      "inkRect": [
+        1791,
+        64,
+        1830,
+        86
+      ],
+      "box": [
+        1775,
+        51,
+        72,
+        49
+      ],
+      "purpose": "当前牌桌动态倍数"
+    },
+    {
+      "text": "葫芦长者",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff5d6",
+      "inkRect": [
+        1743,
+        420,
+        1835,
+        442
+      ],
+      "box": [
+        1732,
+        416,
+        115,
+        30
+      ],
+      "purpose": "right座位角色名"
+    },
+    {
+      "text": "剩余 2 张",
+      "fontRole": "body",
+      "fontPx": 21,
+      "color": "#f0c879",
+      "inkRect": [
+        1747,
+        452,
+        1834,
+        472
+      ],
+      "box": [
+        1731,
+        449,
+        119,
+        27
+      ],
+      "purpose": "right座位剩牌数量"
+    },
+    {
+      "text": "报双",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#fff5d6",
+      "inkRect": [
+        1754,
+        505,
+        1798,
+        526
+      ],
+      "box": [
+        1746,
+        499,
+        61,
+        34
+      ],
+      "purpose": "报双提示"
+    },
+    {
+      "text": "玉绿道童",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#fff5d6",
+      "inkRect": [
+        98,
+        693,
+        194,
+        717
+      ],
+      "box": [
+        66,
+        692,
+        160,
+        27
+      ],
+      "purpose": "本方座位角色名"
+    },
+    {
+      "text": "剩余 15 张",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#f0c879",
+      "inkRect": [
+        93,
+        727,
+        199,
+        749
+      ],
+      "box": [
+        66,
+        724,
+        160,
+        28
+      ],
+      "purpose": "本方剩牌数量"
+    },
+    {
+      "text": "让牌 2 张",
+      "fontRole": "title",
+      "fontPx": 31,
+      "color": "#fff5d6",
+      "inkRect": [
+        905,
+        216,
+        1046,
+        245
+      ],
+      "box": [
+        889,
+        211,
+        173,
+        39
+      ],
+      "purpose": "对局让牌数量"
+    },
+    {
+      "text": "农民剩余 2 张即获胜",
+      "fontRole": "title",
+      "fontPx": 26,
+      "color": "#fff5d6",
+      "inkRect": [
+        836,
+        273,
+        1083,
+        299
+      ],
+      "box": [
+        790,
+        267,
+        340,
+        38
+      ],
+      "purpose": "让牌后的农民判胜条件"
+    },
+    {
+      "text": "13",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#f0c879",
+      "inkRect": [
+        701,
+        514,
+        731,
+        533
+      ],
+      "box": [
+        695,
+        502,
+        42,
+        44
+      ],
+      "purpose": "当前回合剩余秒数"
+    },
+    {
+      "text": "不出",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        804,
+        512,
+        858,
+        537
+      ],
+      "box": [
+        782,
+        498,
+        98,
+        53
+      ],
+      "purpose": "本回合不出牌文案"
+    },
+    {
+      "text": "提示",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        952,
+        511,
+        1006,
+        538
+      ],
+      "box": [
+        928,
+        498,
+        102,
+        53
+      ],
+      "purpose": "请求当前可选牌提示文案"
+    },
+    {
+      "text": "出牌",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#fff3d2",
+      "inkRect": [
+        1121,
+        511,
+        1175,
+        538
+      ],
+      "box": [
+        1079,
+        498,
+        138,
+        53
+      ],
+      "purpose": "确认当前手牌操作文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "退出当前牌桌",
+      "rect": [
+        59,
+        48,
+        193,
+        101
+      ]
+    },
+    {
+      "purpose": "退出当前牌桌文案",
+      "rect": [
+        102,
+        63,
+        150,
+        86
+      ]
+    },
+    {
+      "purpose": "牌桌玩法名",
+      "rect": [
+        861,
+        67,
+        1059,
+        99
+      ]
+    },
+    {
+      "purpose": "当前牌桌底分",
+      "rect": [
+        1672,
+        64,
+        1764,
+        86
+      ]
+    },
+    {
+      "purpose": "当前牌桌动态倍数",
+      "rect": [
+        1791,
+        64,
+        1830,
+        86
+      ]
+    },
+    {
+      "purpose": "right座位角色名",
+      "rect": [
+        1743,
+        420,
+        1835,
+        442
+      ]
+    },
+    {
+      "purpose": "right座位剩牌数量",
+      "rect": [
+        1747,
+        452,
+        1834,
+        472
+      ]
+    },
+    {
+      "purpose": "报双提示",
+      "rect": [
+        1754,
+        505,
+        1798,
+        526
+      ]
+    },
+    {
+      "purpose": "本方座位角色名",
+      "rect": [
+        98,
+        693,
+        194,
+        717
+      ]
+    },
+    {
+      "purpose": "本方剩牌数量",
+      "rect": [
+        93,
+        727,
+        199,
+        749
+      ]
+    },
+    {
+      "purpose": "对局让牌数量",
+      "rect": [
+        905,
+        216,
+        1046,
+        245
+      ]
+    },
+    {
+      "purpose": "让牌后的农民判胜条件",
+      "rect": [
+        836,
+        273,
+        1083,
+        299
+      ]
+    },
+    {
+      "purpose": "当前回合剩余秒数",
+      "rect": [
+        701,
+        514,
+        731,
+        533
+      ]
+    },
+    {
+      "purpose": "本回合不出牌",
+      "rect": [
+        765,
+        495,
+        897,
+        554
+      ]
+    },
+    {
+      "purpose": "本回合不出牌文案",
+      "rect": [
+        804,
+        512,
+        858,
+        537
+      ]
+    },
+    {
+      "purpose": "请求当前可选牌提示",
+      "rect": [
+        911,
+        495,
+        1047,
+        554
+      ]
+    },
+    {
+      "purpose": "请求当前可选牌提示文案",
+      "rect": [
+        952,
+        511,
+        1006,
+        538
+      ]
+    },
+    {
+      "purpose": "确认当前手牌操作",
+      "rect": [
+        1062,
+        495,
+        1234,
+        554
+      ]
+    },
+    {
+      "purpose": "确认当前手牌操作文案",
+      "rect": [
+        1121,
+        511,
+        1175,
+        538
+      ]
+    },
+    {
+      "purpose": "本方手牌第1张无遮挡左上角点数花色 joker-small",
+      "rect": [
+        558,
+        619,
+        598,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第2张无遮挡左上角点数花色 hearts-2",
+      "rect": [
+        618,
+        619,
+        658,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第3张无遮挡左上角点数花色 spades-A",
+      "rect": [
+        678,
+        619,
+        718,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第4张无遮挡左上角点数花色 clubs-A",
+      "rect": [
+        738,
+        619,
+        778,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第5张无遮挡左上角点数花色 hearts-K",
+      "rect": [
+        798,
+        619,
+        838,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第6张无遮挡左上角点数花色 diamonds-K",
+      "rect": [
+        858,
+        619,
+        898,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第7张无遮挡左上角点数花色 spades-Q",
+      "rect": [
+        918,
+        619,
+        958,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第8张无遮挡左上角点数花色 clubs-Q",
+      "rect": [
+        978,
+        619,
+        1018,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第9张无遮挡左上角点数花色 spades-10",
+      "rect": [
+        1038,
+        619,
+        1078,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第10张无遮挡左上角点数花色 hearts-9",
+      "rect": [
+        1098,
+        619,
+        1138,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第11张无遮挡左上角点数花色 spades-8",
+      "rect": [
+        1158,
+        619,
+        1198,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第12张无遮挡左上角点数花色 diamonds-8",
+      "rect": [
+        1218,
+        619,
+        1258,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第13张无遮挡左上角点数花色 clubs-7",
+      "rect": [
+        1278,
+        619,
+        1318,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第14张无遮挡左上角点数花色 hearts-6",
+      "rect": [
+        1338,
+        619,
+        1378,
+        668
+      ]
+    },
+    {
+      "purpose": "本方手牌第15张无遮挡左上角点数花色 spades-5",
+      "rect": [
+        1398,
+        619,
+        1438,
+        668
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-table-cny-v1.png",
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "purposes": [
+        "春节版庭院牌局日景"
+      ]
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+      "nativeSize": [
+        2060,
+        942
+      ],
+      "provenanceRecord": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "purposes": [
+        "独立春节招财玉面牌桌与牌桌木边"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "退出当前牌桌",
+        "本回合不出牌",
+        "请求当前可选牌提示"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "春节牌桌玩法标题框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "当前底分标识"
+      ]
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/hulu/master.derivation.json",
+      "purposes": [
+        "right座位全身角色"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93",
+      "nativeSize": [
+        338,
+        246
+      ],
+      "provenanceRecord": "assets/ui/cards-source/landlord.derivation.json",
+      "purposes": [
+        "地主身份牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
+      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
+      "nativeSize": [
+        160,
+        160
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
+      "purposes": [
+        "报双警钟"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/portrait-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/portrait-selected.png",
+      "sha256": "97d4eb2b67addd49fc5049063009cbb52158ef5641b689f2d13f536cace96a87",
+      "nativeSize": [
+        420,
+        401
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/portrait-selected.derivation.json",
+      "purposes": [
+        "本方头像选中框"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/expressions/smile.png",
+      "sha256": "613d2dbb615ff1ecc5a7cb76725b611e0ad1be0fda3cccf5487c9d8139f949cc",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/daotong/expressions/smile.derivation.json",
+      "purposes": [
+        "本方玉绿道童头像"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/farmer.png",
+      "sha256": "5cbe5643a0150da3710b0aba32952610644235020db7ba62250a49e19652763a",
+      "nativeSize": [
+        309,
+        234
+      ],
+      "provenanceRecord": "assets/ui/cards-source/farmer.derivation.json",
+      "purposes": [
+        "农民身份牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "nativeSize": [
+        253,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json",
+      "purposes": [
+        "对局让牌数量图标"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-J.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-J.png",
+      "sha256": "85725f10216fb547e579fe5fa6de0d0df5eecb68cb7f3778bcbc2a2cc741360d",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-J.derivation.json",
+      "purposes": [
+        "对手最后一手对子第1张 hearts-J"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-J.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-J.png",
+      "sha256": "565149033407ad88395fa21f858e96e4eca73a0ad2284ef76bab5a9c07d02cda",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-J.derivation.json",
+      "purposes": [
+        "对手最后一手对子第2张 diamonds-J"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/timer.png",
+      "sha256": "49c332a1c9ae0f321ddc819029b014235ea5070df9cc9d79eaabeee1d38ebb14",
+      "nativeSize": [
+        243,
+        259
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/timer.derivation.json",
+      "purposes": [
+        "当前回合计时器"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "确认当前手牌操作"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/joker-small.png",
+      "sha256": "e4b34532ab37f0fc92375a5f9b9e3c347010648d633459b1d1a596fc7fba42a2",
+      "nativeSize": [
+        231,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards/joker-small.derivation.json",
+      "purposes": [
+        "本方手牌第1张 joker-small"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-2.png",
+      "sha256": "12beab955297097a1084eaf45e171a3d663d5fad6dba957a01fc9a155acfb97e",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-2.derivation.json",
+      "purposes": [
+        "本方手牌第2张 hearts-2"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-A.png",
+      "sha256": "981605aeb34fe49a9e9bb552f2aee61609f317cbfa1d986203c9350155a444ce",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-A.derivation.json",
+      "purposes": [
+        "本方手牌第3张 spades-A"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-A.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-A.png",
+      "sha256": "253c82202cd37c3c667712fad8309ee4c097634abd0ed945929667ad33950bc7",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-A.derivation.json",
+      "purposes": [
+        "本方手牌第4张 clubs-A"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-K.png",
+      "sha256": "2a6cc03073e56fdf610f93f0e9a9d7587a3375d7114a4bd02fdff9a236825ae5",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-K.derivation.json",
+      "purposes": [
+        "本方手牌第5张 hearts-K"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-K.png",
+      "sha256": "f0bca3a5649a8b56ae7ee9b65b7233d743662ede72b37a1c823841a464f01941",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-K.derivation.json",
+      "purposes": [
+        "本方手牌第6张 diamonds-K"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-Q.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-Q.png",
+      "sha256": "142512c74b67b44f59fc3be51b1ee0c9e95f9f4359948a35f72640b4326cc8ab",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-Q.derivation.json",
+      "purposes": [
+        "本方手牌第7张 spades-Q"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-Q.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-Q.png",
+      "sha256": "64d8b9c18d639ce15dc9f47a410fdebd23e14739b2dfd991f751b7c45ba402eb",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-Q.derivation.json",
+      "purposes": [
+        "本方手牌第8张 clubs-Q"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-10.png",
+      "sha256": "48a01e6644e7f99c44210dd61daddee68bfc20396dcd809343ea08fdfdd715ca",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-10.derivation.json",
+      "purposes": [
+        "本方手牌第9张 spades-10"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-9.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-9.png",
+      "sha256": "7c7d2fa8ab00f54c9cdd4b67fd08b79da14fe17bd512d0aa1da75a279033593f",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-9.derivation.json",
+      "purposes": [
+        "本方手牌第10张 hearts-9"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-8.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-8.png",
+      "sha256": "7ea38709d02afb8b75a1d395dd3e6862793f6506f848cfb2d46f7f491b53305b",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-8.derivation.json",
+      "purposes": [
+        "本方手牌第11张 spades-8"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-8.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-8.png",
+      "sha256": "4b63c595e7457f508ee4ec92c78136f3c4d9d7d4b51b7f6689962e703b7947ab",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-8.derivation.json",
+      "purposes": [
+        "本方手牌第12张 diamonds-8"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-7.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-7.png",
+      "sha256": "b2931fa5a207cdc3fa1f7c9d2c13d36eae024e787c90323ad3a3714780cb61d6",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-7.derivation.json",
+      "purposes": [
+        "本方手牌第13张 clubs-7"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-6.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-6.png",
+      "sha256": "3f6e71b53cd8aaa71216516ec853338ce30b9746a40479b3fe10861fb58b866d",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-6.derivation.json",
+      "purposes": [
+        "本方手牌第14张 hearts-6"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-5.png",
+      "sha256": "e890b180516ec511ea4ef971ec44e21839baed1d3c310477759f2434b9f3ddcf",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-5.derivation.json",
+      "purposes": [
+        "本方手牌第15张 spades-5"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

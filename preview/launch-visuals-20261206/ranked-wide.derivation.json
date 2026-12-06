@@ -1,0 +1,1154 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/ranked-wide.webp",
+  "sha256": "825ab8a50a8556bee1a4724d1f71641bc3e4cd623d30da2f5c3cfe2a8d1e77bf",
+  "title": "紫霄排位与八阶道境徽章",
+  "case": "ranked",
+  "section": "collections",
+  "layout": "wide",
+  "canvas": [
+    1920,
+    810
+  ],
+  "safeRect": [
+    48,
+    32,
+    1872,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        154,
+        151,
+        1613,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "道境段位纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        725,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "道境段位玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "道境段位标题"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        225,
+        204,
+        1470,
+        184
+      ],
+      "fit": "nine-slice",
+      "purpose": "当前段位展示卡"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "rect": [
+        264,
+        232,
+        132,
+        123
+      ],
+      "fit": "contain",
+      "purpose": "元婴当前段位徽章"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        413,
+        230,
+        1082,
+        52
+      ],
+      "purpose": "选中段位和名称"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        414,
+        299,
+        1078,
+        41
+      ],
+      "purpose": "道境已获胜场进度"
+    },
+    {
+      "rect": [
+        415,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#397960",
+      "radiusPx": 4
+    },
+    {
+      "rect": [
+        459,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#397960",
+      "radiusPx": 4
+    },
+    {
+      "rect": [
+        503,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#397960",
+      "radiusPx": 4
+    },
+    {
+      "rect": [
+        547,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#397960",
+      "radiusPx": 4
+    },
+    {
+      "rect": [
+        591,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#cdbb84",
+      "radiusPx": 4
+    },
+    {
+      "rect": [
+        635,
+        346,
+        35,
+        8
+      ],
+      "fit": "solid",
+      "fill": "#cdbb84",
+      "radiusPx": 4
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        1460,
+        251,
+        199,
+        73
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "进入紫霄排位",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 53
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        1477,
+        254,
+        165,
+        67
+      ],
+      "purpose": "进入紫霄排位文案"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        234,
+        408,
+        1452,
+        42
+      ],
+      "purpose": "道境八阶栏"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        225,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "炼气境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "rect": [
+        237,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "炼气境真实段位徽章"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        233,
+        619,
+        159,
+        37
+      ],
+      "purpose": "炼气境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        409,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "筑基境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "rect": [
+        421,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "筑基境真实段位徽章"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        417,
+        619,
+        159,
+        37
+      ],
+      "purpose": "筑基境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        593,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "金丹境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "rect": [
+        605,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "金丹境真实段位徽章"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        601,
+        619,
+        159,
+        37
+      ],
+      "purpose": "金丹境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        777,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "元婴境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "rect": [
+        789,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "元婴境真实段位徽章"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        785,
+        619,
+        159,
+        37
+      ],
+      "purpose": "元婴境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        961,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "化神境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "rect": [
+        973,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "化神境真实段位徽章"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        969,
+        619,
+        159,
+        37
+      ],
+      "purpose": "化神境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1145,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "炼虚境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "rect": [
+        1157,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "炼虚境真实段位徽章"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1153,
+        619,
+        159,
+        37
+      ],
+      "purpose": "炼虚境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1329,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "渡劫境段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "rect": [
+        1341,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "渡劫境真实段位徽章"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        1337,
+        619,
+        159,
+        37
+      ],
+      "purpose": "渡劫境段位名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1513,
+        462,
+        175,
+        151
+      ],
+      "fit": "nine-slice",
+      "purpose": "大乘仙尊段位边框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "rect": [
+        1525,
+        483,
+        151,
+        103
+      ],
+      "fit": "contain",
+      "purpose": "大乘仙尊真实段位徽章"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        1521,
+        619,
+        159,
+        37
+      ],
+      "purpose": "大乘仙尊段位名称"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "紫霄排位",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        882,
+        100,
+        1038,
+        138
+      ],
+      "box": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "道境段位标题"
+    },
+    {
+      "text": "当前道境 · 元婴境",
+      "fontRole": "title",
+      "fontPx": 34,
+      "color": "#234438",
+      "inkRect": [
+        413,
+        240,
+        719,
+        272
+      ],
+      "box": [
+        413,
+        230,
+        1082,
+        52
+      ],
+      "purpose": "选中段位和名称"
+    },
+    {
+      "text": "道境进度  4 / 6",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        414,
+        307,
+        583,
+        331
+      ],
+      "box": [
+        414,
+        299,
+        1078,
+        41
+      ],
+      "purpose": "道境已获胜场进度"
+    },
+    {
+      "text": "开始排位",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        1497,
+        272,
+        1621,
+        302
+      ],
+      "box": [
+        1477,
+        254,
+        165,
+        67
+      ],
+      "purpose": "进入紫霄排位文案"
+    },
+    {
+      "text": "道境段位图鉴",
+      "fontRole": "title",
+      "fontPx": 30,
+      "color": "#234438",
+      "inkRect": [
+        234,
+        415,
+        414,
+        443
+      ],
+      "box": [
+        234,
+        408,
+        1452,
+        42
+      ],
+      "purpose": "道境八阶栏"
+    },
+    {
+      "text": "炼气境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        276,
+        626,
+        348,
+        649
+      ],
+      "box": [
+        233,
+        619,
+        159,
+        37
+      ],
+      "purpose": "炼气境段位名称"
+    },
+    {
+      "text": "筑基境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        460,
+        626,
+        532,
+        649
+      ],
+      "box": [
+        417,
+        619,
+        159,
+        37
+      ],
+      "purpose": "筑基境段位名称"
+    },
+    {
+      "text": "金丹境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        644,
+        626,
+        716,
+        649
+      ],
+      "box": [
+        601,
+        619,
+        159,
+        37
+      ],
+      "purpose": "金丹境段位名称"
+    },
+    {
+      "text": "元婴境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        828,
+        626,
+        900,
+        648
+      ],
+      "box": [
+        785,
+        619,
+        159,
+        37
+      ],
+      "purpose": "元婴境段位名称"
+    },
+    {
+      "text": "化神境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1012,
+        626,
+        1084,
+        649
+      ],
+      "box": [
+        969,
+        619,
+        159,
+        37
+      ],
+      "purpose": "化神境段位名称"
+    },
+    {
+      "text": "炼虚境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1196,
+        626,
+        1268,
+        649
+      ],
+      "box": [
+        1153,
+        619,
+        159,
+        37
+      ],
+      "purpose": "炼虚境段位名称"
+    },
+    {
+      "text": "渡劫境",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1380,
+        626,
+        1452,
+        649
+      ],
+      "box": [
+        1337,
+        619,
+        159,
+        37
+      ],
+      "purpose": "渡劫境段位名称"
+    },
+    {
+      "text": "大乘仙尊",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1552,
+        626,
+        1648,
+        648
+      ],
+      "box": [
+        1521,
+        619,
+        159,
+        37
+      ],
+      "purpose": "大乘仙尊段位名称"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "道境段位标题",
+      "rect": [
+        882,
+        100,
+        1038,
+        138
+      ]
+    },
+    {
+      "purpose": "选中段位和名称",
+      "rect": [
+        413,
+        240,
+        719,
+        272
+      ]
+    },
+    {
+      "purpose": "道境已获胜场进度",
+      "rect": [
+        414,
+        307,
+        583,
+        331
+      ]
+    },
+    {
+      "purpose": "进入紫霄排位",
+      "rect": [
+        1460,
+        251,
+        1659,
+        324
+      ]
+    },
+    {
+      "purpose": "进入紫霄排位文案",
+      "rect": [
+        1497,
+        272,
+        1621,
+        302
+      ]
+    },
+    {
+      "purpose": "道境八阶栏",
+      "rect": [
+        234,
+        415,
+        414,
+        443
+      ]
+    },
+    {
+      "purpose": "炼气境段位名称",
+      "rect": [
+        276,
+        626,
+        348,
+        649
+      ]
+    },
+    {
+      "purpose": "筑基境段位名称",
+      "rect": [
+        460,
+        626,
+        532,
+        649
+      ]
+    },
+    {
+      "purpose": "金丹境段位名称",
+      "rect": [
+        644,
+        626,
+        716,
+        649
+      ]
+    },
+    {
+      "purpose": "元婴境段位名称",
+      "rect": [
+        828,
+        626,
+        900,
+        648
+      ]
+    },
+    {
+      "purpose": "化神境段位名称",
+      "rect": [
+        1012,
+        626,
+        1084,
+        649
+      ]
+    },
+    {
+      "purpose": "炼虚境段位名称",
+      "rect": [
+        1196,
+        626,
+        1268,
+        649
+      ]
+    },
+    {
+      "purpose": "渡劫境段位名称",
+      "rect": [
+        1380,
+        626,
+        1452,
+        649
+      ]
+    },
+    {
+      "purpose": "大乘仙尊段位名称",
+      "rect": [
+        1552,
+        626,
+        1648,
+        648
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "道境段位纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "道境段位玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "当前段位展示卡",
+        "炼气境段位边框",
+        "筑基境段位边框",
+        "金丹境段位边框",
+        "化神境段位边框",
+        "炼虚境段位边框",
+        "渡劫境段位边框",
+        "大乘仙尊段位边框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "purposes": [
+        "元婴当前段位徽章",
+        "元婴境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "进入紫霄排位"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-1-v1.png",
+      "sha256": "c04fd2fa7b6028b1c648e855c23026e3534ee58061fb45a626527fae6c08391e",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-1-v1.derivation.json",
+      "purposes": [
+        "炼气境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-2-v1.png",
+      "sha256": "6e4501c8932a85c46a25a52ecff90f3cc5753eacc7dbc10a1600d6fd61c24ed2",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-2-v1.derivation.json",
+      "purposes": [
+        "筑基境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-3-v1.png",
+      "sha256": "6acdf6ef68a41df9604362a1a31a70267b533e9356587d328443cb0ce86ca49e",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-3-v1.derivation.json",
+      "purposes": [
+        "金丹境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "元婴境段位边框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "purposes": [
+        "化神境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "purposes": [
+        "炼虚境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
+      "purposes": [
+        "渡劫境真实段位徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-8-v1.png",
+      "sha256": "f98a546e475496fa06215475c1642886ee8cab385b0b4376e916a0efe00c9f48",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-8-v1.derivation.json",
+      "purposes": [
+        "大乘仙尊真实段位徽章"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

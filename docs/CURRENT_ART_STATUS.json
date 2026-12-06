@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:02:05.111626+00:00",
+  "updatedAt": "2026-12-06T08:03:08.914599+00:00",
   "userFacingDate": "2026-12-06",
-  "status": "candidate_pending_user_review",
+  "status": "launch_art_package_prepared_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
   "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/release-art-20261206/index.html",
+  "reviewPage": "preview/launch-visuals-20261206/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "统一审核页、各玩法画面与角色、动效预览均备齐。只进行了离线文件、像素、时序和模拟状态检查。",
+    "scope": "整套资源包和三比例成图均已准备，附实际像素、布局边界、动作时序与来源检查。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -66,11 +66,13 @@
     "productionAtlasPages": 6
   },
   "changes": [
+    "按完整画面重排正式品牌、大厅、角色、手牌、结算和赛事入口，覆盖 16:9、16:10 与超宽画面。",
     "19 张阶段候选统一选择正版本，六张留边修正导出进入生产备用图集。",
     "保持已有 217 个 atlas 区域，新增 19 区域与 19 条控件度量，完成扩展 art ID 和经典选择页摆位。",
     "完成飞行元宝与报单报双警钟时间线、离线播放预览，以及玩法状态、图集、字体字符需求验证。"
   ],
   "staticReports": [
+    "docs/ART_VISUAL_COMPLETION_20261206.json",
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
     "docs/UI_ADDITIONS_VALIDATION_20261130.json",
     "docs/RUNTIME_INTEGRATION_VALIDATION.json",
@@ -82,6 +84,7 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
+    "请目验上线美术成图与对局动效并给出当前批次确认。",
     "审核扩展玩法的两套摆位、四张新增图以及旧图的小尺寸对照。",
     "两张风格参考已用 11 月 23 日采用报告和归档图确认源版本，历史 API 回执未保留逐次上传载荷。",
     "审核普通不洗牌、两种癞子和天劫场图区分，以及六张透明留边修正版的小尺寸效果。",
@@ -1567,5 +1570,18 @@
     "destination": "https://github.com/lhl-java/doudizhu-image",
     "destinationConfirmedByUser": true,
     "indexedPngFiles": 288
+  },
+  "artVisualCompletion": {
+    "candidate": "preview/launch-visuals-20261206/index.html",
+    "manifest": "preview/launch-visuals-20261206/manifest.json",
+    "report": "docs/ART_VISUAL_COMPLETION_20261206.json",
+    "resourceAndMotionReview": "preview/release-art-20261206/index.html",
+    "ratios": [
+      "16:9",
+      "16:10",
+      "64:27"
+    ],
+    "sourceArtworkPreserved": true,
+    "userArtApproval": false
   }
 }

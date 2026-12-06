@@ -1,0 +1,1111 @@
+{
+  "schemaVersion": 1,
+  "userArtApproval": false,
+  "status": "launch_art_compositions_pending_user_review",
+  "compositions": [
+    {
+      "file": "preview/launch-visuals-20261206/launch-login-wide.webp",
+      "sha256": "61dce2ee3d9052193727288768dffc60870b60188ac4352ad6ab35ec5fd718a0",
+      "title": "启动与登录",
+      "case": "launch-login",
+      "section": "front_door",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/launch-login-wide.derivation.json",
+      "actualTextRuns": 5,
+      "actualLayerCount": 19,
+      "checkedBounds": 6
+    },
+    {
+      "file": "preview/launch-visuals-20261206/launch-login-standard.webp",
+      "sha256": "df7bdcb6b92e71bbbb496b6374c31864f509f13a7a0de6f4c78a0bd96ee26b39",
+      "title": "启动与登录",
+      "case": "launch-login",
+      "section": "front_door",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/launch-login-standard.derivation.json",
+      "actualTextRuns": 5,
+      "actualLayerCount": 19,
+      "checkedBounds": 6
+    },
+    {
+      "file": "preview/launch-visuals-20261206/launch-login-desktop.webp",
+      "sha256": "fd14c6802cb86a09acce62196e36b3c6f2ccd1519b85913a0b99652f3951b6a6",
+      "title": "启动与登录",
+      "case": "launch-login",
+      "section": "front_door",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/launch-login-desktop.derivation.json",
+      "actualTextRuns": 5,
+      "actualLayerCount": 19,
+      "checkedBounds": 6
+    },
+    {
+      "file": "preview/launch-visuals-20261206/lobby-wide.webp",
+      "sha256": "b92ba9601f6c153be37e64cdb769e489d3c855e35d0b2745f1c9f535d854983f",
+      "title": "春节主题大厅",
+      "case": "lobby",
+      "section": "front_door",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/lobby-wide.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 43,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/launch-visuals-20261206/lobby-standard.webp",
+      "sha256": "3a1ae2c6ecf214f4be7487941d691d312e7343a61410d5b788574eef945141f0",
+      "title": "春节主题大厅",
+      "case": "lobby",
+      "section": "front_door",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/lobby-standard.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 43,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/launch-visuals-20261206/lobby-desktop.webp",
+      "sha256": "bf1c51402e5945858fd7dd17828ab41adf144746931d26763b5351d1293d1c5f",
+      "title": "春节主题大厅",
+      "case": "lobby",
+      "section": "front_door",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/lobby-desktop.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 43,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/launch-visuals-20261206/character-select-wide.webp",
+      "sha256": "d7f12a6a8c1275937f633e8e5a0b71f6b5e11466555917cc3ff5e74369b060d2",
+      "title": "三个原创角色选择",
+      "case": "character-select",
+      "section": "front_door",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/character-select-wide.derivation.json",
+      "actualTextRuns": 9,
+      "actualLayerCount": 20,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/launch-visuals-20261206/character-select-standard.webp",
+      "sha256": "c442878889ed43238d5640d85dea88861f6c147aa3427a36a6f4bcbf74c4afe0",
+      "title": "三个原创角色选择",
+      "case": "character-select",
+      "section": "front_door",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/character-select-standard.derivation.json",
+      "actualTextRuns": 9,
+      "actualLayerCount": 20,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/launch-visuals-20261206/character-select-desktop.webp",
+      "sha256": "d56364413e41a570534d893d8d8f1b851ba3f6c4b404eace7e12c683947e63b8",
+      "title": "三个原创角色选择",
+      "case": "character-select",
+      "section": "front_door",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/character-select-desktop.derivation.json",
+      "actualTextRuns": 9,
+      "actualLayerCount": 20,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wardrobe-wide.webp",
+      "sha256": "4183a012119c6d399f55914a94a40b9a6b26c5ecac1fc585ba75cbd96b3ee178",
+      "title": "角色装扮与庆典红衣预览",
+      "case": "wardrobe",
+      "section": "front_door",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wardrobe-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 29,
+      "checkedBounds": 18
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wardrobe-standard.webp",
+      "sha256": "873b2c41dd69acd328f1a72510e6abec9557e922a0d29443edb730120c1368fc",
+      "title": "角色装扮与庆典红衣预览",
+      "case": "wardrobe",
+      "section": "front_door",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wardrobe-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 29,
+      "checkedBounds": 18
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wardrobe-desktop.webp",
+      "sha256": "3ae84f497072fef8e8733f974182dfefcde17f98f5c7fd2178bc6a2872fbede3",
+      "title": "角色装扮与庆典红衣预览",
+      "case": "wardrobe",
+      "section": "front_door",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wardrobe-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 29,
+      "checkedBounds": 18
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-classic-wide.webp",
+      "sha256": "e70e0636c1db8764b05316f605d3385bb57ea10a4fb970c2371d288d7d1135ad",
+      "title": "春节经典三人牌桌",
+      "case": "table-classic",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-classic-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 66,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-classic-standard.webp",
+      "sha256": "a2cb24a7174385b7431f94b7b39f77e6edfa487cd8a45bc5eafc3a0d41330d36",
+      "title": "春节经典三人牌桌",
+      "case": "table-classic",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-classic-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 66,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-classic-desktop.webp",
+      "sha256": "9b72e10054223092766a39e459e084a001e3c18cd7963ae004a597c0f29095c5",
+      "title": "春节经典三人牌桌",
+      "case": "table-classic",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-classic-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 66,
+      "checkedBounds": 38
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-duel-wide.webp",
+      "sha256": "92d6ddefba26c8bc5abf02de7eca508245908af45d0974b60d476c2642f14b94",
+      "title": "二人极速让牌",
+      "case": "table-duel",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-duel-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 57,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-duel-standard.webp",
+      "sha256": "3b87487d7405094e31abad96a4ff74351ed8169e1d7919d71edb6ecedc3086c5",
+      "title": "二人极速让牌",
+      "case": "table-duel",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-duel-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 57,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-duel-desktop.webp",
+      "sha256": "2c01cb8c58df4e1694aaac7ad10d9a478afc42bf871894a95957b95a2170523b",
+      "title": "二人极速让牌",
+      "case": "table-duel",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-duel-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 57,
+      "checkedBounds": 34
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-swap-wide.webp",
+      "sha256": "1ef7813c2addc1ac43ba9284c66c5a278fad6c266efff60abaa0058433e84d6b",
+      "title": "疯狂换三张",
+      "case": "table-swap",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-swap-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-swap-standard.webp",
+      "sha256": "90bee2893d2f033cc2e5cc0a9ee27f50dfe40ee5c9436141bd67d180574d07a2",
+      "title": "疯狂换三张",
+      "case": "table-swap",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-swap-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-swap-desktop.webp",
+      "sha256": "80e6f81d1af6a06d3cb0d0c42cfeded6938370b20c79f705aa7bb780c1f038a1",
+      "title": "疯狂换三张",
+      "case": "table-swap",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-swap-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 63,
+      "checkedBounds": 35
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-private-wide.webp",
+      "sha256": "540c0d93620ce1aa6acb8977ccaa9b802dc300cc62db416d9db73d938445bef5",
+      "title": "2v2 队友牌私密可见",
+      "case": "table-team-private",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-private-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 60,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-private-standard.webp",
+      "sha256": "d9ed2ccf8ffd65146eba3827f6615c569fcf8c0b4e3a20d9b0dd1937faf8aa20",
+      "title": "2v2 队友牌私密可见",
+      "case": "table-team-private",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-private-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 60,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-private-desktop.webp",
+      "sha256": "57781e85563cc557efade63c1e0ffff77f3817b314eda755e5cd11c2294371b5",
+      "title": "2v2 队友牌私密可见",
+      "case": "table-team-private",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-private-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 60,
+      "checkedBounds": 32
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-jiefeng-wide.webp",
+      "sha256": "9368a34c8d21550336d499fc32da1c32e351ad472f35e572abf234ec086a390e",
+      "title": "2v2 队友接风",
+      "case": "table-team-jiefeng",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-jiefeng-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 58,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-jiefeng-standard.webp",
+      "sha256": "35302a7bf37b1410d27ef078550ecfd3b519c172f31aa27bbc16293ea0be88b7",
+      "title": "2v2 队友接风",
+      "case": "table-team-jiefeng",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-jiefeng-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 58,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-team-jiefeng-desktop.webp",
+      "sha256": "cc8941f04cdb7febcf7788d27f6d3f7c2f96ef77be75f7de944775a989a2443d",
+      "title": "2v2 队友接风",
+      "case": "table-team-jiefeng",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-team-jiefeng-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 58,
+      "checkedBounds": 33
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-four-wide.webp",
+      "sha256": "56d09eee085b5c505c0cd95b746f63ad570368f4b45e6f6667bbbcd29a266f51",
+      "title": "四人两副牌 · 八底牌和 33 张地主手牌",
+      "case": "table-four",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-four-wide.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 90,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-four-standard.webp",
+      "sha256": "e03e60b15baf015452cbbe315518a13d2ae166899287a269260c0fc6c3a75434",
+      "title": "四人两副牌 · 八底牌和 33 张地主手牌",
+      "case": "table-four",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-four-standard.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 90,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-four-desktop.webp",
+      "sha256": "5628c313aa46acea1488d136e1cd147bb89c9e17cdef74283f1732514973e5c1",
+      "title": "四人两副牌 · 八底牌和 33 张地主手牌",
+      "case": "table-four",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-four-desktop.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 90,
+      "checkedBounds": 56
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-laizi-wide.webp",
+      "sha256": "d553fda496f1578569304684cc980c5d2c34ae33ca48752de22c20f28c187e09",
+      "title": "天地癞子 · 原牌面和分层角标",
+      "case": "table-laizi",
+      "section": "table",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-laizi-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 41
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-laizi-standard.webp",
+      "sha256": "c1d811a2148028dcb767252e27902fae887e7b1d8300827af14c6006b6c81fee",
+      "title": "天地癞子 · 原牌面和分层角标",
+      "case": "table-laizi",
+      "section": "table",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-laizi-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 41
+    },
+    {
+      "file": "preview/launch-visuals-20261206/table-laizi-desktop.webp",
+      "sha256": "d0c42a09808d01bbc779c944dc9ce0ef42d0f8b2a96d5b7d1a3f86be567d86a8",
+      "title": "天地癞子 · 原牌面和分层角标",
+      "case": "table-laizi",
+      "section": "table",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/table-laizi-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 41
+    },
+    {
+      "file": "preview/launch-visuals-20261206/puzzle-tower-wide.webp",
+      "sha256": "f058f97abefa78e3451c5e6f543e6d16d4a72eb3c79ea649ac73c458f7565de4",
+      "title": "道门残局塔 · 20 关与首通奖励",
+      "case": "puzzle-tower",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/puzzle-tower-wide.derivation.json",
+      "actualTextRuns": 33,
+      "actualLayerCount": 74,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/launch-visuals-20261206/puzzle-tower-standard.webp",
+      "sha256": "d221a75ad690c083f6115c84b4bdf6512988e53ccbef8eec140936fc3259ff8b",
+      "title": "道门残局塔 · 20 关与首通奖励",
+      "case": "puzzle-tower",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/puzzle-tower-standard.derivation.json",
+      "actualTextRuns": 33,
+      "actualLayerCount": 74,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/launch-visuals-20261206/puzzle-tower-desktop.webp",
+      "sha256": "8a8dd45f332b7a5cc10e164304b513343f5278ed8b21137da9682d3e8c7713c6",
+      "title": "道门残局塔 · 20 关与首通奖励",
+      "case": "puzzle-tower",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/puzzle-tower-desktop.derivation.json",
+      "actualTextRuns": 33,
+      "actualLayerCount": 74,
+      "checkedBounds": 55
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-three-rounds-wide.webp",
+      "sha256": "36469c055c4e61093491b28cdeeda52eaddb15b142682a428ed784278898f7b2",
+      "title": "仙门大奖赛 · 三轮晋级",
+      "case": "tournament-three-rounds",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-three-rounds-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 31,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-three-rounds-standard.webp",
+      "sha256": "09854fd28fd28898e6f3cb243188f4818a40a97705ff74f3b391c38d96ac6ce1",
+      "title": "仙门大奖赛 · 三轮晋级",
+      "case": "tournament-three-rounds",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-three-rounds-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 31,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-three-rounds-desktop.webp",
+      "sha256": "fb42fa9753b5811379932e339903c6ecf82f36d40c278a35528ecd3860d47b59",
+      "title": "仙门大奖赛 · 三轮晋级",
+      "case": "tournament-three-rounds",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-three-rounds-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 31,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-five-rounds-wide.webp",
+      "sha256": "b2bda3dcb881b0110fe7a3d3cb7332ef35a66913c3abe15ed9059f6aac424bfd",
+      "title": "五关翻倍闯关赛 · 晋级与领奖",
+      "case": "tournament-five-rounds",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-five-rounds-wide.derivation.json",
+      "actualTextRuns": 22,
+      "actualLayerCount": 36,
+      "checkedBounds": 25
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-five-rounds-standard.webp",
+      "sha256": "db88f4f4177a3a11097f4d0355b4b5dc520cd694476f3195c737d24a9f6c54a1",
+      "title": "五关翻倍闯关赛 · 晋级与领奖",
+      "case": "tournament-five-rounds",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-five-rounds-standard.derivation.json",
+      "actualTextRuns": 22,
+      "actualLayerCount": 36,
+      "checkedBounds": 25
+    },
+    {
+      "file": "preview/launch-visuals-20261206/tournament-five-rounds-desktop.webp",
+      "sha256": "c145fb2bdf1dc25528ab4bcde55919060ad3439734bb3573257ad7dabe8f709c",
+      "title": "五关翻倍闯关赛 · 晋级与领奖",
+      "case": "tournament-five-rounds",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/tournament-five-rounds-desktop.derivation.json",
+      "actualTextRuns": 22,
+      "actualLayerCount": 36,
+      "checkedBounds": 25
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-elimination-wide.webp",
+      "sha256": "84f548e81c65ebff6db259e3428d0d9578f0a99bf9c79837aaa45da118945af1",
+      "title": "定局杯赛 · 初赛淘汰线",
+      "case": "cup-elimination",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-elimination-wide.derivation.json",
+      "actualTextRuns": 35,
+      "actualLayerCount": 50,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-elimination-standard.webp",
+      "sha256": "176b7f4e3dd16f2c477878f609d2f2eafd77c7c2b9dec8279a4c13dd6d9972e7",
+      "title": "定局杯赛 · 初赛淘汰线",
+      "case": "cup-elimination",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-elimination-standard.derivation.json",
+      "actualTextRuns": 35,
+      "actualLayerCount": 50,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-elimination-desktop.webp",
+      "sha256": "b17b6c39608445927c8b5f297f742f750d564bc7cc57ee37d1348d4fcafcafc9",
+      "title": "定局杯赛 · 初赛淘汰线",
+      "case": "cup-elimination",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-elimination-desktop.derivation.json",
+      "actualTextRuns": 35,
+      "actualLayerCount": 50,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-finals-wide.webp",
+      "sha256": "1e36faed3ea1380df3a1fd2abc3f4ee90ca0c7e91072beb41aa77473126c9945",
+      "title": "定局杯赛 · 三强三副轮庄决赛",
+      "case": "cup-finals",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-finals-wide.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 34,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-finals-standard.webp",
+      "sha256": "bcf15907ad5c367ecebdc0f6961f454a2a89cc2b70db23c3020a974fdf65ed30",
+      "title": "定局杯赛 · 三强三副轮庄决赛",
+      "case": "cup-finals",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-finals-standard.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 34,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/cup-finals-desktop.webp",
+      "sha256": "dc4985bd8df751cec67d3f07be1657e09ce29ef82563492b10222c70b9ac5f32",
+      "title": "定局杯赛 · 三强三副轮庄决赛",
+      "case": "cup-finals",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/cup-finals-desktop.derivation.json",
+      "actualTextRuns": 18,
+      "actualLayerCount": 34,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/launch-visuals-20261206/journey-benefits-wide.webp",
+      "sha256": "7f50912dc22daecf8e15de6c9ab0bcb831a77256d4a13a2ca1b4714660e46147",
+      "title": "游历通行证和永久免广告权益",
+      "case": "journey-benefits",
+      "section": "progression",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/journey-benefits-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 25,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/launch-visuals-20261206/journey-benefits-standard.webp",
+      "sha256": "64e84ca4f89a8f039a7b60a0cb0136dba9bf201177eee514f8256c2c3e260ba9",
+      "title": "游历通行证和永久免广告权益",
+      "case": "journey-benefits",
+      "section": "progression",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/journey-benefits-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 25,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/launch-visuals-20261206/journey-benefits-desktop.webp",
+      "sha256": "26c7d54057ee9d1cd483b5c1d00897c71cd732af2c703d7f20f751cf783c6179",
+      "title": "游历通行证和永久免广告权益",
+      "case": "journey-benefits",
+      "section": "progression",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/journey-benefits-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 25,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/launch-visuals-20261206/mode-select-wide.webp",
+      "sha256": "f3ab3617321cf0c3eb885479ccb0b042e41c199f2d5a5d39c5ff20250d3baa4d",
+      "title": "十种玩法与十一场次入口",
+      "case": "mode-select",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/mode-select-wide.derivation.json",
+      "actualTextRuns": 24,
+      "actualLayerCount": 51,
+      "checkedBounds": 27
+    },
+    {
+      "file": "preview/launch-visuals-20261206/mode-select-standard.webp",
+      "sha256": "678e691e875c13b32791bc4a9fc3081fa97cc96e6a88ef18f7da614c373aba0b",
+      "title": "十种玩法与十一场次入口",
+      "case": "mode-select",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/mode-select-standard.derivation.json",
+      "actualTextRuns": 24,
+      "actualLayerCount": 51,
+      "checkedBounds": 27
+    },
+    {
+      "file": "preview/launch-visuals-20261206/mode-select-desktop.webp",
+      "sha256": "7cff1cbe5185a47332dcb0983cfb808cd6fc1b1b974aeb1f8b6004300160be99",
+      "title": "十种玩法与十一场次入口",
+      "case": "mode-select",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/mode-select-desktop.derivation.json",
+      "actualTextRuns": 24,
+      "actualLayerCount": 51,
+      "checkedBounds": 27
+    },
+    {
+      "file": "preview/launch-visuals-20261206/ranked-wide.webp",
+      "sha256": "825ab8a50a8556bee1a4724d1f71641bc3e4cd623d30da2f5c3cfe2a8d1e77bf",
+      "title": "紫霄排位与八阶道境徽章",
+      "case": "ranked",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/ranked-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 44,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/ranked-standard.webp",
+      "sha256": "c2fac97935af042f2d6cfd5cc03cddf96d8f1cc2ac996581f4faf6bc2cfa4804",
+      "title": "紫霄排位与八阶道境徽章",
+      "case": "ranked",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/ranked-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 44,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/ranked-desktop.webp",
+      "sha256": "3c8106f52b328c7ec41e41d316900ee7578965faab3ef5bc579746112ba51afb",
+      "title": "紫霄排位与八阶道境徽章",
+      "case": "ranked",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/ranked-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 44,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wallet-wide.webp",
+      "sha256": "e8d64f36c6a8481f4394e0ebbbc616c86f76ea6d1ee539690660e8e44e31f32a",
+      "title": "钱包与资源兑换",
+      "case": "wallet",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wallet-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wallet-standard.webp",
+      "sha256": "875611c227e7e8f2920854b6128d7c23034e5624abef553a509cc7d20745a93c",
+      "title": "钱包与资源兑换",
+      "case": "wallet",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wallet-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/launch-visuals-20261206/wallet-desktop.webp",
+      "sha256": "246e43e79b415baa4a2dc4018faf40ffba1e8875f54e1c283755f229bb2edfc5",
+      "title": "钱包与资源兑换",
+      "case": "wallet",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/wallet-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/launch-visuals-20261206/spring-event-wide.webp",
+      "sha256": "71893083f4502dc8c64e6063e9a139c49f1c1c67e14d7d1b201e9aa7d8a50b30",
+      "title": "春节活动首页",
+      "case": "spring-event",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/spring-event-wide.derivation.json",
+      "actualTextRuns": 7,
+      "actualLayerCount": 19,
+      "checkedBounds": 9
+    },
+    {
+      "file": "preview/launch-visuals-20261206/spring-event-standard.webp",
+      "sha256": "b85a719debbc916226621af07c607c7ac9bfa9a744e59f1e956c6e95c814316b",
+      "title": "春节活动首页",
+      "case": "spring-event",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/spring-event-standard.derivation.json",
+      "actualTextRuns": 7,
+      "actualLayerCount": 19,
+      "checkedBounds": 9
+    },
+    {
+      "file": "preview/launch-visuals-20261206/spring-event-desktop.webp",
+      "sha256": "8c92c2c22f94685dadf3db61478c11e6a7138ade5d69b41483589d68f3797fd6",
+      "title": "春节活动首页",
+      "case": "spring-event",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/spring-event-desktop.derivation.json",
+      "actualTextRuns": 7,
+      "actualLayerCount": 19,
+      "checkedBounds": 9
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-win-wide.webp",
+      "sha256": "cbb6e3d6334ae3d28696d622e3f926d2a1a090ec4df539f537348e95ab864152",
+      "title": "春节牌局胜利结算",
+      "case": "round-win",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-win-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-win-standard.webp",
+      "sha256": "db0bc7b6415b72fd5b28ee0c557a43270b638cc48377e6c651a4193a0c3d51fa",
+      "title": "春节牌局胜利结算",
+      "case": "round-win",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-win-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-win-desktop.webp",
+      "sha256": "e0fccc2be197828ed294268558b60ac7e2fab3689c32cb8a980aa8329ba8ac2a",
+      "title": "春节牌局胜利结算",
+      "case": "round-win",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-win-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-loss-wide.webp",
+      "sha256": "c70b2c4eac9d96a36a8f20ae511d5fbf5ec36f88de6cc0dc169877d7277a2f9c",
+      "title": "春节牌局落败结算",
+      "case": "round-loss",
+      "section": "collections",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-loss-wide.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 23,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-loss-standard.webp",
+      "sha256": "428094845343d9d905f410e78dbb93ef974d9b2e4d5edd890789ffb95e821cf9",
+      "title": "春节牌局落败结算",
+      "case": "round-loss",
+      "section": "collections",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-loss-standard.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 23,
+      "checkedBounds": 13
+    },
+    {
+      "file": "preview/launch-visuals-20261206/round-loss-desktop.webp",
+      "sha256": "f334f91d1bd42d2e31a1efbe87bfe9eb1cbde130223d62e27e4ceec1dd4511e5",
+      "title": "春节牌局落败结算",
+      "case": "round-loss",
+      "section": "collections",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/launch-visuals-20261206/round-loss-desktop.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 23,
+      "checkedBounds": 13
+    }
+  ]
+}

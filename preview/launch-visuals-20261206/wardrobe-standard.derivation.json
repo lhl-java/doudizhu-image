@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/wardrobe-standard.webp",
+  "sha256": "873b2c41dd69acd328f1a72510e6abec9557e922a0d29443edb730120c1368fc",
+  "title": "角色装扮与庆典红衣预览",
+  "case": "wardrobe",
+  "section": "front_door",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "角色装扮春节庭院",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        20,
+        42,
+        33,
+        42
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        485,
+        32,
+        470,
+        159
+      ],
+      "fit": "contain",
+      "purpose": "角色装扮玉石题签"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        569,
+        76,
+        302,
+        64
+      ],
+      "purpose": "角色装扮标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        60,
+        52,
+        147,
+        59
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 42
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        77,
+        55,
+        113,
+        53
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        144,
+        170,
+        415,
+        546
+      ],
+      "fit": "nine-slice",
+      "purpose": "春节服装全身预览面板"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival.png",
+      "rect": [
+        171,
+        195,
+        361,
+        405
+      ],
+      "fit": "contain",
+      "purpose": "春节庆典红衣选中预览"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        169,
+        610,
+        365,
+        57
+      ],
+      "purpose": "庆典红衣正式名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        579,
+        173,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "青云衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "rect": [
+        591,
+        186,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "青云衣全身服装缩略图"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        591,
+        310,
+        204,
+        40
+      ],
+      "purpose": "青云衣名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        823,
+        173,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "桃花春衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/spring.png",
+      "rect": [
+        835,
+        186,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "桃花春衣全身服装缩略图"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        835,
+        310,
+        204,
+        40
+      ],
+      "purpose": "桃花春衣名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1068,
+        173,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "暮色墨衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/ink.png",
+      "rect": [
+        1080,
+        186,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "暮色墨衣全身服装缩略图"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        1080,
+        310,
+        204,
+        40
+      ],
+      "purpose": "暮色墨衣名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        579,
+        393,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "桂月金衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/moon.png",
+      "rect": [
+        591,
+        406,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "桂月金衣全身服装缩略图"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        591,
+        530,
+        204,
+        40
+      ],
+      "purpose": "桂月金衣名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        823,
+        393,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "雪色白衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/snow.png",
+      "rect": [
+        835,
+        406,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "雪色白衣全身服装缩略图"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        835,
+        530,
+        204,
+        40
+      ],
+      "purpose": "雪色白衣名称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        1068,
+        393,
+        228,
+        206
+      ],
+      "fit": "nine-slice",
+      "purpose": "庆典红衣服装预览框"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival.png",
+      "rect": [
+        1080,
+        406,
+        204,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "庆典红衣全身服装缩略图"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        1080,
+        530,
+        204,
+        40
+      ],
+      "purpose": "庆典红衣名称"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        1043,
+        648,
+        253,
+        68
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "应用当前选中装扮",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 49
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        1060,
+        651,
+        219,
+        62
+      ],
+      "purpose": "应用当前选中装扮文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "角色装扮",
+      "fontRole": "title",
+      "fontPx": 43,
+      "color": "#fff2d1",
+      "inkRect": [
+        634,
+        87,
+        806,
+        128
+      ],
+      "box": [
+        569,
+        76,
+        302,
+        64
+      ],
+      "purpose": "角色装扮标题"
+    },
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        106,
+        68,
+        160,
+        94
+      ],
+      "box": [
+        77,
+        55,
+        113,
+        53
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "庆典红衣",
+      "fontRole": "title",
+      "fontPx": 38,
+      "color": "#234438",
+      "inkRect": [
+        275,
+        621,
+        427,
+        656
+      ],
+      "box": [
+        169,
+        610,
+        365,
+        57
+      ],
+      "purpose": "庆典红衣正式名称"
+    },
+    {
+      "text": "青云衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        655,
+        318,
+        730,
+        342
+      ],
+      "box": [
+        591,
+        310,
+        204,
+        40
+      ],
+      "purpose": "青云衣名称"
+    },
+    {
+      "text": "桃花春衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        887,
+        318,
+        987,
+        342
+      ],
+      "box": [
+        835,
+        310,
+        204,
+        40
+      ],
+      "purpose": "桃花春衣名称"
+    },
+    {
+      "text": "暮色墨衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        1132,
+        318,
+        1232,
+        342
+      ],
+      "box": [
+        1080,
+        310,
+        204,
+        40
+      ],
+      "purpose": "暮色墨衣名称"
+    },
+    {
+      "text": "桂月金衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        643,
+        537,
+        743,
+        562
+      ],
+      "box": [
+        591,
+        530,
+        204,
+        40
+      ],
+      "purpose": "桂月金衣名称"
+    },
+    {
+      "text": "雪色白衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        887,
+        538,
+        987,
+        562
+      ],
+      "box": [
+        835,
+        530,
+        204,
+        40
+      ],
+      "purpose": "雪色白衣名称"
+    },
+    {
+      "text": "庆典红衣",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#fff2d1",
+      "inkRect": [
+        1132,
+        538,
+        1232,
+        562
+      ],
+      "box": [
+        1080,
+        530,
+        204,
+        40
+      ],
+      "purpose": "庆典红衣名称"
+    },
+    {
+      "text": "使用装扮",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        1107,
+        667,
+        1231,
+        697
+      ],
+      "box": [
+        1060,
+        651,
+        219,
+        62
+      ],
+      "purpose": "应用当前选中装扮文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "角色装扮标题",
+      "rect": [
+        634,
+        87,
+        806,
+        128
+      ]
+    },
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        60,
+        52,
+        207,
+        111
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        106,
+        68,
+        160,
+        94
+      ]
+    },
+    {
+      "purpose": "庆典红衣正式名称",
+      "rect": [
+        275,
+        621,
+        427,
+        656
+      ]
+    },
+    {
+      "purpose": "青云衣服装预览卡",
+      "rect": [
+        579,
+        173,
+        807,
+        379
+      ]
+    },
+    {
+      "purpose": "青云衣名称",
+      "rect": [
+        655,
+        318,
+        730,
+        342
+      ]
+    },
+    {
+      "purpose": "桃花春衣服装预览卡",
+      "rect": [
+        823,
+        173,
+        1051,
+        379
+      ]
+    },
+    {
+      "purpose": "桃花春衣名称",
+      "rect": [
+        887,
+        318,
+        987,
+        342
+      ]
+    },
+    {
+      "purpose": "暮色墨衣服装预览卡",
+      "rect": [
+        1068,
+        173,
+        1296,
+        379
+      ]
+    },
+    {
+      "purpose": "暮色墨衣名称",
+      "rect": [
+        1132,
+        318,
+        1232,
+        342
+      ]
+    },
+    {
+      "purpose": "桂月金衣服装预览卡",
+      "rect": [
+        579,
+        393,
+        807,
+        599
+      ]
+    },
+    {
+      "purpose": "桂月金衣名称",
+      "rect": [
+        643,
+        537,
+        743,
+        562
+      ]
+    },
+    {
+      "purpose": "雪色白衣服装预览卡",
+      "rect": [
+        823,
+        393,
+        1051,
+        599
+      ]
+    },
+    {
+      "purpose": "雪色白衣名称",
+      "rect": [
+        887,
+        538,
+        987,
+        562
+      ]
+    },
+    {
+      "purpose": "庆典红衣服装预览卡",
+      "rect": [
+        1068,
+        393,
+        1296,
+        599
+      ]
+    },
+    {
+      "purpose": "庆典红衣名称",
+      "rect": [
+        1132,
+        538,
+        1232,
+        562
+      ]
+    },
+    {
+      "purpose": "应用当前选中装扮",
+      "rect": [
+        1043,
+        648,
+        1296,
+        716
+      ]
+    },
+    {
+      "purpose": "应用当前选中装扮文案",
+      "rect": [
+        1107,
+        667,
+        1231,
+        697
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "角色装扮春节庭院"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "角色装扮玉石题签"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "春节服装全身预览面板"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/festival.png",
+      "sha256": "702667837115c219c4e24c5679ed741546cb8ea03c87ecf3020ebb737f985e19",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/festival.derivation.json",
+      "purposes": [
+        "春节庆典红衣选中预览",
+        "庆典红衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "青云衣服装预览框",
+        "桃花春衣服装预览框",
+        "暮色墨衣服装预览框",
+        "桂月金衣服装预览框",
+        "雪色白衣服装预览框"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/master.png",
+      "sha256": "38ba45b8c3dac51539dd72cef264867c2636670341995ab42f71aecdfc42cb7e",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/master.derivation.json",
+      "purposes": [
+        "青云衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/spring.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/spring.png",
+      "sha256": "1308758543c2395e8e62dc006f4d9cdfb456acecba7a53b591d44769a75eb67b",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/spring.derivation.json",
+      "purposes": [
+        "桃花春衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/ink.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/ink.png",
+      "sha256": "565a45196d14860bfcf5112f1c86550538a4faae511576cfb72481a214686ab3",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/ink.derivation.json",
+      "purposes": [
+        "暮色墨衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/moon.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/moon.png",
+      "sha256": "422d2320b6d2c4420a098c1f99efe51d5ff0456adf059b7c5b2052dc8f50fd27",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/moon.derivation.json",
+      "purposes": [
+        "桂月金衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/snow.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/snow.png",
+      "sha256": "eefdaa25dacfa6028768b2e64d259047b65a6f643898ab3dd98048b5cbe7c49a",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/snow.derivation.json",
+      "purposes": [
+        "雪色白衣全身服装缩略图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "庆典红衣服装预览框"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "应用当前选中装扮"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

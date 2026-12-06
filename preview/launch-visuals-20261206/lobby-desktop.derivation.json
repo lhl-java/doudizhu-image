@@ -1,0 +1,1261 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/lobby-desktop.webp",
+  "sha256": "bf1c51402e5945858fd7dd17828ab41adf144746931d26763b5351d1293d1c5f",
+  "title": "春节主题大厅",
+  "case": "lobby",
+  "section": "front_door",
+  "layout": "desktop",
+  "canvas": [
+    1296,
+    810
+  ],
+  "safeRect": [
+    32,
+    32,
+    1264,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节大厅架构与庭院远景",
+      "cropCenter": [
+        0.44,
+        0.5
+      ]
+    },
+    {
+      "file": "assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "rect": [
+        49,
+        108,
+        450,
+        194
+      ],
+      "fit": "contain",
+      "purpose": "大厅正式品牌与副标"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        61,
+        40,
+        271,
+        72
+      ],
+      "fit": "nine-slice",
+      "purpose": "玩家名片底板"
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "rect": [
+        77,
+        44,
+        64,
+        64
+      ],
+      "fit": "contain",
+      "purpose": "大厅头像·玉绿道童笑脸"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        150,
+        46,
+        154,
+        55
+      ],
+      "purpose": "示例玩家昵称"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        751,
+        43,
+        179,
+        61
+      ],
+      "fit": "nine-slice",
+      "purpose": "铜钱余额底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        774,
+        55,
+        38,
+        37
+      ],
+      "fit": "contain",
+      "purpose": "铜钱图标"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        815,
+        47,
+        93,
+        48
+      ],
+      "purpose": "铜钱动态余额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        941,
+        43,
+        179,
+        61
+      ],
+      "fit": "nine-slice",
+      "purpose": "玉牌余额底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/token.png",
+      "rect": [
+        964,
+        55,
+        38,
+        37
+      ],
+      "fit": "contain",
+      "purpose": "玉牌图标"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        1005,
+        47,
+        93,
+        48
+      ],
+      "purpose": "玉牌动态余额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/mail.png",
+      "rect": [
+        1141,
+        45,
+        48,
+        53
+      ],
+      "fit": "contain",
+      "purpose": "邮件入口"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/settings.png",
+      "rect": [
+        1198,
+        47,
+        47,
+        49
+      ],
+      "fit": "contain",
+      "purpose": "设置入口"
+    },
+    {
+      "rect": [
+        241,
+        696,
+        223,
+        31
+      ],
+      "fit": "solid",
+      "fill": [
+        50,
+        63,
+        46,
+        50
+      ],
+      "radiusPx": 16
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "rect": [
+        97,
+        252,
+        500,
+        484
+      ],
+      "fit": "contain",
+      "purpose": "大厅主角色·玉绿道童"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        268,
+        702,
+        154,
+        63
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "从主角色进入装扮",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        285,
+        705,
+        120,
+        57
+      ],
+      "purpose": "从主角色进入装扮文案"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        550,
+        179,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "经典模式交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/classic.png",
+      "rect": [
+        573,
+        198,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "经典模式功能图标"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        563,
+        296,
+        135,
+        43
+      ],
+      "purpose": "经典模式交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        724,
+        179,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "好友同玩交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/friend-room.png",
+      "rect": [
+        747,
+        198,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "好友同玩功能图标"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        737,
+        296,
+        135,
+        43
+      ],
+      "purpose": "好友同玩交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        898,
+        179,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "排位赛交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank.png",
+      "rect": [
+        920,
+        198,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "排位赛功能图标"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        910,
+        296,
+        135,
+        43
+      ],
+      "purpose": "排位赛交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1071,
+        179,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "赛事交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/tournament.png",
+      "rect": [
+        1094,
+        198,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "赛事功能图标"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        1084,
+        296,
+        135,
+        43
+      ],
+      "purpose": "赛事交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        550,
+        389,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "残局交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "rect": [
+        573,
+        408,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "残局功能图标"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        563,
+        506,
+        135,
+        43
+      ],
+      "purpose": "残局交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        724,
+        389,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "单机练习交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/practice.png",
+      "rect": [
+        747,
+        408,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "单机练习功能图标"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        737,
+        506,
+        135,
+        43
+      ],
+      "purpose": "单机练习交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        898,
+        389,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "商城交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/shop.png",
+      "rect": [
+        920,
+        408,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "商城功能图标"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        910,
+        506,
+        135,
+        43
+      ],
+      "purpose": "商城交互卡文字"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1071,
+        389,
+        161,
+        196
+      ],
+      "fit": "nine-slice",
+      "purpose": "任务活动交互卡皮肤"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/events.png",
+      "rect": [
+        1094,
+        408,
+        115,
+        95
+      ],
+      "fit": "contain",
+      "purpose": "任务活动功能图标"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1084,
+        506,
+        135,
+        43
+      ],
+      "purpose": "任务活动交互卡文字"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        966,
+        641,
+        266,
+        80
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "大厅主要开局按钮",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 58
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        983,
+        644,
+        232,
+        74
+      ],
+      "purpose": "大厅主要开局按钮文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "云游小道",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        150,
+        59,
+        262,
+        87
+      ],
+      "box": [
+        150,
+        46,
+        154,
+        55
+      ],
+      "purpose": "示例玩家昵称"
+    },
+    {
+      "text": "12,800",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        821,
+        59,
+        902,
+        83
+      ],
+      "box": [
+        815,
+        47,
+        93,
+        48
+      ],
+      "purpose": "铜钱动态余额"
+    },
+    {
+      "text": "120",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        1029,
+        61,
+        1074,
+        81
+      ],
+      "box": [
+        1005,
+        47,
+        93,
+        48
+      ],
+      "purpose": "玉牌动态余额"
+    },
+    {
+      "text": "装扮",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        316,
+        719,
+        374,
+        747
+      ],
+      "box": [
+        285,
+        705,
+        120,
+        57
+      ],
+      "purpose": "从主角色进入装扮文案"
+    },
+    {
+      "text": "经典模式",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#fff2d1",
+      "inkRect": [
+        576,
+        304,
+        684,
+        330
+      ],
+      "box": [
+        563,
+        296,
+        135,
+        43
+      ],
+      "purpose": "经典模式交互卡文字"
+    },
+    {
+      "text": "好友同玩",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        750,
+        305,
+        858,
+        330
+      ],
+      "box": [
+        737,
+        296,
+        135,
+        43
+      ],
+      "purpose": "好友同玩交互卡文字"
+    },
+    {
+      "text": "排位赛",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        937,
+        304,
+        1018,
+        331
+      ],
+      "box": [
+        910,
+        296,
+        135,
+        43
+      ],
+      "purpose": "排位赛交互卡文字"
+    },
+    {
+      "text": "赛事",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        1124,
+        304,
+        1178,
+        331
+      ],
+      "box": [
+        1084,
+        296,
+        135,
+        43
+      ],
+      "purpose": "赛事交互卡文字"
+    },
+    {
+      "text": "残局",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        603,
+        515,
+        657,
+        540
+      ],
+      "box": [
+        563,
+        506,
+        135,
+        43
+      ],
+      "purpose": "残局交互卡文字"
+    },
+    {
+      "text": "单机练习",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        750,
+        514,
+        858,
+        540
+      ],
+      "box": [
+        737,
+        506,
+        135,
+        43
+      ],
+      "purpose": "单机练习交互卡文字"
+    },
+    {
+      "text": "商城",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        950,
+        514,
+        1004,
+        541
+      ],
+      "box": [
+        910,
+        506,
+        135,
+        43
+      ],
+      "purpose": "商城交互卡文字"
+    },
+    {
+      "text": "任务活动",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#244438",
+      "inkRect": [
+        1097,
+        514,
+        1205,
+        541
+      ],
+      "box": [
+        1084,
+        506,
+        135,
+        43
+      ],
+      "purpose": "任务活动交互卡文字"
+    },
+    {
+      "text": "快速开始",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        1037,
+        666,
+        1161,
+        696
+      ],
+      "box": [
+        983,
+        644,
+        232,
+        74
+      ],
+      "purpose": "大厅主要开局按钮文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "示例玩家昵称",
+      "rect": [
+        150,
+        59,
+        262,
+        87
+      ]
+    },
+    {
+      "purpose": "铜钱动态余额",
+      "rect": [
+        821,
+        59,
+        902,
+        83
+      ]
+    },
+    {
+      "purpose": "玉牌动态余额",
+      "rect": [
+        1029,
+        61,
+        1074,
+        81
+      ]
+    },
+    {
+      "purpose": "从主角色进入装扮",
+      "rect": [
+        268,
+        702,
+        422,
+        765
+      ]
+    },
+    {
+      "purpose": "从主角色进入装扮文案",
+      "rect": [
+        316,
+        719,
+        374,
+        747
+      ]
+    },
+    {
+      "purpose": "经典模式大厅入口",
+      "rect": [
+        550,
+        179,
+        711,
+        375
+      ]
+    },
+    {
+      "purpose": "经典模式交互卡文字",
+      "rect": [
+        576,
+        304,
+        684,
+        330
+      ]
+    },
+    {
+      "purpose": "好友同玩大厅入口",
+      "rect": [
+        724,
+        179,
+        885,
+        375
+      ]
+    },
+    {
+      "purpose": "好友同玩交互卡文字",
+      "rect": [
+        750,
+        305,
+        858,
+        330
+      ]
+    },
+    {
+      "purpose": "排位赛大厅入口",
+      "rect": [
+        898,
+        179,
+        1059,
+        375
+      ]
+    },
+    {
+      "purpose": "排位赛交互卡文字",
+      "rect": [
+        937,
+        304,
+        1018,
+        331
+      ]
+    },
+    {
+      "purpose": "赛事大厅入口",
+      "rect": [
+        1071,
+        179,
+        1232,
+        375
+      ]
+    },
+    {
+      "purpose": "赛事交互卡文字",
+      "rect": [
+        1124,
+        304,
+        1178,
+        331
+      ]
+    },
+    {
+      "purpose": "残局大厅入口",
+      "rect": [
+        550,
+        389,
+        711,
+        585
+      ]
+    },
+    {
+      "purpose": "残局交互卡文字",
+      "rect": [
+        603,
+        515,
+        657,
+        540
+      ]
+    },
+    {
+      "purpose": "单机练习大厅入口",
+      "rect": [
+        724,
+        389,
+        885,
+        585
+      ]
+    },
+    {
+      "purpose": "单机练习交互卡文字",
+      "rect": [
+        750,
+        514,
+        858,
+        540
+      ]
+    },
+    {
+      "purpose": "商城大厅入口",
+      "rect": [
+        898,
+        389,
+        1059,
+        585
+      ]
+    },
+    {
+      "purpose": "商城交互卡文字",
+      "rect": [
+        950,
+        514,
+        1004,
+        541
+      ]
+    },
+    {
+      "purpose": "任务活动大厅入口",
+      "rect": [
+        1071,
+        389,
+        1232,
+        585
+      ]
+    },
+    {
+      "purpose": "任务活动交互卡文字",
+      "rect": [
+        1097,
+        514,
+        1205,
+        541
+      ]
+    },
+    {
+      "purpose": "大厅主要开局按钮",
+      "rect": [
+        966,
+        641,
+        1232,
+        721
+      ]
+    },
+    {
+      "purpose": "大厅主要开局按钮文案",
+      "rect": [
+        1037,
+        666,
+        1161,
+        696
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节大厅架构与庭院远景"
+      ]
+    },
+    {
+      "file": "assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "sha256": "a02b199821c32f5b3fbdcb1f7fcfdbc3ad6ca3b79fb58bb0e52010ad1dc1ad7c",
+      "nativeSize": [
+        1902,
+        1015
+      ],
+      "provenanceRecord": "assets/brand/daoyou-qing-chupai/logo-v1.derivation.json",
+      "purposes": [
+        "大厅正式品牌与副标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "玩家名片底板",
+        "铜钱余额底板",
+        "玉牌余额底板"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/expressions/smile.png",
+      "sha256": "613d2dbb615ff1ecc5a7cb76725b611e0ad1be0fda3cccf5487c9d8139f949cc",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/daotong/expressions/smile.derivation.json",
+      "purposes": [
+        "大厅头像·玉绿道童笑脸"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "铜钱图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/token.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/token.png",
+      "sha256": "a6a051729fc21d6b42d0b02318226d7f1cf7681909cc2aaf93015c3594061205",
+      "nativeSize": [
+        249,
+        222
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/token.derivation.json",
+      "purposes": [
+        "玉牌图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/mail.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/mail.png",
+      "sha256": "39a2bf8fb84486a1b97f00d79d2cae87c6b1a303bb5da34d82695c0664a6ce00",
+      "nativeSize": [
+        280,
+        230
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/mail.derivation.json",
+      "purposes": [
+        "邮件入口"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/settings.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/settings.png",
+      "sha256": "9da711eb650a151cbb98a7d050b2752d71f5dfcf020e8538381be853d346b767",
+      "nativeSize": [
+        252,
+        257
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/settings.derivation.json",
+      "purposes": [
+        "设置入口"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/master.png",
+      "sha256": "38ba45b8c3dac51539dd72cef264867c2636670341995ab42f71aecdfc42cb7e",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/master.derivation.json",
+      "purposes": [
+        "大厅主角色·玉绿道童"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "从主角色进入装扮"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "经典模式交互卡皮肤"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/classic.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/classic.png",
+      "sha256": "17f4efc319bff8f3aaa77f0e6260f026da16d2ac1a4d072557f369038fcfcee7",
+      "nativeSize": [
+        269,
+        239
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/classic.derivation.json",
+      "purposes": [
+        "经典模式功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "好友同玩交互卡皮肤",
+        "排位赛交互卡皮肤",
+        "赛事交互卡皮肤",
+        "残局交互卡皮肤",
+        "单机练习交互卡皮肤",
+        "商城交互卡皮肤",
+        "任务活动交互卡皮肤"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/friend-room.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/friend-room.png",
+      "sha256": "5d820a937f248e707b73152385d341010b3bbec594ca92cb4fee574073ece2a4",
+      "nativeSize": [
+        270,
+        206
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/friend-room.derivation.json",
+      "purposes": [
+        "好友同玩功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
+      "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92",
+      "nativeSize": [
+        272,
+        251
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank.derivation.json",
+      "purposes": [
+        "排位赛功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/tournament.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/tournament.png",
+      "sha256": "2179eb8a1af548aa187429f8ea06fe96ee7d845b35e670276659d0d496809dd7",
+      "nativeSize": [
+        265,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/tournament.derivation.json",
+      "purposes": [
+        "赛事功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "nativeSize": [
+        247,
+        250
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+      "purposes": [
+        "残局功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/practice.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/practice.png",
+      "sha256": "ed4e39daece78800aa08283844085f1e84a7f363ee31e51cd5c5d8dc06d986e7",
+      "nativeSize": [
+        249,
+        252
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/practice.derivation.json",
+      "purposes": [
+        "单机练习功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/shop.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/shop.png",
+      "sha256": "e8bc6d8445daebdf62956bbad11060f924e2781f45c276373bbaf89c99a6bc52",
+      "nativeSize": [
+        283,
+        276
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/shop.derivation.json",
+      "purposes": [
+        "商城功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/events.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/events.png",
+      "sha256": "700008e3cc21c760cee48080dac1abcae9a5da823aa3ab5c24be1d80fe84b78d",
+      "nativeSize": [
+        275,
+        281
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/events.derivation.json",
+      "purposes": [
+        "任务活动功能图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "大厅主要开局按钮"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

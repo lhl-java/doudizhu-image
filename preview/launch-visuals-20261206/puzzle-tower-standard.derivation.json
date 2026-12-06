@@ -1,0 +1,2174 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/puzzle-tower-standard.webp",
+  "sha256": "d221a75ad690c083f6115c84b4bdf6512988e53ccbef8eec140936fc3259ff8b",
+  "title": "道门残局塔 · 20 关与首通奖励",
+  "case": "puzzle-tower",
+  "section": "progression",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "道门残局塔纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        121,
+        189,
+        170,
+        61
+      ],
+      "purpose": "关卡路线标题"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        706,
+        201,
+        224,
+        42
+      ],
+      "purpose": "已通关数"
+    },
+    {
+      "rect": [
+        115,
+        267,
+        819,
+        81
+      ],
+      "fit": "solid",
+      "fill": [
+        208,
+        202,
+        164,
+        76
+      ],
+      "radiusPx": 12
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        120,
+        280,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        258,
+        259,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第1关item-normal状态"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        262,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第1关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        309,
+        315,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第1关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        393,
+        259,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第2关item-normal状态"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        397,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第2关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        444,
+        315,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第2关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        528,
+        259,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第3关item-normal状态"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        532,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第3关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        580,
+        315,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第3关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        664,
+        259,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第4关item-normal状态"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        668,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第4关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        715,
+        315,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第4关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        799,
+        259,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第5关item-normal状态"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        803,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第5关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        850,
+        315,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第5关已通关"
+    },
+    {
+      "rect": [
+        115,
+        372,
+        819,
+        81
+      ],
+      "fit": "solid",
+      "fill": [
+        208,
+        202,
+        164,
+        76
+      ],
+      "radiusPx": 12
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        120,
+        385,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        258,
+        364,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第6关item-normal状态"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        262,
+        380,
+        116,
+        39
+      ],
+      "purpose": "第6关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        309,
+        420,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第6关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        393,
+        364,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第7关item-normal状态"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        397,
+        380,
+        116,
+        39
+      ],
+      "purpose": "第7关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        444,
+        420,
+        22,
+        21
+      ],
+      "fit": "contain",
+      "purpose": "第7关已通关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        528,
+        364,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第8关item-selected状态"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        532,
+        390,
+        116,
+        39
+      ],
+      "purpose": "第8关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        664,
+        364,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第9关item-locked状态"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        668,
+        398,
+        116,
+        39
+      ],
+      "purpose": "第9关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        799,
+        364,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第10关item-locked状态"
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        803,
+        398,
+        116,
+        39
+      ],
+      "purpose": "第10关编号"
+    },
+    {
+      "rect": [
+        115,
+        477,
+        819,
+        81
+      ],
+      "fit": "solid",
+      "fill": [
+        208,
+        202,
+        164,
+        76
+      ],
+      "radiusPx": 12
+    },
+    {
+      "textIndex": 16,
+      "rect": [
+        120,
+        490,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        258,
+        469,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第11关item-locked状态"
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        262,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第11关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        393,
+        469,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第12关item-locked状态"
+    },
+    {
+      "textIndex": 18,
+      "rect": [
+        397,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第12关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        528,
+        469,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第13关item-locked状态"
+    },
+    {
+      "textIndex": 19,
+      "rect": [
+        532,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第13关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        664,
+        469,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第14关item-locked状态"
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        668,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第14关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        799,
+        469,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第15关item-locked状态"
+    },
+    {
+      "textIndex": 21,
+      "rect": [
+        803,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第15关编号"
+    },
+    {
+      "rect": [
+        115,
+        582,
+        819,
+        81
+      ],
+      "fit": "solid",
+      "fill": [
+        208,
+        202,
+        164,
+        76
+      ],
+      "radiusPx": 12
+    },
+    {
+      "textIndex": 22,
+      "rect": [
+        120,
+        595,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        258,
+        574,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第16关item-locked状态"
+    },
+    {
+      "textIndex": 23,
+      "rect": [
+        262,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第16关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        393,
+        574,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第17关item-locked状态"
+    },
+    {
+      "textIndex": 24,
+      "rect": [
+        397,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第17关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        528,
+        574,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第18关item-locked状态"
+    },
+    {
+      "textIndex": 25,
+      "rect": [
+        532,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第18关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        664,
+        574,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第19关item-locked状态"
+    },
+    {
+      "textIndex": 26,
+      "rect": [
+        668,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第19关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "rect": [
+        799,
+        574,
+        124,
+        92
+      ],
+      "fit": "contain",
+      "purpose": "第20关item-locked状态"
+    },
+    {
+      "textIndex": 27,
+      "rect": [
+        803,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第20关编号"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        958,
+        201,
+        364,
+        467
+      ],
+      "fit": "nine-slice",
+      "purpose": "当前关卡详情与首通奖励"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "rect": [
+        1046,
+        218,
+        188,
+        154
+      ],
+      "fit": "contain",
+      "purpose": "道门残局塔原创图标"
+    },
+    {
+      "textIndex": 28,
+      "rect": [
+        982,
+        369,
+        316,
+        56
+      ],
+      "purpose": "当前关卡名称"
+    },
+    {
+      "textIndex": 29,
+      "rect": [
+        984,
+        417,
+        312,
+        36
+      ],
+      "purpose": "当前关卡难度"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        981,
+        453,
+        318,
+        64
+      ],
+      "fit": "nine-slice",
+      "purpose": "首通奖励底条"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        1009,
+        467,
+        34,
+        34
+      ],
+      "fit": "contain",
+      "purpose": "首通铜钱奖励图标"
+    },
+    {
+      "textIndex": 30,
+      "rect": [
+        1043,
+        456,
+        217,
+        60
+      ],
+      "purpose": "首通奖励"
+    },
+    {
+      "textIndex": 31,
+      "rect": [
+        983,
+        526,
+        314,
+        39
+      ],
+      "purpose": "免费悔牌规则"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        1004,
+        584,
+        272,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "进入当前关卡",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 32,
+      "rect": [
+        1021,
+        587,
+        238,
+        58
+      ],
+      "purpose": "进入当前关卡文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "道门残局塔",
+      "fontRole": "title",
+      "fontPx": 40,
+      "color": "#fff4d6",
+      "inkRect": [
+        620,
+        94,
+        820,
+        132
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回大厅",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        71,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "残局关卡",
+      "fontRole": "title",
+      "fontPx": 35,
+      "color": "#234438",
+      "inkRect": [
+        121,
+        203,
+        261,
+        236
+      ],
+      "box": [
+        121,
+        189,
+        170,
+        61
+      ],
+      "purpose": "关卡路线标题"
+    },
+    {
+      "text": "已通关  7 / 20",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        731,
+        209,
+        904,
+        234
+      ],
+      "box": [
+        706,
+        201,
+        224,
+        42
+      ],
+      "purpose": "已通关数"
+    },
+    {
+      "text": "初窥门径",
+      "fontRole": "title",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        132,
+        296,
+        240,
+        321
+      ],
+      "box": [
+        120,
+        280,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "text": "1",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        311,
+        283,
+        328,
+        305
+      ],
+      "box": [
+        262,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第1关编号"
+    },
+    {
+      "text": "2",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        446,
+        283,
+        463,
+        305
+      ],
+      "box": [
+        397,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第2关编号"
+    },
+    {
+      "text": "3",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        581,
+        283,
+        598,
+        305
+      ],
+      "box": [
+        532,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第3关编号"
+    },
+    {
+      "text": "4",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        717,
+        283,
+        734,
+        305
+      ],
+      "box": [
+        668,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第4关编号"
+    },
+    {
+      "text": "5",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        852,
+        283,
+        869,
+        305
+      ],
+      "box": [
+        803,
+        275,
+        116,
+        39
+      ],
+      "purpose": "第5关编号"
+    },
+    {
+      "text": "精妙破阵",
+      "fontRole": "title",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        132,
+        400,
+        240,
+        427
+      ],
+      "box": [
+        120,
+        385,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "text": "6",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        311,
+        388,
+        328,
+        410
+      ],
+      "box": [
+        262,
+        380,
+        116,
+        39
+      ],
+      "purpose": "第6关编号"
+    },
+    {
+      "text": "7",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        446,
+        388,
+        463,
+        410
+      ],
+      "box": [
+        397,
+        380,
+        116,
+        39
+      ],
+      "purpose": "第7关编号"
+    },
+    {
+      "text": "8",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff4d6",
+      "inkRect": [
+        581,
+        398,
+        598,
+        420
+      ],
+      "box": [
+        532,
+        390,
+        116,
+        39
+      ],
+      "purpose": "第8关编号"
+    },
+    {
+      "text": "9",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        717,
+        406,
+        734,
+        428
+      ],
+      "box": [
+        668,
+        398,
+        116,
+        39
+      ],
+      "purpose": "第9关编号"
+    },
+    {
+      "text": "10",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        844,
+        406,
+        878,
+        428
+      ],
+      "box": [
+        803,
+        398,
+        116,
+        39
+      ],
+      "purpose": "第10关编号"
+    },
+    {
+      "text": "宗师博弈",
+      "fontRole": "title",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        132,
+        505,
+        240,
+        532
+      ],
+      "box": [
+        120,
+        490,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "text": "11",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        303,
+        511,
+        337,
+        533
+      ],
+      "box": [
+        262,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第11关编号"
+    },
+    {
+      "text": "12",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        438,
+        511,
+        472,
+        533
+      ],
+      "box": [
+        397,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第12关编号"
+    },
+    {
+      "text": "13",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        573,
+        511,
+        607,
+        533
+      ],
+      "box": [
+        532,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第13关编号"
+    },
+    {
+      "text": "14",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        709,
+        511,
+        743,
+        533
+      ],
+      "box": [
+        668,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第14关编号"
+    },
+    {
+      "text": "15",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        844,
+        511,
+        878,
+        533
+      ],
+      "box": [
+        803,
+        503,
+        116,
+        39
+      ],
+      "purpose": "第15关编号"
+    },
+    {
+      "text": "仙尊绝杀",
+      "fontRole": "title",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        132,
+        610,
+        240,
+        637
+      ],
+      "box": [
+        120,
+        595,
+        133,
+        58
+      ],
+      "purpose": "关卡阶级"
+    },
+    {
+      "text": "16",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        303,
+        616,
+        337,
+        638
+      ],
+      "box": [
+        262,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第16关编号"
+    },
+    {
+      "text": "17",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        438,
+        616,
+        472,
+        638
+      ],
+      "box": [
+        397,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第17关编号"
+    },
+    {
+      "text": "18",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        573,
+        616,
+        607,
+        638
+      ],
+      "box": [
+        532,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第18关编号"
+    },
+    {
+      "text": "19",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        709,
+        616,
+        743,
+        638
+      ],
+      "box": [
+        668,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第19关编号"
+    },
+    {
+      "text": "20",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        844,
+        616,
+        878,
+        638
+      ],
+      "box": [
+        803,
+        608,
+        116,
+        39
+      ],
+      "purpose": "第20关编号"
+    },
+    {
+      "text": "第8关 · 三带二控尾",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        982,
+        381,
+        1297,
+        413
+      ],
+      "box": [
+        982,
+        369,
+        316,
+        56
+      ],
+      "purpose": "当前关卡名称"
+    },
+    {
+      "text": "精妙破阵",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#4c6758",
+      "inkRect": [
+        1094,
+        423,
+        1186,
+        446
+      ],
+      "box": [
+        984,
+        417,
+        312,
+        36
+      ],
+      "purpose": "当前关卡难度"
+    },
+    {
+      "text": "首通铜钱  1,600",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1065,
+        474,
+        1237,
+        498
+      ],
+      "box": [
+        1043,
+        456,
+        217,
+        60
+      ],
+      "purpose": "首通奖励"
+    },
+    {
+      "text": "免费悔牌，可重复使用",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1020,
+        533,
+        1260,
+        557
+      ],
+      "box": [
+        983,
+        526,
+        314,
+        39
+      ],
+      "purpose": "免费悔牌规则"
+    },
+    {
+      "text": "开始挑战",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        1082,
+        601,
+        1198,
+        630
+      ],
+      "box": [
+        1021,
+        587,
+        238,
+        58
+      ],
+      "purpose": "进入当前关卡文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        620,
+        94,
+        820,
+        132
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        71,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "关卡路线标题",
+      "rect": [
+        121,
+        203,
+        261,
+        236
+      ]
+    },
+    {
+      "purpose": "已通关数",
+      "rect": [
+        731,
+        209,
+        904,
+        234
+      ]
+    },
+    {
+      "purpose": "关卡阶级",
+      "rect": [
+        132,
+        296,
+        240,
+        321
+      ]
+    },
+    {
+      "purpose": "第1关入口",
+      "rect": [
+        258,
+        259,
+        382,
+        351
+      ]
+    },
+    {
+      "purpose": "第1关编号",
+      "rect": [
+        311,
+        283,
+        328,
+        305
+      ]
+    },
+    {
+      "purpose": "第2关入口",
+      "rect": [
+        393,
+        259,
+        517,
+        351
+      ]
+    },
+    {
+      "purpose": "第2关编号",
+      "rect": [
+        446,
+        283,
+        463,
+        305
+      ]
+    },
+    {
+      "purpose": "第3关入口",
+      "rect": [
+        528,
+        259,
+        652,
+        351
+      ]
+    },
+    {
+      "purpose": "第3关编号",
+      "rect": [
+        581,
+        283,
+        598,
+        305
+      ]
+    },
+    {
+      "purpose": "第4关入口",
+      "rect": [
+        664,
+        259,
+        788,
+        351
+      ]
+    },
+    {
+      "purpose": "第4关编号",
+      "rect": [
+        717,
+        283,
+        734,
+        305
+      ]
+    },
+    {
+      "purpose": "第5关入口",
+      "rect": [
+        799,
+        259,
+        923,
+        351
+      ]
+    },
+    {
+      "purpose": "第5关编号",
+      "rect": [
+        852,
+        283,
+        869,
+        305
+      ]
+    },
+    {
+      "purpose": "关卡阶级",
+      "rect": [
+        132,
+        400,
+        240,
+        427
+      ]
+    },
+    {
+      "purpose": "第6关入口",
+      "rect": [
+        258,
+        364,
+        382,
+        456
+      ]
+    },
+    {
+      "purpose": "第6关编号",
+      "rect": [
+        311,
+        388,
+        328,
+        410
+      ]
+    },
+    {
+      "purpose": "第7关入口",
+      "rect": [
+        393,
+        364,
+        517,
+        456
+      ]
+    },
+    {
+      "purpose": "第7关编号",
+      "rect": [
+        446,
+        388,
+        463,
+        410
+      ]
+    },
+    {
+      "purpose": "第8关入口",
+      "rect": [
+        528,
+        364,
+        652,
+        456
+      ]
+    },
+    {
+      "purpose": "第8关编号",
+      "rect": [
+        581,
+        398,
+        598,
+        420
+      ]
+    },
+    {
+      "purpose": "第9关入口",
+      "rect": [
+        664,
+        364,
+        788,
+        456
+      ]
+    },
+    {
+      "purpose": "第9关编号",
+      "rect": [
+        717,
+        406,
+        734,
+        428
+      ]
+    },
+    {
+      "purpose": "第10关入口",
+      "rect": [
+        799,
+        364,
+        923,
+        456
+      ]
+    },
+    {
+      "purpose": "第10关编号",
+      "rect": [
+        844,
+        406,
+        878,
+        428
+      ]
+    },
+    {
+      "purpose": "关卡阶级",
+      "rect": [
+        132,
+        505,
+        240,
+        532
+      ]
+    },
+    {
+      "purpose": "第11关入口",
+      "rect": [
+        258,
+        469,
+        382,
+        561
+      ]
+    },
+    {
+      "purpose": "第11关编号",
+      "rect": [
+        303,
+        511,
+        337,
+        533
+      ]
+    },
+    {
+      "purpose": "第12关入口",
+      "rect": [
+        393,
+        469,
+        517,
+        561
+      ]
+    },
+    {
+      "purpose": "第12关编号",
+      "rect": [
+        438,
+        511,
+        472,
+        533
+      ]
+    },
+    {
+      "purpose": "第13关入口",
+      "rect": [
+        528,
+        469,
+        652,
+        561
+      ]
+    },
+    {
+      "purpose": "第13关编号",
+      "rect": [
+        573,
+        511,
+        607,
+        533
+      ]
+    },
+    {
+      "purpose": "第14关入口",
+      "rect": [
+        664,
+        469,
+        788,
+        561
+      ]
+    },
+    {
+      "purpose": "第14关编号",
+      "rect": [
+        709,
+        511,
+        743,
+        533
+      ]
+    },
+    {
+      "purpose": "第15关入口",
+      "rect": [
+        799,
+        469,
+        923,
+        561
+      ]
+    },
+    {
+      "purpose": "第15关编号",
+      "rect": [
+        844,
+        511,
+        878,
+        533
+      ]
+    },
+    {
+      "purpose": "关卡阶级",
+      "rect": [
+        132,
+        610,
+        240,
+        637
+      ]
+    },
+    {
+      "purpose": "第16关入口",
+      "rect": [
+        258,
+        574,
+        382,
+        666
+      ]
+    },
+    {
+      "purpose": "第16关编号",
+      "rect": [
+        303,
+        616,
+        337,
+        638
+      ]
+    },
+    {
+      "purpose": "第17关入口",
+      "rect": [
+        393,
+        574,
+        517,
+        666
+      ]
+    },
+    {
+      "purpose": "第17关编号",
+      "rect": [
+        438,
+        616,
+        472,
+        638
+      ]
+    },
+    {
+      "purpose": "第18关入口",
+      "rect": [
+        528,
+        574,
+        652,
+        666
+      ]
+    },
+    {
+      "purpose": "第18关编号",
+      "rect": [
+        573,
+        616,
+        607,
+        638
+      ]
+    },
+    {
+      "purpose": "第19关入口",
+      "rect": [
+        664,
+        574,
+        788,
+        666
+      ]
+    },
+    {
+      "purpose": "第19关编号",
+      "rect": [
+        709,
+        616,
+        743,
+        638
+      ]
+    },
+    {
+      "purpose": "第20关入口",
+      "rect": [
+        799,
+        574,
+        923,
+        666
+      ]
+    },
+    {
+      "purpose": "第20关编号",
+      "rect": [
+        844,
+        616,
+        878,
+        638
+      ]
+    },
+    {
+      "purpose": "当前关卡名称",
+      "rect": [
+        982,
+        381,
+        1297,
+        413
+      ]
+    },
+    {
+      "purpose": "当前关卡难度",
+      "rect": [
+        1094,
+        423,
+        1186,
+        446
+      ]
+    },
+    {
+      "purpose": "首通奖励",
+      "rect": [
+        1065,
+        474,
+        1237,
+        498
+      ]
+    },
+    {
+      "purpose": "免费悔牌规则",
+      "rect": [
+        1020,
+        533,
+        1260,
+        557
+      ]
+    },
+    {
+      "purpose": "进入当前关卡",
+      "rect": [
+        1004,
+        584,
+        1276,
+        648
+      ]
+    },
+    {
+      "purpose": "进入当前关卡文案",
+      "rect": [
+        1082,
+        601,
+        1198,
+        630
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "道门残局塔纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "第1关item-normal状态",
+        "第2关item-normal状态",
+        "第3关item-normal状态",
+        "第4关item-normal状态",
+        "第5关item-normal状态",
+        "第6关item-normal状态",
+        "第7关item-normal状态",
+        "当前关卡详情与首通奖励"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/check.png",
+      "sha256": "d1ea9bdc52505ee476e896034e94a79e892da8e23a36169684a1e99f5718e33f",
+      "nativeSize": [
+        266,
+        217
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/check.derivation.json",
+      "purposes": [
+        "第1关已通关",
+        "第2关已通关",
+        "第3关已通关",
+        "第4关已通关",
+        "第5关已通关",
+        "第6关已通关",
+        "第7关已通关"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "第8关item-selected状态"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-locked.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-locked.png",
+      "sha256": "1e1061a45bd51ecbd412d8afb1e691b44ec89a221c4ebcca0574da8612036ed9",
+      "nativeSize": [
+        366,
+        362
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-locked.derivation.json",
+      "purposes": [
+        "第9关item-locked状态",
+        "第10关item-locked状态",
+        "第11关item-locked状态",
+        "第12关item-locked状态",
+        "第13关item-locked状态",
+        "第14关item-locked状态",
+        "第15关item-locked状态",
+        "第16关item-locked状态",
+        "第17关item-locked状态",
+        "第18关item-locked状态",
+        "第19关item-locked状态",
+        "第20关item-locked状态"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.png",
+      "sha256": "9546083d99eab7824350121eb929967c6e82b087f40e0ed7a6c03f8e3cd83b2a",
+      "nativeSize": [
+        247,
+        250
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v2.derivation.json",
+      "purposes": [
+        "道门残局塔原创图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "首通奖励底条"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "首通铜钱奖励图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "进入当前关卡"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

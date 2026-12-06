@@ -1,0 +1,1710 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/cup-elimination-standard.webp",
+  "sha256": "176b7f4e3dd16f2c477878f609d2f2eafd77c7c2b9dec8279a4c13dd6d9972e7",
+  "title": "定局杯赛 · 初赛淘汰线",
+  "case": "cup-elimination",
+  "section": "progression",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "定局杯赛 · 初赛纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        127,
+        186,
+        807,
+        55
+      ],
+      "purpose": "初赛打立出局赛制"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        158,
+        246,
+        116,
+        37
+      ],
+      "purpose": "名次列标题"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        274,
+        246,
+        281,
+        37
+      ],
+      "purpose": "道友列标题"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        564,
+        246,
+        190,
+        37
+      ],
+      "purpose": "积分列标题"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        754,
+        246,
+        132,
+        37
+      ],
+      "purpose": "状态列标题"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        117,
+        289,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第1名积分状态"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        158,
+        291,
+        116,
+        44
+      ],
+      "purpose": "青篱·01"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        274,
+        291,
+        281,
+        44
+      ],
+      "purpose": "青篱·青篱"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        564,
+        291,
+        190,
+        44
+      ],
+      "purpose": "青篱·960"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        754,
+        291,
+        132,
+        44
+      ],
+      "purpose": "青篱·晋级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        117,
+        345,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第2名积分状态"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        158,
+        347,
+        116,
+        44
+      ],
+      "purpose": "竹露·02"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        274,
+        347,
+        281,
+        44
+      ],
+      "purpose": "竹露·竹露"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        564,
+        347,
+        190,
+        44
+      ],
+      "purpose": "竹露·895"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        754,
+        347,
+        132,
+        44
+      ],
+      "purpose": "竹露·晋级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "rect": [
+        117,
+        401,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第3名积分状态"
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        158,
+        403,
+        116,
+        44
+      ],
+      "purpose": "砚山·03"
+    },
+    {
+      "textIndex": 16,
+      "rect": [
+        274,
+        403,
+        281,
+        44
+      ],
+      "purpose": "砚山·砚山"
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        564,
+        403,
+        190,
+        44
+      ],
+      "purpose": "砚山·840"
+    },
+    {
+      "textIndex": 18,
+      "rect": [
+        754,
+        403,
+        132,
+        44
+      ],
+      "purpose": "砚山·晋级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        117,
+        473,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第4名积分状态"
+    },
+    {
+      "textIndex": 19,
+      "rect": [
+        158,
+        475,
+        116,
+        44
+      ],
+      "purpose": "空岩·04"
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        274,
+        475,
+        281,
+        44
+      ],
+      "purpose": "空岩·空岩"
+    },
+    {
+      "textIndex": 21,
+      "rect": [
+        564,
+        475,
+        190,
+        44
+      ],
+      "purpose": "空岩·790"
+    },
+    {
+      "textIndex": 22,
+      "rect": [
+        754,
+        475,
+        132,
+        44
+      ],
+      "purpose": "空岩·淘汰"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        117,
+        529,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第5名积分状态"
+    },
+    {
+      "textIndex": 23,
+      "rect": [
+        158,
+        531,
+        116,
+        44
+      ],
+      "purpose": "凌霄·05"
+    },
+    {
+      "textIndex": 24,
+      "rect": [
+        274,
+        531,
+        281,
+        44
+      ],
+      "purpose": "凌霄·凌霄"
+    },
+    {
+      "textIndex": 25,
+      "rect": [
+        564,
+        531,
+        190,
+        44
+      ],
+      "purpose": "凌霄·740"
+    },
+    {
+      "textIndex": 26,
+      "rect": [
+        754,
+        531,
+        132,
+        44
+      ],
+      "purpose": "凌霄·淘汰"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        117,
+        585,
+        827,
+        50
+      ],
+      "fit": "nine-slice",
+      "purpose": "第6名积分状态"
+    },
+    {
+      "textIndex": 27,
+      "rect": [
+        158,
+        587,
+        116,
+        44
+      ],
+      "purpose": "丹雀·06"
+    },
+    {
+      "textIndex": 28,
+      "rect": [
+        274,
+        587,
+        281,
+        44
+      ],
+      "purpose": "丹雀·丹雀"
+    },
+    {
+      "textIndex": 29,
+      "rect": [
+        564,
+        587,
+        190,
+        44
+      ],
+      "purpose": "丹雀·630"
+    },
+    {
+      "textIndex": 30,
+      "rect": [
+        754,
+        587,
+        132,
+        44
+      ],
+      "purpose": "丹雀·淘汰"
+    },
+    {
+      "rect": [
+        143,
+        462,
+        775,
+        3
+      ],
+      "fit": "solid",
+      "fill": [
+        149,
+        58,
+        37,
+        198
+      ],
+      "radiusPx": 1
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        968,
+        207,
+        354,
+        457
+      ],
+      "fit": "nine-slice",
+      "purpose": "淘汰线和杯赛资格"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "rect": [
+        1036,
+        221,
+        218,
+        180
+      ],
+      "fit": "contain",
+      "purpose": "定局杯赛节庆奖杯原画"
+    },
+    {
+      "textIndex": 31,
+      "rect": [
+        984,
+        398,
+        322,
+        49
+      ],
+      "purpose": "动态淘汰线标签"
+    },
+    {
+      "textIndex": 32,
+      "rect": [
+        984,
+        451,
+        322,
+        57
+      ],
+      "purpose": "样例动态淘汰线数值"
+    },
+    {
+      "textIndex": 33,
+      "rect": [
+        986,
+        512,
+        318,
+        39
+      ],
+      "purpose": "动态淘汰规则说明"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        1006,
+        582,
+        278,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "初赛晋级后进入决赛",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 45
+    },
+    {
+      "textIndex": 34,
+      "rect": [
+        1023,
+        585,
+        244,
+        56
+      ],
+      "purpose": "初赛晋级后进入决赛文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "定局杯赛 · 初赛",
+      "fontRole": "title",
+      "fontPx": 36,
+      "color": "#fff4d6",
+      "inkRect": [
+        576,
+        96,
+        864,
+        130
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回赛事",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        71,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "打立出局",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#234438",
+      "inkRect": [
+        127,
+        195,
+        283,
+        231
+      ],
+      "box": [
+        127,
+        186,
+        807,
+        55
+      ],
+      "purpose": "初赛打立出局赛制"
+    },
+    {
+      "text": "名次",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        192,
+        253,
+        240,
+        276
+      ],
+      "box": [
+        158,
+        246,
+        116,
+        37
+      ],
+      "purpose": "名次列标题"
+    },
+    {
+      "text": "道友",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        390,
+        253,
+        438,
+        276
+      ],
+      "box": [
+        274,
+        246,
+        281,
+        37
+      ],
+      "purpose": "道友列标题"
+    },
+    {
+      "text": "积分",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        635,
+        253,
+        683,
+        275
+      ],
+      "box": [
+        564,
+        246,
+        190,
+        37
+      ],
+      "purpose": "积分列标题"
+    },
+    {
+      "text": "状态",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        796,
+        253,
+        844,
+        276
+      ],
+      "box": [
+        754,
+        246,
+        132,
+        37
+      ],
+      "purpose": "状态列标题"
+    },
+    {
+      "text": "01",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        303,
+        231,
+        322
+      ],
+      "box": [
+        158,
+        291,
+        116,
+        44
+      ],
+      "purpose": "青篱·01"
+    },
+    {
+      "text": "青篱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        301,
+        439,
+        325
+      ],
+      "box": [
+        274,
+        291,
+        281,
+        44
+      ],
+      "purpose": "青篱·青篱"
+    },
+    {
+      "text": "960",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        303,
+        681,
+        322
+      ],
+      "box": [
+        564,
+        291,
+        190,
+        44
+      ],
+      "purpose": "青篱·960"
+    },
+    {
+      "text": "晋级",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        795,
+        301,
+        845,
+        325
+      ],
+      "box": [
+        754,
+        291,
+        132,
+        44
+      ],
+      "purpose": "青篱·晋级"
+    },
+    {
+      "text": "02",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        359,
+        231,
+        378
+      ],
+      "box": [
+        158,
+        347,
+        116,
+        44
+      ],
+      "purpose": "竹露·02"
+    },
+    {
+      "text": "竹露",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        357,
+        439,
+        381
+      ],
+      "box": [
+        274,
+        347,
+        281,
+        44
+      ],
+      "purpose": "竹露·竹露"
+    },
+    {
+      "text": "895",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        359,
+        681,
+        378
+      ],
+      "box": [
+        564,
+        347,
+        190,
+        44
+      ],
+      "purpose": "竹露·895"
+    },
+    {
+      "text": "晋级",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        795,
+        357,
+        845,
+        381
+      ],
+      "box": [
+        754,
+        347,
+        132,
+        44
+      ],
+      "purpose": "竹露·晋级"
+    },
+    {
+      "text": "03",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        415,
+        231,
+        434
+      ],
+      "box": [
+        158,
+        403,
+        116,
+        44
+      ],
+      "purpose": "砚山·03"
+    },
+    {
+      "text": "砚山",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        413,
+        439,
+        437
+      ],
+      "box": [
+        274,
+        403,
+        281,
+        44
+      ],
+      "purpose": "砚山·砚山"
+    },
+    {
+      "text": "840",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        415,
+        681,
+        434
+      ],
+      "box": [
+        564,
+        403,
+        190,
+        44
+      ],
+      "purpose": "砚山·840"
+    },
+    {
+      "text": "晋级",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        795,
+        413,
+        845,
+        437
+      ],
+      "box": [
+        754,
+        403,
+        132,
+        44
+      ],
+      "purpose": "砚山·晋级"
+    },
+    {
+      "text": "04",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        487,
+        231,
+        506
+      ],
+      "box": [
+        158,
+        475,
+        116,
+        44
+      ],
+      "purpose": "空岩·04"
+    },
+    {
+      "text": "空岩",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        485,
+        439,
+        509
+      ],
+      "box": [
+        274,
+        475,
+        281,
+        44
+      ],
+      "purpose": "空岩·空岩"
+    },
+    {
+      "text": "790",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        487,
+        681,
+        506
+      ],
+      "box": [
+        564,
+        475,
+        190,
+        44
+      ],
+      "purpose": "空岩·790"
+    },
+    {
+      "text": "淘汰",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#963c2b",
+      "inkRect": [
+        795,
+        484,
+        845,
+        509
+      ],
+      "box": [
+        754,
+        475,
+        132,
+        44
+      ],
+      "purpose": "空岩·淘汰"
+    },
+    {
+      "text": "05",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        543,
+        231,
+        562
+      ],
+      "box": [
+        158,
+        531,
+        116,
+        44
+      ],
+      "purpose": "凌霄·05"
+    },
+    {
+      "text": "凌霄",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        541,
+        439,
+        565
+      ],
+      "box": [
+        274,
+        531,
+        281,
+        44
+      ],
+      "purpose": "凌霄·凌霄"
+    },
+    {
+      "text": "740",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        543,
+        681,
+        562
+      ],
+      "box": [
+        564,
+        531,
+        190,
+        44
+      ],
+      "purpose": "凌霄·740"
+    },
+    {
+      "text": "淘汰",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#963c2b",
+      "inkRect": [
+        795,
+        540,
+        845,
+        565
+      ],
+      "box": [
+        754,
+        531,
+        132,
+        44
+      ],
+      "purpose": "凌霄·淘汰"
+    },
+    {
+      "text": "06",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        201,
+        599,
+        231,
+        618
+      ],
+      "box": [
+        158,
+        587,
+        116,
+        44
+      ],
+      "purpose": "丹雀·06"
+    },
+    {
+      "text": "丹雀",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        389,
+        597,
+        439,
+        621
+      ],
+      "box": [
+        274,
+        587,
+        281,
+        44
+      ],
+      "purpose": "丹雀·丹雀"
+    },
+    {
+      "text": "630",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#235548",
+      "inkRect": [
+        636,
+        599,
+        681,
+        618
+      ],
+      "box": [
+        564,
+        587,
+        190,
+        44
+      ],
+      "purpose": "丹雀·630"
+    },
+    {
+      "text": "淘汰",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#963c2b",
+      "inkRect": [
+        795,
+        596,
+        845,
+        621
+      ],
+      "box": [
+        754,
+        587,
+        132,
+        44
+      ],
+      "purpose": "丹雀·淘汰"
+    },
+    {
+      "text": "本轮淘汰线",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#963c2b",
+      "inkRect": [
+        1062,
+        407,
+        1227,
+        438
+      ],
+      "box": [
+        984,
+        398,
+        322,
+        49
+      ],
+      "purpose": "动态淘汰线标签"
+    },
+    {
+      "text": "800 分",
+      "fontRole": "body",
+      "fontPx": 43,
+      "color": "#963c2b",
+      "inkRect": [
+        1079,
+        458,
+        1210,
+        500
+      ],
+      "box": [
+        984,
+        451,
+        322,
+        57
+      ],
+      "purpose": "样例动态淘汰线数值"
+    },
+    {
+      "text": "底分递增，淘汰线随轮次变化",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1002,
+        521,
+        1288,
+        542
+      ],
+      "box": [
+        986,
+        512,
+        318,
+        39
+      ],
+      "purpose": "动态淘汰规则说明"
+    },
+    {
+      "text": "进入三强决赛",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        1058,
+        599,
+        1232,
+        627
+      ],
+      "box": [
+        1023,
+        585,
+        244,
+        56
+      ],
+      "purpose": "初赛晋级后进入决赛文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        576,
+        96,
+        864,
+        130
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        71,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "初赛打立出局赛制",
+      "rect": [
+        127,
+        195,
+        283,
+        231
+      ]
+    },
+    {
+      "purpose": "名次列标题",
+      "rect": [
+        192,
+        253,
+        240,
+        276
+      ]
+    },
+    {
+      "purpose": "道友列标题",
+      "rect": [
+        390,
+        253,
+        438,
+        276
+      ]
+    },
+    {
+      "purpose": "积分列标题",
+      "rect": [
+        635,
+        253,
+        683,
+        275
+      ]
+    },
+    {
+      "purpose": "状态列标题",
+      "rect": [
+        796,
+        253,
+        844,
+        276
+      ]
+    },
+    {
+      "purpose": "青篱·01",
+      "rect": [
+        201,
+        303,
+        231,
+        322
+      ]
+    },
+    {
+      "purpose": "青篱·青篱",
+      "rect": [
+        389,
+        301,
+        439,
+        325
+      ]
+    },
+    {
+      "purpose": "青篱·960",
+      "rect": [
+        636,
+        303,
+        681,
+        322
+      ]
+    },
+    {
+      "purpose": "青篱·晋级",
+      "rect": [
+        795,
+        301,
+        845,
+        325
+      ]
+    },
+    {
+      "purpose": "竹露·02",
+      "rect": [
+        201,
+        359,
+        231,
+        378
+      ]
+    },
+    {
+      "purpose": "竹露·竹露",
+      "rect": [
+        389,
+        357,
+        439,
+        381
+      ]
+    },
+    {
+      "purpose": "竹露·895",
+      "rect": [
+        636,
+        359,
+        681,
+        378
+      ]
+    },
+    {
+      "purpose": "竹露·晋级",
+      "rect": [
+        795,
+        357,
+        845,
+        381
+      ]
+    },
+    {
+      "purpose": "砚山·03",
+      "rect": [
+        201,
+        415,
+        231,
+        434
+      ]
+    },
+    {
+      "purpose": "砚山·砚山",
+      "rect": [
+        389,
+        413,
+        439,
+        437
+      ]
+    },
+    {
+      "purpose": "砚山·840",
+      "rect": [
+        636,
+        415,
+        681,
+        434
+      ]
+    },
+    {
+      "purpose": "砚山·晋级",
+      "rect": [
+        795,
+        413,
+        845,
+        437
+      ]
+    },
+    {
+      "purpose": "空岩·04",
+      "rect": [
+        201,
+        487,
+        231,
+        506
+      ]
+    },
+    {
+      "purpose": "空岩·空岩",
+      "rect": [
+        389,
+        485,
+        439,
+        509
+      ]
+    },
+    {
+      "purpose": "空岩·790",
+      "rect": [
+        636,
+        487,
+        681,
+        506
+      ]
+    },
+    {
+      "purpose": "空岩·淘汰",
+      "rect": [
+        795,
+        484,
+        845,
+        509
+      ]
+    },
+    {
+      "purpose": "凌霄·05",
+      "rect": [
+        201,
+        543,
+        231,
+        562
+      ]
+    },
+    {
+      "purpose": "凌霄·凌霄",
+      "rect": [
+        389,
+        541,
+        439,
+        565
+      ]
+    },
+    {
+      "purpose": "凌霄·740",
+      "rect": [
+        636,
+        543,
+        681,
+        562
+      ]
+    },
+    {
+      "purpose": "凌霄·淘汰",
+      "rect": [
+        795,
+        540,
+        845,
+        565
+      ]
+    },
+    {
+      "purpose": "丹雀·06",
+      "rect": [
+        201,
+        599,
+        231,
+        618
+      ]
+    },
+    {
+      "purpose": "丹雀·丹雀",
+      "rect": [
+        389,
+        597,
+        439,
+        621
+      ]
+    },
+    {
+      "purpose": "丹雀·630",
+      "rect": [
+        636,
+        599,
+        681,
+        618
+      ]
+    },
+    {
+      "purpose": "丹雀·淘汰",
+      "rect": [
+        795,
+        596,
+        845,
+        621
+      ]
+    },
+    {
+      "purpose": "动态淘汰线标签",
+      "rect": [
+        1062,
+        407,
+        1227,
+        438
+      ]
+    },
+    {
+      "purpose": "样例动态淘汰线数值",
+      "rect": [
+        1079,
+        458,
+        1210,
+        500
+      ]
+    },
+    {
+      "purpose": "动态淘汰规则说明",
+      "rect": [
+        1002,
+        521,
+        1288,
+        542
+      ]
+    },
+    {
+      "purpose": "初赛晋级后进入决赛",
+      "rect": [
+        1006,
+        582,
+        1284,
+        644
+      ]
+    },
+    {
+      "purpose": "初赛晋级后进入决赛文案",
+      "rect": [
+        1058,
+        599,
+        1232,
+        627
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "定局杯赛 · 初赛纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "第1名积分状态",
+        "第2名积分状态",
+        "第4名积分状态",
+        "第5名积分状态",
+        "第6名积分状态"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-selected.png",
+      "sha256": "104310e2e9a32a013f3f99aab5ef12554213fd2e71242a784d49aec5df952c96",
+      "nativeSize": [
+        655,
+        113
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-selected.derivation.json",
+      "purposes": [
+        "第3名积分状态"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "淘汰线和杯赛资格"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "nativeSize": [
+        244,
+        250
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+      "purposes": [
+        "定局杯赛节庆奖杯原画"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "初赛晋级后进入决赛"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

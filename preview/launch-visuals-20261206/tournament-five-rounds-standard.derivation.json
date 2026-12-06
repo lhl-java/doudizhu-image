@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/tournament-five-rounds-standard.webp",
+  "sha256": "db88f4f4177a3a11097f4d0355b4b5dc520cd694476f3195c737d24a9f6c54a1",
+  "title": "五关翻倍闯关赛 · 晋级与领奖",
+  "case": "tournament-five-rounds",
+  "section": "progression",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "五关翻倍闯关赛纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        127,
+        195,
+        1186,
+        71
+      ],
+      "purpose": "第三关获胜与晋级状态"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        127,
+        267,
+        1186,
+        43
+      ],
+      "purpose": "当前倍率与下一关"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        132,
+        325,
+        223,
+        175
+      ],
+      "fit": "nine-slice",
+      "purpose": "第1关倍率与状态底板"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        137,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        137,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        137,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        369,
+        325,
+        223,
+        175
+      ],
+      "fit": "nine-slice",
+      "purpose": "第2关倍率与状态底板"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        374,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        374,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        374,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        606,
+        325,
+        223,
+        175
+      ],
+      "fit": "nine-slice",
+      "purpose": "第3关倍率与状态底板"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        611,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        611,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        611,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        844,
+        325,
+        223,
+        175
+      ],
+      "fit": "nine-slice",
+      "purpose": "第4关倍率与状态底板"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        849,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        849,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        849,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        1081,
+        325,
+        223,
+        175
+      ],
+      "fit": "nine-slice",
+      "purpose": "第5关倍率与状态底板"
+    },
+    {
+      "textIndex": 16,
+      "rect": [
+        1086,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        1086,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "textIndex": 18,
+      "rect": [
+        1086,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "rect": [
+        132,
+        515,
+        1176,
+        66
+      ],
+      "fit": "nine-slice",
+      "purpose": "晋级奖励翻倍说明"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "rect": [
+        185,
+        530,
+        42,
+        39
+      ],
+      "fit": "contain",
+      "purpose": "奖券翻倍奖励图标"
+    },
+    {
+      "textIndex": 19,
+      "rect": [
+        247,
+        518,
+        936,
+        57
+      ],
+      "purpose": "可累计或带走的赛事奖励"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        424,
+        617,
+        272,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "保留本轮收益",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        441,
+        620,
+        238,
+        61
+      ],
+      "purpose": "保留本轮收益文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        744,
+        617,
+        272,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "进入第四关",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 49
+    },
+    {
+      "textIndex": 21,
+      "rect": [
+        761,
+        620,
+        238,
+        61
+      ],
+      "purpose": "进入第四关文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "五关翻倍闯关赛",
+      "fontRole": "title",
+      "fontPx": 40,
+      "color": "#fff4d6",
+      "inkRect": [
+        580,
+        94,
+        860,
+        132
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回赛事",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        71,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "第 3 关晋级成功",
+      "fontRole": "title",
+      "fontPx": 50,
+      "color": "#235548",
+      "inkRect": [
+        532,
+        207,
+        907,
+        254
+      ],
+      "box": [
+        127,
+        195,
+        1186,
+        71
+      ],
+      "purpose": "第三关获胜与晋级状态"
+    },
+    {
+      "text": "当前 4 倍，续战进入第 4 关",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        553,
+        274,
+        887,
+        303
+      ],
+      "box": [
+        127,
+        267,
+        1186,
+        43
+      ],
+      "purpose": "当前倍率与下一关"
+    },
+    {
+      "text": "第 1 关",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#235548",
+      "inkRect": [
+        205,
+        362,
+        281,
+        385
+      ],
+      "box": [
+        137,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "text": "1 倍",
+      "fontRole": "body",
+      "fontPx": 39,
+      "color": "#235548",
+      "inkRect": [
+        206,
+        400,
+        280,
+        438
+      ],
+      "box": [
+        137,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "text": "已通过",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#235548",
+      "inkRect": [
+        209,
+        453,
+        278,
+        475
+      ],
+      "box": [
+        137,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "text": "第 2 关",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#235548",
+      "inkRect": [
+        442,
+        362,
+        518,
+        385
+      ],
+      "box": [
+        374,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "text": "2 倍",
+      "fontRole": "body",
+      "fontPx": 39,
+      "color": "#235548",
+      "inkRect": [
+        443,
+        400,
+        517,
+        438
+      ],
+      "box": [
+        374,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "text": "已通过",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#235548",
+      "inkRect": [
+        446,
+        453,
+        515,
+        475
+      ],
+      "box": [
+        374,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "text": "第 3 关",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#235548",
+      "inkRect": [
+        679,
+        362,
+        755,
+        385
+      ],
+      "box": [
+        611,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "text": "4 倍",
+      "fontRole": "body",
+      "fontPx": 39,
+      "color": "#235548",
+      "inkRect": [
+        680,
+        400,
+        754,
+        438
+      ],
+      "box": [
+        611,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "text": "已通过",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#235548",
+      "inkRect": [
+        683,
+        453,
+        752,
+        475
+      ],
+      "box": [
+        611,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "text": "第 4 关",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#fff4d6",
+      "inkRect": [
+        917,
+        362,
+        993,
+        385
+      ],
+      "box": [
+        849,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "text": "8 倍",
+      "fontRole": "body",
+      "fontPx": 39,
+      "color": "#fff4d6",
+      "inkRect": [
+        918,
+        400,
+        992,
+        438
+      ],
+      "box": [
+        849,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "text": "下一关",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#fff4d6",
+      "inkRect": [
+        921,
+        453,
+        990,
+        475
+      ],
+      "box": [
+        849,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "text": "第 5 关",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#235548",
+      "inkRect": [
+        1154,
+        362,
+        1230,
+        385
+      ],
+      "box": [
+        1086,
+        355,
+        213,
+        38
+      ],
+      "purpose": "倍率关口"
+    },
+    {
+      "text": "16 倍",
+      "fontRole": "body",
+      "fontPx": 39,
+      "color": "#235548",
+      "inkRect": [
+        1144,
+        400,
+        1241,
+        438
+      ],
+      "box": [
+        1086,
+        394,
+        213,
+        51
+      ],
+      "purpose": "对应关卡倍数"
+    },
+    {
+      "text": "待解锁",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#235548",
+      "inkRect": [
+        1158,
+        453,
+        1227,
+        475
+      ],
+      "box": [
+        1086,
+        448,
+        213,
+        33
+      ],
+      "purpose": "关卡完成或开放状态"
+    },
+    {
+      "text": "底分、铜钱、仙门奖券与大师分随晋级翻倍",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        458,
+        533,
+        971,
+        560
+      ],
+      "box": [
+        247,
+        518,
+        936,
+        57
+      ],
+      "purpose": "可累计或带走的赛事奖励"
+    },
+    {
+      "text": "落袋领奖",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#284239",
+      "inkRect": [
+        498,
+        635,
+        622,
+        665
+      ],
+      "box": [
+        441,
+        620,
+        238,
+        61
+      ],
+      "purpose": "保留本轮收益文案"
+    },
+    {
+      "text": "晋级续战",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        818,
+        635,
+        942,
+        665
+      ],
+      "box": [
+        761,
+        620,
+        238,
+        61
+      ],
+      "purpose": "进入第四关文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        580,
+        94,
+        860,
+        132
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        71,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "第三关获胜与晋级状态",
+      "rect": [
+        532,
+        207,
+        907,
+        254
+      ]
+    },
+    {
+      "purpose": "当前倍率与下一关",
+      "rect": [
+        553,
+        274,
+        887,
+        303
+      ]
+    },
+    {
+      "purpose": "倍率关口",
+      "rect": [
+        205,
+        362,
+        281,
+        385
+      ]
+    },
+    {
+      "purpose": "对应关卡倍数",
+      "rect": [
+        206,
+        400,
+        280,
+        438
+      ]
+    },
+    {
+      "purpose": "关卡完成或开放状态",
+      "rect": [
+        209,
+        453,
+        278,
+        475
+      ]
+    },
+    {
+      "purpose": "倍率关口",
+      "rect": [
+        442,
+        362,
+        518,
+        385
+      ]
+    },
+    {
+      "purpose": "对应关卡倍数",
+      "rect": [
+        443,
+        400,
+        517,
+        438
+      ]
+    },
+    {
+      "purpose": "关卡完成或开放状态",
+      "rect": [
+        446,
+        453,
+        515,
+        475
+      ]
+    },
+    {
+      "purpose": "倍率关口",
+      "rect": [
+        679,
+        362,
+        755,
+        385
+      ]
+    },
+    {
+      "purpose": "对应关卡倍数",
+      "rect": [
+        680,
+        400,
+        754,
+        438
+      ]
+    },
+    {
+      "purpose": "关卡完成或开放状态",
+      "rect": [
+        683,
+        453,
+        752,
+        475
+      ]
+    },
+    {
+      "purpose": "倍率关口",
+      "rect": [
+        917,
+        362,
+        993,
+        385
+      ]
+    },
+    {
+      "purpose": "对应关卡倍数",
+      "rect": [
+        918,
+        400,
+        992,
+        438
+      ]
+    },
+    {
+      "purpose": "关卡完成或开放状态",
+      "rect": [
+        921,
+        453,
+        990,
+        475
+      ]
+    },
+    {
+      "purpose": "倍率关口",
+      "rect": [
+        1154,
+        362,
+        1230,
+        385
+      ]
+    },
+    {
+      "purpose": "对应关卡倍数",
+      "rect": [
+        1144,
+        400,
+        1241,
+        438
+      ]
+    },
+    {
+      "purpose": "关卡完成或开放状态",
+      "rect": [
+        1158,
+        453,
+        1227,
+        475
+      ]
+    },
+    {
+      "purpose": "可累计或带走的赛事奖励",
+      "rect": [
+        458,
+        533,
+        971,
+        560
+      ]
+    },
+    {
+      "purpose": "保留本轮收益",
+      "rect": [
+        424,
+        617,
+        696,
+        684
+      ]
+    },
+    {
+      "purpose": "保留本轮收益文案",
+      "rect": [
+        498,
+        635,
+        622,
+        665
+      ]
+    },
+    {
+      "purpose": "进入第四关",
+      "rect": [
+        744,
+        617,
+        1016,
+        684
+      ]
+    },
+    {
+      "purpose": "进入第四关文案",
+      "rect": [
+        818,
+        635,
+        942,
+        665
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "五关翻倍闯关赛纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页",
+        "保留本轮收益"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "第1关倍率与状态底板",
+        "第2关倍率与状态底板",
+        "第3关倍率与状态底板",
+        "第5关倍率与状态底板"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "第4关倍率与状态底板"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-selected.png",
+      "sha256": "104310e2e9a32a013f3f99aab5ef12554213fd2e71242a784d49aec5df952c96",
+      "nativeSize": [
+        655,
+        113
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-selected.derivation.json",
+      "purposes": [
+        "晋级奖励翻倍说明"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "nativeSize": [
+        236,
+        230
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "purposes": [
+        "奖券翻倍奖励图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "进入第四关"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

@@ -2,9 +2,11 @@
 
 游戏名定为 **《道友请出牌》**，玩法副标 **“斗地主”**，宣传语 **“三位道友，一桌好牌。”**。品牌唯一配置见 [config/brand.json](config/brand.json)。
 
-## 全套美术发布候选
+## 上线美术成图与资源包
 
-资源包包含 288 张索引 PNG、236 个原尺寸图集切片、60 套界面和 223 项状态。扩展玩法选用统一的出图版本和独立文字层，另有飞行元宝和剩牌警钟的实际动效样例。请从整套入口开始审核画面与动作。[整套美术审核](preview/release-art-20261206/index.html) · [导入与装载说明](assets/game/README.md) · [离线验收](docs/ART_RELEASE_VALIDATION_20261206.json)
+从启动、大厅、角色换装、多人牌桌，到赛事晋级、残局塔、春节活动与胜负结算，请直接审核 16:9、16:10 与超宽版画面。每张成图附真实来源、图层坐标和独立文字位置。[上线美术成图](preview/launch-visuals-20261206/index.html) · [成图核对](docs/ART_VISUAL_COMPLETION_20261206.json)
+
+全套资源包含 288 张索引 PNG、236 个原尺寸图集切片、60 套界面与 223 项状态，并附角色换装、飞行元宝和报单报双动效。[全套资源与动作](preview/release-art-20261206/index.html) · [装载说明](assets/game/README.md) · [资源完整性验证](docs/ART_RELEASE_VALIDATION_20261206.json)
 
 ## 2026-12-06 · 扩展玩法美术
 
@@ -66,7 +68,7 @@
 - [角色动画播放器](assets/animations/characters/index.html)：三位角色各 5 组动作，含逐帧与时间轴。
 - [五套服装胜负姿势检查](assets/characters/review/costume-poses-light-dark.png)、[10姿势验收](docs/COSTUME_POSES_VALIDATION.json)、[223状态布局](runtime/state-art.json)。
 - [独立素材与接入清单](assets/game/manifest.json)、[引擎接入说明](assets/game/README.md)、[纹理图集](assets/game/atlas.json)。
-- [大厅组合检查](preview/integration/lobby.png)、[对局组合检查](preview/integration/table-day.png)、[换装组合检查](preview/integration/wardrobe.png)。三张为现有素材离线合成，附来源记录，不是浏览器截图。
+- [大厅旧版存档](preview/integration/lobby.png)、[对局旧版存档](preview/integration/table-day.png)、[换装旧版存档](preview/integration/wardrobe.png)。
 - [日夜场景与横屏对照](preview/integration/table-variants.png)展示两套牌桌、两种横屏比例和 20 张手牌的选中效果，附[离线合成来源](preview/integration/table-variants.derivation.json)。
 
 运行 `powershell -ExecutionPolicy Bypass -File tools/start_preview.ps1`，打开 <http://127.0.0.1:8771/runtime/art-preview.html>。模块与 JSON 预览须经过本地 HTTP 服务；直接双击 HTML 会受浏览器文件访问限制。

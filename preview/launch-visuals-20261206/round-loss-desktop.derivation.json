@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/launch-visuals-20261206/round-loss-desktop.webp",
+  "sha256": "f334f91d1bd42d2e31a1efbe87bfe9eb1cbde130223d62e27e4ceec1dd4511e5",
+  "title": "春节牌局落败结算",
+  "case": "round-loss",
+  "section": "collections",
+  "layout": "desktop",
+  "canvas": [
+    1296,
+    810
+  ],
+  "safeRect": [
+    32,
+    32,
+    1264,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 92
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节牌局庭院",
+      "cropCenter": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "rect": [
+        71,
+        235,
+        1153,
+        482
+      ],
+      "fit": "contain",
+      "purpose": "当前春节牌桌"
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        18,
+        40,
+        33,
+        90
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        117,
+        138,
+        1062,
+        579
+      ],
+      "fit": "nine-slice",
+      "purpose": "结算米白纸绢底板"
+    },
+    {
+      "file": "assets/ui/controls/title-secondary.png",
+      "rect": [
+        420,
+        43,
+        456,
+        166
+      ],
+      "fit": "contain",
+      "purpose": "结算胜负标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        455,
+        99,
+        386,
+        66
+      ],
+      "purpose": "结局标题"
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival-poses/lose.png",
+      "rect": [
+        139,
+        181,
+        370,
+        422
+      ],
+      "fit": "contain",
+      "purpose": "春节服装落败姿势"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        137,
+        574,
+        374,
+        45
+      ],
+      "purpose": "角色名称"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        579,
+        204,
+        537,
+        55
+      ],
+      "purpose": "对局结算分区"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        545,
+        265,
+        605,
+        64
+      ],
+      "fit": "nine-slice",
+      "purpose": "身份行状态"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        592,
+        269,
+        357,
+        57
+      ],
+      "purpose": "身份标签"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        957,
+        269,
+        145,
+        54
+      ],
+      "purpose": "身份示例动态值"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        545,
+        334,
+        605,
+        64
+      ],
+      "fit": "nine-slice",
+      "purpose": "底分与倍数行状态"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        592,
+        338,
+        357,
+        57
+      ],
+      "purpose": "底分与倍数标签"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        957,
+        338,
+        145,
+        54
+      ],
+      "purpose": "底分与倍数示例动态值"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        545,
+        403,
+        605,
+        64
+      ],
+      "fit": "nine-slice",
+      "purpose": "铜钱变动行状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        585,
+        415,
+        39,
+        39
+      ],
+      "fit": "contain",
+      "purpose": "铜钱变动标识"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        633,
+        407,
+        357,
+        57
+      ],
+      "purpose": "铜钱变动标签"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        957,
+        407,
+        145,
+        54
+      ],
+      "purpose": "铜钱变动示例动态值"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        545,
+        607,
+        294,
+        72
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "结算后返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 51
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        562,
+        610,
+        260,
+        66
+      ],
+      "purpose": "结算后返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        855,
+        607,
+        294,
+        72
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "结算后再来一局",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 52
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        872,
+        610,
+        260,
+        66
+      ],
+      "purpose": "结算后再来一局文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "本局失利",
+      "fontRole": "title",
+      "fontPx": 42,
+      "color": "#294c3f",
+      "inkRect": [
+        564,
+        112,
+        732,
+        152
+      ],
+      "box": [
+        455,
+        99,
+        386,
+        66
+      ],
+      "purpose": "结局标题"
+    },
+    {
+      "text": "玉绿道童",
+      "fontRole": "title",
+      "fontPx": 30,
+      "color": "#234438",
+      "inkRect": [
+        264,
+        582,
+        384,
+        610
+      ],
+      "box": [
+        137,
+        574,
+        374,
+        45
+      ],
+      "purpose": "角色名称"
+    },
+    {
+      "text": "本局结算",
+      "fontRole": "title",
+      "fontPx": 36,
+      "color": "#234438",
+      "inkRect": [
+        579,
+        214,
+        723,
+        249
+      ],
+      "box": [
+        579,
+        204,
+        537,
+        55
+      ],
+      "purpose": "对局结算分区"
+    },
+    {
+      "text": "身份",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        592,
+        284,
+        644,
+        310
+      ],
+      "box": [
+        592,
+        269,
+        357,
+        57
+      ],
+      "purpose": "身份标签"
+    },
+    {
+      "text": "地主",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        1001,
+        283,
+        1057,
+        309
+      ],
+      "box": [
+        957,
+        269,
+        145,
+        54
+      ],
+      "purpose": "身份示例动态值"
+    },
+    {
+      "text": "底分与倍数",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        592,
+        353,
+        722,
+        379
+      ],
+      "box": [
+        592,
+        338,
+        357,
+        57
+      ],
+      "purpose": "底分与倍数标签"
+    },
+    {
+      "text": "100 × 4",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        979,
+        354,
+        1080,
+        375
+      ],
+      "box": [
+        957,
+        338,
+        145,
+        54
+      ],
+      "purpose": "底分与倍数示例动态值"
+    },
+    {
+      "text": "铜钱变动",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        633,
+        423,
+        737,
+        448
+      ],
+      "box": [
+        633,
+        407,
+        357,
+        57
+      ],
+      "purpose": "铜钱变动标签"
+    },
+    {
+      "text": "−800",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        995,
+        423,
+        1064,
+        444
+      ],
+      "box": [
+        957,
+        407,
+        145,
+        54
+      ],
+      "purpose": "铜钱变动示例动态值"
+    },
+    {
+      "text": "返回大厅",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#284239",
+      "inkRect": [
+        630,
+        628,
+        754,
+        658
+      ],
+      "box": [
+        562,
+        610,
+        260,
+        66
+      ],
+      "purpose": "结算后返回大厅文案"
+    },
+    {
+      "text": "再来一局",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        940,
+        628,
+        1064,
+        658
+      ],
+      "box": [
+        872,
+        610,
+        260,
+        66
+      ],
+      "purpose": "结算后再来一局文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "结局标题",
+      "rect": [
+        564,
+        112,
+        732,
+        152
+      ]
+    },
+    {
+      "purpose": "角色名称",
+      "rect": [
+        264,
+        582,
+        384,
+        610
+      ]
+    },
+    {
+      "purpose": "对局结算分区",
+      "rect": [
+        579,
+        214,
+        723,
+        249
+      ]
+    },
+    {
+      "purpose": "身份标签",
+      "rect": [
+        592,
+        284,
+        644,
+        310
+      ]
+    },
+    {
+      "purpose": "身份示例动态值",
+      "rect": [
+        1001,
+        283,
+        1057,
+        309
+      ]
+    },
+    {
+      "purpose": "底分与倍数标签",
+      "rect": [
+        592,
+        353,
+        722,
+        379
+      ]
+    },
+    {
+      "purpose": "底分与倍数示例动态值",
+      "rect": [
+        979,
+        354,
+        1080,
+        375
+      ]
+    },
+    {
+      "purpose": "铜钱变动标签",
+      "rect": [
+        633,
+        423,
+        737,
+        448
+      ]
+    },
+    {
+      "purpose": "铜钱变动示例动态值",
+      "rect": [
+        995,
+        423,
+        1064,
+        444
+      ]
+    },
+    {
+      "purpose": "结算后返回大厅",
+      "rect": [
+        545,
+        607,
+        839,
+        679
+      ]
+    },
+    {
+      "purpose": "结算后返回大厅文案",
+      "rect": [
+        630,
+        628,
+        754,
+        658
+      ]
+    },
+    {
+      "purpose": "结算后再来一局",
+      "rect": [
+        855,
+        607,
+        1149,
+        679
+      ]
+    },
+    {
+      "purpose": "结算后再来一局文案",
+      "rect": [
+        940,
+        628,
+        1064,
+        658
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-table-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-table-cny-v1.png",
+      "sha256": "b39c789c0366ee929a441892f89bb5998c5e93fc206862bad55fda53800b1e78",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-table-cny-v1.derivation.json",
+      "purposes": [
+        "春节牌局庭院"
+      ]
+    },
+    {
+      "file": "assets/scenes/cny-fortune-table-runtime.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/cny-fortune-table-runtime.png",
+      "sha256": "61c23b0d589a6e549682212b0d3992f7fedcd9ba0d98ccde8809ca83be8222c1",
+      "nativeSize": [
+        2060,
+        942
+      ],
+      "provenanceRecord": "assets/scenes/cny-fortune-table-runtime.derivation.json",
+      "purposes": [
+        "当前春节牌桌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "结算米白纸绢底板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-secondary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-secondary.png",
+      "sha256": "c1665d05e48d43184bd64c9f13627bc4a91f2809cb1a767725e815fad4de4a5d",
+      "nativeSize": [
+        400,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-secondary.derivation.json",
+      "purposes": [
+        "结算胜负标题牌"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/costumes/festival-poses/lose.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/costumes/festival-poses/lose.png",
+      "sha256": "709656d0bcdeb796db88fe3937b1e63197871683b7b2f950ec75f1dadf5996bb",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/costumes/festival-poses/lose.derivation.json",
+      "purposes": [
+        "春节服装落败姿势"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "身份行状态",
+        "底分与倍数行状态",
+        "铜钱变动行状态"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "铜钱变动标识"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "结算后返回大厅"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "结算后再来一局"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

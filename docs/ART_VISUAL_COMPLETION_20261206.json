@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "launch_compositions_verified_pending_user_art_review",
+  "scope": "Current art package, finished layered compositions, and their source/geometry records.",
+  "reviewPage": "preview/launch-visuals-20261206/index.html",
+  "userArtApproval": false,
+  "productionClientCapture": false,
+  "counts": {
+    "scenes": 23,
+    "uniqueSourcePngs": 124,
+    "images": 69,
+    "textRuns": 1119,
+    "bounds": 1779,
+    "layers": 3039
+  },
+  "views": {
+    "wide": [
+      1920,
+      810
+    ],
+    "standard": [
+      1440,
+      810
+    ],
+    "desktop": [
+      1296,
+      810
+    ]
+  },
+  "keySceneGeometry": {
+    "wide": {
+      "fourPlayerBottomCards": 8,
+      "fourPlayerHandRows": [
+        17,
+        16
+      ],
+      "minimumExposedHandCornerPx": 31,
+      "teamPrivateCards": 4,
+      "puzzleStages": 20
+    },
+    "standard": {
+      "fourPlayerBottomCards": 8,
+      "fourPlayerHandRows": [
+        17,
+        16
+      ],
+      "minimumExposedHandCornerPx": 31,
+      "teamPrivateCards": 4,
+      "puzzleStages": 20
+    },
+    "desktop": {
+      "fourPlayerBottomCards": 8,
+      "fourPlayerHandRows": [
+        17,
+        16
+      ],
+      "minimumExposedHandCornerPx": 31,
+      "teamPrivateCards": 4,
+      "puzzleStages": 20
+    }
+  },
+  "coverage": {
+    "front_door": [
+      "launch-login",
+      "lobby",
+      "character-select",
+      "wardrobe"
+    ],
+    "table": [
+      "table-classic",
+      "table-duel",
+      "table-swap",
+      "table-team-private",
+      "table-team-jiefeng",
+      "table-four",
+      "table-laizi"
+    ],
+    "progression": [
+      "puzzle-tower",
+      "tournament-three-rounds",
+      "tournament-five-rounds",
+      "cup-elimination",
+      "cup-finals",
+      "journey-benefits"
+    ],
+    "collections": [
+      "mode-select",
+      "ranked",
+      "wallet",
+      "spring-event",
+      "round-win",
+      "round-loss"
+    ]
+  },
+  "existingArtPackage": {
+    "record": "docs/ART_RELEASE_VALIDATION_20261206.json",
+    "sourcePngs": 288,
+    "productionSourcePngs": 273,
+    "reviewPreviewSheets": 15,
+    "atlasCoveredSources": 236,
+    "productionStandaloneSources": 37,
+    "atlasTextures": 6,
+    "bakedFxSequences": 12,
+    "bakedFxFrames": 192,
+    "baseUiDesigns": 60,
+    "visualStates": 223,
+    "modeTiers": 11,
+    "variantArtBindings": 26,
+    "characterMotionClips": 15,
+    "extendedMotionClips": {
+      "flying-ingot": 720,
+      "card-warning-bell": 640
+    },
+    "requiredTextCodepoints": 899
+  },
+  "checks": [
+    "WebP pixel decode and nonblank image variance",
+    "Unique image hashes and correct output dimensions",
+    "All actually composited PNGs linked by hash and purpose",
+    "Safe area bounds and measured text collision",
+    "Asset layer rectangles and all gallery files present"
+  ],
+  "archive": "Legacy visual design archives preserve period text and are available through the earlier review pages."
+}

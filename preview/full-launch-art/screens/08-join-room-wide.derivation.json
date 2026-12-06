@@ -1,0 +1,1536 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/08-join-room-wide.webp",
+  "sha256": "489017131f683c6f91ed73a52290d4338287a6570e58adbdd0c0cba0731d21cb",
+  "title": "加入房间",
+  "case": "08-join-room",
+  "section": "keypad",
+  "layout": "wide",
+  "canvas": [
+    1920,
+    810
+  ],
+  "safeRect": [
+    48,
+    32,
+    1872,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        154,
+        151,
+        1613,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "房号输入纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        725,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "房号输入玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "房号输入标题"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        730,
+        210,
+        460,
+        48
+      ],
+      "purpose": "房号录入提示"
+    },
+    {
+      "rect": [
+        729,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        732,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#fffbeb",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        737,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 1 位房号"
+    },
+    {
+      "rect": [
+        807,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        810,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#fffbeb",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        815,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 2 位房号"
+    },
+    {
+      "rect": [
+        885,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        888,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#fffbeb",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        893,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 3 位房号"
+    },
+    {
+      "rect": [
+        963,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        966,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#fffbeb",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        971,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 4 位房号"
+    },
+    {
+      "rect": [
+        1041,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        1044,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#235a47",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        1049,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 5 位房号"
+    },
+    {
+      "rect": [
+        1119,
+        274,
+        72,
+        75
+      ],
+      "fit": "solid",
+      "fill": "#c6a571",
+      "radiusPx": 12
+    },
+    {
+      "rect": [
+        1122,
+        277,
+        66,
+        69
+      ],
+      "fit": "solid",
+      "fill": "#fffbeb",
+      "radiusPx": 9
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        1127,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 6 位房号"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        742,
+        375,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 1",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        759,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 1文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        890,
+        375,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 2",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        907,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 2文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1038,
+        375,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 3",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1055,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 3文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        742,
+        430,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 4",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        759,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 4文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        890,
+        430,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 5",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        907,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 5文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1038,
+        430,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 6",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        1055,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 6文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        742,
+        485,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 7",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        759,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 7文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        890,
+        485,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 8",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 16,
+      "rect": [
+        907,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 8文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1038,
+        485,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 9",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        1055,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 9文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        742,
+        540,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 清空",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 18,
+      "rect": [
+        759,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 清空文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        890,
+        540,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 0",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 19,
+      "rect": [
+        907,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 0文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1038,
+        540,
+        138,
+        50
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "六位房号键盘 删除",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 35
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        1055,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 删除文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-disabled.png",
+      "rect": [
+        840,
+        610,
+        240,
+        69
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "房号不足六位时禁用",
+      "sourceCrop": [
+        5,
+        43,
+        334,
+        142
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 50
+    },
+    {
+      "textIndex": 21,
+      "rect": [
+        857,
+        613,
+        206,
+        63
+      ],
+      "purpose": "房号不足六位时禁用文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "加入房间",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        882,
+        101,
+        1038,
+        136
+      ],
+      "box": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "房号输入标题"
+    },
+    {
+      "text": "请输入六位房间号",
+      "fontRole": "title",
+      "fontPx": 32,
+      "color": "#234438",
+      "inkRect": [
+        832,
+        218,
+        1088,
+        249
+      ],
+      "box": [
+        730,
+        210,
+        460,
+        48
+      ],
+      "purpose": "房号录入提示"
+    },
+    {
+      "text": "1",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        755,
+        297,
+        774,
+        322
+      ],
+      "box": [
+        737,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 1 位房号"
+    },
+    {
+      "text": "2",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        833,
+        297,
+        852,
+        322
+      ],
+      "box": [
+        815,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 2 位房号"
+    },
+    {
+      "text": "0",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        911,
+        297,
+        930,
+        322
+      ],
+      "box": [
+        893,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 3 位房号"
+    },
+    {
+      "text": "8",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        989,
+        297,
+        1008,
+        322
+      ],
+      "box": [
+        971,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 4 位房号"
+    },
+    {
+      "text": "—",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#fff4d7",
+      "inkRect": [
+        1059,
+        304,
+        1095,
+        315
+      ],
+      "box": [
+        1049,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 5 位房号"
+    },
+    {
+      "text": "—",
+      "fontRole": "body",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        1137,
+        304,
+        1173,
+        315
+      ],
+      "box": [
+        1127,
+        285,
+        56,
+        50
+      ],
+      "purpose": "第 6 位房号"
+    },
+    {
+      "text": "1",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        804,
+        391,
+        817,
+        408
+      ],
+      "box": [
+        759,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 1文案"
+    },
+    {
+      "text": "2",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        952,
+        391,
+        965,
+        408
+      ],
+      "box": [
+        907,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 2文案"
+    },
+    {
+      "text": "3",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        1100,
+        391,
+        1113,
+        408
+      ],
+      "box": [
+        1055,
+        378,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 3文案"
+    },
+    {
+      "text": "4",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        804,
+        446,
+        818,
+        463
+      ],
+      "box": [
+        759,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 4文案"
+    },
+    {
+      "text": "5",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        952,
+        446,
+        965,
+        463
+      ],
+      "box": [
+        907,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 5文案"
+    },
+    {
+      "text": "6",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        1100,
+        446,
+        1113,
+        463
+      ],
+      "box": [
+        1055,
+        433,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 6文案"
+    },
+    {
+      "text": "7",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        804,
+        501,
+        817,
+        518
+      ],
+      "box": [
+        759,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 7文案"
+    },
+    {
+      "text": "8",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        952,
+        501,
+        965,
+        518
+      ],
+      "box": [
+        907,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 8文案"
+    },
+    {
+      "text": "9",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        1100,
+        501,
+        1113,
+        518
+      ],
+      "box": [
+        1055,
+        488,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 9文案"
+    },
+    {
+      "text": "清空",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        788,
+        553,
+        834,
+        576
+      ],
+      "box": [
+        759,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 清空文案"
+    },
+    {
+      "text": "0",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        952,
+        556,
+        965,
+        573
+      ],
+      "box": [
+        907,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 0文案"
+    },
+    {
+      "text": "删除",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#284239",
+      "inkRect": [
+        1084,
+        554,
+        1130,
+        576
+      ],
+      "box": [
+        1055,
+        543,
+        104,
+        44
+      ],
+      "purpose": "六位房号键盘 删除文案"
+    },
+    {
+      "text": "加入房间",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        898,
+        629,
+        1022,
+        659
+      ],
+      "box": [
+        857,
+        613,
+        206,
+        63
+      ],
+      "purpose": "房号不足六位时禁用文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "房号输入标题",
+      "rect": [
+        882,
+        101,
+        1038,
+        136
+      ]
+    },
+    {
+      "purpose": "房号录入提示",
+      "rect": [
+        832,
+        218,
+        1088,
+        249
+      ]
+    },
+    {
+      "purpose": "第 1 位房号",
+      "rect": [
+        755,
+        297,
+        774,
+        322
+      ]
+    },
+    {
+      "purpose": "第 2 位房号",
+      "rect": [
+        833,
+        297,
+        852,
+        322
+      ]
+    },
+    {
+      "purpose": "第 3 位房号",
+      "rect": [
+        911,
+        297,
+        930,
+        322
+      ]
+    },
+    {
+      "purpose": "第 4 位房号",
+      "rect": [
+        989,
+        297,
+        1008,
+        322
+      ]
+    },
+    {
+      "purpose": "第 5 位房号",
+      "rect": [
+        1059,
+        304,
+        1095,
+        315
+      ]
+    },
+    {
+      "purpose": "第 6 位房号",
+      "rect": [
+        1137,
+        304,
+        1173,
+        315
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 1",
+      "rect": [
+        742,
+        375,
+        880,
+        425
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 1文案",
+      "rect": [
+        804,
+        391,
+        817,
+        408
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 2",
+      "rect": [
+        890,
+        375,
+        1028,
+        425
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 2文案",
+      "rect": [
+        952,
+        391,
+        965,
+        408
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 3",
+      "rect": [
+        1038,
+        375,
+        1176,
+        425
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 3文案",
+      "rect": [
+        1100,
+        391,
+        1113,
+        408
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 4",
+      "rect": [
+        742,
+        430,
+        880,
+        480
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 4文案",
+      "rect": [
+        804,
+        446,
+        818,
+        463
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 5",
+      "rect": [
+        890,
+        430,
+        1028,
+        480
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 5文案",
+      "rect": [
+        952,
+        446,
+        965,
+        463
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 6",
+      "rect": [
+        1038,
+        430,
+        1176,
+        480
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 6文案",
+      "rect": [
+        1100,
+        446,
+        1113,
+        463
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 7",
+      "rect": [
+        742,
+        485,
+        880,
+        535
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 7文案",
+      "rect": [
+        804,
+        501,
+        817,
+        518
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 8",
+      "rect": [
+        890,
+        485,
+        1028,
+        535
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 8文案",
+      "rect": [
+        952,
+        501,
+        965,
+        518
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 9",
+      "rect": [
+        1038,
+        485,
+        1176,
+        535
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 9文案",
+      "rect": [
+        1100,
+        501,
+        1113,
+        518
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 清空",
+      "rect": [
+        742,
+        540,
+        880,
+        590
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 清空文案",
+      "rect": [
+        788,
+        553,
+        834,
+        576
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 0",
+      "rect": [
+        890,
+        540,
+        1028,
+        590
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 0文案",
+      "rect": [
+        952,
+        556,
+        965,
+        573
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 删除",
+      "rect": [
+        1038,
+        540,
+        1176,
+        590
+      ]
+    },
+    {
+      "purpose": "六位房号键盘 删除文案",
+      "rect": [
+        1084,
+        554,
+        1130,
+        576
+      ]
+    },
+    {
+      "purpose": "房号不足六位时禁用",
+      "rect": [
+        840,
+        610,
+        1080,
+        679
+      ]
+    },
+    {
+      "purpose": "房号不足六位时禁用文案",
+      "rect": [
+        898,
+        629,
+        1022,
+        659
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅",
+        "六位房号键盘 1",
+        "六位房号键盘 2",
+        "六位房号键盘 3",
+        "六位房号键盘 4",
+        "六位房号键盘 5",
+        "六位房号键盘 6",
+        "六位房号键盘 7",
+        "六位房号键盘 8",
+        "六位房号键盘 9",
+        "六位房号键盘 清空",
+        "六位房号键盘 0",
+        "六位房号键盘 删除"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "房号输入纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "房号输入玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-disabled.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
+      "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
+      "nativeSize": [
+        348,
+        167
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
+      "purposes": [
+        "房号不足六位时禁用"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

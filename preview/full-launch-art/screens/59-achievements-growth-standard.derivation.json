@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/59-achievements-growth-standard.webp",
+  "sha256": "273c484f3b195017945213bc3434b66b2dc9040005e06be0b21696ad2f4a1c6d",
+  "title": "成就与成长手册",
+  "case": "59-achievements-growth",
+  "section": "progress",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        115,
+        151,
+        1210,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "成长纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        485,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "成长玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "成长标题"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        181,
+        221,
+        1077,
+        154
+      ],
+      "fit": "nine-slice",
+      "purpose": "当前成长阶段"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "rect": [
+        213,
+        247,
+        91,
+        89
+      ],
+      "fit": "contain",
+      "purpose": "成长等级现有标识"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        330,
+        247,
+        871,
+        42
+      ],
+      "purpose": "当前成长等级"
+    },
+    {
+      "rect": [
+        331,
+        301,
+        822,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#d6c399",
+      "radiusPx": 6
+    },
+    {
+      "rect": [
+        331,
+        301,
+        575,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#39836a",
+      "radiusPx": 6
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        332,
+        315,
+        873,
+        30
+      ],
+      "purpose": "当前成长数值"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        181,
+        411,
+        345,
+        164
+      ],
+      "fit": "nine-slice",
+      "purpose": "初试身手成长节点"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "rect": [
+        196,
+        453,
+        64,
+        65
+      ],
+      "fit": "contain",
+      "purpose": "初试身手状态图标"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        271,
+        436,
+        235,
+        39
+      ],
+      "purpose": "初试身手节点"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        271,
+        485,
+        235,
+        38
+      ],
+      "purpose": "初试身手领奖状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        546,
+        411,
+        345,
+        164
+      ],
+      "fit": "nine-slice",
+      "purpose": "累计对局成长节点"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/trophy.png",
+      "rect": [
+        561,
+        453,
+        64,
+        65
+      ],
+      "fit": "contain",
+      "purpose": "累计对局状态图标"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        636,
+        436,
+        235,
+        39
+      ],
+      "purpose": "累计对局节点"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        636,
+        485,
+        235,
+        38
+      ],
+      "purpose": "累计对局领奖状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        911,
+        411,
+        345,
+        164
+      ],
+      "fit": "nine-slice",
+      "purpose": "牌技进阶成长节点"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/lock.png",
+      "rect": [
+        926,
+        453,
+        64,
+        65
+      ],
+      "fit": "contain",
+      "purpose": "牌技进阶状态图标"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        1001,
+        436,
+        235,
+        39
+      ],
+      "purpose": "牌技进阶节点"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        1001,
+        485,
+        235,
+        38
+      ],
+      "purpose": "牌技进阶领奖状态"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        602,
+        617,
+        237,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "领取奖励",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        619,
+        620,
+        203,
+        58
+      ],
+      "purpose": "领取奖励文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "成就与成长手册",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        583,
+        100,
+        856,
+        137
+      ],
+      "box": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "成长标题"
+    },
+    {
+      "text": "青云牌友 · 成长等级 4",
+      "fontRole": "title",
+      "fontPx": 31,
+      "color": "#234438",
+      "inkRect": [
+        330,
+        253,
+        673,
+        283
+      ],
+      "box": [
+        330,
+        247,
+        871,
+        42
+      ],
+      "purpose": "当前成长等级"
+    },
+    {
+      "text": "成长值 70 / 100",
+      "fontRole": "body",
+      "fontPx": 21,
+      "color": "#234438",
+      "inkRect": [
+        332,
+        320,
+        482,
+        340
+      ],
+      "box": [
+        332,
+        315,
+        873,
+        30
+      ],
+      "purpose": "当前成长数值"
+    },
+    {
+      "text": "初试身手",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        271,
+        442,
+        379,
+        469
+      ],
+      "box": [
+        271,
+        436,
+        235,
+        39
+      ],
+      "purpose": "初试身手节点"
+    },
+    {
+      "text": "已领取",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        271,
+        493,
+        337,
+        515
+      ],
+      "box": [
+        271,
+        485,
+        235,
+        38
+      ],
+      "purpose": "初试身手领奖状态"
+    },
+    {
+      "text": "累计对局",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#fff4d7",
+      "inkRect": [
+        636,
+        442,
+        744,
+        468
+      ],
+      "box": [
+        636,
+        436,
+        235,
+        39
+      ],
+      "purpose": "累计对局节点"
+    },
+    {
+      "text": "可领取",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#fff4d7",
+      "inkRect": [
+        636,
+        493,
+        702,
+        515
+      ],
+      "box": [
+        636,
+        485,
+        235,
+        38
+      ],
+      "purpose": "累计对局领奖状态"
+    },
+    {
+      "text": "牌技进阶",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        1001,
+        442,
+        1109,
+        469
+      ],
+      "box": [
+        1001,
+        436,
+        235,
+        39
+      ],
+      "purpose": "牌技进阶节点"
+    },
+    {
+      "text": "未达到",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1001,
+        493,
+        1067,
+        515
+      ],
+      "box": [
+        1001,
+        485,
+        235,
+        38
+      ],
+      "purpose": "牌技进阶领奖状态"
+    },
+    {
+      "text": "领取奖励",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        662,
+        635,
+        778,
+        663
+      ],
+      "box": [
+        619,
+        620,
+        203,
+        58
+      ],
+      "purpose": "领取奖励文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "成长标题",
+      "rect": [
+        583,
+        100,
+        856,
+        137
+      ]
+    },
+    {
+      "purpose": "当前成长等级",
+      "rect": [
+        330,
+        253,
+        673,
+        283
+      ]
+    },
+    {
+      "purpose": "当前成长数值",
+      "rect": [
+        332,
+        320,
+        482,
+        340
+      ]
+    },
+    {
+      "purpose": "初试身手节点",
+      "rect": [
+        271,
+        442,
+        379,
+        469
+      ]
+    },
+    {
+      "purpose": "初试身手领奖状态",
+      "rect": [
+        271,
+        493,
+        337,
+        515
+      ]
+    },
+    {
+      "purpose": "累计对局节点",
+      "rect": [
+        636,
+        442,
+        744,
+        468
+      ]
+    },
+    {
+      "purpose": "累计对局领奖状态",
+      "rect": [
+        636,
+        493,
+        702,
+        515
+      ]
+    },
+    {
+      "purpose": "牌技进阶节点",
+      "rect": [
+        1001,
+        442,
+        1109,
+        469
+      ]
+    },
+    {
+      "purpose": "牌技进阶领奖状态",
+      "rect": [
+        1001,
+        493,
+        1067,
+        515
+      ]
+    },
+    {
+      "purpose": "领取奖励",
+      "rect": [
+        602,
+        617,
+        839,
+        681
+      ]
+    },
+    {
+      "purpose": "领取奖励文案",
+      "rect": [
+        662,
+        635,
+        778,
+        663
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "成长纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "成长玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "当前成长阶段",
+        "初试身手成长节点",
+        "牌技进阶成长节点"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/star.png",
+      "sha256": "ce2a5292d7e7f5ffbba3a22d5d4b2cd99b568de1c72d9895c09d0a5a363b2e41",
+      "nativeSize": [
+        248,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/star.derivation.json",
+      "purposes": [
+        "成长等级现有标识"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/check.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/check.png",
+      "sha256": "d1ea9bdc52505ee476e896034e94a79e892da8e23a36169684a1e99f5718e33f",
+      "nativeSize": [
+        266,
+        217
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/check.derivation.json",
+      "purposes": [
+        "初试身手状态图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "累计对局成长节点"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/trophy.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/trophy.png",
+      "sha256": "6dcd9eb8af7ede490fc0e9494dfc95dbafac4dde5c5ba994b40682f97b5a9054",
+      "nativeSize": [
+        270,
+        281
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/trophy.derivation.json",
+      "purposes": [
+        "累计对局状态图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/lock.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/lock.png",
+      "sha256": "686ddb7ae4414a4b2439e44f4efe9f6229077f64a2be6e3e999bbdc5807a80b7",
+      "nativeSize": [
+        259,
+        250
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/lock.derivation.json",
+      "purposes": [
+        "牌技进阶状态图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "领取奖励"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/01-launch-login-desktop.webp",
+  "sha256": "0834013c232c6b3e4f100a42326dbfdd8c600b706c7f9ce2232a47ebd0a2d634",
+  "title": "启动与登录",
+  "case": "01-launch-login",
+  "section": "login",
+  "layout": "desktop",
+  "canvas": [
+    1296,
+    810
+  ],
+  "safeRect": [
+    32,
+    32,
+    1264,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "登录画面春节道观庭院",
+      "cropCenter": [
+        0.47,
+        0.5
+      ]
+    },
+    {
+      "file": "assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "rect": [
+        163,
+        42,
+        724,
+        296
+      ],
+      "fit": "contain",
+      "purpose": "正式品牌《道友请出牌》与斗地主副标"
+    },
+    {
+      "rect": [
+        251,
+        704,
+        140,
+        25
+      ],
+      "fit": "solid",
+      "fill": [
+        43,
+        60,
+        45,
+        45
+      ],
+      "radiusPx": 13
+    },
+    {
+      "file": "assets/characters/taohua/master.png",
+      "rect": [
+        145,
+        382,
+        352,
+        352
+      ],
+      "fit": "contain",
+      "purpose": "登录群像·桃花女修原始全身立绘"
+    },
+    {
+      "rect": [
+        655,
+        704,
+        140,
+        25
+      ],
+      "fit": "solid",
+      "fill": [
+        43,
+        60,
+        45,
+        45
+      ],
+      "radiusPx": 13
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "rect": [
+        563,
+        410,
+        324,
+        324
+      ],
+      "fit": "contain",
+      "purpose": "登录群像·葫芦长者原始全身立绘"
+    },
+    {
+      "rect": [
+        455,
+        704,
+        140,
+        25
+      ],
+      "fit": "solid",
+      "fill": [
+        43,
+        60,
+        45,
+        45
+      ],
+      "radiusPx": 13
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "rect": [
+        321,
+        327,
+        407,
+        407
+      ],
+      "fit": "contain",
+      "purpose": "登录群像·玉绿道童原始全身立绘"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        749,
+        246,
+        430,
+        448
+      ],
+      "fit": "nine-slice",
+      "purpose": "登录纸绢框"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        799,
+        287,
+        330,
+        60
+      ],
+      "purpose": "登录欢迎语"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        787,
+        370,
+        354,
+        73
+      ],
+      "fit": "nine-slice",
+      "purpose": "账号登录选项底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/profile.png",
+      "rect": [
+        825,
+        384,
+        44,
+        44
+      ],
+      "fit": "contain",
+      "purpose": "账号登录图标"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        884,
+        377,
+        246,
+        55
+      ],
+      "purpose": "账号登录文案"
+    },
+    {
+      "file": "assets/ui/controls/checkbox-off.png",
+      "rect": [
+        829,
+        465,
+        42,
+        42
+      ],
+      "fit": "contain",
+      "purpose": "首次进入未勾选协议复选框"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        880,
+        465,
+        245,
+        41
+      ],
+      "purpose": "用户协议文本"
+    },
+    {
+      "file": "assets/ui/controls/primary-disabled.png",
+      "rect": [
+        840,
+        523,
+        247,
+        76
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "登录主按钮",
+      "sourceCrop": [
+        5,
+        43,
+        334,
+        142
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 55
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        857,
+        526,
+        213,
+        70
+      ],
+      "purpose": "登录主按钮文案"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        811,
+        610,
+        306,
+        39
+      ],
+      "purpose": "切换登录账号"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "欢迎道友",
+      "fontRole": "title",
+      "fontPx": 45,
+      "color": "#234438",
+      "inkRect": [
+        874,
+        296,
+        1054,
+        337
+      ],
+      "box": [
+        799,
+        287,
+        330,
+        60
+      ],
+      "purpose": "登录欢迎语"
+    },
+    {
+      "text": "账号登录",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#234438",
+      "inkRect": [
+        884,
+        391,
+        1000,
+        418
+      ],
+      "box": [
+        884,
+        377,
+        246,
+        55
+      ],
+      "purpose": "账号登录文案"
+    },
+    {
+      "text": "阅读用户协议与隐私政策",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        880,
+        474,
+        1122,
+        496
+      ],
+      "box": [
+        880,
+        465,
+        245,
+        41
+      ],
+      "purpose": "用户协议文本"
+    },
+    {
+      "text": "进入游戏",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        901,
+        546,
+        1025,
+        576
+      ],
+      "box": [
+        857,
+        526,
+        213,
+        70
+      ],
+      "purpose": "登录主按钮文案"
+    },
+    {
+      "text": "切换账号",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#234438",
+      "inkRect": [
+        918,
+        618,
+        1010,
+        640
+      ],
+      "box": [
+        811,
+        610,
+        306,
+        39
+      ],
+      "purpose": "切换登录账号"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "登录欢迎语",
+      "rect": [
+        874,
+        296,
+        1054,
+        337
+      ]
+    },
+    {
+      "purpose": "账号登录文案",
+      "rect": [
+        884,
+        391,
+        1000,
+        418
+      ]
+    },
+    {
+      "purpose": "用户协议文本",
+      "rect": [
+        880,
+        474,
+        1122,
+        496
+      ]
+    },
+    {
+      "purpose": "登录主按钮",
+      "rect": [
+        840,
+        523,
+        1087,
+        599
+      ]
+    },
+    {
+      "purpose": "登录主按钮文案",
+      "rect": [
+        901,
+        546,
+        1025,
+        576
+      ]
+    },
+    {
+      "purpose": "切换登录账号",
+      "rect": [
+        918,
+        618,
+        1010,
+        640
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "登录画面春节道观庭院"
+      ]
+    },
+    {
+      "file": "assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/brand/daoyou-qing-chupai/logo-v1.png",
+      "sha256": "a02b199821c32f5b3fbdcb1f7fcfdbc3ad6ca3b79fb58bb0e52010ad1dc1ad7c",
+      "nativeSize": [
+        1902,
+        1015
+      ],
+      "provenanceRecord": "assets/brand/daoyou-qing-chupai/logo-v1.derivation.json",
+      "purposes": [
+        "正式品牌《道友请出牌》与斗地主副标"
+      ]
+    },
+    {
+      "file": "assets/characters/taohua/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/taohua/master.png",
+      "sha256": "06bec073cdcec9d47c9da586168e229c74f2d3c72deb5ae91e1509db378cace3",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/taohua/master.derivation.json",
+      "purposes": [
+        "登录群像·桃花女修原始全身立绘"
+      ]
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/hulu/master.derivation.json",
+      "purposes": [
+        "登录群像·葫芦长者原始全身立绘"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/master.png",
+      "sha256": "38ba45b8c3dac51539dd72cef264867c2636670341995ab42f71aecdfc42cb7e",
+      "nativeSize": [
+        1024,
+        1024
+      ],
+      "provenanceRecord": "assets/characters/daotong/master.derivation.json",
+      "purposes": [
+        "登录群像·玉绿道童原始全身立绘"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "登录纸绢框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "账号登录选项底板"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/profile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/profile.png",
+      "sha256": "0dd68b2a4512ea40dbb8eb4798ffff52374db3be0d1a3fc557d001ec11719df2",
+      "nativeSize": [
+        234,
+        241
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/profile.derivation.json",
+      "purposes": [
+        "账号登录图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/checkbox-off.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/checkbox-off.png",
+      "sha256": "abd5ab528f4736c55980784b5626b54bb03523601c54738c43296a073493613c",
+      "nativeSize": [
+        217,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/checkbox-off.derivation.json",
+      "purposes": [
+        "首次进入未勾选协议复选框"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-disabled.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
+      "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
+      "nativeSize": [
+        348,
+        167
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
+      "purposes": [
+        "登录主按钮"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

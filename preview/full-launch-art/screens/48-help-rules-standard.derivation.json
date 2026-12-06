@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/48-help-rules-standard.webp",
+  "sha256": "c7e4815278a0d7f53e993347d0f179c0fbbae1c31167edaac66838969b9bdb0b",
+  "title": "玩法规则与教学",
+  "case": "48-help-rules",
+  "section": "rules",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        115,
+        151,
+        1210,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "玩法规则与教学纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        485,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "玩法规则与教学玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "玩法规则与教学标题"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        181,
+        218,
+        366,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "基础牌型左侧目录",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 42
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        198,
+        221,
+        332,
+        52
+      ],
+      "purpose": "基础牌型左侧目录文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        181,
+        287,
+        366,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "叫地主与抢地主左侧目录",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 41
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        198,
+        290,
+        332,
+        52
+      ],
+      "purpose": "叫地主与抢地主左侧目录文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        181,
+        356,
+        366,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "加倍与明牌左侧目录",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 41
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        198,
+        359,
+        332,
+        52
+      ],
+      "purpose": "加倍与明牌左侧目录文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        181,
+        425,
+        366,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "不洗牌左侧目录",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 41
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        198,
+        428,
+        332,
+        52
+      ],
+      "purpose": "不洗牌左侧目录文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        181,
+        494,
+        366,
+        58
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "癞子与天地癞子左侧目录",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 41
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        198,
+        497,
+        332,
+        52
+      ],
+      "purpose": "癞子与天地癞子左侧目录文案"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        577,
+        218,
+        681,
+        360
+      ],
+      "fit": "nine-slice",
+      "purpose": "基础牌型阅读卡"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        623,
+        246,
+        589,
+        56
+      ],
+      "purpose": "基础牌型正文标题"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        623,
+        325,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        623,
+        376,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        623,
+        427,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1016,
+        610,
+        212,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "进入单机练习",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1033,
+        613,
+        178,
+        61
+      ],
+      "purpose": "进入单机练习文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "玩法规则与教学",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        583,
+        100,
+        856,
+        138
+      ],
+      "box": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "玩法规则与教学标题"
+    },
+    {
+      "text": "基础牌型",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#fff3d2",
+      "inkRect": [
+        310,
+        233,
+        418,
+        260
+      ],
+      "box": [
+        198,
+        221,
+        332,
+        52
+      ],
+      "purpose": "基础牌型左侧目录文案"
+    },
+    {
+      "text": "叫地主与抢地主",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        269,
+        302,
+        458,
+        329
+      ],
+      "box": [
+        198,
+        290,
+        332,
+        52
+      ],
+      "purpose": "叫地主与抢地主左侧目录文案"
+    },
+    {
+      "text": "加倍与明牌",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        296,
+        371,
+        431,
+        398
+      ],
+      "box": [
+        198,
+        359,
+        332,
+        52
+      ],
+      "purpose": "加倍与明牌左侧目录文案"
+    },
+    {
+      "text": "不洗牌",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        323,
+        440,
+        404,
+        467
+      ],
+      "box": [
+        198,
+        428,
+        332,
+        52
+      ],
+      "purpose": "不洗牌左侧目录文案"
+    },
+    {
+      "text": "癞子与天地癞子",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#284239",
+      "inkRect": [
+        269,
+        510,
+        458,
+        536
+      ],
+      "box": [
+        198,
+        497,
+        332,
+        52
+      ],
+      "purpose": "癞子与天地癞子左侧目录文案"
+    },
+    {
+      "text": "基础牌型",
+      "fontRole": "title",
+      "fontPx": 35,
+      "color": "#234438",
+      "inkRect": [
+        623,
+        257,
+        763,
+        291
+      ],
+      "box": [
+        623,
+        246,
+        589,
+        56
+      ],
+      "purpose": "基础牌型正文标题"
+    },
+    {
+      "text": "单张、对子、三张是基础牌型。",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        623,
+        335,
+        959,
+        358
+      ],
+      "box": [
+        623,
+        325,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "text": "顺子至少五张，2 和大小王不能组成顺子。",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        623,
+        385,
+        1076,
+        409
+      ],
+      "box": [
+        623,
+        376,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "text": "炸弹能压制普通牌型，王炸最大。",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        623,
+        436,
+        983,
+        461
+      ],
+      "box": [
+        623,
+        427,
+        593,
+        43
+      ],
+      "purpose": "基础牌型正文"
+    },
+    {
+      "text": "进入单机练习",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        1035,
+        629,
+        1209,
+        657
+      ],
+      "box": [
+        1033,
+        613,
+        178,
+        61
+      ],
+      "purpose": "进入单机练习文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "玩法规则与教学标题",
+      "rect": [
+        583,
+        100,
+        856,
+        138
+      ]
+    },
+    {
+      "purpose": "基础牌型左侧目录",
+      "rect": [
+        181,
+        218,
+        547,
+        276
+      ]
+    },
+    {
+      "purpose": "基础牌型左侧目录文案",
+      "rect": [
+        310,
+        233,
+        418,
+        260
+      ]
+    },
+    {
+      "purpose": "叫地主与抢地主左侧目录",
+      "rect": [
+        181,
+        287,
+        547,
+        345
+      ]
+    },
+    {
+      "purpose": "叫地主与抢地主左侧目录文案",
+      "rect": [
+        269,
+        302,
+        458,
+        329
+      ]
+    },
+    {
+      "purpose": "加倍与明牌左侧目录",
+      "rect": [
+        181,
+        356,
+        547,
+        414
+      ]
+    },
+    {
+      "purpose": "加倍与明牌左侧目录文案",
+      "rect": [
+        296,
+        371,
+        431,
+        398
+      ]
+    },
+    {
+      "purpose": "不洗牌左侧目录",
+      "rect": [
+        181,
+        425,
+        547,
+        483
+      ]
+    },
+    {
+      "purpose": "不洗牌左侧目录文案",
+      "rect": [
+        323,
+        440,
+        404,
+        467
+      ]
+    },
+    {
+      "purpose": "癞子与天地癞子左侧目录",
+      "rect": [
+        181,
+        494,
+        547,
+        552
+      ]
+    },
+    {
+      "purpose": "癞子与天地癞子左侧目录文案",
+      "rect": [
+        269,
+        510,
+        458,
+        536
+      ]
+    },
+    {
+      "purpose": "基础牌型正文标题",
+      "rect": [
+        623,
+        257,
+        763,
+        291
+      ]
+    },
+    {
+      "purpose": "基础牌型正文",
+      "rect": [
+        623,
+        335,
+        959,
+        358
+      ]
+    },
+    {
+      "purpose": "基础牌型正文",
+      "rect": [
+        623,
+        385,
+        1076,
+        409
+      ]
+    },
+    {
+      "purpose": "基础牌型正文",
+      "rect": [
+        623,
+        436,
+        983,
+        461
+      ]
+    },
+    {
+      "purpose": "进入单机练习",
+      "rect": [
+        1016,
+        610,
+        1228,
+        677
+      ]
+    },
+    {
+      "purpose": "进入单机练习文案",
+      "rect": [
+        1035,
+        629,
+        1209,
+        657
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅",
+        "叫地主与抢地主左侧目录",
+        "加倍与明牌左侧目录",
+        "不洗牌左侧目录",
+        "癞子与天地癞子左侧目录",
+        "进入单机练习"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "玩法规则与教学纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "玩法规则与教学玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "基础牌型左侧目录"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "基础牌型阅读卡"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

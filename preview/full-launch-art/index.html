@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 全界面美术审核</title>
+<style>
+:root { color-scheme: light; font: 16px/1.55 system-ui,"Microsoft YaHei",sans-serif; background: #f2ead7; color: #234438; }
+* { box-sizing: border-box; }
+body, p, h1, h2 { margin: 0; }
+a { color: #215942; text-underline-offset: .2em; }
+header { background: #1b4034; border-bottom: 4px solid #ba965d; color: #fff3d7; }
+.wrap { max-width: 1480px; margin-inline: auto; padding: 25px clamp(14px,3vw,42px); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 27px; }
+header h1 { font: 700 clamp(1.8rem,4vw,2.75rem)/1.16 "KaiTi","Microsoft YaHei",serif; }
+header p { color: #eadabc; margin-top: .35em; }
+header nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+header a { color: #fae4aa; }
+form { background: #fff8e8; padding: 14px; border: 1px solid #cbb687; border-radius: 12px; display: grid; grid-template-columns: minmax(14rem,1.4fr) minmax(12rem,1fr) 10rem auto; gap: 12px; align-items: end; }
+label { display: grid; gap: 5px; font-size: .9rem; }
+select, button { min-height: 42px; font: inherit; color: inherit; border: 1px solid #b39b67; border-radius: 8px; padding: 0 10px; background: #fffefa; }
+button { cursor: pointer; background: #245343; color: #fff2d6; }
+button:disabled { opacity: .48; cursor: default; }
+.step { display: flex; gap: 6px; }
+.stage { margin-top: 16px; min-height: 150px; display: grid; place-items: center; background: #183d31; padding: 10px; border: 2px solid #ac8751; border-radius: 12px; }
+canvas { display: block; width: min(100%, 1200px); height: auto; }
+footer { display: flex; flex-wrap: wrap; gap: .4em 1em; margin-top: 10px; padding: 6px 2px; }
+#feedback { color: #5c604d; flex: 1 1 23em; }
+:focus-visible { outline: 3px solid #af5536; outline-offset: 2px; }
+@media (max-width: 885px) { form { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 435px) { form { grid-template-columns: minmax(0,1fr); } .stage { padding: 3px; } }
+</style>
+<script src="catalog.js" defer></script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+<div><h1>道友请出牌 · 全界面美术审核</h1><p>60 个正式界面 · 223 个状态 · 三种横屏比例</p></div>
+<nav aria-label="其他核对入口">
+<a href="../launch-visuals-20261206/index.html">扩展牌桌与赛事</a>
+<a href="../native-playback-20261128/index.html">角色与换装动效</a>
+<a href="../release-extended-motion-20261206/index.html">互动与警钟动效</a>
+<a href="../release-art-20261206/index.html">整套资源与来源</a>
+</nav>
+</div></header>
+<main class="wrap">
+<form aria-label="选择审核画面">
+<label>页面<select id="screen"></select></label>
+<label>状态<select id="state"></select></label>
+<label>画面比例<select id="ratio"><option value="standard">16:9</option><option value="desktop">16:10</option><option value="wide">超宽 64:27</option></select></label>
+<div class="step"><button id="prev" type="button">上一页</button><button id="next" type="button">下一页</button></div>
+</form>
+<div class="stage"><canvas id="art" width="1440" height="810" role="img" aria-label="当前美术成图">请从下方打开当前比例的基础成图。</canvas></div>
+<footer>
+<p id="feedback" aria-live="polite">正在读取当前成图。</p>
+<a id="base" href="../launch-visuals-20261206/launch-login-standard.webp">基础成图</a>
+<a id="derivation" href="../launch-visuals-20261206/launch-login-standard.derivation.json">基础画面图层</a>
+<a href="manifest.json">逐状态图层与来源</a>
+<a href="../../docs/FULL_LAUNCH_ART_VALIDATION.json">核对报告</a>
+</footer>
+<noscript>需要启用脚本才能切换状态与比例。<a href="../launch-visuals-20261206/index.html">查看可直接打开的成图</a>。</noscript>
+</main>
+</body>
+</html>

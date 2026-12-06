@@ -191,18 +191,18 @@ class Artwork:
                    "#284239" if kind == "secondary" else "#fff3d2", font="body")
 
 
-def publish(out: Path, ident, title, section, view, painter):
+def publish(out: Path, ident, title, section, view, painter, *, quality=92, method=6):
     width,height = VIEWS[view]
     board = Artwork(width,height)
     painter(board)
     filename = out / f"{ident}-{view}.webp"
-    board.image.convert("RGB").save(filename,"WEBP",quality=92,method=6)
+    board.image.convert("RGB").save(filename,"WEBP",quality=quality,method=method)
     record = filename.with_suffix(".derivation.json")
     evidence = {
         "schemaVersion":1, "file":filename.relative_to(ROOT).as_posix(), "sha256":digest(filename),
         "title":title,"case":ident,"section":section,"layout":view,"canvas":[width,height],"safeRect":list(board.safe_rect),
         "operation":"Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
-        "previewCompression":{"format":"WebP","quality":92},"clientCapture":False,
+        "previewCompression":{"format":"WebP","quality":quality},"clientCapture":False,
         "assetGeometries":board.layers,"typesetText":board.texts,"checkedBounds":board.guards,
         "fonts":[{"role":role,"file":FONT_FILES[role].as_posix(),"sha256":digest(FONT_FILES[role])}
                  for role in sorted({item["fontRole"] for item in board.texts})],

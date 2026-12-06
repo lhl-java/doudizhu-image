@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/21-table-settings-desktop.webp",
+  "sha256": "172564b2678d49b74cc706763beb19099bc79c99b3491cc2e95f0b917b41ab7e",
+  "title": "牌桌内设置",
+  "case": "21-table-settings",
+  "section": "settings",
+  "layout": "desktop",
+  "canvas": [
+    1296,
+    810
+  ],
+  "safeRect": [
+    32,
+    32,
+    1264,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        104,
+        151,
+        1089,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "牌桌设置纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        413,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "牌桌设置玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        495,
+        83,
+        306,
+        72
+      ],
+      "purpose": "牌桌设置标题"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        156,
+        217,
+        480,
+        367
+      ],
+      "fit": "nine-slice",
+      "purpose": "音效振动设置卡"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        660,
+        217,
+        480,
+        367
+      ],
+      "fit": "nine-slice",
+      "purpose": "牌面选择设置卡"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        182,
+        233,
+        428,
+        60
+      ],
+      "purpose": "声音与操作设置区"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/music.png",
+      "rect": [
+        195,
+        313,
+        53,
+        55
+      ],
+      "fit": "contain",
+      "purpose": "音量设置图标"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        262,
+        316,
+        157,
+        46
+      ],
+      "purpose": "音量设置标签"
+    },
+    {
+      "rect": [
+        410,
+        332,
+        135,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#ceb987",
+      "radiusPx": 6
+    },
+    {
+      "rect": [
+        410,
+        332,
+        96,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#387f67",
+      "radiusPx": 6
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        550,
+        316,
+        62,
+        46
+      ],
+      "purpose": "音量当前数值"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/vibration.png",
+      "rect": [
+        195,
+        389,
+        53,
+        55
+      ],
+      "fit": "contain",
+      "purpose": "振动设置图标"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        262,
+        392,
+        157,
+        46
+      ],
+      "purpose": "振动设置标签"
+    },
+    {
+      "file": "assets/ui/controls/toggle-on.png",
+      "rect": [
+        429,
+        392,
+        91,
+        46
+      ],
+      "fit": "contain",
+      "purpose": "振动原始开关"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        550,
+        392,
+        62,
+        46
+      ],
+      "purpose": "振动当前数值"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "rect": [
+        195,
+        465,
+        53,
+        55
+      ],
+      "fit": "contain",
+      "purpose": "自动托管设置图标"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        262,
+        468,
+        157,
+        46
+      ],
+      "purpose": "自动托管设置标签"
+    },
+    {
+      "file": "assets/ui/controls/toggle-off.png",
+      "rect": [
+        429,
+        468,
+        91,
+        46
+      ],
+      "fit": "contain",
+      "purpose": "自动托管原始开关"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        550,
+        468,
+        62,
+        46
+      ],
+      "purpose": "自动托管当前数值"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        686,
+        233,
+        428,
+        60
+      ],
+      "purpose": "牌背选择区"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "rect": [
+        708,
+        312,
+        178,
+        201
+      ],
+      "fit": "nine-slice",
+      "purpose": "春节招财选择框"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "rect": [
+        737,
+        323,
+        120,
+        126
+      ],
+      "fit": "contain",
+      "purpose": "春节招财牌背原图"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        716,
+        459,
+        162,
+        36
+      ],
+      "purpose": "春节招财牌背选项"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        915,
+        312,
+        178,
+        201
+      ],
+      "fit": "nine-slice",
+      "purpose": "玉绿太极选择框"
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "rect": [
+        943,
+        323,
+        120,
+        126
+      ],
+      "fit": "contain",
+      "purpose": "玉绿太极牌背原图"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        923,
+        459,
+        162,
+        36
+      ],
+      "purpose": "玉绿太极牌背选项"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        184,
+        613,
+        227,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "当前玩法规则入口",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        201,
+        616,
+        193,
+        61
+      ],
+      "purpose": "当前玩法规则入口文案"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        540,
+        613,
+        217,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "离开前提示确认",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        557,
+        616,
+        183,
+        61
+      ],
+      "purpose": "离开前提示确认文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        884,
+        613,
+        227,
+        67
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "保存本次设置",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 49
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        901,
+        616,
+        193,
+        61
+      ],
+      "purpose": "保存本次设置文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "牌桌内设置",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        550,
+        100,
+        745,
+        138
+      ],
+      "box": [
+        495,
+        83,
+        306,
+        72
+      ],
+      "purpose": "牌桌设置标题"
+    },
+    {
+      "text": "声音与操作",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        313,
+        246,
+        478,
+        279
+      ],
+      "box": [
+        182,
+        233,
+        428,
+        60
+      ],
+      "purpose": "声音与操作设置区"
+    },
+    {
+      "text": "音量",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        262,
+        326,
+        316,
+        352
+      ],
+      "box": [
+        262,
+        316,
+        157,
+        46
+      ],
+      "purpose": "音量设置标签"
+    },
+    {
+      "text": "70%",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        558,
+        330,
+        604,
+        347
+      ],
+      "box": [
+        550,
+        316,
+        62,
+        46
+      ],
+      "purpose": "音量当前数值"
+    },
+    {
+      "text": "振动",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        262,
+        402,
+        316,
+        427
+      ],
+      "box": [
+        262,
+        392,
+        157,
+        46
+      ],
+      "purpose": "振动设置标签"
+    },
+    {
+      "text": "开启",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        559,
+        404,
+        603,
+        426
+      ],
+      "box": [
+        550,
+        392,
+        62,
+        46
+      ],
+      "purpose": "振动当前数值"
+    },
+    {
+      "text": "自动托管",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        262,
+        478,
+        370,
+        504
+      ],
+      "box": [
+        262,
+        468,
+        157,
+        46
+      ],
+      "purpose": "自动托管设置标签"
+    },
+    {
+      "text": "关闭",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        559,
+        480,
+        603,
+        501
+      ],
+      "box": [
+        550,
+        468,
+        62,
+        46
+      ],
+      "purpose": "自动托管当前数值"
+    },
+    {
+      "text": "牌面外观",
+      "fontRole": "title",
+      "fontPx": 33,
+      "color": "#234438",
+      "inkRect": [
+        834,
+        247,
+        966,
+        279
+      ],
+      "box": [
+        686,
+        233,
+        428,
+        60
+      ],
+      "purpose": "牌背选择区"
+    },
+    {
+      "text": "春节招财",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#fff5d6",
+      "inkRect": [
+        749,
+        465,
+        845,
+        488
+      ],
+      "box": [
+        716,
+        459,
+        162,
+        36
+      ],
+      "purpose": "春节招财牌背选项"
+    },
+    {
+      "text": "玉绿太极",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        956,
+        466,
+        1052,
+        488
+      ],
+      "box": [
+        923,
+        459,
+        162,
+        36
+      ],
+      "purpose": "玉绿太极牌背选项"
+    },
+    {
+      "text": "玩法规则",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#284239",
+      "inkRect": [
+        235,
+        632,
+        359,
+        661
+      ],
+      "box": [
+        201,
+        616,
+        193,
+        61
+      ],
+      "purpose": "当前玩法规则入口文案"
+    },
+    {
+      "text": "离开牌桌",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#284239",
+      "inkRect": [
+        586,
+        630,
+        710,
+        662
+      ],
+      "box": [
+        557,
+        616,
+        183,
+        61
+      ],
+      "purpose": "离开前提示确认文案"
+    },
+    {
+      "text": "保存设置",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#fff3d2",
+      "inkRect": [
+        935,
+        632,
+        1059,
+        661
+      ],
+      "box": [
+        901,
+        616,
+        193,
+        61
+      ],
+      "purpose": "保存本次设置文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "牌桌设置标题",
+      "rect": [
+        550,
+        100,
+        745,
+        138
+      ]
+    },
+    {
+      "purpose": "声音与操作设置区",
+      "rect": [
+        313,
+        246,
+        478,
+        279
+      ]
+    },
+    {
+      "purpose": "音量设置标签",
+      "rect": [
+        262,
+        326,
+        316,
+        352
+      ]
+    },
+    {
+      "purpose": "音量当前数值",
+      "rect": [
+        558,
+        330,
+        604,
+        347
+      ]
+    },
+    {
+      "purpose": "振动设置标签",
+      "rect": [
+        262,
+        402,
+        316,
+        427
+      ]
+    },
+    {
+      "purpose": "振动当前数值",
+      "rect": [
+        559,
+        404,
+        603,
+        426
+      ]
+    },
+    {
+      "purpose": "自动托管设置标签",
+      "rect": [
+        262,
+        478,
+        370,
+        504
+      ]
+    },
+    {
+      "purpose": "自动托管当前数值",
+      "rect": [
+        559,
+        480,
+        603,
+        501
+      ]
+    },
+    {
+      "purpose": "牌背选择区",
+      "rect": [
+        834,
+        247,
+        966,
+        279
+      ]
+    },
+    {
+      "purpose": "春节招财牌背选项",
+      "rect": [
+        749,
+        465,
+        845,
+        488
+      ]
+    },
+    {
+      "purpose": "玉绿太极牌背选项",
+      "rect": [
+        956,
+        466,
+        1052,
+        488
+      ]
+    },
+    {
+      "purpose": "当前玩法规则入口",
+      "rect": [
+        184,
+        613,
+        411,
+        680
+      ]
+    },
+    {
+      "purpose": "当前玩法规则入口文案",
+      "rect": [
+        235,
+        632,
+        359,
+        661
+      ]
+    },
+    {
+      "purpose": "离开前提示确认",
+      "rect": [
+        540,
+        613,
+        757,
+        680
+      ]
+    },
+    {
+      "purpose": "离开前提示确认文案",
+      "rect": [
+        586,
+        630,
+        710,
+        662
+      ]
+    },
+    {
+      "purpose": "保存本次设置",
+      "rect": [
+        884,
+        613,
+        1111,
+        680
+      ]
+    },
+    {
+      "purpose": "保存本次设置文案",
+      "rect": [
+        935,
+        632,
+        1059,
+        661
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅",
+        "当前玩法规则入口",
+        "离开前提示确认"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "牌桌设置纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "牌桌设置玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "音效振动设置卡",
+        "牌面选择设置卡",
+        "玉绿太极选择框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/music.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/music.png",
+      "sha256": "52156de9859b5f00579286f3f1cde73b784790fb8ceda99f67a8984e1fae683c",
+      "nativeSize": [
+        250,
+        213
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/music.derivation.json",
+      "purposes": [
+        "音量设置图标"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/vibration.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/vibration.png",
+      "sha256": "454fe5fd04fbe1f7c9b465681e2f74b781e2b63ff0a25e2a7ca2948d3cb854cd",
+      "nativeSize": [
+        237,
+        222
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/vibration.derivation.json",
+      "purposes": [
+        "振动设置图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/toggle-on.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/toggle-on.png",
+      "sha256": "a6ad4b03104105c9175e0c045b0ad42bf6185858cd8495841a1427c0756ff87f",
+      "nativeSize": [
+        265,
+        157
+      ],
+      "provenanceRecord": "assets/ui/controls/toggle-on.derivation.json",
+      "purposes": [
+        "振动原始开关"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/timer.png",
+      "sha256": "49c332a1c9ae0f321ddc819029b014235ea5070df9cc9d79eaabeee1d38ebb14",
+      "nativeSize": [
+        243,
+        259
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/timer.derivation.json",
+      "purposes": [
+        "自动托管设置图标"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/toggle-off.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/toggle-off.png",
+      "sha256": "37ab08af24796c0d08ef8dfb889f2baf339264d44cf99bca6b6ead61133b647d",
+      "nativeSize": [
+        345,
+        157
+      ],
+      "provenanceRecord": "assets/ui/controls/toggle-off.derivation.json",
+      "purposes": [
+        "自动托管原始开关"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "春节招财选择框"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/card-back-cny-v1.png",
+      "sha256": "abb8f3608fb47175bb6c369b3657fdb5dffda773339814d8133d8bf1a1db650d",
+      "nativeSize": [
+        218,
+        286
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/card-back-cny-v1.derivation.json",
+      "purposes": [
+        "春节招财牌背原图"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/back-jade.png",
+      "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863",
+      "nativeSize": [
+        218,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards-source/back-jade.derivation.json",
+      "purposes": [
+        "玉绿太极牌背原图"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "保存本次设置"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

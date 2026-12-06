@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/47-settings-desktop.webp",
+  "sha256": "0cb804f05cd869e46cf5d39a82f0b07cb2b3fb340522f20c4c6324cfc5477982",
+  "title": "系统设置",
+  "case": "47-settings",
+  "section": "settings",
+  "layout": "desktop",
+  "canvas": [
+    1296,
+    810
+  ],
+  "safeRect": [
+    32,
+    32,
+    1264,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1296,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        104,
+        151,
+        1089,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "系统设置纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        413,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "系统设置玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        495,
+        83,
+        306,
+        72
+      ],
+      "purpose": "系统设置标题"
+    },
+    {
+      "rect": [
+        163,
+        216,
+        969,
+        62
+      ],
+      "fit": "solid",
+      "fill": "#f4e8c9",
+      "radiusPx": 10
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        192,
+        224,
+        190,
+        47
+      ],
+      "purpose": "背景音乐设置标签"
+    },
+    {
+      "rect": [
+        441,
+        245,
+        443,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#d6c399",
+      "radiusPx": 6
+    },
+    {
+      "rect": [
+        441,
+        245,
+        297,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#39836a",
+      "radiusPx": 6
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        976,
+        226,
+        114,
+        43
+      ],
+      "purpose": "背景音乐当前音量"
+    },
+    {
+      "rect": [
+        163,
+        288,
+        969,
+        62
+      ],
+      "fit": "solid",
+      "fill": "#f4e8c9",
+      "radiusPx": 10
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        192,
+        296,
+        190,
+        47
+      ],
+      "purpose": "牌局音效设置标签"
+    },
+    {
+      "rect": [
+        441,
+        317,
+        443,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#d6c399",
+      "radiusPx": 6
+    },
+    {
+      "rect": [
+        441,
+        317,
+        377,
+        13
+      ],
+      "fit": "solid",
+      "fill": "#39836a",
+      "radiusPx": 6
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        976,
+        298,
+        114,
+        43
+      ],
+      "purpose": "牌局音效当前音量"
+    },
+    {
+      "rect": [
+        163,
+        360,
+        969,
+        62
+      ],
+      "fit": "solid",
+      "fill": "#f4e8c9",
+      "radiusPx": 10
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        192,
+        368,
+        190,
+        47
+      ],
+      "purpose": "振动反馈设置标签"
+    },
+    {
+      "file": "assets/ui/controls/toggle-off.png",
+      "rect": [
+        984,
+        369,
+        110,
+        45
+      ],
+      "fit": "contain",
+      "purpose": "关闭的振动开关"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        878,
+        370,
+        80,
+        43
+      ],
+      "purpose": "振动状态"
+    },
+    {
+      "rect": [
+        163,
+        432,
+        969,
+        62
+      ],
+      "fit": "solid",
+      "fill": "#f4e8c9",
+      "radiusPx": 10
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        192,
+        440,
+        190,
+        47
+      ],
+      "purpose": "画质设置标签"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        948,
+        440,
+        142,
+        47
+      ],
+      "purpose": "画质当前值"
+    },
+    {
+      "rect": [
+        163,
+        504,
+        969,
+        62
+      ],
+      "fit": "solid",
+      "fill": "#f4e8c9",
+      "radiusPx": 10
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        192,
+        512,
+        190,
+        47
+      ],
+      "purpose": "语言设置标签"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        948,
+        512,
+        142,
+        47
+      ],
+      "purpose": "语言当前值"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        530,
+        617,
+        237,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "保存设置",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        547,
+        620,
+        203,
+        58
+      ],
+      "purpose": "保存设置文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "系统设置",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        570,
+        100,
+        726,
+        137
+      ],
+      "box": [
+        495,
+        83,
+        306,
+        72
+      ],
+      "purpose": "系统设置标题"
+    },
+    {
+      "text": "背景音乐",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        192,
+        234,
+        296,
+        260
+      ],
+      "box": [
+        192,
+        224,
+        190,
+        47
+      ],
+      "purpose": "背景音乐设置标签"
+    },
+    {
+      "text": "65%",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        1007,
+        238,
+        1059,
+        257
+      ],
+      "box": [
+        976,
+        226,
+        114,
+        43
+      ],
+      "purpose": "背景音乐当前音量"
+    },
+    {
+      "text": "牌局音效",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        192,
+        306,
+        296,
+        332
+      ],
+      "box": [
+        192,
+        296,
+        190,
+        47
+      ],
+      "purpose": "牌局音效设置标签"
+    },
+    {
+      "text": "85%",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        1007,
+        310,
+        1059,
+        329
+      ],
+      "box": [
+        976,
+        298,
+        114,
+        43
+      ],
+      "purpose": "牌局音效当前音量"
+    },
+    {
+      "text": "振动反馈",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        192,
+        379,
+        296,
+        403
+      ],
+      "box": [
+        192,
+        368,
+        190,
+        47
+      ],
+      "purpose": "振动反馈设置标签"
+    },
+    {
+      "text": "关闭",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        896,
+        381,
+        940,
+        402
+      ],
+      "box": [
+        878,
+        370,
+        80,
+        43
+      ],
+      "purpose": "振动状态"
+    },
+    {
+      "text": "画质",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        192,
+        451,
+        244,
+        476
+      ],
+      "box": [
+        192,
+        440,
+        190,
+        47
+      ],
+      "purpose": "画质设置标签"
+    },
+    {
+      "text": "高清",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        994,
+        451,
+        1044,
+        475
+      ],
+      "box": [
+        948,
+        440,
+        142,
+        47
+      ],
+      "purpose": "画质当前值"
+    },
+    {
+      "text": "语言",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#234438",
+      "inkRect": [
+        192,
+        522,
+        244,
+        548
+      ],
+      "box": [
+        192,
+        512,
+        190,
+        47
+      ],
+      "purpose": "语言设置标签"
+    },
+    {
+      "text": "简体中文",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        969,
+        523,
+        1069,
+        548
+      ],
+      "box": [
+        948,
+        512,
+        142,
+        47
+      ],
+      "purpose": "语言当前值"
+    },
+    {
+      "text": "保存设置",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        590,
+        635,
+        706,
+        663
+      ],
+      "box": [
+        547,
+        620,
+        203,
+        58
+      ],
+      "purpose": "保存设置文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "系统设置标题",
+      "rect": [
+        570,
+        100,
+        726,
+        137
+      ]
+    },
+    {
+      "purpose": "背景音乐设置标签",
+      "rect": [
+        192,
+        234,
+        296,
+        260
+      ]
+    },
+    {
+      "purpose": "背景音乐当前音量",
+      "rect": [
+        1007,
+        238,
+        1059,
+        257
+      ]
+    },
+    {
+      "purpose": "牌局音效设置标签",
+      "rect": [
+        192,
+        306,
+        296,
+        332
+      ]
+    },
+    {
+      "purpose": "牌局音效当前音量",
+      "rect": [
+        1007,
+        310,
+        1059,
+        329
+      ]
+    },
+    {
+      "purpose": "振动反馈设置标签",
+      "rect": [
+        192,
+        379,
+        296,
+        403
+      ]
+    },
+    {
+      "purpose": "振动状态",
+      "rect": [
+        896,
+        381,
+        940,
+        402
+      ]
+    },
+    {
+      "purpose": "画质设置标签",
+      "rect": [
+        192,
+        451,
+        244,
+        476
+      ]
+    },
+    {
+      "purpose": "画质当前值",
+      "rect": [
+        994,
+        451,
+        1044,
+        475
+      ]
+    },
+    {
+      "purpose": "语言设置标签",
+      "rect": [
+        192,
+        522,
+        244,
+        548
+      ]
+    },
+    {
+      "purpose": "语言当前值",
+      "rect": [
+        969,
+        523,
+        1069,
+        548
+      ]
+    },
+    {
+      "purpose": "保存设置",
+      "rect": [
+        530,
+        617,
+        767,
+        681
+      ]
+    },
+    {
+      "purpose": "保存设置文案",
+      "rect": [
+        590,
+        635,
+        706,
+        663
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "系统设置纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "系统设置玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/toggle-off.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/toggle-off.png",
+      "sha256": "37ab08af24796c0d08ef8dfb889f2baf339264d44cf99bca6b6ead61133b647d",
+      "nativeSize": [
+        345,
+        157
+      ],
+      "provenanceRecord": "assets/ui/controls/toggle-off.derivation.json",
+      "purposes": [
+        "关闭的振动开关"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "保存设置"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/28-tournament-waiting-wide.webp",
+  "sha256": "734a99f1c88295372bd0dfcd6338d1df0c32c7c0ebb0f0bfe183b1b3df173c3f",
+  "title": "赛事候场晋级",
+  "case": "28-tournament-waiting",
+  "section": "matching",
+  "layout": "wide",
+  "canvas": [
+    1920,
+    810
+  ],
+  "safeRect": [
+    48,
+    32,
+    1872,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1920,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        154,
+        151,
+        1613,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "三轮赛晋级候场纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        725,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "三轮赛晋级候场玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "三轮赛晋级候场标题"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        221,
+        217,
+        617,
+        433
+      ],
+      "fit": "nine-slice",
+      "purpose": "晋级等待计时版"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "rect": [
+        463,
+        242,
+        141,
+        128
+      ],
+      "fit": "contain",
+      "purpose": "下一轮开始计时"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        246,
+        380,
+        566,
+        67
+      ],
+      "purpose": "00:18"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        247,
+        460,
+        566,
+        47
+      ],
+      "purpose": "复赛开赛倒计时"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        247,
+        535,
+        566,
+        41
+      ],
+      "purpose": "当前候场  5 / 6"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        885,
+        221,
+        800,
+        52
+      ],
+      "purpose": "仙门大奖赛 · 已晋级"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        873,
+        290,
+        824,
+        76
+      ],
+      "fit": "nine-slice",
+      "purpose": "轮次候场数据底板"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        903,
+        305,
+        330,
+        46
+      ],
+      "purpose": "轮次"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        1326,
+        302,
+        288,
+        51
+      ],
+      "purpose": "复赛 · 2 倍"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        873,
+        380,
+        824,
+        76
+      ],
+      "fit": "nine-slice",
+      "purpose": "初赛名次候场数据底板"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        903,
+        395,
+        330,
+        46
+      ],
+      "purpose": "初赛名次"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        1326,
+        392,
+        288,
+        51
+      ],
+      "purpose": "第 2 名"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        873,
+        470,
+        824,
+        76
+      ],
+      "fit": "nine-slice",
+      "purpose": "累计积分候场数据底板"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        903,
+        485,
+        330,
+        46
+      ],
+      "purpose": "累计积分"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        1326,
+        482,
+        288,
+        51
+      ],
+      "purpose": "860 分"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        1172,
+        604,
+        226,
+        65
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "退出候场",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 46
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        1189,
+        607,
+        192,
+        59
+      ],
+      "purpose": "退出候场文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "赛事候场晋级",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        843,
+        100,
+        1077,
+        138
+      ],
+      "box": [
+        807,
+        83,
+        306,
+        72
+      ],
+      "purpose": "三轮赛晋级候场标题"
+    },
+    {
+      "text": "00:18",
+      "fontRole": "title",
+      "fontPx": 51,
+      "color": "#244438",
+      "inkRect": [
+        464,
+        395,
+        594,
+        432
+      ],
+      "box": [
+        246,
+        380,
+        566,
+        67
+      ],
+      "purpose": "00:18"
+    },
+    {
+      "text": "复赛开赛倒计时",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#244438",
+      "inkRect": [
+        442,
+        471,
+        617,
+        495
+      ],
+      "box": [
+        247,
+        460,
+        566,
+        47
+      ],
+      "purpose": "复赛开赛倒计时"
+    },
+    {
+      "text": "当前候场  5 / 6",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#287158",
+      "inkRect": [
+        445,
+        544,
+        614,
+        567
+      ],
+      "box": [
+        247,
+        535,
+        566,
+        41
+      ],
+      "purpose": "当前候场  5 / 6"
+    },
+    {
+      "text": "仙门大奖赛 · 已晋级",
+      "fontRole": "title",
+      "fontPx": 36,
+      "color": "#244438",
+      "inkRect": [
+        885,
+        230,
+        1245,
+        264
+      ],
+      "box": [
+        885,
+        221,
+        800,
+        52
+      ],
+      "purpose": "仙门大奖赛 · 已晋级"
+    },
+    {
+      "text": "轮次",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#244438",
+      "inkRect": [
+        903,
+        316,
+        951,
+        340
+      ],
+      "box": [
+        903,
+        305,
+        330,
+        46
+      ],
+      "purpose": "轮次"
+    },
+    {
+      "text": "复赛 · 2 倍",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#287158",
+      "inkRect": [
+        1408,
+        315,
+        1531,
+        340
+      ],
+      "box": [
+        1326,
+        302,
+        288,
+        51
+      ],
+      "purpose": "复赛 · 2 倍"
+    },
+    {
+      "text": "初赛名次",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#244438",
+      "inkRect": [
+        903,
+        406,
+        999,
+        429
+      ],
+      "box": [
+        903,
+        395,
+        330,
+        46
+      ],
+      "purpose": "初赛名次"
+    },
+    {
+      "text": "第 2 名",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#287158",
+      "inkRect": [
+        1428,
+        405,
+        1511,
+        430
+      ],
+      "box": [
+        1326,
+        392,
+        288,
+        51
+      ],
+      "purpose": "第 2 名"
+    },
+    {
+      "text": "累计积分",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#244438",
+      "inkRect": [
+        903,
+        496,
+        999,
+        519
+      ],
+      "box": [
+        903,
+        485,
+        330,
+        46
+      ],
+      "purpose": "累计积分"
+    },
+    {
+      "text": "860 分",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#287158",
+      "inkRect": [
+        1430,
+        495,
+        1509,
+        519
+      ],
+      "box": [
+        1326,
+        482,
+        288,
+        51
+      ],
+      "purpose": "860 分"
+    },
+    {
+      "text": "取消报名",
+      "fontRole": "body",
+      "fontPx": 30,
+      "color": "#284239",
+      "inkRect": [
+        1225,
+        621,
+        1345,
+        651
+      ],
+      "box": [
+        1189,
+        607,
+        192,
+        59
+      ],
+      "purpose": "退出候场文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "三轮赛晋级候场标题",
+      "rect": [
+        843,
+        100,
+        1077,
+        138
+      ]
+    },
+    {
+      "purpose": "00:18",
+      "rect": [
+        464,
+        395,
+        594,
+        432
+      ]
+    },
+    {
+      "purpose": "复赛开赛倒计时",
+      "rect": [
+        442,
+        471,
+        617,
+        495
+      ]
+    },
+    {
+      "purpose": "当前候场  5 / 6",
+      "rect": [
+        445,
+        544,
+        614,
+        567
+      ]
+    },
+    {
+      "purpose": "仙门大奖赛 · 已晋级",
+      "rect": [
+        885,
+        230,
+        1245,
+        264
+      ]
+    },
+    {
+      "purpose": "轮次",
+      "rect": [
+        903,
+        316,
+        951,
+        340
+      ]
+    },
+    {
+      "purpose": "复赛 · 2 倍",
+      "rect": [
+        1408,
+        315,
+        1531,
+        340
+      ]
+    },
+    {
+      "purpose": "初赛名次",
+      "rect": [
+        903,
+        406,
+        999,
+        429
+      ]
+    },
+    {
+      "purpose": "第 2 名",
+      "rect": [
+        1428,
+        405,
+        1511,
+        430
+      ]
+    },
+    {
+      "purpose": "累计积分",
+      "rect": [
+        903,
+        496,
+        999,
+        519
+      ]
+    },
+    {
+      "purpose": "860 分",
+      "rect": [
+        1430,
+        495,
+        1509,
+        519
+      ]
+    },
+    {
+      "purpose": "退出候场",
+      "rect": [
+        1172,
+        604,
+        1398,
+        669
+      ]
+    },
+    {
+      "purpose": "退出候场文案",
+      "rect": [
+        1225,
+        621,
+        1345,
+        651
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅",
+        "退出候场"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "三轮赛晋级候场纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "三轮赛晋级候场玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "晋级等待计时版"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/timer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/timer.png",
+      "sha256": "49c332a1c9ae0f321ddc819029b014235ea5070df9cc9d79eaabeee1d38ebb14",
+      "nativeSize": [
+        243,
+        259
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/timer.derivation.json",
+      "purposes": [
+        "下一轮开始计时"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "轮次候场数据底板",
+        "初赛名次候场数据底板",
+        "累计积分候场数据底板"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

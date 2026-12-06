@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/full-launch-art/screens/52-card-and-effects-standard.webp",
+  "sha256": "a89b30257cff1cb19b18053393c8e1289c4a27d0985a5222ce589a1e1d280cf8",
+  "title": "牌面身份与特效",
+  "case": "52-card-and-effects",
+  "section": "kit",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 87
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院远景",
+      "cropCenter": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        17,
+        39,
+        30,
+        46
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        58,
+        51,
+        145,
+        61
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回大厅",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 43
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        115,
+        151,
+        1210,
+        557
+      ],
+      "fit": "nine-slice",
+      "purpose": "牌面与特效纸绢台面"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        485,
+        38,
+        470,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "牌面与特效玉绿标题牌"
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "牌面与特效标题"
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "rect": [
+        219,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "黑桃完整牌面"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        189,
+        361,
+        164,
+        40
+      ],
+      "purpose": "黑桃牌面说明"
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "rect": [
+        398,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "红桃完整牌面"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        368,
+        361,
+        164,
+        40
+      ],
+      "purpose": "红桃牌面说明"
+    },
+    {
+      "file": "assets/ui/cards/clubs-10.png",
+      "rect": [
+        578,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "梅花完整牌面"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        548,
+        361,
+        164,
+        40
+      ],
+      "purpose": "梅花牌面说明"
+    },
+    {
+      "file": "assets/ui/cards/diamonds-7.png",
+      "rect": [
+        757,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "方片完整牌面"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        728,
+        361,
+        164,
+        40
+      ],
+      "purpose": "方片牌面说明"
+    },
+    {
+      "file": "assets/ui/cards/joker-big.png",
+      "rect": [
+        937,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "大王完整牌面"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        907,
+        361,
+        164,
+        40
+      ],
+      "purpose": "大王牌面说明"
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "rect": [
+        1116,
+        213,
+        104,
+        146
+      ],
+      "fit": "contain",
+      "purpose": "小王完整牌面"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        1086,
+        361,
+        164,
+        40
+      ],
+      "purpose": "小王牌面说明"
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "rect": [
+        215,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "玉绿牌背独立纹理"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        189,
+        532,
+        164,
+        43
+      ],
+      "purpose": "玉绿牌背含义"
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "rect": [
+        394,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "地主独立纹理"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        368,
+        532,
+        164,
+        43
+      ],
+      "purpose": "地主含义"
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "rect": [
+        574,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "农民独立纹理"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        548,
+        532,
+        164,
+        43
+      ],
+      "purpose": "农民含义"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/bomb.png",
+      "rect": [
+        753,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "炸弹独立纹理"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        728,
+        532,
+        164,
+        43
+      ],
+      "purpose": "炸弹含义"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rocket.png",
+      "rect": [
+        933,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "王炸独立纹理"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        907,
+        532,
+        164,
+        43
+      ],
+      "purpose": "王炸含义"
+    },
+    {
+      "file": "assets/ui/cards-source/spring.png",
+      "rect": [
+        1112,
+        413,
+        112,
+        111
+      ],
+      "fit": "contain",
+      "purpose": "春天独立纹理"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        1086,
+        532,
+        164,
+        43
+      ],
+      "purpose": "春天含义"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        602,
+        617,
+        237,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 45
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        619,
+        620,
+        203,
+        58
+      ],
+      "purpose": "返回文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        102,
+        68,
+        158,
+        94
+      ],
+      "box": [
+        75,
+        54,
+        111,
+        55
+      ],
+      "purpose": "返回大厅文案"
+    },
+    {
+      "text": "牌面身份与特效",
+      "fontRole": "title",
+      "fontPx": 39,
+      "color": "#fff4d8",
+      "inkRect": [
+        583,
+        100,
+        856,
+        138
+      ],
+      "box": [
+        567,
+        83,
+        306,
+        72
+      ],
+      "purpose": "牌面与特效标题"
+    },
+    {
+      "text": "黑桃",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        247,
+        369,
+        295,
+        392
+      ],
+      "box": [
+        189,
+        361,
+        164,
+        40
+      ],
+      "purpose": "黑桃牌面说明"
+    },
+    {
+      "text": "红桃",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        426,
+        370,
+        474,
+        392
+      ],
+      "box": [
+        368,
+        361,
+        164,
+        40
+      ],
+      "purpose": "红桃牌面说明"
+    },
+    {
+      "text": "梅花",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        606,
+        369,
+        654,
+        393
+      ],
+      "box": [
+        548,
+        361,
+        164,
+        40
+      ],
+      "purpose": "梅花牌面说明"
+    },
+    {
+      "text": "方片",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        786,
+        368,
+        834,
+        393
+      ],
+      "box": [
+        728,
+        361,
+        164,
+        40
+      ],
+      "purpose": "方片牌面说明"
+    },
+    {
+      "text": "大王",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        965,
+        370,
+        1013,
+        392
+      ],
+      "box": [
+        907,
+        361,
+        164,
+        40
+      ],
+      "purpose": "大王牌面说明"
+    },
+    {
+      "text": "小王",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1144,
+        370,
+        1192,
+        392
+      ],
+      "box": [
+        1086,
+        361,
+        164,
+        40
+      ],
+      "purpose": "小王牌面说明"
+    },
+    {
+      "text": "玉绿牌背",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        223,
+        542,
+        319,
+        565
+      ],
+      "box": [
+        189,
+        532,
+        164,
+        43
+      ],
+      "purpose": "玉绿牌背含义"
+    },
+    {
+      "text": "地主",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        426,
+        542,
+        474,
+        564
+      ],
+      "box": [
+        368,
+        532,
+        164,
+        43
+      ],
+      "purpose": "地主含义"
+    },
+    {
+      "text": "农民",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        606,
+        542,
+        654,
+        565
+      ],
+      "box": [
+        548,
+        532,
+        164,
+        43
+      ],
+      "purpose": "农民含义"
+    },
+    {
+      "text": "炸弹",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        786,
+        542,
+        834,
+        565
+      ],
+      "box": [
+        728,
+        532,
+        164,
+        43
+      ],
+      "purpose": "炸弹含义"
+    },
+    {
+      "text": "王炸",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        965,
+        542,
+        1013,
+        565
+      ],
+      "box": [
+        907,
+        532,
+        164,
+        43
+      ],
+      "purpose": "王炸含义"
+    },
+    {
+      "text": "春天",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#234438",
+      "inkRect": [
+        1144,
+        542,
+        1192,
+        565
+      ],
+      "box": [
+        1086,
+        532,
+        164,
+        43
+      ],
+      "purpose": "春天含义"
+    },
+    {
+      "text": "返回",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        691,
+        635,
+        749,
+        662
+      ],
+      "box": [
+        619,
+        620,
+        203,
+        58
+      ],
+      "purpose": "返回文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "返回大厅",
+      "rect": [
+        58,
+        51,
+        203,
+        112
+      ]
+    },
+    {
+      "purpose": "返回大厅文案",
+      "rect": [
+        102,
+        68,
+        158,
+        94
+      ]
+    },
+    {
+      "purpose": "牌面与特效标题",
+      "rect": [
+        583,
+        100,
+        856,
+        138
+      ]
+    },
+    {
+      "purpose": "黑桃牌面说明",
+      "rect": [
+        247,
+        369,
+        295,
+        392
+      ]
+    },
+    {
+      "purpose": "红桃牌面说明",
+      "rect": [
+        426,
+        370,
+        474,
+        392
+      ]
+    },
+    {
+      "purpose": "梅花牌面说明",
+      "rect": [
+        606,
+        369,
+        654,
+        393
+      ]
+    },
+    {
+      "purpose": "方片牌面说明",
+      "rect": [
+        786,
+        368,
+        834,
+        393
+      ]
+    },
+    {
+      "purpose": "大王牌面说明",
+      "rect": [
+        965,
+        370,
+        1013,
+        392
+      ]
+    },
+    {
+      "purpose": "小王牌面说明",
+      "rect": [
+        1144,
+        370,
+        1192,
+        392
+      ]
+    },
+    {
+      "purpose": "玉绿牌背含义",
+      "rect": [
+        223,
+        542,
+        319,
+        565
+      ]
+    },
+    {
+      "purpose": "地主含义",
+      "rect": [
+        426,
+        542,
+        474,
+        564
+      ]
+    },
+    {
+      "purpose": "农民含义",
+      "rect": [
+        606,
+        542,
+        654,
+        565
+      ]
+    },
+    {
+      "purpose": "炸弹含义",
+      "rect": [
+        786,
+        542,
+        834,
+        565
+      ]
+    },
+    {
+      "purpose": "王炸含义",
+      "rect": [
+        965,
+        542,
+        1013,
+        565
+      ]
+    },
+    {
+      "purpose": "春天含义",
+      "rect": [
+        1144,
+        542,
+        1192,
+        565
+      ]
+    },
+    {
+      "purpose": "返回",
+      "rect": [
+        602,
+        617,
+        839,
+        681
+      ]
+    },
+    {
+      "purpose": "返回文案",
+      "rect": [
+        691,
+        635,
+        749,
+        662
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院远景"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回大厅",
+        "返回"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "牌面与特效纸绢台面"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "牌面与特效玉绿标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-A.png",
+      "sha256": "981605aeb34fe49a9e9bb552f2aee61609f317cbfa1d986203c9350155a444ce",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-A.derivation.json",
+      "purposes": [
+        "黑桃完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-K.png",
+      "sha256": "2a6cc03073e56fdf610f93f0e9a9d7587a3375d7114a4bd02fdff9a236825ae5",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-K.derivation.json",
+      "purposes": [
+        "红桃完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-10.png",
+      "sha256": "564dedabee3c00a475fe0a0a4bb53d550f481ff78949d8782a45985cf05fb8df",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-10.derivation.json",
+      "purposes": [
+        "梅花完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/diamonds-7.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-7.png",
+      "sha256": "47b6b77801195c5eed1f315d67b40ff5d777e07b613b4fc5ec4a6d14e2d624ab",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/diamonds-7.derivation.json",
+      "purposes": [
+        "方片完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/joker-big.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/joker-big.png",
+      "sha256": "34c70cd279d33d5bd127a87cf11eee1a7e6c8ead14f39f6add0225b336bce401",
+      "nativeSize": [
+        229,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards/joker-big.derivation.json",
+      "purposes": [
+        "大王完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/joker-small.png",
+      "sha256": "e4b34532ab37f0fc92375a5f9b9e3c347010648d633459b1d1a596fc7fba42a2",
+      "nativeSize": [
+        231,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards/joker-small.derivation.json",
+      "purposes": [
+        "小王完整牌面"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/back-jade.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/back-jade.png",
+      "sha256": "74d4830f3777e97394952b2990064ecf71eaa874983ff54a474d6777806dd863",
+      "nativeSize": [
+        218,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards-source/back-jade.derivation.json",
+      "purposes": [
+        "玉绿牌背独立纹理"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/landlord.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/landlord.png",
+      "sha256": "3dfee5ad7d76c3b638f3cfeb0b19303ad7ef1fdcaffb4074f26fa38f7425bc93",
+      "nativeSize": [
+        338,
+        246
+      ],
+      "provenanceRecord": "assets/ui/cards-source/landlord.derivation.json",
+      "purposes": [
+        "地主独立纹理"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/farmer.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/farmer.png",
+      "sha256": "5cbe5643a0150da3710b0aba32952610644235020db7ba62250a49e19652763a",
+      "nativeSize": [
+        309,
+        234
+      ],
+      "provenanceRecord": "assets/ui/cards-source/farmer.derivation.json",
+      "purposes": [
+        "农民独立纹理"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/bomb.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/bomb.png",
+      "sha256": "ca865e72c498e493ef4a6ae5bca028bdc64377ea0a47175f1a4cd51d03df6571",
+      "nativeSize": [
+        256,
+        272
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/bomb.derivation.json",
+      "purposes": [
+        "炸弹独立纹理"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rocket.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rocket.png",
+      "sha256": "a55e38cb86470e7219e735a496c9b113d45876df7ab48b5b363eb1eab3c108f9",
+      "nativeSize": [
+        233,
+        253
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rocket.derivation.json",
+      "purposes": [
+        "王炸独立纹理"
+      ]
+    },
+    {
+      "file": "assets/ui/cards-source/spring.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/spring.png",
+      "sha256": "cc5078c5c5731777f2a72d23824deacc8878f334ddd338849dd256779b892ea0",
+      "nativeSize": [
+        311,
+        239
+      ],
+      "provenanceRecord": "assets/ui/cards-source/spring.derivation.json",
+      "purposes": [
+        "春天独立纹理"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

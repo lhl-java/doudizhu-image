@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "status": "full_launch_art_artifact_verified_pending_user_review",
+  "candidate": "preview/full-launch-art/index.html",
+  "manifest": "preview/full-launch-art/manifest.json",
+  "userArtApproval": false,
+  "clientCapture": false,
+  "canvas": {
+    "wide": [
+      1920,
+      810
+    ],
+    "standard": [
+      1440,
+      810
+    ],
+    "desktop": [
+      1296,
+      810
+    ]
+  },
+  "counts": {
+    "screens": 60,
+    "requiredStates": 223,
+    "sourcePngs": 142,
+    "stateAtlasPages": 28,
+    "baseViews": 180,
+    "newBaseScreens": 53,
+    "priorBaseScreens": 7,
+    "alternateContextViews": 3,
+    "baseEquivalentStates": 41,
+    "safeStatePlacements": 546,
+    "stateLayers": 182,
+    "stateTextRuns": 650
+  },
+  "checks": [
+    "Canonical 60 screen keys and all 223 state keys",
+    "Every base WebP decoded and its PNG source hash verified",
+    "All state overlays use PNG layer sources and independently measured text",
+    "Each state crop fits the atlas and all target canvas placements",
+    "Generated catalog links resolved"
+  ]
+}

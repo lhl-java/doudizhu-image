@@ -12,7 +12,7 @@ def title(a, name):
     a.button("返回", (60, 52, 147, 59), "返回大厅", kind="secondary")
 
 
-def login(a):
+def login(a, *, consent=True):
     w = a.width
     middle = w * .405
     a.cover(a.index["scenes"]["cny-lobby"], "登录画面春节道观庭院", center=(.47, .5))
@@ -31,10 +31,14 @@ def login(a):
     a.sprite(a.index["icons"]["profile"], (left+76, 384, 44, 44), "账号登录图标")
     a.label("账号登录", (left+135, 377, panel-184, 55), 29, "账号登录文案", align="left")
     check_x = left + (panel-270)/2
-    a.patch(a.index["skins"]["item-selected"], (check_x, 465, 42, 42), "已选中协议复选框")
-    a.sprite(a.index["icons"]["check"], (check_x+7, 472, 28, 28), "协议已同意对勾")
-    a.label("已阅读并同意游戏协议", (check_x+51, 465, 245, 41), 22, "用户协议文本", align="left")
-    a.button("进入游戏", (left+(panel-247)/2, 523, 247, 76), "登录主按钮")
+    if consent:
+        a.patch(a.index["skins"]["item-selected"], (check_x, 465, 42, 42), "已选中协议复选框")
+        a.sprite(a.index["icons"]["check"], (check_x+7, 472, 28, 28), "协议已同意对勾")
+    else:
+        a.sprite(a.index["controls"]["checkbox-off"], (check_x, 465, 42, 42), "首次进入未勾选协议复选框")
+    a.label("已阅读并同意游戏协议" if consent else "阅读用户协议与隐私政策",
+            (check_x+51, 465, 245, 41), 22, "用户协议文本", align="left")
+    a.button("进入游戏", (left+(panel-247)/2, 523, 247, 76), "登录主按钮",kind="primary" if consent else "disabled")
     a.label("切换账号", (left+62, 610, panel-124, 39), 23, "切换登录账号")
 
 

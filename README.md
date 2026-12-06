@@ -4,7 +4,7 @@
 
 ## 上线美术成图与资源包
 
-从启动、大厅、角色换装、多人牌桌，到赛事晋级、残局塔、春节活动与胜负结算，请直接审核 16:9、16:10 与超宽版画面。每张成图附真实来源、图层坐标和独立文字位置。[上线美术成图](preview/launch-visuals-20261206/index.html) · [成图核对](docs/ART_VISUAL_COMPLETION_20261206.json)
+请直接审核 60 个正式界面和 223 个对应状态，均可切换 16:9、16:10 与超宽画面。每张成图和状态层附真实来源、图层坐标和独立文字位置。[全界面上线美术](preview/full-launch-art/index.html) · [全量核对报告](docs/FULL_LAUNCH_ART_VALIDATION.json) · [扩展玩法成图](preview/launch-visuals-20261206/index.html)
 
 全套资源包含 288 张索引 PNG、236 个原尺寸图集切片、60 套界面与 223 项状态，并附角色换装、飞行元宝和报单报双动效。[全套资源与动作](preview/release-art-20261206/index.html) · [装载说明](assets/game/README.md) · [资源完整性验证](docs/ART_RELEASE_VALIDATION_20261206.json)
 

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "batch": "ui-six-additions-20261204",
+  "validatedAt": "2026-12-06T04:27:44.765616+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "productionRuntimeVerified": false,
+  "newImageGenerationRequests": 0,
+  "browserOrGuiUsed": false,
+  "inventory": "assets/ui/runtime-kit/ui-six-additions-20261204.json",
+  "review": "preview/review-ui-six-20261204/index.html",
+  "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
+  "baselineAtlas": {
+    "file": "assets/game/atlas.json",
+    "textures": 4,
+    "frames": 217,
+    "sha256": "1814a96871b071df81e7a76b5a5e528edc174b87dec21163fd0c0cc79c9c0ee9"
+  },
+  "baselineLoadingPlan": {
+    "file": "assets/game/loading-plan.json",
+    "sha256": "a491ab7bb2f4f093925bdbd47877bde4ec7512360c2cf7ed9e82875c06ea782f"
+  },
+  "checks": {
+    "standaloneRuntimeHashSizeAndRgbaMatch": 14,
+    "rgbaExactAtlasFramesBefore": 0,
+    "rgbaExactAtlasFramesAfter": 14,
+    "atlasTextures": 2,
+    "transparentAtlasGutterVerifiedFrames": 14,
+    "nonzeroStandalonePerimeterAlpha": {
+      "icon-mode-team-2v2": 77,
+      "icon-mode-four-player": 86,
+      "icon-jj-swiss-cup": 4,
+      "icon-redouble-counter": 5,
+      "icon-emote-ingot": 1,
+      "icon-puzzle-tower": 51
+    },
+    "originalFilesAndPromptsVerified": 0,
+    "receiptsListingThreeReferencePaths": 14,
+    "visuallyApprovedAssets": 0
+  },
+  "notes": [
+    "原在途图集对半透明像素进行了二次混合，atlas-04 底排有两张切片越过 512 像素画布。按原坐标直接复制 RGBA，并扩展 atlas-04 画布，保留全部独立 PNG。",
+    "六张独立导出图的外缘含低 Alpha 像素，最高 86/255。图集各切片仍保有四像素全透明间隔。请在深浅底上检查贴边效果。",
+    "回执保存请求型号、画质、原生输出哈希与参考路径。当前工作树缺生成原图、实际提示词以及前两张附件的可核实字节，保留记录如实标记。",
+    "这批以独立候选图集交接。全量美术加载清单继续引用四张已有图集，等待候选来源与目验补齐后再纳入。"
+  ],
+  "errors": [],
+  "finalVerification": {
+    "standalonePngs": 14,
+    "matchingAtlasFrames": 14,
+    "atlasPages": 2,
+    "assetGroups": 6,
+    "candidatePageUniqueLocalTargets": 46,
+    "reviewDirectoryLocalTargets": 5,
+    "existingManifestPngHashesAndRecordLinks": 269,
+    "existingAtlasFrames": 217,
+    "existingScreens": 60,
+    "existingStates": 223,
+    "standaloneIconsWithLowAlphaPerimeter": 6
+  }
+}

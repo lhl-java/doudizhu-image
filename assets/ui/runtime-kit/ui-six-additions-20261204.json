@@ -1,0 +1,1659 @@
+{
+  "schemaVersion": 1,
+  "batch": "ui-six-additions-20261204",
+  "updatedAt": "2026-12-06T04:27:44.765616+00:00",
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
+  "review": "preview/review-ui-six-20261204/index.html",
+  "validation": "docs/UI_SIX_ADDITIONS_VALIDATION_20261204.json",
+  "grouping": "按现有文件用途归入六组，分组用于本次目验。",
+  "counts": {
+    "groups": 6,
+    "assets": 14,
+    "textures": 2
+  },
+  "atlas": {
+    "coordinateSystem": "top-left pixels, straight RGBA alpha, source-sized sprites",
+    "scale": 1,
+    "gutter": 4,
+    "textures": [
+      {
+        "file": "assets/game/atlases/atlas-04.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "95ebdbc89d76dd3ae4bf88b47a1061843c080ac2e8835f2696f4902dea620182",
+        "bytes": 524732,
+        "derivation": {
+          "operation": "paste-straight-rgba-source-size",
+          "sources": [
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+              "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                4,
+                4,
+                256,
+                253
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+              "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                264,
+                4,
+                256,
+                256
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+              "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                524,
+                4,
+                256,
+                248
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+              "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                4,
+                264,
+                253,
+                256
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+              "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                264,
+                264,
+                255,
+                256
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+              "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                524,
+                264,
+                243,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+              "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                776,
+                264,
+                244,
+                242
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+              "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                784,
+                4,
+                236,
+                230
+              ]
+            }
+          ],
+          "gutterPx": 4,
+          "supersedesDraftSha256": "6dab0467aa32a41136c2ad2d73de5c98e4213e0da28847d2055bb71667a81e2c",
+          "supersedesDraftSize": [
+            1024,
+            512
+          ]
+        }
+      },
+      {
+        "file": "assets/game/atlases/atlas-05.png",
+        "width": 1024,
+        "height": 512,
+        "sha256": "8937bbd07148d961ae4bee05cef68e79c666aa784a9824210f15f092979f34d2",
+        "bytes": 555893,
+        "derivation": {
+          "operation": "paste-straight-rgba-source-size",
+          "sources": [
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+              "sha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                4,
+                4,
+                243,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+              "sha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                260,
+                4,
+                242,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+              "sha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                516,
+                4,
+                238,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+              "sha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                772,
+                4,
+                244,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+              "sha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                4,
+                260,
+                241,
+                244
+              ]
+            },
+            {
+              "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+              "sha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+              "purpose": "对应坐标的原尺寸透明图集切片",
+              "rect": [
+                260,
+                260,
+                241,
+                244
+              ]
+            }
+          ],
+          "gutterPx": 4,
+          "supersedesDraftSha256": "157f5aa2fa75a6b283db8c15767621c7742e0776166cf60dbdd38c81eb5cf19c",
+          "supersedesDraftSize": [
+            1024,
+            512
+          ]
+        }
+      }
+    ],
+    "frames": [
+      {
+        "id": "icon-mode-laizi",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+        "sourceSha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+        "texture": 0,
+        "rect": [
+          4,
+          4,
+          256,
+          253
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          256,
+          253
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-tiandi-laizi",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+        "sourceSha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+        "texture": 0,
+        "rect": [
+          264,
+          4,
+          256,
+          256
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-grab",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+        "sourceSha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+        "texture": 0,
+        "rect": [
+          524,
+          4,
+          256,
+          248
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          256,
+          248
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-two-player",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+        "sourceSha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+        "texture": 0,
+        "rect": [
+          4,
+          264,
+          253,
+          256
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          253,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-swap-three",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+        "sourceSha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+        "texture": 0,
+        "rect": [
+          264,
+          264,
+          255,
+          256
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          255,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-journey-pass",
+        "source": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+        "sourceSha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+        "texture": 0,
+        "rect": [
+          524,
+          264,
+          243,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          243,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-ad-free-card",
+        "source": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+        "sourceSha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+        "texture": 0,
+        "rect": [
+          776,
+          264,
+          244,
+          242
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          244,
+          242
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-tournament-ticket",
+        "source": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+        "sourceSha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+        "texture": 0,
+        "rect": [
+          784,
+          4,
+          236,
+          230
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          236,
+          230
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-team-2v2",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+        "sourceSha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+        "texture": 1,
+        "rect": [
+          4,
+          4,
+          243,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          243,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-mode-four-player",
+        "source": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+        "sourceSha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+        "texture": 1,
+        "rect": [
+          260,
+          4,
+          242,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          242,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-jj-swiss-cup",
+        "source": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+        "sourceSha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+        "texture": 1,
+        "rect": [
+          516,
+          4,
+          238,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          238,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-redouble-counter",
+        "source": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+        "sourceSha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+        "texture": 1,
+        "rect": [
+          772,
+          4,
+          244,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          244,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-emote-ingot",
+        "source": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+        "sourceSha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+        "texture": 1,
+        "rect": [
+          4,
+          260,
+          241,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          241,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "icon-puzzle-tower",
+        "source": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+        "sourceSha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+        "texture": 1,
+        "rect": [
+          260,
+          260,
+          241,
+          244
+        ],
+        "rotated": false,
+        "trimmed": false,
+        "sourceSize": [
+          241,
+          244
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "icon-mode-laizi",
+      "group": "玩法入口",
+      "label": "癞子场",
+      "usage": "癞子斗地主场次入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json",
+      "recordSha256": "1f40184f05994a097950837f7178512991937363621a04f87efc9a1934f2ffe9",
+      "width": 256,
+      "height": 253,
+      "pixelMode": "RGBA",
+      "sha256": "ffa1d2bdabec1886f2e6e4e5dc4b435c16cd6a2c7c884da7e4b821847734c1b6",
+      "alphaBounds": [
+        34,
+        27,
+        205,
+        229
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T08:45:25Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "f9300e5a0b64bcda5421b591c2ce03df4ee2fd2d383804aacd1cb77d90c5fcb3",
+        "recordedOriginalBytes": 1390763,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          4,
+          4,
+          256,
+          253
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-tiandi-laizi",
+      "group": "玩法入口",
+      "label": "天地癞子",
+      "usage": "天地癞子场次入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json",
+      "recordSha256": "ca0b08b8bf358685b34b6b766c19af0aa332dcab41ee6fad3c6f5eb32137b79c",
+      "width": 256,
+      "height": 256,
+      "pixelMode": "RGBA",
+      "sha256": "c26ff8dc771d48b7ba51a828455da0caf7252759d90116977189aceb73ccc311",
+      "alphaBounds": [
+        45,
+        14,
+        214,
+        235
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T08:48:03Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "6581ce656406cb94fd37fd6efc6e8f868b277e7433d7e7bc65c8d9dba6fbdd95",
+        "recordedOriginalBytes": 1516738,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          264,
+          4,
+          256,
+          256
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-grab",
+      "group": "玩法入口",
+      "label": "抢地主",
+      "usage": "抢地主玩法入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json",
+      "recordSha256": "e0afc4bb12175e3642339284fcb3376e2cebd42100d64bd787e4303ff594822c",
+      "width": 256,
+      "height": 248,
+      "pixelMode": "RGBA",
+      "sha256": "bdba2d3ff845116678cc710747bc2c4233488d7816c1c727b28c1ef0a37fcb31",
+      "alphaBounds": [
+        30,
+        22,
+        227,
+        236
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T08:47:59Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "c7e816136b2444589d6fd754bf94aa634329204baea16cab7892c77e82d6c0fb",
+        "recordedOriginalBytes": 1501231,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          524,
+          4,
+          256,
+          248
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-two-player",
+      "group": "玩法入口",
+      "label": "双人斗地主",
+      "usage": "双人场次入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json",
+      "recordSha256": "2aa066abfe9805f44d9a6b7b6caaf4b890d8d75156155df0e8ce88d39d27d81d",
+      "width": 253,
+      "height": 256,
+      "pixelMode": "RGBA",
+      "sha256": "ebe56298fd723711e1affa6508a98142f139c3b07065bceb79325c096eebc53d",
+      "alphaBounds": [
+        24,
+        26,
+        235,
+        235
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T08:48:18Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "7eab5a6edb6aed39cb41bd330b27d19d098eed2d57296c87ffdb3838fc564a49",
+        "recordedOriginalBytes": 1526077,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          4,
+          264,
+          253,
+          256
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-swap-three",
+      "group": "玩法入口",
+      "label": "换三张",
+      "usage": "换三张玩法入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json",
+      "recordSha256": "fcc18d212b11f25fde156be3ee422590af5b84d8234e730513ddcd4bd30eba7f",
+      "width": 255,
+      "height": 256,
+      "pixelMode": "RGBA",
+      "sha256": "480eab5d77e10f3d4938fe7b62f29a2bad97a1ba6d9a40ac195731feb94b3764",
+      "alphaBounds": [
+        51,
+        34,
+        212,
+        228
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T08:48:26Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "09c4464fe6d1dd20018ad7765d047513220f0f1e097588a289149f0d758836cc",
+        "recordedOriginalBytes": 1406273,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          264,
+          264,
+          255,
+          256
+        ]
+      }
+    },
+    {
+      "id": "icon-journey-pass",
+      "group": "游历与权益",
+      "label": "游历通行证",
+      "usage": "游历奖励进度和通行证入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json",
+      "recordSha256": "d1bf8f312eeb458d21c864446132b3e0b7be8b655fb0364f1038091913b238f3",
+      "width": 243,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "4dade26b8a877e4a5b4db78c56be4690e38847c0904bd0554da71d0617edf63d",
+      "alphaBounds": [
+        24,
+        26,
+        207,
+        213
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T12:36:46Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "6e71bd88a502c3eef68b6481334ac766e3e38654fc33addb8ae0c14a6af396c5",
+        "recordedOriginalBytes": 1468162,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          524,
+          264,
+          243,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-ad-free-card",
+      "group": "游历与权益",
+      "label": "永久免广告卡",
+      "usage": "永久免广告权益入口和权益标识",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json",
+      "recordSha256": "fe9d87c9ec347710a32f1cebf66049ce0009e8cba35597e354ac23185cca4b80",
+      "width": 244,
+      "height": 242,
+      "pixelMode": "RGBA",
+      "sha256": "a723dfe903537326d0f48c43278e2df81c6b9135b5105c413ef36d2cddaf4f7a",
+      "alphaBounds": [
+        28,
+        19,
+        222,
+        229
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T12:37:07Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "cd19e51ef03bb6c615f2428ffd4587d81dbddf7cae170b219e79ba5ce1a88e1b",
+        "recordedOriginalBytes": 1498348,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          776,
+          264,
+          244,
+          242
+        ]
+      }
+    },
+    {
+      "id": "icon-tournament-ticket",
+      "group": "赛事",
+      "label": "赛事门票",
+      "usage": "赛事报名门票标识",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "recordSha256": "51ea15108cc253c11e01dc47cf21451dd0f0b980e297ce4b76a7c9c3a5ce750b",
+      "width": 236,
+      "height": 230,
+      "pixelMode": "RGBA",
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "alphaBounds": [
+        34,
+        45,
+        201,
+        196
+      ],
+      "maxPerimeterAlpha": 0,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-01T13:17:54Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "4f7efb56c170e12628f56ff67334797a3552845e6443e39ba708e288c138a6b8",
+        "recordedOriginalBytes": 1314825,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-04.png",
+        "rect": [
+          784,
+          4,
+          236,
+          230
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-team-2v2",
+      "group": "玩法入口",
+      "label": "2v2 组队",
+      "usage": "2v2 组队场次入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json",
+      "recordSha256": "71781e59f9875681204f158a7ec1df451143e77515cabfcdb8ce7b952752c030",
+      "width": 243,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "57e869ded2f77a6adb37a6ffa9094bef430f5cbb31a74472314d7eb928b98626",
+      "alphaBounds": [
+        0,
+        4,
+        233,
+        244
+      ],
+      "maxPerimeterAlpha": 77,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-02T11:17:36Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "8baed500c4658727092966cd552b98ed73bda9a0abebf2899896302839317e04",
+        "recordedOriginalBytes": 1606731,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          4,
+          4,
+          243,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-mode-four-player",
+      "group": "玩法入口",
+      "label": "四人斗地主",
+      "usage": "四人场次入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json",
+      "recordSha256": "3e49f94082e00bb51e3fca303b534d3dcf4489c6befbf92a047d8c959894ed17",
+      "width": 242,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "5b09c07f8d9fa7d65c142b41b7b701aca28001e61ea27571aa812aebe7b8e4f9",
+      "alphaBounds": [
+        0,
+        0,
+        242,
+        244
+      ],
+      "maxPerimeterAlpha": 86,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-02T11:20:05Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "55894f5f2ae9c2e4990597eca15d8d555eff88f9e85e045ade892817f6ad5224",
+        "recordedOriginalBytes": 1846307,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          260,
+          4,
+          242,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-jj-swiss-cup",
+      "group": "赛事",
+      "label": "瑞士轮奖杯",
+      "usage": "瑞士轮赛事入口和荣誉标识",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json",
+      "recordSha256": "c10fad08c5adc5ef103782038e80f3763b2eb7540dc6f74e3048f1c9266ece7a",
+      "width": 238,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "877f3cccb7d46fa27965e67e4cf42d4e354cf02800578e61a6e126cc2f63303f",
+      "alphaBounds": [
+        17,
+        0,
+        233,
+        240
+      ],
+      "maxPerimeterAlpha": 4,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-04T06:04:15Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "a6c2d0f07067242a4271af1b9ab61efdd1063ec2e3eca283bef043b37faec4cb",
+        "recordedOriginalBytes": 1499129,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          516,
+          4,
+          238,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-redouble-counter",
+      "group": "牌桌操作",
+      "label": "反加倍",
+      "usage": "牌局反加倍动作标识",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json",
+      "recordSha256": "f4cba62aa26a02fa38c9050f2f082c7d993495f4811542e018b77a88bca75f99",
+      "width": 244,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "8e8d94c181b2147dd21b48605777d06ae644e8b209bd8f1fbd47e147e9150b5e",
+      "alphaBounds": [
+        10,
+        1,
+        233,
+        244
+      ],
+      "maxPerimeterAlpha": 5,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-04T06:08:03Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "eaeeea05e852911065b76e60aeb91fac9f4538a5ee4b4ae150a0052e288b5e97",
+        "recordedOriginalBytes": 1544055,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          772,
+          4,
+          244,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-emote-ingot",
+      "group": "快捷表情",
+      "label": "招财元宝",
+      "usage": "快捷互动面板招财元宝表情",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json",
+      "recordSha256": "7d676b4b902159c4ef82ffa41e3a738cbf76514d4a63f556269fd397ac5029ee",
+      "width": 241,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "f946e6ad331763ca664476e7331f255790fcc46ec023aafdd9b757656a968ca5",
+      "alphaBounds": [
+        0,
+        1,
+        240,
+        238
+      ],
+      "maxPerimeterAlpha": 1,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-04T06:10:22Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "ff4947f0c3fdb880b98fe1748c0ddb2b489f54373517ec95ff067d08cda43013",
+        "recordedOriginalBytes": 1506569,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          4,
+          260,
+          241,
+          244
+        ]
+      }
+    },
+    {
+      "id": "icon-puzzle-tower",
+      "group": "残局挑战",
+      "label": "残局爬塔",
+      "usage": "残局爬塔入口",
+      "status": "candidate_pending_user_review",
+      "file": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json",
+      "recordSha256": "4b9aa6da8c67ebf8c850240fad16245d983a1991a54bd2fd8c5b09da286ade30",
+      "width": 241,
+      "height": 244,
+      "pixelMode": "RGBA",
+      "sha256": "4f9cba58d27e1e22aad0c3b419e092b1b57cc1ca1851c6b98ac33e1beea778bb",
+      "alphaBounds": [
+        6,
+        0,
+        224,
+        244
+      ],
+      "maxPerimeterAlpha": 51,
+      "generation": {
+        "reportedApiUsed": true,
+        "reportedRoute": "openai_images_api",
+        "recordedKeySlot": 1,
+        "recordedKeyMask": "sk-proj-...crkA",
+        "requestedModel": "gpt-image-2.6-sunburst",
+        "requestedQuality": "max",
+        "actualModel": null,
+        "actualQuality": null,
+        "generatedAt": "2026-12-04T06:28:58Z",
+        "requestedSize": "1024x1024",
+        "recordedOriginalSha256": "0fc1463ae112b147ed001c8c7a99fb4bff5e536b4c4eac0c77deb1dd6492dd4a",
+        "recordedOriginalBytes": 1475761,
+        "verifiedOriginalPath": null,
+        "verifiedPromptPath": null,
+        "references": [
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/mail-ui-v1/01-mail-event.png",
+            "purpose": "界面配色、纸绢与暖金材质",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/01-mail-event.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+              "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "daoist-standard-ref/designs/team-ui-v2/team-ui-v2.png",
+            "purpose": "控件轮廓、层级与玉绿金边",
+            "recordedAbsolutePath": null,
+            "recordedFileFound": false,
+            "localComparisonOnly": {
+              "file": "references/style/team-ui-v2.png",
+              "absolutePathAtHandoff": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+              "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+            },
+            "sameBytesAsAttachmentVerified": false
+          },
+          {
+            "recordedAttachedPath": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "purpose": "同项目玩法图标，用于牌面、描边和春节挂饰比例",
+            "file": "assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "absolutePathAtHandoff": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-mode-noshuffle-v1.png",
+            "currentSha256": "156b9f742f66c16f7522d091a1b9286642c15a1c28b57c74f3654fb2a326688e",
+            "sameBytesAsAttachmentVerified": false
+          }
+        ]
+      },
+      "atlas": {
+        "file": "assets/game/atlases/atlas-05.png",
+        "rect": [
+          260,
+          260,
+          241,
+          244
+        ]
+      }
+    }
+  ]
+}

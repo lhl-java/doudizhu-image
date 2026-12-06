@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>道友请出牌 · 14 项 UI 图标审核</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffbf0;
+  --cream: #f6edd9;
+  --ink: #252b23;
+  --muted: #4e574b;
+  --red: #812f27;
+  --jade: #24483e;
+  --rule: #d9c4a1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f2e9d9;
+  font: 16px/1.55 "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+main { max-width: 1240px; margin: auto; padding: clamp(14px, 3.5vw, 44px); }
+header { border-bottom: 1px solid var(--rule); padding-bottom: 20px; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { color: var(--red); font-size: clamp(28px, 4.7vw, 48px); margin: .45em 0 .25em; }
+h2 { color: var(--jade); font-size: 23px; margin: 0 0 .55em; }
+h3 { font-size: 18px; margin: 0; }
+p { margin: .45em 0; }
+a { color: var(--red); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; border-radius: 2px; }
+nav, .links { display: flex; gap: 7px 14px; flex-wrap: wrap; }
+nav { margin-top: 14px; }
+nav a { padding: 5px 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; }
+section { padding: 22px 0; border-bottom: 1px solid var(--rule); scroll-margin: 14px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 295px), 1fr)); gap: 12px; }
+.card { background: var(--paper); border: 1px solid var(--rule); border-radius: 9px; padding: 12px; min-width: 0; }
+.boards, .samples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+.board, .sample-bin { display: grid; place-items: center; border-radius: 5px; }
+.board { height: 120px; padding: 8px; }
+.light { background: var(--cream); color: var(--ink); }
+.dark { background: var(--jade); color: #fff4dc; }
+.board img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.sample-bin { min-height: 60px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; padding: 4px; }
+.sample-bin > span { display: flex; align-items: center; gap: 3px; font-size: 11px; }
+.sample-bin img { width: var(--size); height: var(--size); object-fit: contain; }
+.links, .note { font-size: 14px; }
+.note { color: var(--muted); }
+footer { margin-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p>候选批次 · 2026-12-04 · 待目验</p>
+<h1>道友请出牌 · UI 图标审核</h1>
+<p>请审核这一批 14 张道家 Q 版春节图标。先对照浅纸绢与深玉绿两种底色，再检查 24、36 像素下不同玩法和权益是否容易分辨。</p>
+<p>六张导出图靠近边缘，请留意是否有裁切感。原始生成图、提示词和两张风格附件的原件仍缺证据。</p>
+<div class="links"><a href="../review-current.html">返回美术审核入口</a>
+  <a href="../../assets/ui/runtime-kit/ui-six-additions-20261204.json">逐图清单与参考记录</a>
+  <a href="../../docs/UI_SIX_ADDITIONS_VALIDATION_20261204.json">文件与图集核验</a></div>
+<nav aria-label="按图标用途查看">
+  <a href="#modes">玩法入口（7）</a>
+  <a href="#benefits">游历与权益（2）</a>
+  <a href="#events">赛事（2）</a>
+  <a href="#table">牌桌操作（1）</a>
+  <a href="#emotes">快捷表情（1）</a>
+  <a href="#puzzles">残局挑战（1）</a>
+</nav>
+</header>
+<section id="modes" aria-labelledby="modes-title">
+  <h2 id="modes-title">玩法入口</h2>
+  <div class="gallery">
+    <article class="card" id="icon-mode-laizi">
+      <h3>癞子场</h3>
+      <p class="note">癞子斗地主场次入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="256" height="253" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="256" height="253" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png">导出 PNG · 256 × 253</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-laizi-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-tiandi-laizi">
+      <h3>天地癞子</h3>
+      <p class="note">天地癞子场次入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="256" height="256" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="256" height="256" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png">导出 PNG · 256 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-tiandi-laizi-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-grab">
+      <h3>抢地主</h3>
+      <p class="note">抢地主玩法入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="256" height="248" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="256" height="248" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png">导出 PNG · 256 × 248</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-grab-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-two-player">
+      <h3>双人斗地主</h3>
+      <p class="note">双人场次入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="253" height="256" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="253" height="256" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png">导出 PNG · 253 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-two-player-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-swap-three">
+      <h3>换三张</h3>
+      <p class="note">换三张玩法入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="255" height="256" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="255" height="256" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png">导出 PNG · 255 × 256</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-swap-three-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-team-2v2">
+      <h3>2v2 组队</h3>
+      <p class="note">2v2 组队场次入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="243" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="243" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-team-2v2-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-mode-four-player">
+      <h3>四人斗地主</h3>
+      <p class="note">四人场次入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="242" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="242" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png">导出 PNG · 242 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-mode-four-player-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<section id="benefits" aria-labelledby="benefits-title">
+  <h2 id="benefits-title">游历与权益</h2>
+  <div class="gallery">
+    <article class="card" id="icon-journey-pass">
+      <h3>游历通行证</h3>
+      <p class="note">游历奖励进度和通行证入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="243" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="243" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png">导出 PNG · 243 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-journey-pass-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-ad-free-card">
+      <h3>永久免广告卡</h3>
+      <p class="note">永久免广告权益入口和权益标识</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="244" height="242" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="244" height="242" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png">导出 PNG · 244 × 242</a> <a href="../../assets/ui/runtime-kit/icons/icon-ad-free-card-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<section id="events" aria-labelledby="events-title">
+  <h2 id="events-title">赛事</h2>
+  <div class="gallery">
+    <article class="card" id="icon-tournament-ticket">
+      <h3>赛事门票</h3>
+      <p class="note">赛事报名门票标识</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="236" height="230" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="236" height="230" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png">导出 PNG · 236 × 230</a> <a href="../../assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json">生成回执</a></p>
+    </article>
+    <article class="card" id="icon-jj-swiss-cup">
+      <h3>瑞士轮奖杯</h3>
+      <p class="note">瑞士轮赛事入口和荣誉标识</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="238" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="238" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png">导出 PNG · 238 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<section id="table" aria-labelledby="table-title">
+  <h2 id="table-title">牌桌操作</h2>
+  <div class="gallery">
+    <article class="card" id="icon-redouble-counter">
+      <h3>反加倍</h3>
+      <p class="note">牌局反加倍动作标识</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="244" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="244" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png">导出 PNG · 244 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-redouble-counter-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<section id="emotes" aria-labelledby="emotes-title">
+  <h2 id="emotes-title">快捷表情</h2>
+  <div class="gallery">
+    <article class="card" id="icon-emote-ingot">
+      <h3>招财元宝</h3>
+      <p class="note">快捷互动面板招财元宝表情</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="241" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="241" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<section id="puzzles" aria-labelledby="puzzles-title">
+  <h2 id="puzzles-title">残局挑战</h2>
+  <div class="gallery">
+    <article class="card" id="icon-puzzle-tower">
+      <h3>残局爬塔</h3>
+      <p class="note">残局爬塔入口</p>
+      <div class="boards" aria-label="浅底与深底对照">
+        <div class="board light"><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="241" height="244" loading="lazy"></div>
+        <div class="board dark"><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="241" height="244" loading="lazy"></div>
+      </div>
+      <div class="samples" aria-label="小尺寸对照">
+        <div class="sample-bin light" aria-label="浅底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+        <div class="sample-bin dark" aria-label="深底">
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="24" height="24" style="--size: 24px" loading="lazy">24 px</span>
+          <span><img src="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png" alt="" width="36" height="36" style="--size: 36px" loading="lazy">36 px</span>
+        </div>
+      </div>
+      <p class="note">独立图有贴边像素，请查看外轮廓。</p>
+      <p class="links"><a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png">导出 PNG · 241 × 244</a> <a href="../../assets/ui/runtime-kit/icons/icon-puzzle-tower-v1.png.generation.json">生成回执</a></p>
+    </article>
+  </div>
+</section>
+<footer><p class="note">本页用于目验素材。图标未经用户批准，客户端接入另有范围。</p></footer>
+</main>
+</body>
+</html>

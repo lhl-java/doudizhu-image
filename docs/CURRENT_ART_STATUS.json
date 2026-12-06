@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T11:58:20.989858+00:00",
-  "userFacingDate": "2026-11-30",
+  "updatedAt": "2026-12-06T04:29:42.153459+00:00",
+  "userFacingDate": "2026-12-05",
   "status": "candidate_pending_user_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
-  "baseCommit": "9a60693271d90e790bb846c2854f6a8428ed4432",
+  "baseCommit": "cf07530d99d4c4d1aa7e68ba20f3ce0b358623cb",
   "contract": "docs/FULL_GAME_ART_CONTRACT.md",
   "entry": "preview/review-current.html",
-  "reviewPage": "preview/review-cny-fortune-20261130/index.html",
+  "reviewPage": "preview/review-ui-six-20261204/index.html",
   "runtimeEntry": "runtime/art-preview.html",
   "userArtApproval": false,
   "productionRuntimeVerified": false,
   "wholeGameArtCompletion": false,
   "browserValidation": {
     "performed": false,
-    "scope": "春节招财候选以离线 HTML 提供逐图查看和摆位叠字示意。文件与像素检查已完成，画面待用户审核。",
+    "scope": "本批为离线 HTML 逐图审核页，展示 14 张候选图的深浅底与小尺寸。图集已完成文件和像素检查，画面待用户审核。",
     "historicalEvidenceExists": true,
     "historicalBatch": "docs/BROWSER_REVIEW_HANDOFF_20261111.json",
     "currentRevisionVisualApproved": false,
@@ -55,12 +55,14 @@
     "newExportedUiPngsThisBatch": 5,
     "newExportedScenePngsThisBatch": 3,
     "newExportedPngsThisBatch": 8,
-    "retainedNativePngsThisBatch": 9
+    "retainedNativePngsThisBatch": 9,
+    "currentUiCandidatePngs": 14,
+    "currentUiCandidateAtlasTextures": 2
   },
   "changes": [
-    "新增两张春节庭院背景、透明牌桌、牌背、聚宝盆图标、彩金条与两张庆贺徽章，共 8 张独立 PNG。",
-    "两张背景和牌桌独立装载。五项 UI 素材按原尺寸入图集，登记资源 ID 与装载清单。",
-    "提供逐图原尺寸、透明素材深浅底、22 × 30 牌背与 36 × 36 聚宝盆，以及大厅和牌桌的摆位叠字示意。"
+    "接续 12 月 1 至 4 日已生成的 14 张透明 UI 候选，按用途汇成六组人工审核。",
+    "重打包两张候选图集，修复二次混合及 atlas-04 底排越界。逐切片与独立 PNG 的 RGBA 完全相同。",
+    "候选图集坐标和逐图回执进入专项清单。当前图集和装载统计继续对应已有 269 项 PNG。"
   ],
   "staticReports": [
     "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
@@ -74,6 +76,8 @@
     "docs/ART_REFERENCE_COVERAGE_20261128.json"
   ],
   "remaining": [
+    "用户目验本批 14 张候选的轮廓、春节风格、深浅底和缩小后的可辨识度。",
+    "追溯本批生成 PNG、实际提示词和两张外部主参考附件的当次字节；原始记录可用时补齐候选来源链。",
     "用户审核春节招财候选的节庆构图、牌面留白、小尺寸辨识与无字板叠字布局。",
     "用户审核新增 18 项美术的画风、文字、服帖度、段位递进及缩小后的辨识度。",
     "用户审核 2026-11-28 整套画面与动作：60 界面、223 状态、两种横屏比例及动画。"
@@ -1049,15 +1053,17 @@
     "boundary": "Saved original generation and derivation evidence only; historical removed edit targets retain their records and hashes. Reference-chain checks are not user style approval or target-client verification."
   },
   "deliveryScope": {
-    "updatedOn": "2026-11-30",
+    "updatedOn": "2026-12-05",
     "source": "Direct user reply in this project chat",
     "userClarification": "不用管客户端",
-    "deliverable": "道家 Q 版游戏美术、来源记录、文件与像素检查和人工审核预览。最新春节招财候选含 8 张独立 PNG。",
+    "deliverable": "道家 Q 版游戏美术、来源记录、文件与像素检查、人工审核预览。按原合同核对三角色 2D 主体美术，本次另交接 14 张玩法与扩展 UI 候选。",
     "clientIntegrationInScope": false,
     "targetClientAcceptanceRequiredForThisDelivery": false,
     "exactReferenceClientVersionRequiredForThisDelivery": false,
     "artFileSetComplete": true,
-    "userVisualApprovalRequiredForFinalLabel": true
+    "userVisualApprovalRequiredForFinalLabel": true,
+    "artFileSetCompleteScope": "2026-11-28 原合同的三角色 2D 美术文件范围",
+    "latestCandidateFinalSourceComplete": false
   },
   "fullArtReviewPage": "preview/review-20261128/index.html",
   "uiAdditions": {
@@ -1472,5 +1478,34 @@
       "browserOrGuiUsed": false
     },
     "clientIntegrationInScope": false
+  },
+  "latestUiAdditions": {
+    "inventory": "assets/ui/runtime-kit/ui-six-additions-20261204.json",
+    "validation": "docs/UI_SIX_ADDITIONS_VALIDATION_20261204.json",
+    "review": "preview/review-ui-six-20261204/index.html",
+    "visualStatus": "candidate_pending_user_review",
+    "assets": 14,
+    "groups": {
+      "玩法入口": 7,
+      "游历与权益": 2,
+      "赛事": 2,
+      "牌桌操作": 1,
+      "快捷表情": 1,
+      "残局挑战": 1
+    },
+    "coverage": "独立 UI 图标和候选图集；观察范围为用途清单所列状态和部位。",
+    "priorPublishedCandidate": "docs/CNY_FORTUNE_EXPORT_VALIDATION_20261130.json",
+    "originalFilesAndPromptsVerified": 0,
+    "apiRequestsThisHandoff": 0,
+    "mainArtRegistryAdoption": false,
+    "remoteBackup": {
+      "target": "https://github.com/lhl-java/doudizhu-image",
+      "checkedOn": "2026-12-05",
+      "visibility": "PUBLIC",
+      "expectedVisibility": "PRIVATE",
+      "activeAccountPermission": "READ",
+      "status": "pending_confirmed_private_destination_with_write_access",
+      "pushed": false
+    }
   }
 }

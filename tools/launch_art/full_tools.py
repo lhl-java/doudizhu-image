@@ -51,22 +51,31 @@ def friends(a):
 
 
 def leaderboard(a):
-    panel_base(a,'排行榜','排行榜')
+    panel_base(a,'仙榜排行','仙榜排行')
     x,w=inner(a)
-    a.button('全服',(x,211,143,54),'全服排行已选')
-    a.button('好友',(x+157,211,143,54),'好友排行',kind='secondary')
-    label(a,'道境积分',(x+w-193,214,175,48),25,'排行计分类型')
-    for i,(actor,name,score) in enumerate((('daotong','青篱','1380'),('taohua','桃花牌友','1240'),('hulu','葫芦长者','1097'))):
-        y=281+i*95
-        a.patch(a.index['skins']['list-row-selected' if i==0 else 'list-row-normal'],
-                (x,y,w,77),f'第{i+1}名排行')
-        avatar(a,actor,(x+132,y+3,71,70),name+'排行头像')
+    label(a,'全服铜钱榜',(x+11,197,w*.40,43),34,'排行榜排序类型',left=True,title=True)
+    label(a,'铜钱降序 · 同余额比较胜场',(x+w*.52,201,w*.47,38),23,'榜单数据排序',color=GREY)
+    examples = (
+        ('青篱','渡劫境',7,52800,83,120),
+        ('竹露','炼虚境',6,48100,76,102),
+        ('葫芦长者','化神境',5,48100,69,104),
+        ('桃花牌友','元婴境',4,46000,63,94),
+        ('玉绿道童','炼虚境',6,42200,56,86),
+    )
+    for i,(name,realm,tier,beans,wins,games) in enumerate(examples):
+        y=250+i*75
+        own=i==4
+        a.patch(a.index['skins']['list-row-selected' if own else 'list-row-normal'],
+                (x,y,w,67),f'第{i+1}名排行')
         color=JADE
-        label(a,f'{i+1:02d}',(x+44,y+16,72,43),29,name+'名次',color=color,title=True)
-        label(a,name,(x+227,y+14,244,47),28,name+'昵称',left=True,color=color)
-        label(a,score,(x+w-201,y+15,157,47),27,name+'道境积分',color=color)
-    label(a,'我的名次  27',(x+24,584,w-290,50),24,'当前玩家名次',left=True)
-    a.button('刷新',(x+w-221,605,191,69),'刷新排行榜',kind='secondary')
+        label(a,f'{i+1:02d}',(x+49,y+7,59,52),28,name+'名次',color=color,title=True)
+        ic(a,f'rank-tier-{tier}',(x+111,y+6,53,54),name+'真实道境徽章')
+        label(a,name,(x+179,y+5,w*.23,54),27,name+'昵称',left=True,color=color)
+        label(a,realm,(x+w*.42,y+5,w*.14,54),23,name+'当前道境',color=color)
+        label(a,f'{beans:,} 铜钱',(x+w*.55,y+5,w*.18,54),25,name+'排行铜钱余额',color=color)
+        label(a,f'{wins}胜/{games}局',(x+w*.73,y+5,w*.14,54),22,name+'胜场与对局',color=color)
+        label(a,'我' if own else '道友',(x+w*.865,y+5,w*.075,54),22,name+'榜单身份',color=color)
+    a.button('刷新',(x+w-192,627,182,56),'刷新排行榜',kind='secondary')
 
 
 def track(a,x,y,w,p):

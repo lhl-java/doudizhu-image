@@ -60,6 +60,14 @@
 .standard-stage .played-cards{height:10%}
 .standard-stage .table-phase{top:33%}
 .standard-stage .table-selection{bottom:25%}
+.puzzle-stage .table-phase{top:15%}
+.puzzle-open-hands{position:absolute;left:27%;right:27%;top:33%;height:24%;display:flex;gap:5%;z-index:1}
+.puzzle-open-hand{flex:1;min-width:0;padding:.25em;color:#fff4d5;background:#153e33ed;border-radius:.5em;text-align:center}
+.puzzle-open-hand>strong{display:block;font-size:.85em;white-space:nowrap}
+.puzzle-open-hand>div{height:72%;display:flex;justify-content:center;gap:.1em;min-width:0}
+.puzzle-open-hand img{min-width:0;max-width:18%;height:100%;object-fit:contain}
+.table-stage.puzzle-stage .table-actions{left:22%;right:8%;bottom:34%}
+.puzzle-stage .table-actions .artbutton{min-width:0;padding:.2em .7em}
 @media(max-width:560px){
   .table-stage .table-name,.table-stage .bottom-name{font-size:.77em}
   .table-stage .seat-avatar{display:none}

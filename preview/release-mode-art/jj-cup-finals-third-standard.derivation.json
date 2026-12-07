@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/release-mode-art/jj-cup-finals-third-standard.webp",
+  "sha256": "ef7cc39c9e4dfb207c3961ee5ada1d0f3acf0f02c2474265e691de37589d8207",
+  "title": "定局杯赛 · 季军结算",
+  "case": "jj-cup-finals-third",
+  "section": "release_tournament",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 89
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "定局杯赛决赛纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        135,
+        194,
+        1170,
+        47
+      ],
+      "purpose": "杯赛赛制和已完成副数"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        122,
+        252,
+        633,
+        346
+      ],
+      "fit": "nine-slice",
+      "purpose": "三强最终名次榜"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        140,
+        269,
+        597,
+        93
+      ],
+      "fit": "nine-slice",
+      "purpose": "最终名次第1名"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        178,
+        286,
+        94,
+        56
+      ],
+      "purpose": "第1名排名"
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "rect": [
+        264,
+        282,
+        65,
+        66
+      ],
+      "fit": "contain",
+      "purpose": "青篱头像"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        340,
+        284,
+        285,
+        59
+      ],
+      "purpose": "第1名昵称"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        567,
+        285,
+        117,
+        58
+      ],
+      "purpose": "第1名终局积分"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        140,
+        370,
+        597,
+        93
+      ],
+      "fit": "nine-slice",
+      "purpose": "最终名次第2名"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        178,
+        387,
+        94,
+        56
+      ],
+      "purpose": "第2名排名"
+    },
+    {
+      "file": "assets/characters/taohua/expressions/smile.png",
+      "rect": [
+        264,
+        383,
+        65,
+        66
+      ],
+      "fit": "contain",
+      "purpose": "竹露头像"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        340,
+        385,
+        285,
+        59
+      ],
+      "purpose": "第2名昵称"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        567,
+        386,
+        117,
+        58
+      ],
+      "purpose": "第2名终局积分"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "rect": [
+        140,
+        471,
+        597,
+        93
+      ],
+      "fit": "nine-slice",
+      "purpose": "最终名次第3名"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        178,
+        488,
+        94,
+        56
+      ],
+      "purpose": "第3名排名"
+    },
+    {
+      "file": "assets/characters/hulu/expressions/smile.png",
+      "rect": [
+        264,
+        484,
+        65,
+        66
+      ],
+      "fit": "contain",
+      "purpose": "葫芦长者头像"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        340,
+        486,
+        285,
+        59
+      ],
+      "purpose": "第3名昵称"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        567,
+        487,
+        117,
+        58
+      ],
+      "purpose": "第3名终局积分"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "rect": [
+        795,
+        254,
+        117,
+        105
+      ],
+      "fit": "contain",
+      "purpose": "定局杯赛春节奖杯原图"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        923,
+        263,
+        375,
+        49
+      ],
+      "purpose": "杯赛最终结果"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        924,
+        313,
+        372,
+        36
+      ],
+      "purpose": "冠军榜或本人成绩状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        779,
+        365,
+        539,
+        62
+      ],
+      "fit": "nine-slice",
+      "purpose": "奖励已到账铜钱底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        802,
+        376,
+        46,
+        39
+      ],
+      "fit": "contain",
+      "purpose": "铜钱资源原图"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        858,
+        368,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账铜钱"
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        1081,
+        368,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账铜钱数额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        779,
+        435,
+        539,
+        62
+      ],
+      "fit": "nine-slice",
+      "purpose": "奖励已到账仙门奖券底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "rect": [
+        802,
+        446,
+        46,
+        39
+      ],
+      "fit": "contain",
+      "purpose": "仙门奖券资源原图"
+    },
+    {
+      "textIndex": 16,
+      "rect": [
+        858,
+        438,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账仙门奖券"
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        1081,
+        438,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账仙门奖券数额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        779,
+        505,
+        539,
+        62
+      ],
+      "fit": "nine-slice",
+      "purpose": "奖励已到账大师分底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "rect": [
+        802,
+        516,
+        46,
+        39
+      ],
+      "fit": "contain",
+      "purpose": "大师分资源原图"
+    },
+    {
+      "textIndex": 18,
+      "rect": [
+        858,
+        508,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账大师分"
+    },
+    {
+      "textIndex": 19,
+      "rect": [
+        1081,
+        508,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账大师分数额"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        599,
+        634,
+        242,
+        63
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "最终结果查看完毕",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 46
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        616,
+        637,
+        208,
+        57
+      ],
+      "purpose": "最终结果查看完毕文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "定局杯赛决赛",
+      "fontRole": "title",
+      "fontPx": 40,
+      "color": "#fff4d6",
+      "inkRect": [
+        600,
+        94,
+        840,
+        132
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回赛事",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        71,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "六人打立出局速赛 · 定局三副已打完",
+      "fontRole": "title",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        135,
+        202,
+        663,
+        232
+      ],
+      "box": [
+        135,
+        194,
+        1170,
+        47
+      ],
+      "purpose": "杯赛赛制和已完成副数"
+    },
+    {
+      "text": "01",
+      "fontRole": "title",
+      "fontPx": 26,
+      "color": "#4c6758",
+      "inkRect": [
+        212,
+        304,
+        238,
+        324
+      ],
+      "box": [
+        178,
+        286,
+        94,
+        56
+      ],
+      "purpose": "第1名排名"
+    },
+    {
+      "text": "青篱",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#4c6758",
+      "inkRect": [
+        340,
+        301,
+        392,
+        326
+      ],
+      "box": [
+        340,
+        284,
+        285,
+        59
+      ],
+      "purpose": "第1名昵称"
+    },
+    {
+      "text": "1,380 分",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        579,
+        303,
+        672,
+        325
+      ],
+      "box": [
+        567,
+        285,
+        117,
+        58
+      ],
+      "purpose": "第1名终局积分"
+    },
+    {
+      "text": "02",
+      "fontRole": "title",
+      "fontPx": 26,
+      "color": "#4c6758",
+      "inkRect": [
+        212,
+        405,
+        238,
+        425
+      ],
+      "box": [
+        178,
+        387,
+        94,
+        56
+      ],
+      "purpose": "第2名排名"
+    },
+    {
+      "text": "竹露",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#4c6758",
+      "inkRect": [
+        340,
+        402,
+        392,
+        427
+      ],
+      "box": [
+        340,
+        385,
+        285,
+        59
+      ],
+      "purpose": "第2名昵称"
+    },
+    {
+      "text": "1,160 分",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        579,
+        404,
+        672,
+        426
+      ],
+      "box": [
+        567,
+        386,
+        117,
+        58
+      ],
+      "purpose": "第2名终局积分"
+    },
+    {
+      "text": "03",
+      "fontRole": "title",
+      "fontPx": 26,
+      "color": "#235548",
+      "inkRect": [
+        212,
+        506,
+        238,
+        526
+      ],
+      "box": [
+        178,
+        488,
+        94,
+        56
+      ],
+      "purpose": "第3名排名"
+    },
+    {
+      "text": "葫芦长者",
+      "fontRole": "body",
+      "fontPx": 26,
+      "color": "#235548",
+      "inkRect": [
+        340,
+        503,
+        444,
+        528
+      ],
+      "box": [
+        340,
+        486,
+        285,
+        59
+      ],
+      "purpose": "第3名昵称"
+    },
+    {
+      "text": "1,080 分",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#235548",
+      "inkRect": [
+        579,
+        505,
+        672,
+        527
+      ],
+      "box": [
+        567,
+        487,
+        117,
+        58
+      ],
+      "purpose": "第3名终局积分"
+    },
+    {
+      "text": "斩获季军",
+      "fontRole": "title",
+      "fontPx": 36,
+      "color": "#235548",
+      "inkRect": [
+        923,
+        270,
+        1067,
+        305
+      ],
+      "box": [
+        923,
+        263,
+        375,
+        49
+      ],
+      "purpose": "杯赛最终结果"
+    },
+    {
+      "text": "奖励已到账",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        924,
+        319,
+        1044,
+        343
+      ],
+      "box": [
+        924,
+        313,
+        372,
+        36
+      ],
+      "purpose": "冠军榜或本人成绩状态"
+    },
+    {
+      "text": "铜钱",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        858,
+        381,
+        916,
+        410
+      ],
+      "box": [
+        858,
+        368,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账铜钱"
+    },
+    {
+      "text": "+720",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1126,
+        383,
+        1203,
+        407
+      ],
+      "box": [
+        1081,
+        368,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账铜钱数额"
+    },
+    {
+      "text": "仙门奖券",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        858,
+        451,
+        974,
+        479
+      ],
+      "box": [
+        858,
+        438,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账仙门奖券"
+    },
+    {
+      "text": "+15",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1135,
+        453,
+        1194,
+        477
+      ],
+      "box": [
+        1081,
+        438,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账仙门奖券数额"
+    },
+    {
+      "text": "大师分",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        858,
+        521,
+        945,
+        549
+      ],
+      "box": [
+        858,
+        508,
+        286,
+        55
+      ],
+      "purpose": "奖励已到账大师分"
+    },
+    {
+      "text": "+25",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1135,
+        523,
+        1194,
+        547
+      ],
+      "box": [
+        1081,
+        508,
+        167,
+        55
+      ],
+      "purpose": "奖励已到账大师分数额"
+    },
+    {
+      "text": "返回赛事",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        662,
+        651,
+        778,
+        679
+      ],
+      "box": [
+        616,
+        637,
+        208,
+        57
+      ],
+      "purpose": "最终结果查看完毕文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        600,
+        94,
+        840,
+        132
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        71,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "杯赛赛制和已完成副数",
+      "rect": [
+        135,
+        202,
+        663,
+        232
+      ]
+    },
+    {
+      "purpose": "第1名排名",
+      "rect": [
+        212,
+        304,
+        238,
+        324
+      ]
+    },
+    {
+      "purpose": "第1名昵称",
+      "rect": [
+        340,
+        301,
+        392,
+        326
+      ]
+    },
+    {
+      "purpose": "第1名终局积分",
+      "rect": [
+        579,
+        303,
+        672,
+        325
+      ]
+    },
+    {
+      "purpose": "第2名排名",
+      "rect": [
+        212,
+        405,
+        238,
+        425
+      ]
+    },
+    {
+      "purpose": "第2名昵称",
+      "rect": [
+        340,
+        402,
+        392,
+        427
+      ]
+    },
+    {
+      "purpose": "第2名终局积分",
+      "rect": [
+        579,
+        404,
+        672,
+        426
+      ]
+    },
+    {
+      "purpose": "第3名排名",
+      "rect": [
+        212,
+        506,
+        238,
+        526
+      ]
+    },
+    {
+      "purpose": "第3名昵称",
+      "rect": [
+        340,
+        503,
+        444,
+        528
+      ]
+    },
+    {
+      "purpose": "第3名终局积分",
+      "rect": [
+        579,
+        505,
+        672,
+        527
+      ]
+    },
+    {
+      "purpose": "杯赛最终结果",
+      "rect": [
+        923,
+        270,
+        1067,
+        305
+      ]
+    },
+    {
+      "purpose": "冠军榜或本人成绩状态",
+      "rect": [
+        924,
+        319,
+        1044,
+        343
+      ]
+    },
+    {
+      "purpose": "奖励已到账铜钱",
+      "rect": [
+        858,
+        381,
+        916,
+        410
+      ]
+    },
+    {
+      "purpose": "奖励已到账铜钱数额",
+      "rect": [
+        1126,
+        383,
+        1203,
+        407
+      ]
+    },
+    {
+      "purpose": "奖励已到账仙门奖券",
+      "rect": [
+        858,
+        451,
+        974,
+        479
+      ]
+    },
+    {
+      "purpose": "奖励已到账仙门奖券数额",
+      "rect": [
+        1135,
+        453,
+        1194,
+        477
+      ]
+    },
+    {
+      "purpose": "奖励已到账大师分",
+      "rect": [
+        858,
+        521,
+        945,
+        549
+      ]
+    },
+    {
+      "purpose": "奖励已到账大师分数额",
+      "rect": [
+        1135,
+        523,
+        1194,
+        547
+      ]
+    },
+    {
+      "purpose": "最终结果查看完毕",
+      "rect": [
+        599,
+        634,
+        841,
+        697
+      ]
+    },
+    {
+      "purpose": "最终结果查看完毕文案",
+      "rect": [
+        662,
+        651,
+        778,
+        679
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "定局杯赛决赛纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "三强最终名次榜"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "最终名次第1名",
+        "最终名次第2名",
+        "奖励已到账铜钱底板",
+        "奖励已到账仙门奖券底板",
+        "奖励已到账大师分底板"
+      ]
+    },
+    {
+      "file": "assets/characters/daotong/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/expressions/smile.png",
+      "sha256": "613d2dbb615ff1ecc5a7cb76725b611e0ad1be0fda3cccf5487c9d8139f949cc",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/daotong/expressions/smile.derivation.json",
+      "purposes": [
+        "青篱头像"
+      ]
+    },
+    {
+      "file": "assets/characters/taohua/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/taohua/expressions/smile.png",
+      "sha256": "60717fdd3163e9e372e3c62ccf0b168d7834fe4f2879ba7c0dc1250b2d1d6695",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/taohua/expressions/smile.derivation.json",
+      "purposes": [
+        "竹露头像"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-selected.png",
+      "sha256": "104310e2e9a32a013f3f99aab5ef12554213fd2e71242a784d49aec5df952c96",
+      "nativeSize": [
+        655,
+        113
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-selected.derivation.json",
+      "purposes": [
+        "最终名次第3名"
+      ]
+    },
+    {
+      "file": "assets/characters/hulu/expressions/smile.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/expressions/smile.png",
+      "sha256": "df8b54b85a9a468bb599cf18d22d08e76bc340ffeda75b2c1b6c893e89309a2f",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "provenanceRecord": "assets/characters/hulu/expressions/smile.derivation.json",
+      "purposes": [
+        "葫芦长者头像"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.png",
+      "sha256": "71340a885ae558417c7ec8a63c18b369a0fef3a081cf8296a629bd30cf5f6ada",
+      "nativeSize": [
+        244,
+        250
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-jj-swiss-cup-v2.derivation.json",
+      "purposes": [
+        "定局杯赛春节奖杯原图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "铜钱资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "nativeSize": [
+        236,
+        230
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "purposes": [
+        "仙门奖券资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/star.png",
+      "sha256": "ce2a5292d7e7f5ffbba3a22d5d4b2cd99b568de1c72d9895c09d0a5a363b2e41",
+      "nativeSize": [
+        248,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/star.derivation.json",
+      "purposes": [
+        "大师分资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "最终结果查看完毕"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

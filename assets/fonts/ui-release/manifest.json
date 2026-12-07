@@ -15,7 +15,7 @@
       "licenseFile": "assets/fonts/ui-release/Noto-CJK-OFL.txt",
       "licenseSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
       "supportedCodepoints": 7555,
-      "requiredCodepoints": 991,
+      "requiredCodepoints": 1020,
       "bodyFallback": []
     },
     "title": {
@@ -24,15 +24,15 @@
       "upstreamVersionPage": "https://github.com/lxgw/LxgwWenKai/releases/tag/v1.520",
       "originalFileName": "LXGWWenKai-Regular.ttf",
       "originalSha256": "8d6ba638ac9553413354cfaab97637c1cd778444e259441ea1e5f8fb2c697fba",
-      "sha256": "7a35aabfd4e10ece23b85c2f0daf311607f6dea8e320c9283d5f756a1b77f5d9",
-      "size": 221848,
+      "sha256": "2a0f224ae09d89361a62ef4ae695e0724aa2fc0a178e7ff75a282a9c5059afa2",
+      "size": 242000,
       "license": "OFL-1.1",
       "licenseSource": "https://github.com/lxgw/LxgwWenKai/blob/v1.520/OFL.txt",
       "originalLicenseSha256": "5c0f0d98a8b71a401063c9a9e814e608fef6824fefab0c2ab73fe0955a5551b1",
       "licenseFile": "assets/fonts/ui-release/LXGW-OFL.txt",
       "licenseSha256": "b746544f6d858ab3aff6203ee58111065d8fd313c78561f6a23435f06c5768fc",
-      "supportedCodepoints": 572,
-      "requiredCodepoints": 572,
+      "supportedCodepoints": 621,
+      "requiredCodepoints": 621,
       "bodyFallback": []
     }
   }

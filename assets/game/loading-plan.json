@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:03:22.442126+00:00",
+  "generatedAt": "2026-12-07T04:10:43.062479+00:00",
   "generator": {
     "file": "tools/build_loading_plan.py",
-    "sha256": "970a4579cb29f4a106dbeab752687328a8a785ad1272a0f8103e34c27a25a377"
+    "sha256": "3880a21daa80ea9a6c45599d5c173db57a2f13c89b9779acbab383d3ee6bd9c2"
   },
   "status": "calculated_loading_plan_pending_target_client_measurement",
   "method": "Project-local JSON, PNG IHDR dimensions, disk bytes, SHA256, frame timing and Godot AtlasTexture path/region checks. No renderer, browser, GUI, image generation or client execution.",
@@ -27,27 +27,27 @@
     "mipmapEstimate": "A complete 2D mip chain tends toward 4/3 of base-level texels; neither mipmaps nor their import settings are asserted here."
   },
   "counts": {
-    "sourcePngs": 291,
-    "productionSourcePngs": 276,
+    "sourcePngs": 293,
+    "productionSourcePngs": 278,
     "reviewPreviewSheets": 15,
     "atlasCoveredSources": 236,
-    "productionStandaloneSources": 40,
+    "productionStandaloneSources": 42,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
   },
   "totals": {
     "allManifestSourcePngs": {
-      "files": 291,
-      "diskBytes": 84188808,
-      "rgba8Bytes": 293851212,
-      "rgba8MiB": 280.238354
+      "files": 293,
+      "diskBytes": 84323888,
+      "rgba8Bytes": 294375500,
+      "rgba8MiB": 280.738354
     },
     "productionSourcePngs": {
-      "files": 276,
-      "diskBytes": 76458293,
-      "rgba8Bytes": 263131212,
-      "rgba8MiB": 250.941479
+      "files": 278,
+      "diskBytes": 76593373,
+      "rgba8Bytes": 263655500,
+      "rgba8MiB": 251.441479
     },
     "reviewPreviewSheets": {
       "files": 15,
@@ -62,10 +62,10 @@
       "rgba8MiB": 68.407795
     },
     "productionStandalonePngs": {
-      "files": 40,
-      "diskBytes": 54278096,
-      "rgba8Bytes": 191400440,
-      "rgba8MiB": 182.533684
+      "files": 42,
+      "diskBytes": 54413176,
+      "rgba8Bytes": 191924728,
+      "rgba8MiB": 183.033684
     },
     "atlasTextures": {
       "files": 6,
@@ -372,31 +372,41 @@
         "assets/fx/wildcard-bombs/soft-v1.png",
         "assets/fx/wildcard-bombs/hard-v1.png",
         "assets/fx/wildcard-bombs/pure-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 283,
-        "diskBytes": 76481438,
-        "rgba8Bytes": 263131212,
-        "rgba8MiB": 250.941479
+        "files": 289,
+        "diskBytes": 76635923,
+        "rgba8Bytes": 263655500,
+        "rgba8MiB": 251.441479
       },
       "strategy": "Load standalone source PNGs needed by the active screen. Evaluate actor/FX timelines from those sources. Do not also load replacement atlas textures or FX baked frames for the same presentation.",
       "textureTotal": {
-        "files": 276,
-        "diskBytes": 76458293,
-        "rgba8Bytes": 263131212,
-        "rgba8MiB": 250.941479
+        "files": 278,
+        "diskBytes": 76593373,
+        "rgba8Bytes": 263655500,
+        "rgba8MiB": 251.441479
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
@@ -452,31 +462,41 @@
         "assets/fx/wildcard-bombs/soft-v1.png",
         "assets/fx/wildcard-bombs/hard-v1.png",
         "assets/fx/wildcard-bombs/pure-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 53,
-        "diskBytes": 72517933,
-        "rgba8Bytes": 282102264,
-        "rgba8MiB": 269.033684
+        "files": 59,
+        "diskBytes": 72672418,
+        "rgba8Bytes": 282626552,
+        "rgba8MiB": 269.533684
       },
-      "strategy": "Use 6 atlas textures for 236 sprites and standalone files for the other 40 production assets. Each AtlasTexture region shares its parent texture.",
+      "strategy": "Use 6 atlas textures for 236 sprites and standalone files for the other 42 production assets. Each AtlasTexture region shares its parent texture.",
       "textureTotal": {
-        "files": 46,
-        "diskBytes": 72494788,
-        "rgba8Bytes": 282102264,
-        "rgba8MiB": 269.033684
+        "files": 48,
+        "diskBytes": 72629868,
+        "rgba8Bytes": 282626552,
+        "rgba8MiB": 269.533684
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
@@ -750,6 +770,8 @@
         "assets/fx/wildcard-bombs/soft-v1.png",
         "assets/fx/wildcard-bombs/hard-v1.png",
         "assets/fx/wildcard-bombs/pure-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+        "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
         "assets/fx/frames/deal-trail/000.png",
         "assets/fx/frames/deal-trail/001.png",
         "assets/fx/frames/deal-trail/002.png",
@@ -943,30 +965,38 @@
         "assets/fx/frames/loading-ring/014.png",
         "assets/fx/frames/loading-ring/015.png",
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-pure.timeline.json"
       ],
       "total": {
-        "files": 463,
-        "diskBytes": 84239851,
-        "rgba8Bytes": 363794508,
-        "rgba8MiB": 346.941479
+        "files": 469,
+        "diskBytes": 84394336,
+        "rgba8Bytes": 364318796,
+        "rgba8MiB": 347.441479
       },
       "strategy": "Alternative to source FX timelines: use baked 384x384 sequences and omit the 12 static FX source PNGs. Load only active effect sequences. One-shots contain a final transparent 1ms sentinel; loop sequences do not.",
       "textureTotal": {
-        "files": 456,
-        "diskBytes": 84216706,
-        "rgba8Bytes": 363794508,
-        "rgba8MiB": 346.941479
+        "files": 458,
+        "diskBytes": 84351786,
+        "rgba8Bytes": 364318796,
+        "rgba8MiB": 347.441479
       },
       "contractFiles": [
         "assets/ui/runtime-kit/extended-mode-bindings.json",
+        "assets/game/puzzle-tower.json",
         "assets/animations/table-extended/manifest.json",
         "assets/animations/table-extended/flying-ingot.timeline.json",
+        "assets/animations/table-extended/flying-flower.timeline.json",
+        "assets/animations/table-extended/flying-gourd.timeline.json",
+        "assets/animations/table-extended/flying-thunder.timeline.json",
         "assets/animations/table-extended/card-warning-bell.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-soft.timeline.json",
         "assets/animations/table-extended/wildcard-bomb-hard.timeline.json",
@@ -979,10 +1009,10 @@
     "bakedFxExtraVsStaticSourcesRGBA8Bytes": 100663296,
     "bakedFxAddedToAtlasRouteRGBA8Bytes": 113246208,
     "allSourceAtlasAndFxFramesAccidentallyResident": {
-      "files": 489,
-      "diskBytes": 112001672,
-      "rgba8Bytes": 497799244,
-      "rgba8MiB": 474.738354
+      "files": 491,
+      "diskBytes": 112136752,
+      "rgba8Bytes": 498323532,
+      "rgba8MiB": 475.238354
     },
     "notes": [
       "These are all-files-resident comparison scenarios, not recommended simultaneous loading sets or device budgets.",
@@ -8756,6 +8786,36 @@
       "usage": "production-art-source",
       "textureRoute": "standalone",
       "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 63772,
+      "sha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+      "rgba8Bytes": 262144,
+      "id": "icon-emote-gourd",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+      "width": 256,
+      "height": 256,
+      "pngBitDepth": 8,
+      "pngColorType": 6,
+      "diskBytes": 71308,
+      "sha256": "7801a204eb879d3523a0df749f50a15ad9482cd7efb11adbd53bc83971543920",
+      "rgba8Bytes": 262144,
+      "id": "icon-emote-thunder",
+      "kind": "icon",
+      "usage": "production-art-source",
+      "textureRoute": "standalone",
+      "atlasSpriteIndex": null
     }
   ],
   "atlasTextures": [
@@ -11423,8 +11483,8 @@
   "inputEvidence": [
     {
       "file": "assets/game/manifest.json",
-      "bytes": 145585,
-      "sha256": "672ebd04e9e27ece18a66078b94a01fefea7cdf09686b8da832d6a71819f4be0"
+      "bytes": 147388,
+      "sha256": "e76b0058fd1eb7f3dd35fedb88dc0dbf4c30062e52dca5c5bb5ba50951c32c73"
     },
     {
       "file": "assets/game/atlas.json",
@@ -11443,13 +11503,13 @@
     },
     {
       "file": "runtime/screens.json",
-      "bytes": 264177,
-      "sha256": "0e18272022adff01797ef013c7baf9f4233bff3b4e464a24544143aeb4706cf5"
+      "bytes": 264547,
+      "sha256": "ba0fad7ef325966497dc318df8769aace38889580e51df29354f5e6cf98129ba"
     },
     {
       "file": "assets/ui/runtime-kit/control-metrics.json",
-      "bytes": 152709,
-      "sha256": "95570cd050a81a016f66d2289d340b28fa7a92b4aea14288615ea126a22abd8d"
+      "bytes": 155007,
+      "sha256": "21913a3246eb4894d51e6211f6e9fc74f3034d5d6d189bd0f3a92ea65d6338e8"
     },
     {
       "file": "assets/ui/runtime-kit/font-contract.json",
@@ -11458,18 +11518,38 @@
     },
     {
       "file": "assets/ui/runtime-kit/extended-mode-bindings.json",
-      "bytes": 7281,
-      "sha256": "62d805ca03422a2ab354a09d39a5dd239d424057192ecb23995a89209303c188"
+      "bytes": 7522,
+      "sha256": "49896206d1ea91487b71b41dc3d4d34fead42e78e5552daa7b15afa7206b9909"
+    },
+    {
+      "file": "assets/game/puzzle-tower.json",
+      "bytes": 11514,
+      "sha256": "397061b63893beecc65b33e624deaf587612da555475b52e7e44766ce2379526"
     },
     {
       "file": "assets/animations/table-extended/manifest.json",
-      "bytes": 6314,
-      "sha256": "3ffa70ab7d563ddbca95ca7236c0bac86ff696cccbadb9eeb2c72ff99d0db5b8"
+      "bytes": 10044,
+      "sha256": "7ac379afa9d97f899da5335e7d8721d75080446187c9b18158cf567b76072cb5"
     },
     {
       "file": "assets/animations/table-extended/flying-ingot.timeline.json",
-      "bytes": 2089,
-      "sha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4"
+      "bytes": 1509,
+      "sha256": "b63e2210bfd7b8bd231226aef65a57dfc6302955c0a44ee04454ac2081ccc3d8"
+    },
+    {
+      "file": "assets/animations/table-extended/flying-flower.timeline.json",
+      "bytes": 1483,
+      "sha256": "232c8ed54ce42fd39fd147ea4dbb97784fab91b07e7917e7cf0a8dbae24603af"
+    },
+    {
+      "file": "assets/animations/table-extended/flying-gourd.timeline.json",
+      "bytes": 1504,
+      "sha256": "957238128f3b3951ff7442b2ea104764033b2694b2883f115bd7421aaf1bdf5c"
+    },
+    {
+      "file": "assets/animations/table-extended/flying-thunder.timeline.json",
+      "bytes": 1513,
+      "sha256": "8e49a22777f47e0e5ffe5b390d8c1c5b3961d4045c2a0dc20df168e5577667cd"
     },
     {
       "file": "assets/animations/table-extended/card-warning-bell.timeline.json",
@@ -11613,7 +11693,7 @@
     }
   ],
   "checks": {
-    "sourceDimensionsAndHashes": 291,
+    "sourceDimensionsAndHashes": 293,
     "atlasTextureDimensionsAndHashes": 6,
     "godotResourceTextureAndRegionPaths": 236,
     "fxFrameDimensionsAndHashes": 192,

@@ -29,8 +29,8 @@
   },
   "characterSet": {
     "file": "assets/game/font-characters.txt",
-    "sha256": "bdd0df86df2e2200670379702f071a40cbb78b21b6ab580b35eed4a538fa3b34",
-    "uniqueCodepoints": 899,
+    "sha256": "8f323fa809534177e26a4af7080f0a93664e8020338f79bba8ff53cbecf549fb",
+    "uniqueCodepoints": 901,
     "method": "Superset of UTF-8 JSON and source text codepoints, including source punctuation. Not a font glyph-coverage pass."
   },
   "inputEvidence": [
@@ -40,31 +40,31 @@
     },
     {
       "file": "runtime/screens.json",
-      "sha256": "0e18272022adff01797ef013c7baf9f4233bff3b4e464a24544143aeb4706cf5"
+      "sha256": "ba0fad7ef325966497dc318df8769aace38889580e51df29354f5e6cf98129ba"
     },
     {
       "file": "runtime/copy.zh-CN.json",
-      "sha256": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2"
+      "sha256": "a725d82a83e82e174a2992e277a9d23210381a624a916c1c33f475e7a7723665"
     },
     {
       "file": "runtime/state-art.json",
-      "sha256": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e"
+      "sha256": "fec5105dc76207df1ebfbfdf31236449ae7352874d5bc568806f3943656ba0ac"
     },
     {
       "file": "runtime/art-preview.js",
-      "sha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc"
+      "sha256": "79241cbb69e8603c7a0f8bf117a9783b0110858030bf4ec564a36678b53396d7"
     },
     {
       "file": "runtime/state-art.mjs",
-      "sha256": "153705f0b176af8ef368cad1370b027d9dfe0fdb81c3a920cf8364e01622038c"
+      "sha256": "1f33eabbc78300a90031514d527c3b071e55ed1a809125bd9deaa1fc3758bfcc"
     },
     {
       "file": "runtime/table-art.mjs",
-      "sha256": "3df6528c21d87ae8cdae046435c4b1c1fbd3378959065556ca9ae9aa6e76a7b4"
+      "sha256": "affeadc6b09ca0886e85b8125d49332145ffa773e40833fba71c5adf90b51ac3"
     },
     {
       "file": "assets/ui/runtime-kit/extended-mode-bindings.json",
-      "sha256": "62d805ca03422a2ab354a09d39a5dd239d424057192ecb23995a89209303c188"
+      "sha256": "49896206d1ea91487b71b41dc3d4d34fead42e78e5552daa7b15afa7206b9909"
     }
   ],
   "targetOperatingSystem": null,

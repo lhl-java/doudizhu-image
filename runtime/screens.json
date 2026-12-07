@@ -3805,7 +3805,7 @@
         },
         {
           "id": "25-ranked-result.control.2",
-          "label": "加减星",
+          "label": "积分变化",
           "icon": null,
           "art": "secondary-normal",
           "hitMin": [
@@ -3852,7 +3852,7 @@
         },
         {
           "id": "25-ranked-result.item.2",
-          "label": "加减星",
+          "label": "积分变化",
           "icon": null,
           "nativeText": true
         },
@@ -3874,20 +3874,20 @@
       ],
       "states": [
         {
-          "name": "升星",
+          "name": "积分增加",
           "coverage": "rendered",
-          "title": "升星",
-          "body": "升星",
-          "behavior": "继续排位进入05；三人结果分别按participants[].rankScoreDelta展示。",
+          "title": "积分增加",
+          "body": "本局获胜，竞技积分 +30。\n当前炼虚境 1280 分。",
+          "behavior": "胜场按基础分、连胜及炸弹累计；示例为首胜且未出炸弹。继续排位进入05。",
           "buttons": [],
           "disabledReasons": []
         },
         {
-          "name": "掉星",
+          "name": "积分减少",
           "coverage": "shared_component",
-          "title": "掉星",
-          "body": "掉星",
-          "behavior": "在不显示原胜利文字的公共结果面板中呈现灰星和原生负号；继续匹配05。",
+          "title": "积分减少",
+          "body": "本局失利，竞技积分 −15。\n当前炼虚境 1265 分。",
+          "behavior": "失利时显示真实积分降幅与当前道境；继续排位进入05。",
           "buttons": [],
           "disabledReasons": []
         },
@@ -3895,17 +3895,17 @@
           "name": "升段",
           "coverage": "rendered",
           "title": "升段",
-          "body": "升段",
-          "behavior": "徽章名与星级来自当前回执，不复用历史晋升数字。",
+          "body": "本局晋升渡劫境，当前竞技积分 1310 分。",
+          "behavior": "当前道境和积分来自结算回执；展示对应晋升徽章。",
           "buttons": [],
           "disabledReasons": []
         },
         {
-          "name": "保护",
+          "name": "积分保底",
           "coverage": "rendered",
-          "title": "保护",
-          "body": "保护",
-          "behavior": "星级保持不变，保护次数仅以回执刷新，规则打开48。",
+          "title": "积分保底",
+          "body": "本局失利，积分最低为 0 分。\n当前炼气境 0 分。",
+          "behavior": "失利后竞技积分最低为0，继续排位进入05。",
           "buttons": [],
           "disabledReasons": []
         }
@@ -4800,8 +4800,8 @@
           "name": "挑战中",
           "coverage": "rendered",
           "title": "残局对局",
-          "body": "第4关，率先出完手牌。",
-          "behavior": "保留8张AAKK9876、QQ待压制牌面与三席身份；可选牌出牌或重来。",
+          "body": "第8关 · 三带二控尾。你先出牌，目标是率先出完手牌。",
+          "behavior": "按正式开局显示玩家手牌、两名守擂者的明牌、底分 350 和 ×2。未选牌时出牌不可用，无操作记录时免费悔牌不可用。",
           "buttons": [
             "提示",
             "重来",
@@ -4813,8 +4813,8 @@
           "name": "提示",
           "coverage": "shared_component",
           "title": "出牌提示",
-          "body": "当前待压制牌为一对Q，可参考一对K或一对A。",
-          "behavior": "仅为此示例局面提示；确认后关闭，恢复原选择；正式最优解由残局逻辑给出。",
+          "body": "首次提示选中一对 5，可确认出牌。",
+          "behavior": "显示第8关初始牌面和提示选中的黑桃5、红桃5。可继续切换提示或取消选择。",
           "buttons": [
             "返回牌局",
             "知道了"
@@ -4825,8 +4825,8 @@
           "name": "无可行出牌",
           "coverage": "shared_component",
           "title": "暂无可出的牌",
-          "body": "当前选择无法组成可出的牌型。",
-          "behavior": "出牌按钮禁用并说明原因；可清除选择、重来或返回关卡，不擅自跳过服务端校验。",
+          "body": "选中的大王与黑桃 5 无法组成有效牌型。",
+          "behavior": "显示两张无效选择，出牌按钮禁用。玩家可取消选择，或重开本关。",
           "buttons": [
             "清除选择",
             "重来"
@@ -4940,8 +4940,8 @@
           "name": "成功",
           "coverage": "rendered",
           "title": "挑战成功",
-          "body": "第4关，步数6，使用提示0，铜钱100。",
-          "behavior": "展示三星、结算统计及重玩/下一关；奖励按真实回执更新。",
+          "body": "第8关 · 三带二控尾。首次通关奖励 1,600 铜钱。",
+          "behavior": "展示通关后的首次奖励、重玩与下一关入口；首通奖励按实际回执更新。",
           "buttons": [
             "重玩本关",
             "下一关"
@@ -4964,8 +4964,8 @@
           "name": "全部完成",
           "coverage": "shared_component",
           "title": "全部关卡已完成",
-          "body": "当前难度的关卡已全部通关。",
-          "behavior": "下一关入口替换为返回关卡；已获得奖励不可重复发放。",
+          "body": "道门残局塔 20 关已全部通关。",
+          "behavior": "显示全部关卡完成反馈；可返回关卡或重玩已完成关卡。",
           "buttons": [
             "返回关卡",
             "重玩本关"

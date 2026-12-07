@@ -3,9 +3,9 @@
   "review": "art_candidate_pending_user_review",
   "userArtApproval": false,
   "scopeSha256": {
-    "runtime/screens.json": "0e18272022adff01797ef013c7baf9f4233bff3b4e464a24544143aeb4706cf5",
-    "runtime/state-art.json": "9471ec834ac89978961371fb7eab7a9b52ba846cb2b5b93aa92b157399444d9e",
-    "runtime/copy.zh-CN.json": "b8e39754a87fcecbc551aa6635e905769c5892985773d59bc22ff9ad565e33a2"
+    "runtime/screens.json": "ba0fad7ef325966497dc318df8769aace38889580e51df29354f5e6cf98129ba",
+    "runtime/state-art.json": "fec5105dc76207df1ebfbfdf31236449ae7352874d5bc568806f3943656ba0ac",
+    "runtime/copy.zh-CN.json": "a725d82a83e82e174a2992e277a9d23210381a624a916c1c33f475e7a7723665"
   },
   "stateCoordinateSpace": {
     "canvas": [
@@ -1021,7 +1021,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/19-round-loss-wide.webp",
-          "sha256": "36df43de5e368ed3f3a6e393d6e10589d833ef224c9eedd1a8a00b4b1a383863",
+          "sha256": "9a56a58a03efc5230da7dc4bb0def255c1109eac867b3d28ddb3837c18e0ae39",
           "title": "单局失败",
           "case": "19-round-loss",
           "section": "result",
@@ -1037,7 +1037,7 @@
         },
         "standard": {
           "file": "preview/full-launch-art/screens/19-round-loss-standard.webp",
-          "sha256": "c972244f2305614de08571e15ef13efb362a72cb548d4cdd34aa9ede80a48934",
+          "sha256": "57596d0f3474d343da63126599bef6383f647a809608f0f21017000fd9cdf968",
           "title": "单局失败",
           "case": "19-round-loss",
           "section": "result",
@@ -1053,7 +1053,7 @@
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/19-round-loss-desktop.webp",
-          "sha256": "0daddded33c1b14ad8fc307a77e4f4e4898fef996961ec53926fa984cbfc0bb4",
+          "sha256": "66659d8b0ab07270647339038f7f7a026f5ae2e9a7b7f56c1cee59efa3d99cea",
           "title": "单局失败",
           "case": "19-round-loss",
           "section": "result",
@@ -1241,7 +1241,7 @@
       "views": {
         "wide": {
           "file": "preview/launch-visuals-20261206/ranked-wide.webp",
-          "sha256": "825ab8a50a8556bee1a4724d1f71641bc3e4cd623d30da2f5c3cfe2a8d1e77bf",
+          "sha256": "e5301a783bd2786d611482411be1fc6abe60981451a3d3018cfba379cd7d2c2a",
           "title": "紫霄排位与八阶道境徽章",
           "case": "ranked",
           "section": "collections",
@@ -1252,12 +1252,12 @@
           ],
           "record": "preview/launch-visuals-20261206/ranked-wide.derivation.json",
           "actualTextRuns": 14,
-          "actualLayerCount": 44,
+          "actualLayerCount": 40,
           "checkedBounds": 16
         },
         "standard": {
           "file": "preview/launch-visuals-20261206/ranked-standard.webp",
-          "sha256": "c2fac97935af042f2d6cfd5cc03cddf96d8f1cc2ac996581f4faf6bc2cfa4804",
+          "sha256": "3d30234edb4684ad68870b374188ad75c12c648163bd801017cea272f5a3eb4e",
           "title": "紫霄排位与八阶道境徽章",
           "case": "ranked",
           "section": "collections",
@@ -1268,12 +1268,12 @@
           ],
           "record": "preview/launch-visuals-20261206/ranked-standard.derivation.json",
           "actualTextRuns": 14,
-          "actualLayerCount": 44,
+          "actualLayerCount": 40,
           "checkedBounds": 16
         },
         "desktop": {
           "file": "preview/launch-visuals-20261206/ranked-desktop.webp",
-          "sha256": "3c8106f52b328c7ec41e41d316900ee7578965faab3ef5bc579746112ba51afb",
+          "sha256": "97fe6497eff9bc44b54fc2d9c1843e23235c7ebf33f03eea65d2778864530e38",
           "title": "紫霄排位与八阶道境徽章",
           "case": "ranked",
           "section": "collections",
@@ -1284,7 +1284,7 @@
           ],
           "record": "preview/launch-visuals-20261206/ranked-desktop.derivation.json",
           "actualTextRuns": 14,
-          "actualLayerCount": 44,
+          "actualLayerCount": 40,
           "checkedBounds": 16
         }
       },
@@ -1296,7 +1296,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/24-ranked-progress-wide.webp",
-          "sha256": "50e8d0be02daee76ba2e821363ae32cf53b99d726f2b851c931d692e082144ee",
+          "sha256": "65a8dcac96a929f140e92029a21cead2cb0f8c3e1531dd1e73fbea38fb1c3bdd",
           "title": "段位赛季进度",
           "case": "24-ranked-progress",
           "section": "progress",
@@ -1312,7 +1312,7 @@
         },
         "standard": {
           "file": "preview/full-launch-art/screens/24-ranked-progress-standard.webp",
-          "sha256": "119a3ced61fb663933f1d871d4024bc5a3171126f62037bdefada33236cb0077",
+          "sha256": "7e359838a35db0a312d68eddabc7842704333b7dab53fe07cd8a94fccb6c0dd1",
           "title": "段位赛季进度",
           "case": "24-ranked-progress",
           "section": "progress",
@@ -1328,7 +1328,7 @@
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/24-ranked-progress-desktop.webp",
-          "sha256": "7cfb267a1c6060f8aec706fdc04770a613d9802258a66173845124a7b4727976",
+          "sha256": "cea1385e8e9002fe927e58d307723b87eeb297fa77b41da17644d1991c963f2f",
           "title": "段位赛季进度",
           "case": "24-ranked-progress",
           "section": "progress",
@@ -1351,7 +1351,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/25-ranked-result-wide.webp",
-          "sha256": "7d50d3d2d7d0661a55c8304c08f0e5a83950b8675a1823705c7ee23102b7fb21",
+          "sha256": "0d6bdfd575609a4b36ced40496eb1ae31b30ccbcfeb2b6ffb800696e1b891ec9",
           "title": "排位结算",
           "case": "25-ranked-result",
           "section": "result",
@@ -1367,7 +1367,7 @@
         },
         "standard": {
           "file": "preview/full-launch-art/screens/25-ranked-result-standard.webp",
-          "sha256": "b12077d778fa664b5e038fae96c08ace0b04a4aa288e0b259a544dfab60309d5",
+          "sha256": "f89adb59f5d7dded9420ee648a88c0a12d20921c45121a80d4f71357e4b2e2d7",
           "title": "排位结算",
           "case": "25-ranked-result",
           "section": "result",
@@ -1383,7 +1383,7 @@
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/25-ranked-result-desktop.webp",
-          "sha256": "359199ad5427e6b80db8cfc17a9aa95f15dc88d2543de494f6368adb178050fc",
+          "sha256": "b132b3bba66d140b963247b14a2adecafe9b74d1da23909d7c91a5dbcb8627fc",
           "title": "排位结算",
           "case": "25-ranked-result",
           "section": "result",
@@ -1571,7 +1571,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/29-tournament-result-wide.webp",
-          "sha256": "90ba8300faeef54e71d96dad13c73b7de8cc0ffaed75763f6f458ef6ae80a8a4",
+          "sha256": "b7a5b4b563aea80109c68cec1a93c413f5b8149fca231645b0e9e21ee5b6d019",
           "title": "赛事成绩",
           "case": "29-tournament-result",
           "section": "result",
@@ -1587,7 +1587,7 @@
         },
         "standard": {
           "file": "preview/full-launch-art/screens/29-tournament-result-standard.webp",
-          "sha256": "e895827af4090b4b4e43924f48a551e81a56e938285c22072a02c7a8e92d0cf4",
+          "sha256": "a2f8c12d9f652ad1f9fb1a80b7519e9f4a4cecdf2677adf05822b52ad202405e",
           "title": "赛事成绩",
           "case": "29-tournament-result",
           "section": "result",
@@ -1603,7 +1603,7 @@
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/29-tournament-result-desktop.webp",
-          "sha256": "5b1f456e3c65fcb13465c5a7f174bacbba019aa42ef00a5220fc424440119eef",
+          "sha256": "21d1377a1535be43b934b2f4bf1672e64303e0f9a656d7f3b988bf3219a51d9d",
           "title": "赛事成绩",
           "case": "29-tournament-result",
           "section": "result",
@@ -1681,7 +1681,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/31-puzzle-play-wide.webp",
-          "sha256": "86e37d098c9652e78b2e540c0b641ed0b64350ffc5936ecccf9cba28ebbd37a7",
+          "sha256": "dbd96e8b8c3b39eb7f6121b7ad128dd4483680ea65e3e78f91c28fcf45c943a3",
           "title": "残局挑战",
           "case": "31-puzzle-play",
           "section": "table",
@@ -1691,13 +1691,13 @@
             810
           ],
           "record": "preview/full-launch-art/screens/31-puzzle-play-wide.derivation.json",
-          "actualTextRuns": 17,
-          "actualLayerCount": 60,
-          "checkedBounds": 29
+          "actualTextRuns": 20,
+          "actualLayerCount": 66,
+          "checkedBounds": 44
         },
         "standard": {
           "file": "preview/full-launch-art/screens/31-puzzle-play-standard.webp",
-          "sha256": "2b8088801937429bc011ab63b9dcbfd4a57f7588984037f000fd619fa6acd66f",
+          "sha256": "fbc36d155df3e727891373ed8f02b5a4dd0ed198aa25b058d71ff8c12207f75f",
           "title": "残局挑战",
           "case": "31-puzzle-play",
           "section": "table",
@@ -1707,13 +1707,13 @@
             810
           ],
           "record": "preview/full-launch-art/screens/31-puzzle-play-standard.derivation.json",
-          "actualTextRuns": 17,
-          "actualLayerCount": 60,
-          "checkedBounds": 29
+          "actualTextRuns": 20,
+          "actualLayerCount": 66,
+          "checkedBounds": 44
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/31-puzzle-play-desktop.webp",
-          "sha256": "f10852e976fc3619d813a45262c209ae6088bfb12c3376f9daa7207586de2d7d",
+          "sha256": "b5d686defb18a8987af18d7a927324c5c7a043426e2d45e5f06b4f4e83877073",
           "title": "残局挑战",
           "case": "31-puzzle-play",
           "section": "table",
@@ -1723,9 +1723,9 @@
             810
           ],
           "record": "preview/full-launch-art/screens/31-puzzle-play-desktop.derivation.json",
-          "actualTextRuns": 17,
-          "actualLayerCount": 60,
-          "checkedBounds": 29
+          "actualTextRuns": 20,
+          "actualLayerCount": 66,
+          "checkedBounds": 44
         }
       },
       "reusedArt": false
@@ -2286,7 +2286,7 @@
       "views": {
         "wide": {
           "file": "preview/full-launch-art/screens/42-leaderboard-wide.webp",
-          "sha256": "c9800b217c55839de27499f8430cd525fdf692847b096e0ea42808d48442679f",
+          "sha256": "6cf39d3a4d259c9f9c2a152127be0186d7ed0e84699916c84092fc4b4c5544fc",
           "title": "排行榜",
           "case": "42-leaderboard",
           "section": "leaderboard",
@@ -2296,13 +2296,13 @@
             810
           ],
           "record": "preview/full-launch-art/screens/42-leaderboard-wide.derivation.json",
-          "actualTextRuns": 16,
-          "actualLayerCount": 30,
-          "checkedBounds": 20
+          "actualTextRuns": 35,
+          "actualLayerCount": 51,
+          "checkedBounds": 37
         },
         "standard": {
           "file": "preview/full-launch-art/screens/42-leaderboard-standard.webp",
-          "sha256": "692511d731e5a556ef93a0a6248e40a4271fa727ec5c87f7c95c767a01141bf5",
+          "sha256": "55dab21f0ae1c11afe2819eeee2c238e70608f77cbf6031993194f499ac9a332",
           "title": "排行榜",
           "case": "42-leaderboard",
           "section": "leaderboard",
@@ -2312,13 +2312,13 @@
             810
           ],
           "record": "preview/full-launch-art/screens/42-leaderboard-standard.derivation.json",
-          "actualTextRuns": 16,
-          "actualLayerCount": 30,
-          "checkedBounds": 20
+          "actualTextRuns": 35,
+          "actualLayerCount": 51,
+          "checkedBounds": 37
         },
         "desktop": {
           "file": "preview/full-launch-art/screens/42-leaderboard-desktop.webp",
-          "sha256": "4c564bfccc1125d369e2098543a46edfdaacdc59a9906a395aa1aea85307a9ba",
+          "sha256": "35d9b5c3cdaa4ef7523ff0ce02d17f387de48f787dc0cd0064aee377f454ea0c",
           "title": "排行榜",
           "case": "42-leaderboard",
           "section": "leaderboard",
@@ -2328,9 +2328,9 @@
             810
           ],
           "record": "preview/full-launch-art/screens/42-leaderboard-desktop.derivation.json",
-          "actualTextRuns": 16,
-          "actualLayerCount": 30,
-          "checkedBounds": 20
+          "actualTextRuns": 35,
+          "actualLayerCount": 51,
+          "checkedBounds": 37
         }
       },
       "reusedArt": false
@@ -3625,6 +3625,106 @@
         "actualTextRuns": 16,
         "actualLayerCount": 57,
         "checkedBounds": 32
+      }
+    },
+    "puzzle-stage-eight-hint": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-hint-wide.webp",
+        "sha256": "9800f4b9abd267b9b8449e3f592613186b064d1d1f300a7dee9bdf34b8266c74",
+        "title": "第8关 · 提示选中一对 5",
+        "case": "puzzle-stage-eight-hint",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-hint-wide.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-hint-standard.webp",
+        "sha256": "db8aa9b520ab77a8c897a2b38c2079877447ec7449354d11b516d6046d59c385",
+        "title": "第8关 · 提示选中一对 5",
+        "case": "puzzle-stage-eight-hint",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-hint-standard.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-hint-desktop.webp",
+        "sha256": "d61320433b2b7618ea99d5f4d444e7014c01e010a7f04e0ab419267f8b856195",
+        "title": "第8关 · 提示选中一对 5",
+        "case": "puzzle-stage-eight-hint",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-hint-desktop.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
+      }
+    },
+    "puzzle-stage-eight-invalid": {
+      "wide": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-wide.webp",
+        "sha256": "ce85a252c1613043a496c529867dde32496cfa50a271745ae08a2f9695da23f7",
+        "title": "第8关 · 所选牌型无效",
+        "case": "puzzle-stage-eight-invalid",
+        "section": "state-context",
+        "layout": "wide",
+        "canvas": [
+          1920,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-wide.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
+      },
+      "standard": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-standard.webp",
+        "sha256": "6913e59eb30358262654a2920d4131a0a9659608eee7ce51abb32c58c9874185",
+        "title": "第8关 · 所选牌型无效",
+        "case": "puzzle-stage-eight-invalid",
+        "section": "state-context",
+        "layout": "standard",
+        "canvas": [
+          1440,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-standard.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
+      },
+      "desktop": {
+        "file": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-desktop.webp",
+        "sha256": "a3431618d24f11722b09885547142cb3850719f7b8799d858bc2fb7709fef00f",
+        "title": "第8关 · 所选牌型无效",
+        "case": "puzzle-stage-eight-invalid",
+        "section": "state-context",
+        "layout": "desktop",
+        "canvas": [
+          1296,
+          810
+        ],
+        "record": "preview/full-launch-art/screens/puzzle-stage-eight-invalid-desktop.derivation.json",
+        "actualTextRuns": 20,
+        "actualLayerCount": 68,
+        "checkedBounds": 44
       }
     },
     "table-open-hand-confirmed": {
@@ -16330,7 +16430,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          1260,
+          946,
           656,
           197
         ]
@@ -24078,8 +24178,8 @@
       "id": "25-ranked-result.state.0",
       "screen": "25-ranked-result",
       "index": 0,
-      "name": "升星",
-      "title": "升星",
+      "name": "积分增加",
+      "title": "积分增加",
       "layout": "result",
       "context": "neutral-feedback",
       "mode": "layer",
@@ -24143,6 +24243,16 @@
           "purpose": "状态说明第 1 行"
         },
         {
+          "textIndex": 2,
+          "rect": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
+        },
+        {
           "file": "assets/ui/controls/primary-normal.png",
           "rect": [
             616,
@@ -24162,7 +24272,7 @@
           "displayedSlice": 45
         },
         {
-          "textIndex": 2,
+          "textIndex": 3,
           "rect": [
             633,
             567,
@@ -24174,14 +24284,14 @@
       ],
       "typesetText": [
         {
-          "text": "升星",
+          "text": "积分增加",
           "fontRole": "title",
           "fontPx": 37,
           "color": "#fff3d4",
           "inkRect": [
-            683,
-            144,
-            757,
+            646,
+            145,
+            794,
             179
           ],
           "box": [
@@ -24193,14 +24303,14 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
+          "text": "本局获胜，竞技积分 +30。",
           "fontRole": "body",
           "fontPx": 25,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
+            704,
+            277,
+            1010,
             303
           ],
           "box": [
@@ -24210,6 +24320,25 @@
             33
           ],
           "purpose": "状态说明第 1 行"
+        },
+        {
+          "text": "当前炼虚境 1280 分。",
+          "fontRole": "body",
+          "fontPx": 25,
+          "color": "#234438",
+          "inkRect": [
+            732,
+            315,
+            981,
+            339
+          ],
+          "box": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
         },
         {
           "text": "继续排位",
@@ -24235,19 +24364,28 @@
         {
           "purpose": "状态正文标题",
           "rect": [
-            683,
-            144,
-            757,
+            646,
+            145,
+            794,
             179
           ]
         },
         {
           "purpose": "状态说明第 1 行",
           "rect": [
-            807,
-            278,
-            907,
+            704,
+            277,
+            1010,
             303
+          ]
+        },
+        {
+          "purpose": "状态说明第 2 行",
+          "rect": [
+            732,
+            315,
+            981,
+            339
           ]
         },
         {
@@ -24337,8 +24475,8 @@
       "id": "25-ranked-result.state.1",
       "screen": "25-ranked-result",
       "index": 1,
-      "name": "掉星",
-      "title": "掉星",
+      "name": "积分减少",
+      "title": "积分减少",
       "layout": "result",
       "context": "neutral-feedback",
       "mode": "layer",
@@ -24402,6 +24540,16 @@
           "purpose": "状态说明第 1 行"
         },
         {
+          "textIndex": 2,
+          "rect": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
+        },
+        {
           "file": "assets/ui/controls/primary-normal.png",
           "rect": [
             616,
@@ -24421,7 +24569,7 @@
           "displayedSlice": 45
         },
         {
-          "textIndex": 2,
+          "textIndex": 3,
           "rect": [
             633,
             567,
@@ -24433,15 +24581,15 @@
       ],
       "typesetText": [
         {
-          "text": "掉星",
+          "text": "积分减少",
           "fontRole": "title",
           "fontPx": 37,
           "color": "#fff3d4",
           "inkRect": [
-            683,
-            144,
-            757,
-            180
+            646,
+            145,
+            794,
+            179
           ],
           "box": [
             551,
@@ -24452,14 +24600,14 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "玉绿道童",
+          "text": "本局失利，竞技积分 −15。",
           "fontRole": "body",
           "fontPx": 25,
           "color": "#234438",
           "inkRect": [
-            807,
-            278,
-            907,
+            704,
+            277,
+            1010,
             303
           ],
           "box": [
@@ -24469,6 +24617,25 @@
             33
           ],
           "purpose": "状态说明第 1 行"
+        },
+        {
+          "text": "当前炼虚境 1265 分。",
+          "fontRole": "body",
+          "fontPx": 25,
+          "color": "#234438",
+          "inkRect": [
+            732,
+            315,
+            981,
+            339
+          ],
+          "box": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
         },
         {
           "text": "继续排位",
@@ -24494,19 +24661,28 @@
         {
           "purpose": "状态正文标题",
           "rect": [
-            683,
-            144,
-            757,
-            180
+            646,
+            145,
+            794,
+            179
           ]
         },
         {
           "purpose": "状态说明第 1 行",
           "rect": [
-            807,
-            278,
-            907,
+            704,
+            277,
+            1010,
             303
+          ]
+        },
+        {
+          "purpose": "状态说明第 2 行",
+          "rect": [
+            732,
+            315,
+            981,
+            339
           ]
         },
         {
@@ -24606,9 +24782,10 @@
       "id": "25-ranked-result.state.3",
       "screen": "25-ranked-result",
       "index": 3,
-      "name": "保护",
-      "title": "保护",
-      "layout": "progress",
+      "name": "积分保底",
+      "title": "积分保底",
+      "layout": "result",
+      "context": "neutral-feedback",
       "mode": "layer",
       "modal": true,
       "position": [
@@ -24649,47 +24826,35 @@
           "purpose": "状态正文标题"
         },
         {
-          "file": "assets/ui/runtime-kit/icons/star.png",
+          "file": "assets/characters/daotong/lose.png",
           "rect": [
-            664,
-            222,
-            112,
-            91
+            405,
+            233,
+            230,
+            266
           ],
           "fit": "contain",
-          "purpose": "当前阶段进度图标"
-        },
-        {
-          "rect": [
-            486,
-            353,
-            468,
-            20
-          ],
-          "fit": "solid",
-          "fill": "#d6c498",
-          "radiusPx": 9
-        },
-        {
-          "rect": [
-            486,
-            353,
-            300,
-            20
-          ],
-          "fit": "solid",
-          "fill": "#39816a",
-          "radiusPx": 9
+          "purpose": "本状态角色 · 玉绿道童"
         },
         {
           "textIndex": 1,
           "rect": [
-            647,
-            386,
-            146,
-            38
+            659,
+            274,
+            396,
+            33
           ],
-          "purpose": "当前阶段进度"
+          "purpose": "状态说明第 1 行"
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
         },
         {
           "file": "assets/ui/controls/primary-normal.png",
@@ -24711,7 +24876,7 @@
           "displayedSlice": 45
         },
         {
-          "textIndex": 2,
+          "textIndex": 3,
           "rect": [
             633,
             567,
@@ -24723,15 +24888,15 @@
       ],
       "typesetText": [
         {
-          "text": "保护",
+          "text": "积分保底",
           "fontRole": "title",
           "fontPx": 37,
           "color": "#fff3d4",
           "inkRect": [
-            683,
-            146,
-            757,
-            178
+            646,
+            144,
+            794,
+            179
           ],
           "box": [
             551,
@@ -24742,23 +24907,42 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "64%",
+          "text": "本局失利，积分最低为 0 分。",
           "fontRole": "body",
-          "fontPx": 29,
+          "fontPx": 25,
           "color": "#234438",
           "inkRect": [
-            690,
-            394,
-            750,
-            416
+            692,
+            278,
+            1021,
+            302
           ],
           "box": [
-            647,
-            386,
-            146,
-            38
+            659,
+            274,
+            396,
+            33
           ],
-          "purpose": "当前阶段进度"
+          "purpose": "状态说明第 1 行"
+        },
+        {
+          "text": "当前炼气境 0 分。",
+          "fontRole": "body",
+          "fontPx": 25,
+          "color": "#234438",
+          "inkRect": [
+            755,
+            315,
+            959,
+            339
+          ],
+          "box": [
+            659,
+            311,
+            396,
+            33
+          ],
+          "purpose": "状态说明第 2 行"
         },
         {
           "text": "继续排位",
@@ -24784,19 +24968,28 @@
         {
           "purpose": "状态正文标题",
           "rect": [
-            683,
-            146,
-            757,
-            178
+            646,
+            144,
+            794,
+            179
           ]
         },
         {
-          "purpose": "当前阶段进度",
+          "purpose": "状态说明第 1 行",
           "rect": [
-            690,
-            394,
-            750,
-            416
+            692,
+            278,
+            1021,
+            302
+          ]
+        },
+        {
+          "purpose": "状态说明第 2 行",
+          "rect": [
+            755,
+            315,
+            959,
+            339
           ]
         },
         {
@@ -24846,16 +25039,16 @@
           ]
         },
         {
-          "file": "assets/ui/runtime-kit/icons/star.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/star.png",
-          "sha256": "ce2a5292d7e7f5ffbba3a22d5d4b2cd99b568de1c72d9895c09d0a5a363b2e41",
+          "file": "assets/characters/daotong/lose.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/lose.png",
+          "sha256": "318a223caf574a327a54a834deb2f535f31d91c55c9fa61c44ca2a3dc550dbc0",
           "nativeSize": [
-            248,
-            238
+            1024,
+            1024
           ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/star.derivation.json",
+          "provenanceRecord": "assets/characters/daotong/lose.derivation.json",
           "purposes": [
-            "当前阶段进度图标"
+            "本状态角色 · 玉绿道童"
           ]
         },
         {
@@ -26219,7 +26412,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           1324,
-          1461,
+          1147,
           656,
           148
         ]
@@ -28043,7 +28236,7 @@
       "screen": "31-puzzle-play",
       "index": 0,
       "name": "挑战中",
-      "title": "第 8 关 · 三带二控尾",
+      "title": "残局对局",
       "layout": "table",
       "mode": "base"
     },
@@ -28054,291 +28247,8 @@
       "name": "提示",
       "title": "出牌提示",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            507,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 返回牌局",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 返回牌局文案"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            726,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 知道了",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 3,
-          "rect": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 知道了文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "出牌提示",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            668,
-            307,
-            812,
-            341
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "可用三张 K 带一对 7，压住三张 Q 带一对 4。",
-          "fontRole": "body",
-          "fontPx": 25,
-          "color": "#fff3d4",
-          "inkRect": [
-            466,
-            362,
-            974,
-            386
-          ],
-          "box": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "text": "返回牌局",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            552,
-            502,
-            668,
-            530
-          ],
-          "box": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 返回牌局文案"
-        },
-        {
-          "text": "知道了",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            786,
-            502,
-            873,
-            530
-          ],
-          "box": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 知道了文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            668,
-            307,
-            812,
-            341
-          ]
-        },
-        {
-          "purpose": "牌桌状态说明",
-          "rect": [
-            466,
-            362,
-            974,
-            386
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 返回牌局",
-          "rect": [
-            507,
-            485,
-            714,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 返回牌局文案",
-          "rect": [
-            552,
-            502,
-            668,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 知道了",
-          "rect": [
-            726,
-            485,
-            933,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 知道了文案",
-          "rect": [
-            786,
-            502,
-            873,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/help.png",
-          "sha256": "7094d2ca6e4089c1a8926f51cdbdba185ea486c303b93244932deb69fa201372",
-          "nativeSize": [
-            294,
-            251
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/help.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
-          "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
-          "nativeSize": [
-            363,
-            141
-          ],
-          "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 返回牌局",
-            "当前状态操作 · 知道了"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          4,
-          946,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "puzzle-stage-eight-hint"
     },
     "31-puzzle-play.state.2": {
       "id": "31-puzzle-play.state.2",
@@ -28347,303 +28257,8 @@
       "name": "无可行出牌",
       "title": "暂无可出的牌",
       "layout": "table",
-      "mode": "layer",
-      "modal": false,
-      "position": [
-        -361,
-        255
-      ],
-      "assetGeometries": [
-        {
-          "rect": [
-            359,
-            255,
-            722,
-            310
-          ],
-          "fit": "solid",
-          "fill": [
-            17,
-            58,
-            48,
-            255
-          ],
-          "radiusPx": 23
-        },
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "rect": [
-            435,
-            294,
-            66,
-            59
-          ],
-          "fit": "contain",
-          "purpose": "当前桌面状态标识"
-        },
-        {
-          "textIndex": 0,
-          "rect": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "textIndex": 1,
-          "rect": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "rect": [
-            507,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 清除选择",
-          "sourceCrop": [
-            31,
-            62,
-            361,
-            161
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 45
-        },
-        {
-          "textIndex": 2,
-          "rect": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 清除选择文案"
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "rect": [
-            726,
-            485,
-            207,
-            62
-          ],
-          "fit": "alpha-trimmed-horizontal-slice",
-          "purpose": "当前状态操作 · 重来",
-          "sourceCrop": [
-            31,
-            11,
-            363,
-            113
-          ],
-          "sourceSlice": 72,
-          "displayedSlice": 44
-        },
-        {
-          "textIndex": 3,
-          "rect": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 重来文案"
-        }
-      ],
-      "typesetText": [
-        {
-          "text": "暂无可出的牌",
-          "fontRole": "title",
-          "fontPx": 36,
-          "color": "#fff3d4",
-          "inkRect": [
-            632,
-            307,
-            848,
-            342
-          ],
-          "box": [
-            502,
-            296,
-            476,
-            57
-          ],
-          "purpose": "当前桌面状态标题"
-        },
-        {
-          "text": "当前选择无法组成可出的牌型。",
-          "fontRole": "body",
-          "fontPx": 25,
-          "color": "#fff3d4",
-          "inkRect": [
-            545,
-            362,
-            895,
-            386
-          ],
-          "box": [
-            410,
-            359,
-            620,
-            31
-          ],
-          "purpose": "牌桌状态说明"
-        },
-        {
-          "text": "清除选择",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#fff3d2",
-          "inkRect": [
-            552,
-            501,
-            668,
-            530
-          ],
-          "box": [
-            524,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 清除选择文案"
-        },
-        {
-          "text": "重来",
-          "fontRole": "body",
-          "fontPx": 29,
-          "color": "#284239",
-          "inkRect": [
-            800,
-            502,
-            858,
-            530
-          ],
-          "box": [
-            743,
-            488,
-            173,
-            56
-          ],
-          "purpose": "当前状态操作 · 重来文案"
-        }
-      ],
-      "checkedBounds": [
-        {
-          "purpose": "当前桌面状态标题",
-          "rect": [
-            632,
-            307,
-            848,
-            342
-          ]
-        },
-        {
-          "purpose": "牌桌状态说明",
-          "rect": [
-            545,
-            362,
-            895,
-            386
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 清除选择",
-          "rect": [
-            507,
-            485,
-            714,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 清除选择文案",
-          "rect": [
-            552,
-            501,
-            668,
-            530
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 重来",
-          "rect": [
-            726,
-            485,
-            933,
-            547
-          ]
-        },
-        {
-          "purpose": "当前状态操作 · 重来文案",
-          "rect": [
-            800,
-            502,
-            858,
-            530
-          ]
-        }
-      ],
-      "derivedFrom": [
-        {
-          "file": "assets/ui/runtime-kit/icons/help.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/help.png",
-          "sha256": "7094d2ca6e4089c1a8926f51cdbdba185ea486c303b93244932deb69fa201372",
-          "nativeSize": [
-            294,
-            251
-          ],
-          "provenanceRecord": "assets/ui/runtime-kit/icons/help.derivation.json",
-          "purposes": [
-            "当前桌面状态标识"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/primary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-          "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-          "nativeSize": [
-            363,
-            182
-          ],
-          "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 清除选择"
-          ]
-        },
-        {
-          "file": "assets/ui/controls/secondary-normal.png",
-          "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
-          "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
-          "nativeSize": [
-            363,
-            141
-          ],
-          "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
-          "purposes": [
-            "当前状态操作 · 重来"
-          ]
-        }
-      ],
-      "atlas": {
-        "file": "preview/full-launch-art/states/atlas-27.webp",
-        "rect": [
-          730,
-          946,
-          722,
-          310
-        ]
-      }
+      "mode": "context",
+      "context": "puzzle-stage-eight-invalid"
     },
     "32-puzzle-result.state.0": {
       "id": "32-puzzle-result.state.0",
@@ -29167,14 +28782,14 @@
           "purpose": "状态正文标题"
         },
         {
-          "text": "当前难度的关卡已全部通关。",
+          "text": "道门残局塔 20 关已全部通关。",
           "fontRole": "body",
           "fontPx": 25,
           "color": "#234438",
           "inkRect": [
-            694,
+            685,
             278,
-            1019,
+            1029,
             303
           ],
           "box": [
@@ -29237,9 +28852,9 @@
         {
           "purpose": "状态说明第 1 行",
           "rect": [
-            694,
+            685,
             278,
-            1019,
+            1029,
             303
           ]
         },
@@ -36007,7 +35622,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           664,
-          1260,
+          946,
           656,
           197
         ]
@@ -37000,7 +36615,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           1324,
-          1260,
+          946,
           656,
           197
         ]
@@ -43386,7 +43001,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          1461,
+          1147,
           656,
           197
         ]
@@ -45012,7 +44627,7 @@
         "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           664,
-          1461,
+          1147,
           656,
           197
         ]
@@ -50498,10 +50113,10 @@
         {
           "file": "assets/characters/daotong/expressions/smile.png",
           "rect": [
-            466,
-            270,
-            96,
-            109
+            437,
+            233,
+            72,
+            82
           ],
           "fit": "contain",
           "purpose": "smile对局快捷表情"
@@ -50509,10 +50124,10 @@
         {
           "file": "assets/characters/daotong/expressions/laugh.png",
           "rect": [
-            603,
-            270,
-            96,
-            109
+            602,
+            233,
+            72,
+            82
           ],
           "fit": "contain",
           "purpose": "laugh对局快捷表情"
@@ -50520,10 +50135,10 @@
         {
           "file": "assets/characters/daotong/expressions/surprise.png",
           "rect": [
-            740,
-            270,
-            96,
-            109
+            767,
+            233,
+            72,
+            82
           ],
           "fit": "contain",
           "purpose": "surprise对局快捷表情"
@@ -50531,24 +50146,151 @@
         {
           "file": "assets/characters/daotong/expressions/sad.png",
           "rect": [
-            877,
-            270,
-            96,
-            109
+            932,
+            233,
+            72,
+            82
           ],
           "fit": "contain",
           "purpose": "sad对局快捷表情"
         },
         {
+          "textIndex": 1,
+          "rect": [
+            409,
+            328,
+            622,
+            44
+          ],
+          "purpose": "飞行互动分组"
+        },
+        {
+          "file": "assets/ui/runtime-kit/skins/item-normal.png",
+          "rect": [
+            408,
+            377,
+            146,
+            144
+          ],
+          "fit": "nine-slice",
+          "purpose": "招财元宝快捷互动底板"
+        },
+        {
           "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
           "rect": [
-            1019,
-            279,
-            56,
-            86
+            438,
+            383,
+            86,
+            84
           ],
           "fit": "contain",
-          "purpose": "飞行元宝快捷互动"
+          "purpose": "招财元宝飞行互动原生图"
+        },
+        {
+          "textIndex": 2,
+          "rect": [
+            412,
+            467,
+            138,
+            40
+          ],
+          "purpose": "招财元宝快捷互动名称"
+        },
+        {
+          "file": "assets/ui/runtime-kit/skins/item-normal.png",
+          "rect": [
+            568,
+            377,
+            146,
+            144
+          ],
+          "fit": "nine-slice",
+          "purpose": "桃花祝福快捷互动底板"
+        },
+        {
+          "file": "assets/fx/spring-petals.png",
+          "rect": [
+            598,
+            383,
+            86,
+            84
+          ],
+          "fit": "contain",
+          "purpose": "桃花祝福飞行互动原生图"
+        },
+        {
+          "textIndex": 3,
+          "rect": [
+            572,
+            467,
+            138,
+            40
+          ],
+          "purpose": "桃花祝福快捷互动名称"
+        },
+        {
+          "file": "assets/ui/runtime-kit/skins/item-normal.png",
+          "rect": [
+            728,
+            377,
+            146,
+            144
+          ],
+          "fit": "nine-slice",
+          "purpose": "葫芦碰杯快捷互动底板"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+          "rect": [
+            758,
+            383,
+            86,
+            84
+          ],
+          "fit": "contain",
+          "purpose": "葫芦碰杯飞行互动原生图"
+        },
+        {
+          "textIndex": 4,
+          "rect": [
+            732,
+            467,
+            138,
+            40
+          ],
+          "purpose": "葫芦碰杯快捷互动名称"
+        },
+        {
+          "file": "assets/ui/runtime-kit/skins/item-normal.png",
+          "rect": [
+            888,
+            377,
+            146,
+            144
+          ],
+          "fit": "nine-slice",
+          "purpose": "雷符快捷互动底板"
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+          "rect": [
+            918,
+            383,
+            86,
+            84
+          ],
+          "fit": "contain",
+          "purpose": "雷符飞行互动原生图"
+        },
+        {
+          "textIndex": 5,
+          "rect": [
+            892,
+            467,
+            138,
+            40
+          ],
+          "purpose": "雷符快捷互动名称"
         },
         {
           "file": "assets/ui/controls/primary-normal.png",
@@ -50570,7 +50312,7 @@
           "displayedSlice": 45
         },
         {
-          "textIndex": 1,
+          "textIndex": 6,
           "rect": [
             633,
             567,
@@ -50601,6 +50343,101 @@
           "purpose": "状态正文标题"
         },
         {
+          "text": "飞行互动",
+          "fontRole": "title",
+          "fontPx": 27,
+          "color": "#234438",
+          "inkRect": [
+            409,
+            337,
+            517,
+            362
+          ],
+          "box": [
+            409,
+            328,
+            622,
+            44
+          ],
+          "purpose": "飞行互动分组"
+        },
+        {
+          "text": "招财元宝",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            437,
+            476,
+            525,
+            498
+          ],
+          "box": [
+            412,
+            467,
+            138,
+            40
+          ],
+          "purpose": "招财元宝快捷互动名称"
+        },
+        {
+          "text": "桃花祝福",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            597,
+            476,
+            685,
+            498
+          ],
+          "box": [
+            572,
+            467,
+            138,
+            40
+          ],
+          "purpose": "桃花祝福快捷互动名称"
+        },
+        {
+          "text": "葫芦碰杯",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            757,
+            476,
+            845,
+            498
+          ],
+          "box": [
+            732,
+            467,
+            138,
+            40
+          ],
+          "purpose": "葫芦碰杯快捷互动名称"
+        },
+        {
+          "text": "雷符",
+          "fontRole": "body",
+          "fontPx": 22,
+          "color": "#234438",
+          "inkRect": [
+            939,
+            476,
+            983,
+            498
+          ],
+          "box": [
+            892,
+            467,
+            138,
+            40
+          ],
+          "purpose": "雷符快捷互动名称"
+        },
+        {
           "text": "发送",
           "fontRole": "body",
           "fontPx": 29,
@@ -50628,6 +50465,51 @@
             145,
             757,
             179
+          ]
+        },
+        {
+          "purpose": "飞行互动分组",
+          "rect": [
+            409,
+            337,
+            517,
+            362
+          ]
+        },
+        {
+          "purpose": "招财元宝快捷互动名称",
+          "rect": [
+            437,
+            476,
+            525,
+            498
+          ]
+        },
+        {
+          "purpose": "桃花祝福快捷互动名称",
+          "rect": [
+            597,
+            476,
+            685,
+            498
+          ]
+        },
+        {
+          "purpose": "葫芦碰杯快捷互动名称",
+          "rect": [
+            757,
+            476,
+            845,
+            498
+          ]
+        },
+        {
+          "purpose": "雷符快捷互动名称",
+          "rect": [
+            939,
+            476,
+            983,
+            498
           ]
         },
         {
@@ -50729,6 +50611,22 @@
           ]
         },
         {
+          "file": "assets/ui/runtime-kit/skins/item-normal.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+          "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+          "nativeSize": [
+            365,
+            364
+          ],
+          "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+          "purposes": [
+            "招财元宝快捷互动底板",
+            "桃花祝福快捷互动底板",
+            "葫芦碰杯快捷互动底板",
+            "雷符快捷互动底板"
+          ]
+        },
+        {
           "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
           "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
           "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
@@ -50738,7 +50636,46 @@
           ],
           "provenanceRecord": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
           "purposes": [
-            "飞行元宝快捷互动"
+            "招财元宝飞行互动原生图"
+          ]
+        },
+        {
+          "file": "assets/fx/spring-petals.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/fx/spring-petals.png",
+          "sha256": "91fe910b44c1ca801dcc5399fd2a77ba8060c24078a138bad475884660a7c1e1",
+          "nativeSize": [
+            512,
+            512
+          ],
+          "provenanceRecord": "assets/fx/spring-petals.png.generation.json",
+          "purposes": [
+            "桃花祝福飞行互动原生图"
+          ]
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+          "sha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+          "nativeSize": [
+            256,
+            256
+          ],
+          "provenanceRecord": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.derivation.json",
+          "purposes": [
+            "葫芦碰杯飞行互动原生图"
+          ]
+        },
+        {
+          "file": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+          "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+          "sha256": "7801a204eb879d3523a0df749f50a15ad9482cd7efb11adbd53bc83971543920",
+          "nativeSize": [
+            256,
+            256
+          ],
+          "provenanceRecord": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.derivation.json",
+          "purposes": [
+            "雷符飞行互动原生图"
           ]
         },
         {
@@ -51556,10 +51493,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           4,
-          4,
+          1348,
           656,
           148
         ]
@@ -51752,10 +51689,10 @@
         }
       ],
       "atlas": {
-        "file": "preview/full-launch-art/states/atlas-28.webp",
+        "file": "preview/full-launch-art/states/atlas-27.webp",
         "rect": [
           664,
-          4,
+          1348,
           656,
           148
         ]
@@ -59214,7 +59151,7 @@
         1584,
         1732
       ],
-      "sha256": "79c9160317409e55dfafeb3ee83cd917a69f1158bb84594403688a7281eb659a",
+      "sha256": "6ddb33132a895c40cdd7e7900802538900cd1d8550bc8b36136d7dc952878e90",
       "crops": 6
     },
     {
@@ -59241,7 +59178,7 @@
         1584,
         1732
       ],
-      "sha256": "4da6c1e62a9742b8e6245f9b26694a9595e59a5e65fbdd05060927f0fc4d1290",
+      "sha256": "816ca52b7e2de91d55d631cd3306d6145a647483301885866f55502d1e1a97f8",
       "crops": 6
     },
     {
@@ -59340,7 +59277,7 @@
         1584,
         1732
       ],
-      "sha256": "10180d9028cb95cc7350d9f495fcf798bc93cab441c94668b4bfc1263ab14ea9",
+      "sha256": "d1a78434143ac2de5ac401d629c3a7686764feaa48ee39ec22afe27a7b669641",
       "crops": 6
     },
     {
@@ -59383,19 +59320,10 @@
       "file": "preview/full-launch-art/states/atlas-27.webp",
       "size": [
         1984,
-        1662
+        1500
       ],
-      "sha256": "66d70fbb875c06989e3ae2fb60a32a755a4ade1da9afb4e32aaffa8cbf9f3543",
+      "sha256": "5dfc65bbf1b5d5a0f85e6919c76cb929bbd3f9d09fa4f530f944ab119f137d16",
       "crops": 14
-    },
-    {
-      "file": "preview/full-launch-art/states/atlas-28.webp",
-      "size": [
-        1324,
-        156
-      ],
-      "sha256": "5e9c0c5489e73b988479fe28224f2a0c0a8dda510150b6107a399b8ab779b802",
-      "crops": 2
     }
   ]
 }

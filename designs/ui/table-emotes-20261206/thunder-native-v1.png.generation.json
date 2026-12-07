@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/ui/table-emotes-20261206/thunder-native-v1.png",
+  "sha256": "980602a2eb65119c12a94ecc982f029086754f6aaf72b16fb73d0d34b66aeb84",
+  "generatedAt": "2026-12-07T04:04:23.148938+00:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "pixelMode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "host_builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_explicit",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际模型与质量。",
+  "evidence": {
+    "hostResultFile": "C:/Users/luyua/.codex/generated_images/01a24ea6-6373-7352-9c86-89e17d9bf4d5/exec-0abc77a2-4916-4398-9b06-0108d32a6458.png",
+    "resultFilename": "exec-0abc77a2-4916-4398-9b06-0108d32a6458.png",
+    "fileTimestampSource": "host preserved output last-modified time"
+  },
+  "prompt": "prompts/ui/table-emotes-20261206/thunder-v1.txt",
+  "promptSha256": "a5e75a7558ca6befe39fbe8c80939ac7ec45b9d60d854df00f35006c0919fe12",
+  "references": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "项目首要参考的暖色纸绢、玉绿与细金边。"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "项目首要参考的春节色彩、圆润线条和自然柔光。"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "purpose": "同类飞行互动图标的厚度、剪影和小尺寸识别。"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "purpose": "只参考无字符牌的暖金纸绢、琢边和云纹。"
+    }
+  ],
+  "userArtApproval": false
+}

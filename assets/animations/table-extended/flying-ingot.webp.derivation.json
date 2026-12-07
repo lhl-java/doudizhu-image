@@ -6,7 +6,7 @@
   "format": "WebP animation",
   "width": 400,
   "height": 225,
-  "sha256": "e02aeb64c11ac2e5efdd6d588fd7a8ff05af4a8f739826e90185df6d33832add",
+  "sha256": "7e21cd035c422260a172eefcdbef9145a49e1c8b7a8253d3d2b5666b7942cd5f",
   "derivedFrom": [
     {
       "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
@@ -14,205 +14,365 @@
       "record": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
       "recordSha256": "08e80ff40d0ee84561bfa58283e6f92f850cc677b7bcc4288d745be18e94d05e",
       "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
-      "purpose": "现有招财元宝表情沿座位之间的轨迹移动。"
+      "purpose": "沿用招财元宝图标作为飞行主体。"
+    },
+    {
+      "file": "assets/fx/reward-sparkle.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/reward-sparkle.png",
+      "record": "assets/fx/reward-sparkle.png.generation.json",
+      "recordSha256": "02896411d557f5e3c2ef542a360cac257d41930e8ea59f1d241020d26c02d5e0",
+      "sha256": "2354c13d7174a6499bd2c0f01faebf2a3e3a2d3cc7d5aa65f0ce9889290a35c5",
+      "purpose": "到达目标座位后播放飞行元宝表情对应反馈。"
     }
   ],
+  "impactTimeline": {
+    "file": "assets/fx/reward-sparkle.timeline.json",
+    "sha256": "2adc14b9c67dfb6b91d72efed7b3b0f609ef7a4a7353a69eab1ee4781fb68091"
+  },
   "operations": [
-    "Piecewise linear time interpolation of motion/scale/alpha/rotation, and geometric quadratic arc where specified.",
-    "Lanczos scale; bicubic rotate; alpha composite over transparent still frames and lossless WebP encode."
+    "Cubic-eased seat position, sinusoidal lift and scale over the authoritative 520 ms flight.",
+    "At 520 ms start the existing effect timeline from the receiving seat. Render RGBA with Lanczos scale, bicubic rotation and lossless WebP encoding."
   ],
   "tool": "assets/animations/table-extended/build_review.py",
   "timeline": "assets/animations/table-extended/flying-ingot.timeline.json",
-  "timelineSha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4",
-  "nativeDurationMs": 720,
-  "reviewDurationMs": 880,
+  "timelineSha256": "b63e2210bfd7b8bd231226aef65a57dfc6302955c0a44ee04454ac2081ccc3d8",
+  "nativeDurationMs": 1320,
+  "reviewDurationMs": 1480,
   "loopCount": 1,
   "visualChecks": {
     "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
-    "rgbUnderZeroAlphaMayDifferByWebPDecoder": true,
     "minimumAlphaSafePerimeterPx": 4,
-    "startAndEndTransparent": true,
-    "interiorSamplesVisible": 17,
-    "motionDirectionOrPivotVerified": true,
-    "frameCount": 19,
+    "transparentHandoffAndEnd": true,
+    "motionDirectionAndLandingAnchorVerified": true,
+    "frameCount": 34,
     "frames": [
       {
         "atMs": 0,
         "durationMs": 40,
-        "alphaBounds": null
+        "alphaBounds": [
+          36,
+          149,
+          53,
+          166
+        ]
       },
       {
         "atMs": 40,
         "durationMs": 40,
         "alphaBounds": [
-          62,
-          113,
-          112,
-          160
+          102,
+          126,
+          120,
+          144
         ]
       },
       {
         "atMs": 80,
         "durationMs": 40,
         "alphaBounds": [
-          74,
-          101,
-          127,
-          152
+          157,
+          107,
+          177,
+          127
         ]
       },
       {
         "atMs": 120,
         "durationMs": 40,
         "alphaBounds": [
-          91,
+          203,
           90,
-          145,
-          142
+          224,
+          112
         ]
       },
       {
         "atMs": 160,
         "durationMs": 40,
         "alphaBounds": [
-          109,
-          80,
-          162,
-          132
+          241,
+          76,
+          263,
+          99
         ]
       },
       {
         "atMs": 200,
         "durationMs": 40,
         "alphaBounds": [
-          124,
-          71,
-          180,
-          125
+          272,
+          66,
+          295,
+          90
         ]
       },
       {
         "atMs": 240,
         "durationMs": 40,
         "alphaBounds": [
-          141,
-          64,
-          198,
-          119
+          295,
+          59,
+          319,
+          83
         ]
       },
       {
         "atMs": 280,
         "durationMs": 40,
         "alphaBounds": [
-          159,
-          58,
-          217,
-          115
+          313,
+          54,
+          337,
+          78
         ]
       },
       {
         "atMs": 320,
         "durationMs": 40,
         "alphaBounds": [
-          178,
+          327,
           52,
-          236,
-          108
+          350,
+          76
         ]
       },
       {
         "atMs": 360,
         "durationMs": 40,
         "alphaBounds": [
-          197,
-          49,
-          255,
-          104
+          336,
+          53,
+          358,
+          76
         ]
       },
       {
         "atMs": 400,
         "durationMs": 40,
         "alphaBounds": [
-          217,
-          46,
-          274,
-          100
+          342,
+          56,
+          363,
+          78
         ]
       },
       {
         "atMs": 440,
         "durationMs": 40,
         "alphaBounds": [
-          237,
-          45,
-          294,
-          99
+          345,
+          61,
+          365,
+          81
         ]
       },
       {
         "atMs": 480,
         "durationMs": 40,
         "alphaBounds": [
-          256,
-          46,
-          312,
-          100
+          347,
+          66,
+          365,
+          84
         ]
       },
       {
         "atMs": 520,
         "durationMs": 40,
-        "alphaBounds": [
-          276,
-          47,
-          336,
-          105
-        ]
+        "alphaBounds": null
       },
       {
         "atMs": 560,
         "durationMs": 40,
         "alphaBounds": [
-          296,
-          50,
-          360,
-          111
+          347,
+          74,
+          365,
+          89
         ]
       },
       {
         "atMs": 600,
         "durationMs": 40,
         "alphaBounds": [
-          297,
-          52,
-          358,
-          110
+          342,
+          70,
+          370,
+          91
         ]
       },
       {
         "atMs": 640,
         "durationMs": 40,
         "alphaBounds": [
-          299,
-          54,
-          357,
-          109
+          341,
+          69,
+          371,
+          93
         ]
       },
       {
         "atMs": 680,
         "durationMs": 40,
         "alphaBounds": [
-          299,
-          54,
-          357,
-          108
+          339,
+          68,
+          371,
+          93
         ]
       },
       {
         "atMs": 720,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          68,
+          371,
+          94
+        ]
+      },
+      {
+        "atMs": 760,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          67,
+          373,
+          93
+        ]
+      },
+      {
+        "atMs": 800,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          373,
+          94
+        ]
+      },
+      {
+        "atMs": 840,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          373,
+          95
+        ]
+      },
+      {
+        "atMs": 880,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          374,
+          95
+        ]
+      },
+      {
+        "atMs": 920,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 960,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1000,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          67,
+          373,
+          97
+        ]
+      },
+      {
+        "atMs": 1040,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1080,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1120,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1160,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1200,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          66,
+          373,
+          96
+        ]
+      },
+      {
+        "atMs": 1240,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          65,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1280,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          65,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1320,
         "durationMs": 160,
         "alphaBounds": null
       }

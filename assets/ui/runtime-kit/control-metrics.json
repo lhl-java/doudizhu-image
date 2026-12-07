@@ -5195,6 +5195,82 @@
       },
       "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 在指定玩家还剩一或两张牌时共用警钟，叠加「报单」或「报双」。",
       "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-emote-gourd",
+      "key": "icon/icon-emote-gourd",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 对局互动「葫芦碰杯」的按钮与飞行主体，无数值作用。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
+    },
+    {
+      "id": "icon-emote-thunder",
+      "key": "icon/icon-emote-thunder",
+      "kind": "icon",
+      "file": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+      "nativeSize": [
+        256,
+        256
+      ],
+      "resizeMode": "uniform_contain",
+      "nineSliceInsets": null,
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "units": "reference_canvas_logical_px"
+      },
+      "minimumLogicalSize": [
+        24,
+        24
+      ],
+      "recommendedLogicalSize": [
+        36,
+        36
+      ],
+      "hitbox": {
+        "mode": "none",
+        "minimumLogicalSize": [
+          0,
+          0
+        ],
+        "alphaHitTest": false,
+        "note": "Decorative display art. Follow the independent control hitbox."
+      },
+      "constraints": "Use the recorded aspect ratio and keep label/counter text independent. 对局互动「雷符助兴」的按钮与飞行主体，无数值作用。",
+      "qualityLimit": "Dimensions describe the bundled PNG. Size guidance is subject to target-device and human art review."
     }
   ]
 }

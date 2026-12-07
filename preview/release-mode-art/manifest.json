@@ -2402,6 +2402,1830 @@
       "actualTextRuns": 14,
       "actualLayerCount": 61,
       "checkedBounds": 34
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-4-wide.webp",
+      "sha256": "e6f24c40073981a6b8c41ed3fd11cd14609d4edba6cd33170868a699b9c4fda3",
+      "title": "四人两副牌 · 四炸 ×2",
+      "case": "table-four-player-bomb-4",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-4-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-4-standard.webp",
+      "sha256": "ce5c6e48cb05601f8d9c0da6a4453852ba5691e736ab48ce625db7edd0b6811b",
+      "title": "四人两副牌 · 四炸 ×2",
+      "case": "table-four-player-bomb-4",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-4-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-4-desktop.webp",
+      "sha256": "1be91d773ec81626a75cc926dc9cf97591ab053ad8164350fadaebc43e46f0f7",
+      "title": "四人两副牌 · 四炸 ×2",
+      "case": "table-four-player-bomb-4",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-4-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-5-wide.webp",
+      "sha256": "d70531fec500ccc24c4ed9e046f7387095385e75b3a979c1f7004b6af5788417",
+      "title": "四人两副牌 · 五炸 ×2",
+      "case": "table-four-player-bomb-5",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-5-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-5-standard.webp",
+      "sha256": "0ba16611edb5f3eb6ff1a7930f770d2cda9ad237c4b61c8e356f822234a55a7a",
+      "title": "四人两副牌 · 五炸 ×2",
+      "case": "table-four-player-bomb-5",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-5-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-5-desktop.webp",
+      "sha256": "4cd44db8bd96caa7db903fc23e6b9c2f2909a6e35b03c5d030959c7c127b6162",
+      "title": "四人两副牌 · 五炸 ×2",
+      "case": "table-four-player-bomb-5",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-5-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-6-wide.webp",
+      "sha256": "625a669549a73bef561b75e1582aa8465d89af0251d31425197c0e011a54bea1",
+      "title": "四人两副牌 · 六炸 ×3",
+      "case": "table-four-player-bomb-6",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-6-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-6-standard.webp",
+      "sha256": "5187efaaab379ca07b3c0bcdb9d8569f992b55aaa8262d991c596aa544caf36e",
+      "title": "四人两副牌 · 六炸 ×3",
+      "case": "table-four-player-bomb-6",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-6-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-6-desktop.webp",
+      "sha256": "9726aa7dc04a910f8393e07dc1f92806b41c2cfa08a4b963478f46f7ce1e20cc",
+      "title": "四人两副牌 · 六炸 ×3",
+      "case": "table-four-player-bomb-6",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-6-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-7-wide.webp",
+      "sha256": "eaf8ace51779f7c50a08dc8a3933f6292ece24d2d77bbdf139573757f82f5df9",
+      "title": "四人两副牌 · 七炸 ×4",
+      "case": "table-four-player-bomb-7",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-7-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-7-standard.webp",
+      "sha256": "cb8c9e3b759328de904e12d234b272c65e71b9b511e16063afa311601748f7af",
+      "title": "四人两副牌 · 七炸 ×4",
+      "case": "table-four-player-bomb-7",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-7-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-7-desktop.webp",
+      "sha256": "9af80f609e4aebf3ab4fd7482c42a5d9592405a8b68c112a53b2ae6e21e7a82d",
+      "title": "四人两副牌 · 七炸 ×4",
+      "case": "table-four-player-bomb-7",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-7-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-8-wide.webp",
+      "sha256": "ee08905a3a4fb0c3bcb31565f85bf7895f1eac589f6d52abc50078bb03072109",
+      "title": "四人两副牌 · 八炸核爆 ×4",
+      "case": "table-four-player-bomb-8",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-8-wide.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-8-standard.webp",
+      "sha256": "27011ea1bf3e266e7c22103afed7c8da5e87b0c416035c604cb5e28dfcea35fe",
+      "title": "四人两副牌 · 八炸核爆 ×4",
+      "case": "table-four-player-bomb-8",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-8-standard.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-four-player-bomb-8-desktop.webp",
+      "sha256": "e7987eb7876c0b7ca48afe6061414fed66a15810c987892aca93d208283a0f51",
+      "title": "四人两副牌 · 八炸核爆 ×4",
+      "case": "table-four-player-bomb-8",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-four-player-bomb-8-desktop.derivation.json",
+      "actualTextRuns": 15,
+      "actualLayerCount": 81,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-cap-bomb-wide.webp",
+      "sha256": "11a0132011c20b08c3baf75c20ff8e24fdd5ddf704269bcb9d5a121a35eccacf",
+      "title": "青云新手场 · 炸弹触发倍率封顶",
+      "case": "table-multiplier-cap-bomb",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-cap-bomb-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 29
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-cap-bomb-standard.webp",
+      "sha256": "74df297530089400badabd5ba6120f06417a6ce507e2a668b90c39e41442e358",
+      "title": "青云新手场 · 炸弹触发倍率封顶",
+      "case": "table-multiplier-cap-bomb",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-cap-bomb-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 29
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-cap-bomb-desktop.webp",
+      "sha256": "c1ca259c5d00b243e612262be61c76586cb80d4b97ea762f832823ac5c303a97",
+      "title": "青云新手场 · 炸弹触发倍率封顶",
+      "case": "table-multiplier-cap-bomb",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-cap-bomb-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 54,
+      "checkedBounds": 29
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-capped-result-wide.webp",
+      "sha256": "2df01d0b72cc420f8d8168be745bef70c4753e9dad66908f66bc027c40585bc8",
+      "title": "青云新手场 · 按封顶倍率结算",
+      "case": "table-multiplier-capped-result",
+      "section": "release_bomb_ladder",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-capped-result-wide.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 35,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-capped-result-standard.webp",
+      "sha256": "f32d2652c6ef717bb0b3c28f24be3df130642e3ad59dc235cbdadc888aaceddf",
+      "title": "青云新手场 · 按封顶倍率结算",
+      "case": "table-multiplier-capped-result",
+      "section": "release_bomb_ladder",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-capped-result-standard.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 35,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/release-mode-art/table-multiplier-capped-result-desktop.webp",
+      "sha256": "08482407bc5b8306381c0154f1e03803faa3f8e4f12c726cab8f6bf6259e88af",
+      "title": "青云新手场 · 按封顶倍率结算",
+      "case": "table-multiplier-capped-result",
+      "section": "release_bomb_ladder",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/table-multiplier-capped-result-desktop.derivation.json",
+      "actualTextRuns": 17,
+      "actualLayerCount": 35,
+      "checkedBounds": 20
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-01-wide.webp",
+      "sha256": "75a3c2f9939489904a381049cb83221fdaf8b64908ac27a7c2cad7b7aa4692bc",
+      "title": "第1关 · 青云初试",
+      "case": "puzzle-tower-01",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-01-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 59,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-01-standard.webp",
+      "sha256": "e71d73d7c16019d45729a1d7ea641c8318012563ee6e5cf19c0bc86314f9e605",
+      "title": "第1关 · 青云初试",
+      "case": "puzzle-tower-01",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-01-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 59,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-01-desktop.webp",
+      "sha256": "1b169a23a6d1b6eb693dcb5d66a7fbfeda6aad5395193a2ff2ec605ac9d8f011",
+      "title": "第1关 · 青云初试",
+      "case": "puzzle-tower-01",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-01-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 59,
+      "checkedBounds": 37
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-02-wide.webp",
+      "sha256": "d9d54ccf8ac15f55649307d95ce7d584e955da456777ff567f206c6337c9f177",
+      "title": "第2关 · 顺水推舟",
+      "case": "puzzle-tower-02",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-02-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-02-standard.webp",
+      "sha256": "4576db3f034df7bddccbea26274c66c9c5c6fb88fe2730e80ebb5c4fa319278c",
+      "title": "第2关 · 顺水推舟",
+      "case": "puzzle-tower-02",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-02-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-02-desktop.webp",
+      "sha256": "4783ff00ba6d8189d8c315a425d8c38254aba460e5e086497e34312b84f3a810",
+      "title": "第2关 · 顺水推舟",
+      "case": "puzzle-tower-02",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-02-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 61,
+      "checkedBounds": 39
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-03-wide.webp",
+      "sha256": "409db530be8d7da934e08b00d4ff1ad965c1ff8d0384262ad219bc20875b439c",
+      "title": "第3关 · 玉剑双连",
+      "case": "puzzle-tower-03",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-03-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 65,
+      "checkedBounds": 43
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-03-standard.webp",
+      "sha256": "ba30ff9081d470b396258f054e9e3c0aeaf58cdd873c15be2c563d1d159f35f5",
+      "title": "第3关 · 玉剑双连",
+      "case": "puzzle-tower-03",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-03-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 65,
+      "checkedBounds": 43
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-03-desktop.webp",
+      "sha256": "3bd2c8b6c79df2c87492479a70ae821cb68a32d41da81a73ee14843a544c1f4e",
+      "title": "第3关 · 玉剑双连",
+      "case": "puzzle-tower-03",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-03-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 65,
+      "checkedBounds": 43
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-04-wide.webp",
+      "sha256": "a837ab09b6543be4dee9ee30608298f8240825e37c083be7840c39b128961a56",
+      "title": "第4关 · 四海惊雷",
+      "case": "puzzle-tower-04",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-04-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-04-standard.webp",
+      "sha256": "7a9392a934563e7d711da421c9b2620eccd27a77768d8c61ffb783da70296cf0",
+      "title": "第4关 · 四海惊雷",
+      "case": "puzzle-tower-04",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-04-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-04-desktop.webp",
+      "sha256": "3f58e5803e3c7e7e07600baf7b5ff91f233c973f6679ec0d85eedeb3cc407c07",
+      "title": "第4关 · 四海惊雷",
+      "case": "puzzle-tower-04",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-04-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-05-wide.webp",
+      "sha256": "a3afdfb0e8c299d1040ac4a940823c6c004573cc2ca568e874b4779373fd42b3",
+      "title": "第5关 · 紫霄绝杀",
+      "case": "puzzle-tower-05",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-05-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 69,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-05-standard.webp",
+      "sha256": "4e7234f0fadb4fa62956fc02d05b8cc7f1411a2650d687b1f905957857a41032",
+      "title": "第5关 · 紫霄绝杀",
+      "case": "puzzle-tower-05",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-05-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 69,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-05-desktop.webp",
+      "sha256": "9389abca0244588b88d8695da34f83dd73fab7b18ce73196f9f45d7c242ede02",
+      "title": "第5关 · 紫霄绝杀",
+      "case": "puzzle-tower-05",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-05-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 69,
+      "checkedBounds": 47
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-06-wide.webp",
+      "sha256": "c201f7362437ff7555155d3cd8c18b1c2748ff7a05279cc208e71ad6870f8b1d",
+      "title": "第6关 · 单骑闯关",
+      "case": "puzzle-tower-06",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-06-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 62,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-06-standard.webp",
+      "sha256": "f2637130ed6d9741aa7fcebc746cceb48e9d72a4726be6ce97ba9e013d2eb2fe",
+      "title": "第6关 · 单骑闯关",
+      "case": "puzzle-tower-06",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-06-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 62,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-06-desktop.webp",
+      "sha256": "6017bbd9e15286a75796363f16e24a00da47f94cc8927331c07ae0ac289845b1",
+      "title": "第6关 · 单骑闯关",
+      "case": "puzzle-tower-06",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-06-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 62,
+      "checkedBounds": 40
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-07-wide.webp",
+      "sha256": "614074958ec0f6ad214373b252e9f83893e491c037b095de7c756fa773490077",
+      "title": "第7关 · 巧拆双顺",
+      "case": "puzzle-tower-07",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-07-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-07-standard.webp",
+      "sha256": "d26994e7157f36577fe2987fea07fbc1b690a073370d3817d30dd750a93cb094",
+      "title": "第7关 · 巧拆双顺",
+      "case": "puzzle-tower-07",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-07-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-07-desktop.webp",
+      "sha256": "b53deaaad804fa409082e63b142f4e51720e6b1561438fa78a5e5b26b31b5d98",
+      "title": "第7关 · 巧拆双顺",
+      "case": "puzzle-tower-07",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-07-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 67,
+      "checkedBounds": 45
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-08-wide.webp",
+      "sha256": "45bdc6ce0bd68a2f9de363752bba610ad99d0695cf6b29f866b78daae2f885ed",
+      "title": "第8关 · 三带二控尾",
+      "case": "puzzle-tower-08",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-08-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-08-standard.webp",
+      "sha256": "a14152672fb51ec64a20fb6362a45d99f8992ffe155e3dedc14690236cf2f8f6",
+      "title": "第8关 · 三带二控尾",
+      "case": "puzzle-tower-08",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-08-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-08-desktop.webp",
+      "sha256": "9ec32f36822a2405f60bdece1ffb1adac363a96ff1ccaf3700385fceb3e494f8",
+      "title": "第8关 · 三带二控尾",
+      "case": "puzzle-tower-08",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-08-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-09-wide.webp",
+      "sha256": "76e34c7120edc391ea5cdffb4e8b93494443da526076199dc7c16cd65f69b8e0",
+      "title": "第9关 · 声东击西",
+      "case": "puzzle-tower-09",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-09-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-09-standard.webp",
+      "sha256": "f6e2a87de10ddd05ef81d45125436181627d7a9311c0b12ab85d2f9babbeb9ec",
+      "title": "第9关 · 声东击西",
+      "case": "puzzle-tower-09",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-09-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-09-desktop.webp",
+      "sha256": "93505c4cf58d4237a0df197514e7710a83ba66b395f3d357bb48ca8daf5c30f6",
+      "title": "第9关 · 声东击西",
+      "case": "puzzle-tower-09",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-09-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-10-wide.webp",
+      "sha256": "4384dad4ff71e5b63b4ba0d5192558c2ca9e752579a53bd2251de0a8600f6b25",
+      "title": "第10关 · 四带二奇谋",
+      "case": "puzzle-tower-10",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-10-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-10-standard.webp",
+      "sha256": "a91831ebf3151afd75ae42de4c56535aa5f696ba066e300778efec4d4f9c5209",
+      "title": "第10关 · 四带二奇谋",
+      "case": "puzzle-tower-10",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-10-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-10-desktop.webp",
+      "sha256": "f4dad813486b2d71e224e08ab52caf5ed856f67168870808d7136d0ccdce6d0d",
+      "title": "第10关 · 四带二奇谋",
+      "case": "puzzle-tower-10",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-10-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-11-wide.webp",
+      "sha256": "810dde9ed186958c78221eddb5195c90d16d5153d2ace2c7d586a471579f964a",
+      "title": "第11关 · 连对封喉",
+      "case": "puzzle-tower-11",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-11-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 48
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-11-standard.webp",
+      "sha256": "f36e89f83950ff27f6c51e1a78a50c9c7de33d023bc331d62c1be32014d69eba",
+      "title": "第11关 · 连对封喉",
+      "case": "puzzle-tower-11",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-11-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 48
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-11-desktop.webp",
+      "sha256": "2fa4566b2dcb456e351e6effa6ef179fb3f805ad4ade49c1fd188c9206d4b19d",
+      "title": "第11关 · 连对封喉",
+      "case": "puzzle-tower-11",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-11-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 70,
+      "checkedBounds": 48
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-12-wide.webp",
+      "sha256": "c2225f5a65382b3f0584ed328b3c79ff8624b82b4f2c889d71855636ffb169a8",
+      "title": "第12关 · 破釜沉舟",
+      "case": "puzzle-tower-12",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-12-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-12-standard.webp",
+      "sha256": "19c526be0164f47a3613ee738fc39b295ac5eb144166850add11c0c67fdf4012",
+      "title": "第12关 · 破釜沉舟",
+      "case": "puzzle-tower-12",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-12-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-12-desktop.webp",
+      "sha256": "548125e10c998139ed065fd34aaadb30fd6ded98acd2d403c1a7d7812336b972",
+      "title": "第12关 · 破釜沉舟",
+      "case": "puzzle-tower-12",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-12-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-13-wide.webp",
+      "sha256": "ebaeb36b6a2ae43254161acf9a819568cd87f16b4ecbc648d54a64e13d6ae6ea",
+      "title": "第13关 · 过桥抽板",
+      "case": "puzzle-tower-13",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-13-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-13-standard.webp",
+      "sha256": "77227f0d341b7010b52101407f6074a984a48dffc02babc219abdd870b58a44a",
+      "title": "第13关 · 过桥抽板",
+      "case": "puzzle-tower-13",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-13-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-13-desktop.webp",
+      "sha256": "dd57e0fc5fc41b7093b446d5ef792436de7856b976706729f0444a2298aba7b8",
+      "title": "第13关 · 过桥抽板",
+      "case": "puzzle-tower-13",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-13-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-14-wide.webp",
+      "sha256": "48cada94134beab1ac1b79cdc2b477de4c4ccfd6fa1864185dbec046371db67a",
+      "title": "第14关 · 双飞破月",
+      "case": "puzzle-tower-14",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-14-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-14-standard.webp",
+      "sha256": "588f7f5b0cc323f724a6a27925fdf9234600e729de4533adaa091215b1d69730",
+      "title": "第14关 · 双飞破月",
+      "case": "puzzle-tower-14",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-14-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-14-desktop.webp",
+      "sha256": "6f6186e4dc3248c639def53fe16e8c95e121a16373a985cb3c2eb8b266700f1e",
+      "title": "第14关 · 双飞破月",
+      "case": "puzzle-tower-14",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-14-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-15-wide.webp",
+      "sha256": "ddbd341898149849ac61338bb06b793920d8a326ff458c9d98cd75f56b8f5d4b",
+      "title": "第15关 · 绝地反击",
+      "case": "puzzle-tower-15",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-15-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-15-standard.webp",
+      "sha256": "a1f197f2fee196f487622e7e67257a1666c6af6041889af803390e9713c1c398",
+      "title": "第15关 · 绝地反击",
+      "case": "puzzle-tower-15",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-15-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-15-desktop.webp",
+      "sha256": "20ad29a9ccd9d07774983364b2583051542dd03cb58bff7567436403a4ae6799",
+      "title": "第15关 · 绝地反击",
+      "case": "puzzle-tower-15",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-15-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 68,
+      "checkedBounds": 46
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-16-wide.webp",
+      "sha256": "39bd3db3fa3da88399f19d89f79db962c59f7c6682e8688f410f39c2ce691937",
+      "title": "第16关 · 借刀杀人",
+      "case": "puzzle-tower-16",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-16-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-16-standard.webp",
+      "sha256": "273d98f8ab302ae546e935bc381a7204af64549ef476b3211d3cf3fb4b681b07",
+      "title": "第16关 · 借刀杀人",
+      "case": "puzzle-tower-16",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-16-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-16-desktop.webp",
+      "sha256": "9e132eaa0333ed7df7890d486dedf71165ed8ff639439ed774dfb589373fe050",
+      "title": "第16关 · 借刀杀人",
+      "case": "puzzle-tower-16",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-16-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-17-wide.webp",
+      "sha256": "e8f08534b98fb534e1f3c52f67f6a021ffea81a7bc88c673b5ca912c2a415417",
+      "title": "第17关 · 天雷双炸",
+      "case": "puzzle-tower-17",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-17-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-17-standard.webp",
+      "sha256": "f0ce87dcb8921e9e8c3e82f51969a21e0d39269d5040aee68f5c49988455cca4",
+      "title": "第17关 · 天雷双炸",
+      "case": "puzzle-tower-17",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-17-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-17-desktop.webp",
+      "sha256": "73668c23b67c95825307a9b7fcdf02d49ee44506b5f78f6df879f2c36b71284d",
+      "title": "第17关 · 天雷双炸",
+      "case": "puzzle-tower-17",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-17-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 71,
+      "checkedBounds": 49
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-18-wide.webp",
+      "sha256": "d8e902a147bfcec49976526937582667dd69275b6048e51c8ef4dc8a2933dcdf",
+      "title": "第18关 · 飞机带双对",
+      "case": "puzzle-tower-18",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-18-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-18-standard.webp",
+      "sha256": "b4293c6f2db159442dcd5145dcb26cebaa1977c8765232ca81448da05ed0745d",
+      "title": "第18关 · 飞机带双对",
+      "case": "puzzle-tower-18",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-18-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-18-desktop.webp",
+      "sha256": "7eb8234faab86b0929a81f735147fe73db19f5315e4a67e5a0c039ee92169a42",
+      "title": "第18关 · 飞机带双对",
+      "case": "puzzle-tower-18",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-18-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 72,
+      "checkedBounds": 50
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-19-wide.webp",
+      "sha256": "2941d8672c22ef9eb77812be9eae505991a28db965aa8563357a46c20b227019",
+      "title": "第19关 · 九天玄顺",
+      "case": "puzzle-tower-19",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-19-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-19-standard.webp",
+      "sha256": "c59f0cf23a46ab3744d6acf3aed29097e287aee5dbc64221604d4d89418ad92f",
+      "title": "第19关 · 九天玄顺",
+      "case": "puzzle-tower-19",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-19-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-19-desktop.webp",
+      "sha256": "24c378614445b65e703169cc73857ec28dfb8189d40926c3de912a693e2b40b0",
+      "title": "第19关 · 九天玄顺",
+      "case": "puzzle-tower-19",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-19-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 73,
+      "checkedBounds": 51
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-20-wide.webp",
+      "sha256": "fa3416a88f4c0b92c7dfd97db327c4e2f4c16e7b0abf40483a9a7ee7911e2028",
+      "title": "第20关 · 道尊问鼎（终局）",
+      "case": "puzzle-tower-20",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-20-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 76,
+      "checkedBounds": 54
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-20-standard.webp",
+      "sha256": "9be185c147981499505c9786357532ae12c1e998761224fc9912ee9ee86562df",
+      "title": "第20关 · 道尊问鼎（终局）",
+      "case": "puzzle-tower-20",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-20-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 76,
+      "checkedBounds": 54
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-20-desktop.webp",
+      "sha256": "0b52f2b8419746a7845e14765ae2b099a7ef188ec1b7b7213ffd5092ddafe992",
+      "title": "第20关 · 道尊问鼎（终局）",
+      "case": "puzzle-tower-20",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-20-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 76,
+      "checkedBounds": 54
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-undo-wide.webp",
+      "sha256": "730715d34b5dc51e6a52f77f74ddc225b4d9b787432e093deedcf8714064a5a5",
+      "title": "道门残局塔 · 免费悔牌后恢复初始牌面",
+      "case": "puzzle-tower-undo",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-undo-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-undo-standard.webp",
+      "sha256": "ff9b5df05c2dd6255fe72d8c3f7918a9d9d8d7d418c430acebf0ced4696a8d48",
+      "title": "道门残局塔 · 免费悔牌后恢复初始牌面",
+      "case": "puzzle-tower-undo",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-undo-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-undo-desktop.webp",
+      "sha256": "9a959b488b152ae9c65b5f3a580a561e34081822234579469bde53e902550b42",
+      "title": "道门残局塔 · 免费悔牌后恢复初始牌面",
+      "case": "puzzle-tower-undo",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-undo-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-restart-wide.webp",
+      "sha256": "13fc1ef92b62ee6213dc223d92078fd7459d0386b5949d8bd7f540dca84fe091",
+      "title": "道门残局塔 · 重开本关后恢复初始牌面",
+      "case": "puzzle-tower-restart",
+      "section": "release_puzzle_tower",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-restart-wide.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-restart-standard.webp",
+      "sha256": "41988db3c057e61629218f40ceb985cb4a95925c2ac581e8b614466d9b903abf",
+      "title": "道门残局塔 · 重开本关后恢复初始牌面",
+      "case": "puzzle-tower-restart",
+      "section": "release_puzzle_tower",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-restart-standard.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/puzzle-tower-restart-desktop.webp",
+      "sha256": "2201ff3eb753e3a0e3e0a500707a9707568122f8ac0bb1b3f37f081c68f7a468",
+      "title": "道门残局塔 · 重开本关后恢复初始牌面",
+      "case": "puzzle-tower-restart",
+      "section": "release_puzzle_tower",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/puzzle-tower-restart-desktop.derivation.json",
+      "actualTextRuns": 20,
+      "actualLayerCount": 66,
+      "checkedBounds": 44
+    },
+    {
+      "file": "preview/release-mode-art/tournament-advance-locked-wide.webp",
+      "sha256": "3f441737383144b90cca0df03974203ae41862d1ed6000b409eca3ca601aee89",
+      "title": "五关翻倍 · 晋级与锁定奖励",
+      "case": "tournament-advance-locked",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-advance-locked-wide.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 17
+    },
+    {
+      "file": "preview/release-mode-art/tournament-advance-locked-standard.webp",
+      "sha256": "d6c2f0ab5c6adad0233ce1b361bbe31783df48bdcc07c7d4238b2ba4e39e095f",
+      "title": "五关翻倍 · 晋级与锁定奖励",
+      "case": "tournament-advance-locked",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-advance-locked-standard.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 17
+    },
+    {
+      "file": "preview/release-mode-art/tournament-advance-locked-desktop.webp",
+      "sha256": "d1f582ed370cd70d32ea157371fe80361badd3e7b5d31669e8957ab82aeab1d4",
+      "title": "五关翻倍 · 晋级与锁定奖励",
+      "case": "tournament-advance-locked",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-advance-locked-desktop.derivation.json",
+      "actualTextRuns": 14,
+      "actualLayerCount": 29,
+      "checkedBounds": 17
+    },
+    {
+      "file": "preview/release-mode-art/tournament-cashout-received-wide.webp",
+      "sha256": "f2be8c3b86793565bbea7decdb14ab78d29625597504b8d0e95642e7aa6017f6",
+      "title": "五关翻倍 · 主动落袋到账",
+      "case": "tournament-cashout-received",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-cashout-received-wide.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 28,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/tournament-cashout-received-standard.webp",
+      "sha256": "1c1a2ec975b8748a5ad2efa02aa8d8cd75be1ffb735959fd1a0a272258cc449b",
+      "title": "五关翻倍 · 主动落袋到账",
+      "case": "tournament-cashout-received",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-cashout-received-standard.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 28,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/tournament-cashout-received-desktop.webp",
+      "sha256": "22f13ce012f6c567908bd127ccc97d5d73496135b112eb5d8430a0603974fbda",
+      "title": "五关翻倍 · 主动落袋到账",
+      "case": "tournament-cashout-received",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-cashout-received-desktop.derivation.json",
+      "actualTextRuns": 13,
+      "actualLayerCount": 28,
+      "checkedBounds": 16
+    },
+    {
+      "file": "preview/release-mode-art/tournament-elimination-floor-wide.webp",
+      "sha256": "7b673ae016f064354472bbec29384e9128caffacf359945746446327dc82ae60",
+      "title": "五关翻倍 · 止步保底",
+      "case": "tournament-elimination-floor",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-elimination-floor-wide.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 24,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/release-mode-art/tournament-elimination-floor-standard.webp",
+      "sha256": "581b042389ec3fc2b2cbcd80018f727fa1c09ef56f8593796e2559421aba1b49",
+      "title": "五关翻倍 · 止步保底",
+      "case": "tournament-elimination-floor",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-elimination-floor-standard.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 24,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/release-mode-art/tournament-elimination-floor-desktop.webp",
+      "sha256": "6980fb71c8286dfa3a6bd2944ec464a2a6f55d9292d03fdf6086c3a2fd3294fa",
+      "title": "五关翻倍 · 止步保底",
+      "case": "tournament-elimination-floor",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-elimination-floor-desktop.derivation.json",
+      "actualTextRuns": 11,
+      "actualLayerCount": 24,
+      "checkedBounds": 14
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-champion-wide.webp",
+      "sha256": "d7e226b85fd2d52b55af841cc73b62a4b25f72e9b59dc25971c371f111e6f709",
+      "title": "定局杯赛 · 冠军结算",
+      "case": "jj-cup-finals-champion",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-champion-wide.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-champion-standard.webp",
+      "sha256": "14907d738afbc7523c725894fc9f54f807ed8f9a67e6f4509bc8cfba7b2fd1ec",
+      "title": "定局杯赛 · 冠军结算",
+      "case": "jj-cup-finals-champion",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-champion-standard.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-champion-desktop.webp",
+      "sha256": "03af2eb247167081ce2d38263e5790ae89c647d8255fc2582d07ee7c1f848bff",
+      "title": "定局杯赛 · 冠军结算",
+      "case": "jj-cup-finals-champion",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-champion-desktop.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-runner-up-wide.webp",
+      "sha256": "492040b5e1dc27bd0d0e2af9fd6b128603d001c615bdef77ed4379f810f11946",
+      "title": "定局杯赛 · 亚军结算",
+      "case": "jj-cup-finals-runner-up",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-runner-up-wide.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-runner-up-standard.webp",
+      "sha256": "82c487a71363b207f2f0857cd73cc81d1ae87db9146c6d0c9480cd9c5e825823",
+      "title": "定局杯赛 · 亚军结算",
+      "case": "jj-cup-finals-runner-up",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-runner-up-standard.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-runner-up-desktop.webp",
+      "sha256": "adc8052d56803b5df7b53ebee6c2a0553f8fe4db7518ba15a71770ff393524e3",
+      "title": "定局杯赛 · 亚军结算",
+      "case": "jj-cup-finals-runner-up",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-runner-up-desktop.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-third-wide.webp",
+      "sha256": "2968a5e46f786e93a79b449f3bcbbaba8aacaa5c44b0bd114f7ed47cf9f9611b",
+      "title": "定局杯赛 · 季军结算",
+      "case": "jj-cup-finals-third",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-third-wide.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-third-standard.webp",
+      "sha256": "ef7cc39c9e4dfb207c3961ee5ada1d0f3acf0f02c2474265e691de37589d8207",
+      "title": "定局杯赛 · 季军结算",
+      "case": "jj-cup-finals-third",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-third-standard.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-finals-third-desktop.webp",
+      "sha256": "34d208a369cb88cc8ff837d7386e7d6b1caf0e49a7e8ef26d78dcd75b6a1f341",
+      "title": "定局杯赛 · 季军结算",
+      "case": "jj-cup-finals-third",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-finals-third-desktop.derivation.json",
+      "actualTextRuns": 21,
+      "actualLayerCount": 41,
+      "checkedBounds": 23
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-latest-champion-wide.webp",
+      "sha256": "05f9d05fcdfd2f8da1385c75720ccc681e7f765df89fec217602f6b30e7a7665",
+      "title": "定局杯赛 · 最新冠军荣耀",
+      "case": "jj-cup-latest-champion",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-latest-champion-wide.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 37,
+      "checkedBounds": 21
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-latest-champion-standard.webp",
+      "sha256": "ebabed296c48be3b6b4b740f6135f24e8f36ac1901ecada0f7ac813080d4ccd7",
+      "title": "定局杯赛 · 最新冠军荣耀",
+      "case": "jj-cup-latest-champion",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-latest-champion-standard.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 37,
+      "checkedBounds": 21
+    },
+    {
+      "file": "preview/release-mode-art/jj-cup-latest-champion-desktop.webp",
+      "sha256": "14f819a1f9746568bc6ca6ffbfef3a6b09c234434f35b456f7051683442d955e",
+      "title": "定局杯赛 · 最新冠军荣耀",
+      "case": "jj-cup-latest-champion",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/jj-cup-latest-champion-desktop.derivation.json",
+      "actualTextRuns": 19,
+      "actualLayerCount": 37,
+      "checkedBounds": 21
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-ready-wide.webp",
+      "sha256": "78ad57278d0e14a11cc0c470b8a1557b108ce58176b5bb2ce668e10c3fa02aed",
+      "title": "仙门奖券 · 兑换桃花春衣",
+      "case": "tournament-ticket-redeem-ready",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-ready-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-ready-standard.webp",
+      "sha256": "4136c76b0c7250319641e5daf6297408fa7b39a1fa5dadafe8f039df9be876da",
+      "title": "仙门奖券 · 兑换桃花春衣",
+      "case": "tournament-ticket-redeem-ready",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-ready-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-ready-desktop.webp",
+      "sha256": "836063e293a4850afe33b6692ae458babccf49d7ebe158b75f807ec8213c8851",
+      "title": "仙门奖券 · 兑换桃花春衣",
+      "case": "tournament-ticket-redeem-ready",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-ready-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-success-wide.webp",
+      "sha256": "466ea1c19f3904aebb8aa222c8ea95aff55b1668648ba8ee8c81cbc1f58e0dc0",
+      "title": "仙门奖券 · 兑换并穿戴成功",
+      "case": "tournament-ticket-redeem-success",
+      "section": "release_tournament",
+      "layout": "wide",
+      "canvas": [
+        1920,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-success-wide.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-success-standard.webp",
+      "sha256": "0b493e3ab06b17c0202919b8c3df67e6bf4568ba3d1d90949158e7963c3dc4cd",
+      "title": "仙门奖券 · 兑换并穿戴成功",
+      "case": "tournament-ticket-redeem-success",
+      "section": "release_tournament",
+      "layout": "standard",
+      "canvas": [
+        1440,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-success-standard.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
+    },
+    {
+      "file": "preview/release-mode-art/tournament-ticket-redeem-success-desktop.webp",
+      "sha256": "e60c71e195e2d9368fdb8e0f90379b341a5d114d772407ac64bd9b7b03f8eb3b",
+      "title": "仙门奖券 · 兑换并穿戴成功",
+      "case": "tournament-ticket-redeem-success",
+      "section": "release_tournament",
+      "layout": "desktop",
+      "canvas": [
+        1296,
+        810
+      ],
+      "record": "preview/release-mode-art/tournament-ticket-redeem-success-desktop.derivation.json",
+      "actualTextRuns": 10,
+      "actualLayerCount": 22,
+      "checkedBounds": 12
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/29-tournament-result-standard.webp",
-  "sha256": "e895827af4090b4b4e43924f48a551e81a56e938285c22072a02c7a8e92d0cf4",
+  "sha256": "a2f8c12d9f652ad1f9fb1a80b7519e9f4a4cecdf2677adf05822b52ad202405e",
   "title": "赛事成绩",
   "case": "29-tournament-result",
   "section": "result",
@@ -134,7 +134,7 @@
         382,
         57
       ],
-      "purpose": "仙门大奖赛冠军"
+      "purpose": "青云免费晋级赛冠军"
     },
     {
       "textIndex": 3,
@@ -144,7 +144,7 @@
         372,
         60
       ],
-      "purpose": "第 1 名"
+      "purpose": "决赛 ×4 · 奖励已到账"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -155,10 +155,10 @@
         88
       ],
       "fit": "nine-slice",
-      "purpose": "总积分奖励明细底板"
+      "purpose": "铜钱奖励明细底板"
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank.png",
+      "file": "assets/ui/runtime-kit/icons/coin.png",
       "rect": [
         654,
         247,
@@ -166,7 +166,7 @@
         62
       ],
       "fit": "contain",
-      "purpose": "总积分奖励图标"
+      "purpose": "铜钱奖励图标"
     },
     {
       "textIndex": 4,
@@ -176,7 +176,7 @@
         265,
         60
       ],
-      "purpose": "总积分"
+      "purpose": "铜钱"
     },
     {
       "textIndex": 5,
@@ -186,7 +186,7 @@
         155,
         60
       ],
-      "purpose": "2,480"
+      "purpose": "+4,000"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -228,7 +228,7 @@
         155,
         60
       ],
-      "purpose": "+60"
+      "purpose": "+120"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -270,7 +270,7 @@
         155,
         60
       ],
-      "purpose": "+12"
+      "purpose": "+80"
     },
     {
       "file": "assets/ui/controls/secondary-normal.png",
@@ -281,7 +281,7 @@
         73
       ],
       "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "赛事结算返回",
+      "purpose": "赛事结算后返回赛事",
       "sourceCrop": [
         31,
         11,
@@ -299,7 +299,7 @@
         281,
         67
       ],
-      "purpose": "赛事结算返回文案"
+      "purpose": "赛事结算后返回赛事文案"
     },
     {
       "file": "assets/ui/controls/primary-normal.png",
@@ -310,7 +310,7 @@
         73
       ],
       "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "领取冠军奖励",
+      "purpose": "已到账后返回大厅",
       "sourceCrop": [
         31,
         62,
@@ -328,7 +328,7 @@
         281,
         67
       ],
-      "purpose": "领取冠军奖励文案"
+      "purpose": "已到账后返回大厅文案"
     }
   ],
   "typesetText": [
@@ -371,14 +371,14 @@
       "purpose": "仙门大奖赛成绩标题"
     },
     {
-      "text": "仙门大奖赛冠军",
+      "text": "青云免费晋级赛冠军",
       "fontRole": "title",
       "fontPx": 37,
       "color": "#244438",
       "inkRect": [
-        252,
+        215,
         436,
-        511,
+        548,
         472
       ],
       "box": [
@@ -387,18 +387,18 @@
         382,
         57
       ],
-      "purpose": "仙门大奖赛冠军"
+      "purpose": "青云免费晋级赛冠军"
     },
     {
-      "text": "第 1 名",
+      "text": "决赛 ×4 · 奖励已到账",
       "fontRole": "body",
-      "fontPx": 38,
+      "fontPx": 28,
       "color": "#287158",
       "inkRect": [
-        322,
-        512,
-        442,
-        549
+        250,
+        517,
+        514,
+        545
       ],
       "box": [
         196,
@@ -406,17 +406,17 @@
         372,
         60
       ],
-      "purpose": "第 1 名"
+      "purpose": "决赛 ×4 · 奖励已到账"
     },
     {
-      "text": "总积分",
+      "text": "铜钱",
       "fontRole": "body",
       "fontPx": 26,
       "color": "#244438",
       "inkRect": [
         727,
         265,
-        805,
+        779,
         290
       ],
       "box": [
@@ -425,17 +425,17 @@
         265,
         60
       ],
-      "purpose": "总积分"
+      "purpose": "铜钱"
     },
     {
-      "text": "2,480",
+      "text": "+4,000",
       "fontRole": "body",
       "fontPx": 31,
       "color": "#287158",
       "inkRect": [
-        1102,
+        1090,
         264,
-        1181,
+        1192,
         292
       ],
       "box": [
@@ -444,7 +444,7 @@
         155,
         60
       ],
-      "purpose": "2,480"
+      "purpose": "+4,000"
     },
     {
       "text": "大师分",
@@ -466,14 +466,14 @@
       "purpose": "大师分"
     },
     {
-      "text": "+60",
+      "text": "+120",
       "fontRole": "body",
       "fontPx": 31,
       "color": "#287158",
       "inkRect": [
-        1112,
+        1103,
         374,
-        1171,
+        1180,
         398
       ],
       "box": [
@@ -482,7 +482,7 @@
         155,
         60
       ],
-      "purpose": "+60"
+      "purpose": "+120"
     },
     {
       "text": "仙门奖券",
@@ -504,7 +504,7 @@
       "purpose": "仙门奖券"
     },
     {
-      "text": "+12",
+      "text": "+80",
       "fontRole": "body",
       "fontPx": 31,
       "color": "#287158",
@@ -520,10 +520,10 @@
         155,
         60
       ],
-      "purpose": "+12"
+      "purpose": "+80"
     },
     {
-      "text": "返回大厅",
+      "text": "返回赛事",
       "fontRole": "body",
       "fontPx": 31,
       "color": "#284239",
@@ -539,10 +539,10 @@
         281,
         67
       ],
-      "purpose": "赛事结算返回文案"
+      "purpose": "赛事结算后返回赛事文案"
     },
     {
-      "text": "领取奖励",
+      "text": "返回大厅",
       "fontRole": "body",
       "fontPx": 31,
       "color": "#fff3d2",
@@ -550,7 +550,7 @@
         1044,
         608,
         1168,
-        639
+        638
       ],
       "box": [
         966,
@@ -558,7 +558,7 @@
         281,
         67
       ],
-      "purpose": "领取冠军奖励文案"
+      "purpose": "已到账后返回大厅文案"
     }
   ],
   "checkedBounds": [
@@ -590,38 +590,38 @@
       ]
     },
     {
-      "purpose": "仙门大奖赛冠军",
+      "purpose": "青云免费晋级赛冠军",
       "rect": [
-        252,
+        215,
         436,
-        511,
+        548,
         472
       ]
     },
     {
-      "purpose": "第 1 名",
+      "purpose": "决赛 ×4 · 奖励已到账",
       "rect": [
-        322,
-        512,
-        442,
-        549
+        250,
+        517,
+        514,
+        545
       ]
     },
     {
-      "purpose": "总积分",
+      "purpose": "铜钱",
       "rect": [
         727,
         265,
-        805,
+        779,
         290
       ]
     },
     {
-      "purpose": "2,480",
+      "purpose": "+4,000",
       "rect": [
-        1102,
+        1090,
         264,
-        1181,
+        1192,
         292
       ]
     },
@@ -635,11 +635,11 @@
       ]
     },
     {
-      "purpose": "+60",
+      "purpose": "+120",
       "rect": [
-        1112,
+        1103,
         374,
-        1171,
+        1180,
         398
       ]
     },
@@ -653,7 +653,7 @@
       ]
     },
     {
-      "purpose": "+12",
+      "purpose": "+80",
       "rect": [
         1112,
         482,
@@ -662,7 +662,7 @@
       ]
     },
     {
-      "purpose": "赛事结算返回",
+      "purpose": "赛事结算后返回赛事",
       "rect": [
         618,
         587,
@@ -671,7 +671,7 @@
       ]
     },
     {
-      "purpose": "赛事结算返回文案",
+      "purpose": "赛事结算后返回赛事文案",
       "rect": [
         713,
         608,
@@ -680,7 +680,7 @@
       ]
     },
     {
-      "purpose": "领取冠军奖励",
+      "purpose": "已到账后返回大厅",
       "rect": [
         949,
         587,
@@ -689,12 +689,12 @@
       ]
     },
     {
-      "purpose": "领取冠军奖励文案",
+      "purpose": "已到账后返回大厅文案",
       "rect": [
         1044,
         608,
         1168,
-        639
+        638
       ]
     }
   ],
@@ -735,7 +735,7 @@
       "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
       "purposes": [
         "返回大厅",
-        "赛事结算返回"
+        "赛事结算后返回赛事"
       ]
     },
     {
@@ -787,22 +787,22 @@
       ],
       "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
       "purposes": [
-        "总积分奖励明细底板",
+        "铜钱奖励明细底板",
         "大师分奖励明细底板",
         "仙门奖券奖励明细底板"
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank.png",
-      "sha256": "6445a02e10d33ae7cf1da93eacecf84d5a8f69cf8d7da71095ccd2e3281eda92",
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
       "nativeSize": [
-        272,
-        251
+        259,
+        238
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/rank.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
       "purposes": [
-        "总积分奖励图标"
+        "铜钱奖励图标"
       ]
     },
     {
@@ -841,7 +841,7 @@
       ],
       "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
       "purposes": [
-        "领取冠军奖励"
+        "已到账后返回大厅"
       ]
     }
   ],

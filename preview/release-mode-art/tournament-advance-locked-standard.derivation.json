@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "file": "preview/release-mode-art/tournament-advance-locked-standard.webp",
+  "sha256": "d6c2f0ab5c6adad0233ce1b361bbe31783df48bdcc07c7d4238b2ba4e39e095f",
+  "title": "五关翻倍 · 晋级与锁定奖励",
+  "case": "tournament-advance-locked",
+  "section": "release_tournament",
+  "layout": "standard",
+  "canvas": [
+    1440,
+    810
+  ],
+  "safeRect": [
+    36,
+    32,
+    1404,
+    778
+  ],
+  "operation": "Layer existing independent art at authored positions; fit real PNG materials; typeset editable native text; export WebP for visual review.",
+  "previewCompression": {
+    "format": "WebP",
+    "quality": 89
+  },
+  "clientCapture": false,
+  "assetGeometries": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "cover",
+      "purpose": "春节庭院环境",
+      "cropCenter": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "fit": "solid",
+      "fill": [
+        13,
+        53,
+        39,
+        38
+      ],
+      "radiusPx": 0
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "rect": [
+        70,
+        149,
+        1300,
+        585
+      ],
+      "fit": "nine-slice",
+      "purpose": "五关闯关结算纸绢面板"
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "rect": [
+        491,
+        30,
+        458,
+        161
+      ],
+      "fit": "contain",
+      "purpose": "卷云玉绿场景标题牌"
+    },
+    {
+      "textIndex": 0,
+      "rect": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        70,
+        54,
+        178,
+        62
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "返回上一页",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 1,
+      "rect": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "rect": [
+        128,
+        209,
+        487,
+        364
+      ],
+      "fit": "nine-slice",
+      "purpose": "五关闯关结果与进度"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/tournament.png",
+      "rect": [
+        272,
+        233,
+        200,
+        150
+      ],
+      "fit": "contain",
+      "purpose": "闯关当前状态主图"
+    },
+    {
+      "textIndex": 2,
+      "rect": [
+        146,
+        398,
+        451,
+        58
+      ],
+      "purpose": "五关闯关结果"
+    },
+    {
+      "textIndex": 3,
+      "rect": [
+        146,
+        474,
+        451,
+        47
+      ],
+      "purpose": "关卡倍率和奖励状态"
+    },
+    {
+      "textIndex": 4,
+      "rect": [
+        648,
+        207,
+        655,
+        45
+      ],
+      "purpose": "赛事到账状态"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        639,
+        262,
+        673,
+        66
+      ],
+      "fit": "nine-slice",
+      "purpose": "锁定奖励铜钱底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "rect": [
+        662,
+        273,
+        46,
+        43
+      ],
+      "fit": "contain",
+      "purpose": "铜钱资源原图"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        718,
+        265,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励铜钱"
+    },
+    {
+      "textIndex": 6,
+      "rect": [
+        1016,
+        265,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励铜钱数额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        639,
+        336,
+        673,
+        66
+      ],
+      "fit": "nine-slice",
+      "purpose": "锁定奖励仙门奖券底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "rect": [
+        662,
+        347,
+        46,
+        43
+      ],
+      "fit": "contain",
+      "purpose": "仙门奖券资源原图"
+    },
+    {
+      "textIndex": 7,
+      "rect": [
+        718,
+        339,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励仙门奖券"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        1016,
+        339,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励仙门奖券数额"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        639,
+        410,
+        673,
+        66
+      ],
+      "fit": "nine-slice",
+      "purpose": "锁定奖励大师分底板"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "rect": [
+        662,
+        421,
+        46,
+        43
+      ],
+      "fit": "contain",
+      "purpose": "大师分资源原图"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        718,
+        413,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励大师分"
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        1016,
+        413,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励大师分数额"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        647,
+        498,
+        657,
+        49
+      ],
+      "purpose": "继续闯关的保底"
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "rect": [
+        468,
+        620,
+        230,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "立即结算锁定奖励",
+      "sourceCrop": [
+        31,
+        11,
+        363,
+        113
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 45
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        485,
+        623,
+        196,
+        58
+      ],
+      "purpose": "立即结算锁定奖励文案"
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "rect": [
+        742,
+        620,
+        230,
+        64
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "继续至八倍闯关",
+      "sourceCrop": [
+        31,
+        62,
+        361,
+        161
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 47
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        759,
+        623,
+        196,
+        58
+      ],
+      "purpose": "继续至八倍闯关文案"
+    }
+  ],
+  "typesetText": [
+    {
+      "text": "五关闯关结算",
+      "fontRole": "title",
+      "fontPx": 40,
+      "color": "#fff4d6",
+      "inkRect": [
+        600,
+        94,
+        840,
+        132
+      ],
+      "box": [
+        572,
+        76,
+        296,
+        74
+      ],
+      "purpose": "场景主标题"
+    },
+    {
+      "text": "返回赛事",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        101,
+        71,
+        217,
+        99
+      ],
+      "box": [
+        87,
+        57,
+        144,
+        56
+      ],
+      "purpose": "返回上一页文案"
+    },
+    {
+      "text": "第 3 关晋级成功",
+      "fontRole": "title",
+      "fontPx": 37,
+      "color": "#235548",
+      "inkRect": [
+        232,
+        409,
+        511,
+        444
+      ],
+      "box": [
+        146,
+        398,
+        451,
+        58
+      ],
+      "purpose": "五关闯关结果"
+    },
+    {
+      "text": "当前关卡 ×4 · 下一关 ×8",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#4c6758",
+      "inkRect": [
+        233,
+        486,
+        510,
+        509
+      ],
+      "box": [
+        146,
+        474,
+        451,
+        47
+      ],
+      "purpose": "关卡倍率和奖励状态"
+    },
+    {
+      "text": "锁定奖励",
+      "fontRole": "title",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        648,
+        215,
+        772,
+        243
+      ],
+      "box": [
+        648,
+        207,
+        655,
+        45
+      ],
+      "purpose": "赛事到账状态"
+    },
+    {
+      "text": "铜钱",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        718,
+        280,
+        776,
+        309
+      ],
+      "box": [
+        718,
+        265,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励铜钱"
+    },
+    {
+      "text": "+2,000",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1069,
+        280,
+        1171,
+        308
+      ],
+      "box": [
+        1016,
+        265,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励铜钱数额"
+    },
+    {
+      "text": "仙门奖券",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        718,
+        354,
+        834,
+        382
+      ],
+      "box": [
+        718,
+        339,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励仙门奖券"
+    },
+    {
+      "text": "+40",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1091,
+        356,
+        1150,
+        380
+      ],
+      "box": [
+        1016,
+        339,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励仙门奖券数额"
+    },
+    {
+      "text": "大师分",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#235548",
+      "inkRect": [
+        718,
+        428,
+        805,
+        456
+      ],
+      "box": [
+        718,
+        413,
+        357,
+        59
+      ],
+      "purpose": "锁定奖励大师分"
+    },
+    {
+      "text": "+80",
+      "fontRole": "body",
+      "fontPx": 31,
+      "color": "#235548",
+      "inkRect": [
+        1091,
+        430,
+        1150,
+        454
+      ],
+      "box": [
+        1016,
+        413,
+        209,
+        59
+      ],
+      "purpose": "锁定奖励大师分数额"
+    },
+    {
+      "text": "下一关若失利，保底铜钱 1,000 · 仙门奖券 20",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#4c6758",
+      "inkRect": [
+        647,
+        510,
+        1131,
+        534
+      ],
+      "box": [
+        647,
+        498,
+        657,
+        49
+      ],
+      "purpose": "继续闯关的保底"
+    },
+    {
+      "text": "见好就收",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#284239",
+      "inkRect": [
+        525,
+        637,
+        641,
+        666
+      ],
+      "box": [
+        485,
+        623,
+        196,
+        58
+      ],
+      "purpose": "立即结算锁定奖励文案"
+    },
+    {
+      "text": "晋级第 4 关",
+      "fontRole": "body",
+      "fontPx": 29,
+      "color": "#fff3d2",
+      "inkRect": [
+        781,
+        638,
+        932,
+        666
+      ],
+      "box": [
+        759,
+        623,
+        196,
+        58
+      ],
+      "purpose": "继续至八倍闯关文案"
+    }
+  ],
+  "checkedBounds": [
+    {
+      "purpose": "场景主标题",
+      "rect": [
+        600,
+        94,
+        840,
+        132
+      ]
+    },
+    {
+      "purpose": "返回上一页",
+      "rect": [
+        70,
+        54,
+        248,
+        116
+      ]
+    },
+    {
+      "purpose": "返回上一页文案",
+      "rect": [
+        101,
+        71,
+        217,
+        99
+      ]
+    },
+    {
+      "purpose": "五关闯关结果",
+      "rect": [
+        232,
+        409,
+        511,
+        444
+      ]
+    },
+    {
+      "purpose": "关卡倍率和奖励状态",
+      "rect": [
+        233,
+        486,
+        510,
+        509
+      ]
+    },
+    {
+      "purpose": "赛事到账状态",
+      "rect": [
+        648,
+        215,
+        772,
+        243
+      ]
+    },
+    {
+      "purpose": "锁定奖励铜钱",
+      "rect": [
+        718,
+        280,
+        776,
+        309
+      ]
+    },
+    {
+      "purpose": "锁定奖励铜钱数额",
+      "rect": [
+        1069,
+        280,
+        1171,
+        308
+      ]
+    },
+    {
+      "purpose": "锁定奖励仙门奖券",
+      "rect": [
+        718,
+        354,
+        834,
+        382
+      ]
+    },
+    {
+      "purpose": "锁定奖励仙门奖券数额",
+      "rect": [
+        1091,
+        356,
+        1150,
+        380
+      ]
+    },
+    {
+      "purpose": "锁定奖励大师分",
+      "rect": [
+        718,
+        428,
+        805,
+        456
+      ]
+    },
+    {
+      "purpose": "锁定奖励大师分数额",
+      "rect": [
+        1091,
+        430,
+        1150,
+        454
+      ]
+    },
+    {
+      "purpose": "继续闯关的保底",
+      "rect": [
+        647,
+        510,
+        1131,
+        534
+      ]
+    },
+    {
+      "purpose": "立即结算锁定奖励",
+      "rect": [
+        468,
+        620,
+        698,
+        684
+      ]
+    },
+    {
+      "purpose": "立即结算锁定奖励文案",
+      "rect": [
+        525,
+        637,
+        641,
+        666
+      ]
+    },
+    {
+      "purpose": "继续至八倍闯关",
+      "rect": [
+        742,
+        620,
+        972,
+        684
+      ]
+    },
+    {
+      "purpose": "继续至八倍闯关文案",
+      "rect": [
+        781,
+        638,
+        932,
+        666
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "role": "body",
+      "file": "C:/Windows/Fonts/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "role": "title",
+      "file": "C:/Windows/Fonts/simkai.ttf",
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    }
+  ],
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/courtyard-lobby-cny-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/scenes/courtyard-lobby-cny-v1.png",
+      "sha256": "a64af4ddb7511c9c12ff116e37beb49a2b69ff324eb8995fd06fd6bc10eb6866",
+      "nativeSize": [
+        1931,
+        814
+      ],
+      "provenanceRecord": "assets/scenes/courtyard-lobby-cny-v1.derivation.json",
+      "purposes": [
+        "春节庭院环境"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/panel.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/panel.png",
+      "sha256": "8cea325f107b9dae1b16addf4d4c5b3987defc6fef98dc89d65b0108c1321d6a",
+      "nativeSize": [
+        594,
+        296
+      ],
+      "provenanceRecord": "assets/ui/controls/panel.derivation.json",
+      "purposes": [
+        "五关闯关结算纸绢面板"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/title-primary.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/title-primary.png",
+      "sha256": "08b86b529771c2b9ba5c968b04aa3dc4bb2806f4f9bccb311fd2a3f66c61629e",
+      "nativeSize": [
+        453,
+        169
+      ],
+      "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
+      "purposes": [
+        "卷云玉绿场景标题牌"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/secondary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/secondary-normal.png",
+      "sha256": "9ba4a890ce8dc82f27a3468a1b8aad4586920da8111a35bc63ad1b801c93bd3d",
+      "nativeSize": [
+        363,
+        141
+      ],
+      "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
+      "purposes": [
+        "返回上一页",
+        "立即结算锁定奖励"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-normal.png",
+      "sha256": "f84bbdbcb369de5b6e725ad436be2334cc2ee53d17064587c09610d4d8d24094",
+      "nativeSize": [
+        365,
+        364
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
+      "purposes": [
+        "五关闯关结果与进度"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/tournament.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/tournament.png",
+      "sha256": "2179eb8a1af548aa187429f8ea06fe96ee7d845b35e670276659d0d496809dd7",
+      "nativeSize": [
+        265,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/tournament.derivation.json",
+      "purposes": [
+        "闯关当前状态主图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-normal.png",
+      "sha256": "78c4347a6838459020afc3bad41a62c34ada567cc6b9e26c442473864b3e506f",
+      "nativeSize": [
+        623,
+        102
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
+      "purposes": [
+        "锁定奖励铜钱底板",
+        "锁定奖励仙门奖券底板",
+        "锁定奖励大师分底板"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/coin.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/coin.png",
+      "sha256": "8ba640f476a8e6ccddc78aea72c28e78e1eac7f5e6240aed9b89e9b3ab083778",
+      "nativeSize": [
+        259,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/coin.derivation.json",
+      "purposes": [
+        "铜钱资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png",
+      "sha256": "677c5ecd5e63ea170b34153e1859df8ac78c453231a02a4fabe07c96dde0d4eb",
+      "nativeSize": [
+        236,
+        230
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-tournament-ticket-v1.png.generation.json",
+      "purposes": [
+        "仙门奖券资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/star.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/star.png",
+      "sha256": "ce2a5292d7e7f5ffbba3a22d5d4b2cd99b568de1c72d9895c09d0a5a363b2e41",
+      "nativeSize": [
+        248,
+        238
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/star.derivation.json",
+      "purposes": [
+        "大师分资源原图"
+      ]
+    },
+    {
+      "file": "assets/ui/controls/primary-normal.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
+      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
+      "nativeSize": [
+        363,
+        182
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
+      "purposes": [
+        "继续至八倍闯关"
+      ]
+    }
+  ],
+  "userArtApproval": false
+}

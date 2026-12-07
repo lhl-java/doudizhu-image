@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/19-round-loss-standard.webp",
-  "sha256": "c972244f2305614de08571e15ef13efb362a72cb548d4cdd34aa9ede80a48934",
+  "sha256": "57596d0f3474d343da63126599bef6383f647a809608f0f21017000fd9cdf968",
   "title": "单局失败",
   "case": "19-round-loss",
   "section": "result",
@@ -664,14 +664,14 @@
       "purpose": "葫芦长者结算得分"
     },
     {
-      "text": "已触发本局止损封顶 400",
+      "text": "底分 100  ·  倍数 ×2",
       "fontRole": "body",
       "fontPx": 25,
       "color": "#234438",
       "inkRect": [
         521,
         554,
-        798,
+        748,
         579
       ],
       "box": [
@@ -853,7 +853,7 @@
       "rect": [
         521,
         554,
-        798,
+        748,
         579
       ]
     },

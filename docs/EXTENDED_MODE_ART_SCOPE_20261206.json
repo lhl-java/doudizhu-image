@@ -246,6 +246,30 @@
       "status": "candidate_pending_user_review"
     }
   ],
+  "productionSceneChecks": {
+    "bombLadder": {
+      "authority": "server-ddz/internal/rules/two_deck.go TwoDeckBombTier and internal/table/manager.go handlePlayLocked",
+      "cases": ["table-four-player-bomb-4", "table-four-player-bomb-5", "table-four-player-bomb-6", "table-four-player-bomb-7", "table-four-player-bomb-8", "table-four-jokers-played"],
+      "cappedCases": ["table-multiplier-cap-bomb", "table-multiplier-capped-result"],
+      "review": "preview/release-mode-art/index.html#bomb-ladder"
+    },
+    "puzzleTower": {
+      "definitions": "assets/game/puzzle-tower.json",
+      "officialBoards": 20,
+      "stateCases": ["puzzle-tower-undo", "puzzle-tower-restart"],
+      "review": "preview/release-mode-art/index.html#puzzle-tower"
+    },
+    "tournamentResults": {
+      "authority": "server-ddz/internal/table/tournaments.go and jj_cup.go, plus internal/store/store.go for ranks and ticket exchange",
+      "review": "preview/release-mode-art/index.html#tournaments"
+    },
+    "tableInteractions": {
+      "eventIds": ["ingot", "flower", "gourd", "thunder"],
+      "flightMs": 520,
+      "review": "preview/release-extended-motion-20261206/index.html",
+      "technicalCheckOnly": true
+    }
+  },
   "visualReview": [
     "四席头像、队徽与剩牌信息的间距，青龙与朱雀在深浅底和缩小时能否辨识。",
     "双行 33 张牌与八底牌的数字、花色、覆盖顺序，队友可见区域、癞子角标及报单报双警钟。",

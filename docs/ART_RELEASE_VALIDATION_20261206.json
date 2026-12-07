@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-06T16:02:03.037958+00:00",
+  "verifiedAt": "2026-12-07T04:11:07.032018+00:00",
   "status": "technically_verified_art_release_candidate_pending_visual_acceptance",
   "userArtApproval": false,
   "productionClientAcceptanceVerified": false,
   "browserOrGuiUsed": false,
   "review": "preview/release-art-20261206/index.html",
   "counts": {
-    "sourcePngs": 291,
-    "productionSourcePngs": 276,
+    "sourcePngs": 293,
+    "productionSourcePngs": 278,
     "reviewPreviewSheets": 15,
     "atlasCoveredSources": 236,
-    "productionStandaloneSources": 40,
+    "productionStandaloneSources": 42,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192
@@ -24,31 +24,34 @@
     "variantArtBindings": 26,
     "characterMotionClips": 15,
     "extendedMotionClips": {
-      "flying-ingot": 720,
+      "flying-ingot": 1320,
+      "flying-flower": 2020,
+      "flying-gourd": 1170,
+      "flying-thunder": 1270,
       "card-warning-bell": 640,
       "wildcard-bomb-soft": 520,
       "wildcard-bomb-hard": 640,
       "wildcard-bomb-pure": 800
     },
-    "requiredTextCodepoints": 899
+    "requiredTextCodepoints": 901
   },
   "reviewLocalFiles": {
-    "preview/review-current.html": 15,
+    "preview/review-current.html": 16,
     "preview/release-art-20261206/index.html": 55,
-    "preview/release-mode-art/index.html": 205,
+    "preview/release-mode-art/index.html": 357,
     "preview/wildcard-bomb-feedback/index.html": 26,
     "preview/review-extended-table-20261206/index.html": 72,
     "preview/review-extended-lobby-20261206/index.html": 23,
-    "preview/release-extended-motion-20261206/index.html": 11,
+    "preview/release-extended-motion-20261206/index.html": 29,
     "preview/review-ui-gaps-20261206/index.html": 22,
     "preview/review-ui-six-20261204/index.html": 74
   },
   "nodeMockChecks": {
     "tools/verify_art_runtime.mjs": {
       "status": "passed_static_and_mock_execution",
-      "validatedAt": "2026-12-06T16:02:04.067Z",
+      "validatedAt": "2026-12-07T04:11:08.465Z",
       "sourceFile": "runtime/art-preview.js",
-      "sourceSha256": "9f129340c0a73501af3a72d6eb0122c34b20047df784f6bc257dc0711a6652fc",
+      "sourceSha256": "79241cbb69e8603c7a0f8bf117a9783b0110858030bf4ec564a36678b53396d7",
       "rootSourceUnchangedDuringTest": true,
       "pages": 60,
       "states": 223,
@@ -56,12 +59,12 @@
       "skinsChecked": 5,
       "wardrobeTransitionsChecked": 2,
       "fxTimelinesChecked": 12,
-      "jsonSourcesRead": 46,
+      "jsonSourcesRead": 47,
       "imageSourcesRead": 29,
       "pathChecks": [
         {
           "file": "assets/game/runtime-index.json",
-          "uniqueReferences": 631,
+          "uniqueReferences": 641,
           "missing": 0
         },
         {
@@ -912,8 +915,12 @@
         {
           "kind": "table-phase-art",
           "id": "31-puzzle-play",
-          "count": 8,
+          "count": 7,
           "hiddenBottom": 0,
+          "passed": true
+        },
+        {
+          "kind": "puzzle-setup-art",
           "passed": true
         },
         {
@@ -1076,8 +1083,8 @@
       "status": "passed_node_state_semantics",
       "states": 223,
       "rendered": 1784,
-      "assetReferences": 74,
-      "tests": 13,
+      "assetReferences": 75,
+      "tests": 14,
       "failures": []
     }
   },

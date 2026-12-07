@@ -135,7 +135,7 @@ def round_result(a, win):
     scores = ("+800", "−400", "−400") if win else ("−400", "+200", "+200")
     for i, (name, score) in enumerate(zip(NAMES, scores)):
         score_row(a, x, 269+i*91, content, name, "地主" if i == 0 else "农民", score, self_row=i == 0)
-    a.label("底分 100  ·  倍数 ×4" if win else "已触发本局止损封顶 400",
+    a.label("底分 100  ·  倍数 ×4" if win else "底分 100  ·  倍数 ×2",
             (x+9, 548, content-18, 38), 25, "本局计分说明", align="left")
     a.button("返回大厅", (x+content*.03, 614, content*.44, 70), "结算返回大厅", kind="secondary")
     a.button("再来一局", (x+content*.53, 614, content*.44, 70), "继续经典叫分")

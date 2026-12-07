@@ -36,6 +36,15 @@ check('replay_pause_and_end_controls',()=>{assert.ok(labels('22-replay-history.s
 check('tournament_outcomes_have_appropriate_actions',()=>{assert.ok(byId.get('28-tournament-waiting.state.1').actions.find(a=>a.label==='进入下一轮').disabled);assert.ok(!labels('28-tournament-waiting.state.2').some(v=>/取消报名|下一轮/.test(v)));});
 check('room_summary_contains_three_player_sample_totals',()=>{const h=render('20-room-summary.state.1');for(const word of ['8 / 8','玉绿道童','桃花女修','葫芦长者','+800','−300','−500'])assert.ok(h.includes(word));assert.ok(h.includes('示例积分'));});
 check('named_character_and_costume_assets_match_copy',()=>{for(const id of ['33-character-select.state.0','34-character-detail.state.0','34-character-detail.state.1'])assert.ok(render(id,'hulu','hulu').includes(I.actors.taohua.master));assert.ok(render('35-wardrobe.state.2').includes('costumes/spring.png'));assert.ok(render('25-ranked-result.state.1').includes('daotong/lose.png'));});
+check('rank_result_uses_points_and_zero_floor',()=>{
+ const samples=[['积分增加','+30','1280 分'],['积分减少','−15','1265 分'],['升段','渡劫境','1310 分'],['积分保底','炼气境','0 分']];
+ for (const [i,words] of samples.entries()) {
+  const html=render('25-ranked-result.state.'+i);
+  for (const word of words) assert.ok(html.includes(word),word);
+  assert.ok(!/☆|星级|state-stars|保护次数/.test(html));
+  if (i===1||i===3) assert.ok(html.includes('daotong/lose.png'));
+ }
+});
 check('incomplete_progress_is_not_full_reward_state',()=>{const h=render('43-daily-missions.state.0');assert.ok(h.includes('aria-valuenow="32"'));assert.ok(h.includes('state-star-unearned'));assert.ok(byId.get('43-daily-missions.state.0').actions.every(a=>a.disabled));});
 check('counter_and_multiplier_use_data_panels',()=>{const h=render('55-card-counter.state.0');assert.ok(h.includes('state-counter'));assert.ok(!h.includes('state-card-row'));assert.ok(h.includes('大小王'));assert.ok(byId.get('55-card-counter.state.1').visualBinding.hideBaseCounter);assert.ok(byId.get('55-card-counter.state.2').actions.find(a=>a.label==='启用记牌器').disabled);assert.ok(render('55-card-counter.state.3').includes('叫抢倍率'));});
 check('offline_play_pause_result_use_board_and_examples',()=>{for(const i of [1,2,3]){const b=byId.get('56-offline.state.'+i).visualBinding;assert.equal(b.stageMode,'offline-table');assert.equal(b.actorId,'daotong');}assert.deepEqual(labels('56-offline.state.2'),['继续练习','重新开始','退出练习']);assert.deepEqual(labels('56-offline.state.3'),['再练一局','返回']);const h=render('56-offline.state.3','hulu','hulu');assert.ok(h.includes('daotong/master.png'));assert.ok(!/\{难度\}|\{地主\/农民\}|\{练习胜利/.test(h));assert.ok(h.includes('美术示例数据'));assert.ok(!h.includes('铜钱</b>'));});

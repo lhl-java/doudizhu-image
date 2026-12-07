@@ -567,15 +567,15 @@
       "controls": [
         "胜负",
         "竞技积分",
-        "加减星",
+        "积分变化",
         "段位变化",
         "继续"
       ],
       "requiredStates": [
-        "升星",
-        "掉星",
+        "积分增加",
+        "积分减少",
         "升段",
-        "保护"
+        "积分保底"
       ],
       "owner": "modes",
       "output": "designs/ui/modes/25-ranked-result-v1.png",

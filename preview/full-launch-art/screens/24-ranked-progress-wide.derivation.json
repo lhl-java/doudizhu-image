@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/24-ranked-progress-wide.webp",
-  "sha256": "50e8d0be02daee76ba2e821363ae32cf53b99d726f2b851c931d692e082144ee",
+  "sha256": "65a8dcac96a929f140e92029a21cead2cb0f8c3e1531dd1e73fbea38fb1c3bdd",
   "title": "段位赛季进度",
   "case": "24-ranked-progress",
   "section": "progress",
@@ -133,7 +133,7 @@
         1426,
         35
       ],
-      "purpose": "紫霄排位  ·  当前积分 1280"
+      "purpose": "紫霄排位 · 当前炼虚境 1280 分"
     },
     {
       "file": "assets/ui/runtime-kit/skins/item-normal.png",
@@ -175,7 +175,7 @@
         335,
         36
       ],
-      "purpose": "1000 积分"
+      "purpose": "380 积分"
     },
     {
       "textIndex": 6,
@@ -188,7 +188,7 @@
       "purpose": "已达成"
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
       "rect": [
         593,
         300,
@@ -227,7 +227,7 @@
         335,
         36
       ],
-      "purpose": "1200 积分"
+      "purpose": "600 积分"
     },
     {
       "textIndex": 9,
@@ -237,10 +237,10 @@
         339,
         38
       ],
-      "purpose": "奖励可领"
+      "purpose": "已达成"
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
       "rect": [
         965,
         300,
@@ -279,7 +279,7 @@
         335,
         36
       ],
-      "purpose": "1500 积分"
+      "purpose": "900 积分"
     },
     {
       "textIndex": 12,
@@ -289,7 +289,7 @@
         339,
         38
       ],
-      "purpose": "尚未达成"
+      "purpose": "当前道境"
     },
     {
       "file": "assets/ui/runtime-kit/skins/item-normal.png",
@@ -331,7 +331,7 @@
         335,
         36
       ],
-      "purpose": "1800 积分"
+      "purpose": "1300 积分"
     },
     {
       "textIndex": 15,
@@ -341,7 +341,7 @@
         339,
         38
       ],
-      "purpose": "尚未达成"
+      "purpose": "还差 20 分"
     },
     {
       "file": "assets/ui/controls/primary-normal.png",
@@ -432,14 +432,14 @@
       "purpose": "本赛季段位与奖励"
     },
     {
-      "text": "紫霄排位  ·  当前积分 1280",
+      "text": "紫霄排位 · 当前炼虚境 1280 分",
       "fontRole": "body",
       "fontPx": 24,
       "color": "#244438",
       "inkRect": [
         247,
         249,
-        536,
+        577,
         272
       ],
       "box": [
@@ -448,7 +448,7 @@
         1426,
         35
       ],
-      "purpose": "紫霄排位  ·  当前积分 1280"
+      "purpose": "紫霄排位 · 当前炼虚境 1280 分"
     },
     {
       "text": "元婴境",
@@ -470,14 +470,14 @@
       "purpose": "元婴境"
     },
     {
-      "text": "1000 积分",
+      "text": "380 积分",
       "fontRole": "body",
       "fontPx": 23,
       "color": "#244438",
       "inkRect": [
-        348,
+        354,
         487,
-        453,
+        446,
         508
       ],
       "box": [
@@ -486,7 +486,7 @@
         335,
         36
       ],
-      "purpose": "1000 积分"
+      "purpose": "380 积分"
     },
     {
       "text": "已达成",
@@ -511,7 +511,7 @@
       "text": "化神境",
       "fontRole": "body",
       "fontPx": 26,
-      "color": "#fff3d4",
+      "color": "#244438",
       "inkRect": [
         733,
         443,
@@ -527,14 +527,14 @@
       "purpose": "化神境"
     },
     {
-      "text": "1200 积分",
+      "text": "600 积分",
       "fontRole": "body",
       "fontPx": 23,
-      "color": "#fff3d4",
+      "color": "#244438",
       "inkRect": [
-        720,
+        726,
         487,
-        825,
+        818,
         508
       ],
       "box": [
@@ -543,17 +543,17 @@
         335,
         36
       ],
-      "purpose": "1200 积分"
+      "purpose": "600 积分"
     },
     {
-      "text": "奖励可领",
+      "text": "已达成",
       "fontRole": "body",
       "fontPx": 24,
       "color": "#287158",
       "inkRect": [
-        724,
+        736,
         563,
-        820,
+        808,
         586
       ],
       "box": [
@@ -562,13 +562,13 @@
         339,
         38
       ],
-      "purpose": "奖励可领"
+      "purpose": "已达成"
     },
     {
       "text": "炼虚境",
       "fontRole": "body",
       "fontPx": 26,
-      "color": "#244438",
+      "color": "#fff3d4",
       "inkRect": [
         1105,
         443,
@@ -584,14 +584,14 @@
       "purpose": "炼虚境"
     },
     {
-      "text": "1500 积分",
+      "text": "900 积分",
       "fontRole": "body",
       "fontPx": 23,
-      "color": "#244438",
+      "color": "#fff3d4",
       "inkRect": [
-        1092,
+        1098,
         487,
-        1197,
+        1190,
         508
       ],
       "box": [
@@ -600,13 +600,13 @@
         335,
         36
       ],
-      "purpose": "1500 积分"
+      "purpose": "900 积分"
     },
     {
-      "text": "尚未达成",
+      "text": "当前道境",
       "fontRole": "body",
       "fontPx": 24,
-      "color": "#244438",
+      "color": "#287158",
       "inkRect": [
         1096,
         563,
@@ -619,7 +619,7 @@
         339,
         38
       ],
-      "purpose": "尚未达成"
+      "purpose": "当前道境"
     },
     {
       "text": "渡劫境",
@@ -641,7 +641,7 @@
       "purpose": "渡劫境"
     },
     {
-      "text": "1800 积分",
+      "text": "1300 积分",
       "fontRole": "body",
       "fontPx": 23,
       "color": "#244438",
@@ -657,18 +657,18 @@
         335,
         36
       ],
-      "purpose": "1800 积分"
+      "purpose": "1300 积分"
     },
     {
-      "text": "尚未达成",
+      "text": "还差 20 分",
       "fontRole": "body",
       "fontPx": 24,
       "color": "#244438",
       "inkRect": [
-        1468,
+        1459,
         563,
-        1564,
-        586
+        1573,
+        587
       ],
       "box": [
         1347,
@@ -676,7 +676,7 @@
         339,
         38
       ],
-      "purpose": "尚未达成"
+      "purpose": "还差 20 分"
     },
     {
       "text": "领取奖励",
@@ -736,11 +736,11 @@
       ]
     },
     {
-      "purpose": "紫霄排位  ·  当前积分 1280",
+      "purpose": "紫霄排位 · 当前炼虚境 1280 分",
       "rect": [
         247,
         249,
-        536,
+        577,
         272
       ]
     },
@@ -754,11 +754,11 @@
       ]
     },
     {
-      "purpose": "1000 积分",
+      "purpose": "380 积分",
       "rect": [
-        348,
+        354,
         487,
-        453,
+        446,
         508
       ]
     },
@@ -781,20 +781,20 @@
       ]
     },
     {
-      "purpose": "1200 积分",
+      "purpose": "600 积分",
       "rect": [
-        720,
+        726,
         487,
-        825,
+        818,
         508
       ]
     },
     {
-      "purpose": "奖励可领",
+      "purpose": "已达成",
       "rect": [
-        724,
+        736,
         563,
-        820,
+        808,
         586
       ]
     },
@@ -808,16 +808,16 @@
       ]
     },
     {
-      "purpose": "1500 积分",
+      "purpose": "900 积分",
       "rect": [
-        1092,
+        1098,
         487,
-        1197,
+        1190,
         508
       ]
     },
     {
-      "purpose": "尚未达成",
+      "purpose": "当前道境",
       "rect": [
         1096,
         563,
@@ -835,7 +835,7 @@
       ]
     },
     {
-      "purpose": "1800 积分",
+      "purpose": "1300 积分",
       "rect": [
         1464,
         487,
@@ -844,12 +844,12 @@
       ]
     },
     {
-      "purpose": "尚未达成",
+      "purpose": "还差 20 分",
       "rect": [
-        1468,
+        1459,
         563,
-        1564,
-        586
+        1573,
+        587
       ]
     },
     {
@@ -947,7 +947,7 @@
       "provenanceRecord": "assets/ui/runtime-kit/skins/item-normal.derivation.json",
       "purposes": [
         "元婴境进度节点",
-        "炼虚境进度节点",
+        "化神境进度节点",
         "渡劫境进度节点"
       ]
     },
@@ -965,19 +965,6 @@
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-selected.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
-      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
-      "nativeSize": [
-        367,
-        363
-      ],
-      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
-      "purposes": [
-        "化神境进度节点"
-      ]
-    },
-    {
       "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
       "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
       "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
@@ -988,6 +975,19 @@
       "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
       "purposes": [
         "化神境道境徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "nativeSize": [
+        367,
+        363
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "purposes": [
+        "炼虚境进度节点"
       ]
     },
     {

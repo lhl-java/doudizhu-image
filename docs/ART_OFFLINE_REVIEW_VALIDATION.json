@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "filename": "daoyou-doudizhu-art-review.zip",
-  "bytes": 305297536,
-  "sha256": "525f969c565a22ca95023a4900b22d156039ac4d56e7de1b31ccb73c725cad52",
+  "bytes": 348461805,
+  "sha256": "4e3bfb8e1b3837ae2bfe2f4957ddcf2bc7de09ac0a4872a4365c133b061dbf53",
   "entry": "index.html",
   "validation": {
-    "checkedArchiveEntries": 1207,
+    "checkedArchiveEntries": 1390,
     "htmlPages": 14,
-    "verifiedStaticLocalLinks": 928,
-    "verifiedCatalogPaths": 430,
+    "verifiedStaticLocalLinks": 1104,
+    "verifiedCatalogPaths": 441,
     "screens": 60,
     "states": 223,
     "decodedImages": {
-      "WEBP": 469,
-      "animated": 45,
-      "PNG": 274
+      "WEBP": 591,
+      "animated": 48,
+      "PNG": 281
     },
-    "reviewedEvidenceFiles": 61
+    "reviewedEvidenceFiles": 70
   },
   "userArtApproval": false
 }

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "flying-ingot",
   "status": "candidate_pending_user_review",
-  "durationMs": 720,
+  "durationMs": 1320,
   "loop": false,
   "timeUnit": "ms",
-  "interpolation": "piecewise_linear",
+  "interpolation": "analytic_flight_then_effect",
   "blend": "normal",
   "spritePivotNormalized": [
     0.5,
@@ -16,7 +16,8 @@
   "sourceSha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
   "triggers": {
     "type": "emote",
-    "id": "icon-emote-ingot"
+    "id": "ingot",
+    "changesGameValues": false
   },
   "textSeparate": [],
   "anchors": {
@@ -27,71 +28,29 @@
     ],
     "previewDefaults": {
       "fromSeat": [
-        0.18,
-        0.66
+        0.11,
+        0.7
       ],
       "toSeat": [
-        0.82,
+        0.89,
         0.36
       ]
     },
-    "safeInset": "Keep interpolated sprite bounds inside the usable table rectangle. Use a lower base size for closer-to-edge seats if necessary."
+    "safeInset": "Reduce sprite size to keep both anchors and the upper flight arc clear of surrounding overlays."
   },
-  "baseSizeViewportHeight": 0.26,
+  "baseSizeViewportHeight": 0.08888888888888889,
   "path": {
-    "basis": "quadratic_arc",
-    "arcLiftViewportHeight": 0.15,
-    "quadraticArc": "P = (1-progress)*fromSeat + progress*toSeat, subtract 4*arcLiftViewportHeight*progress*(1-progress) from y"
+    "basis": "cubic_ease_out_sine_lift",
+    "durationMs": 520,
+    "liftViewportHeight": 0.1,
+    "baseScale": 0.85,
+    "scalePulse": 0.35,
+    "formula": "u = elapsed / durationMs; p = 1-(1-u)^3; center = lerp(fromSeat,toSeat,p); center.y -= liftViewportHeight*sin(pi*u); scale = baseScale+scalePulse*sin(pi*u)"
   },
-  "keyframes": [
-    {
-      "atMs": 0,
-      "progress": 0.0,
-      "alpha": 0.0,
-      "scale": 0.73,
-      "rotationDeg": -12
-    },
-    {
-      "atMs": 80,
-      "progress": 0.11,
-      "alpha": 1.0,
-      "scale": 0.88,
-      "rotationDeg": -7
-    },
-    {
-      "atMs": 280,
-      "progress": 0.45,
-      "alpha": 1.0,
-      "scale": 1.02,
-      "rotationDeg": 4
-    },
-    {
-      "atMs": 480,
-      "progress": 0.83,
-      "alpha": 1.0,
-      "scale": 0.97,
-      "rotationDeg": -3
-    },
-    {
-      "atMs": 560,
-      "progress": 1.0,
-      "alpha": 1.0,
-      "scale": 1.11,
-      "rotationDeg": 0
-    },
-    {
-      "atMs": 640,
-      "progress": 1.0,
-      "alpha": 0.74,
-      "scale": 1.01,
-      "rotationDeg": 0
-    },
-    {
-      "atMs": 720,
-      "progress": 1.0,
-      "alpha": 0.0,
-      "scale": 0.98,
-      "rotationDeg": 0
-    }
-  ]
+  "impact": {
+    "effectId": "reward-sparkle",
+    "anchor": "toSeat",
+    "atMs": 520,
+    "baseSizeViewportHeight": 0.2222222222222222
+  }
 }

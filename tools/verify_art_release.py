@@ -75,7 +75,7 @@ def verify_asset_package():
     assert len(by_id) == len(by_file) == manifest["total"]
     assert Counter(row["kind"] for row in by_id.values()) == manifest["counts"]
     assert index["assetCount"] == len(by_id) and index["metrics"] == metrics
-    assert len(metrics) == len({m["key"] for m in metrics}) == 130
+    assert len(metrics) == len({m["key"] for m in metrics}) == 132
     assert {a["file"] for a in index["previewAssets"]} == by_file.keys()
     for filename, asset in by_file.items():
         assert digest(filename) == asset["sha256"], filename
@@ -84,7 +84,17 @@ def verify_asset_package():
             assert image.format == "PNG" and image.size == (asset["width"], asset["height"]), filename
             image.load()
     kit_icons = {item["id"]: item for item in kit["assets"] if item["kind"] == "icon"}
-    assert len(kit_icons) == kit["counts"]["icons"] == 90
+    assert len(kit_icons) == kit["counts"]["icons"] == 92
+    for name in ("gourd", "thunder"):
+        ident = f"icon-emote-{name}"
+        asset = by_id[ident]
+        assert asset["file"] == kit_icons[ident]["file"] == index["icons"][ident]
+        assert digest(asset["record"]) == asset["recordSha256"]
+        export = read(asset["record"])
+        assert export["sha256"] == asset["sha256"] and export["alphaExtrema"] == [0, 255]
+        assert digest(export["derivedFrom"]["file"]) == export["derivedFrom"]["sha256"]
+        with Image.open(local(asset["file"])) as image:
+            assert image.mode == "RGBA" and image.getchannel("A").getextrema() == (0, 255)
     reviewed_sources = read("docs/UI_SIX_PROVENANCE_20261206.json")
     assert reviewed_sources["counts"]["byteExactHistoricalExportReplays"] == 14
     release_provenance = {row["id"]: row for row in reviewed_sources["assets"]}
@@ -172,12 +182,29 @@ def verify_states_and_motion(manifest, index, loading):
     assert motion_path == index["extendedTableMotion"] == modes["motionManifest"]
     motion = read(motion_path)
     clips = {clip["id"]: clip for clip in motion["clips"]}
-    assert clips.keys() == {"flying-ingot", "card-warning-bell", "wildcard-bomb-soft", "wildcard-bomb-hard", "wildcard-bomb-pure"}
-    contracts = {mode_path,motion_path}
+    emotes = {"ingot": "reward-sparkle", "flower": "spring-petals", "gourd": "play-glow", "thunder": "bomb-burst"}
+    assert clips.keys() == {"card-warning-bell", "wildcard-bomb-soft", "wildcard-bomb-hard", "wildcard-bomb-pure",
+                            *(f"flying-{key}" for key in emotes)}
+    fx_durations = {row["id"]: read(row["timeline"])["durationMs"] for row in read("assets/fx/manifest.json")["assets"]}
+    puzzle_path = manifest["puzzleTower"]
+    assert index["puzzleTower"] == puzzle_path
+    puzzles = read(puzzle_path)
+    assert [row["number"] for row in puzzles["puzzles"]] == list(range(1, 21))
+    assert puzzles["start"]["openHandSeats"] == [1, 2]
+    contracts = {mode_path,motion_path,puzzle_path}
     for clip in clips.values():
         assert clip["loop"] is False
         assert digest(clip["source"]) == clip["sourceSha256"]
         assert digest(clip["timeline"]) == clip["timelineSha256"]
+        if clip["id"].startswith("flying-"):
+            key = clip["id"].removeprefix("flying-")
+            playback = read(clip["timeline"])
+            assert playback["triggers"] == {"type": "emote", "id": key, "changesGameValues": False}
+            hit = playback["impact"]
+            assert hit["effectId"] == emotes[key] and hit["anchor"] == "toSeat"
+            assert hit["atMs"] == playback["path"]["durationMs"] == 520
+            assert clip["durationMs"] == hit["atMs"] + fx_durations[hit["effectId"]]
+            assert index["tableEffects"][clip["id"]]["timeline"] == clip["timeline"]
         contracts.add(clip["timeline"])
         sample = clip["review"]
         assert digest(sample["image"]) == sample["sha256"]

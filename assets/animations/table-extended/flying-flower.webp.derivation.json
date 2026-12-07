@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/flying-flower.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "2452e3bc156b224d70f9005c3efaff3bd917964445c45f71315a01e81ef225db",
+  "derivedFrom": [
+    {
+      "file": "assets/fx/spring-petals.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/spring-petals.png",
+      "record": "assets/fx/spring-petals.png.generation.json",
+      "recordSha256": "13f5bb315a86c804858598e0bfc97bda71a158383d13b793935a2af653ac7a53",
+      "sha256": "91fe910b44c1ca801dcc5399fd2a77ba8060c24078a138bad475884660a7c1e1",
+      "purpose": "沿用正式互动的轻盈桃花剪影作为飞行主体。"
+    },
+    {
+      "file": "assets/fx/spring-petals.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/spring-petals.png",
+      "record": "assets/fx/spring-petals.png.generation.json",
+      "recordSha256": "13f5bb315a86c804858598e0bfc97bda71a158383d13b793935a2af653ac7a53",
+      "sha256": "91fe910b44c1ca801dcc5399fd2a77ba8060c24078a138bad475884660a7c1e1",
+      "purpose": "到达目标座位后播放桃花点赞对应反馈。"
+    }
+  ],
+  "impactTimeline": {
+    "file": "assets/fx/spring-petals.timeline.json",
+    "sha256": "1de76f8677677877107c19237f8e1c2597f94518822efc7719bfbfab54580450"
+  },
+  "operations": [
+    "Cubic-eased seat position, sinusoidal lift and scale over the authoritative 520 ms flight.",
+    "At 520 ms start the existing effect timeline from the receiving seat. Render RGBA with Lanczos scale, bicubic rotation and lossless WebP encoding."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/flying-flower.timeline.json",
+  "timelineSha256": "232c8ed54ce42fd39fd147ea4dbb97784fab91b07e7917e7cf0a8dbae24603af",
+  "nativeDurationMs": 2020,
+  "reviewDurationMs": 2180,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "transparentHandoffAndEnd": true,
+    "motionDirectionAndLandingAnchorVerified": true,
+    "frameCount": 52,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": [
+          37,
+          150,
+          52,
+          165
+        ]
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          102,
+          127,
+          119,
+          144
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          158,
+          109,
+          176,
+          125
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          205,
+          92,
+          224,
+          110
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          243,
+          78,
+          262,
+          97
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          273,
+          68,
+          293,
+          88
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          297,
+          61,
+          317,
+          81
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          315,
+          56,
+          335,
+          76
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          328,
+          54,
+          348,
+          74
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          55,
+          356,
+          74
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 40,
+        "alphaBounds": [
+          343,
+          58,
+          362,
+          76
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          346,
+          63,
+          364,
+          79
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          347,
+          67,
+          364,
+          84
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          60,
+          364,
+          87
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          59,
+          367,
+          89
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          58,
+          368,
+          90
+        ]
+      },
+      {
+        "atMs": 680,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          59,
+          370,
+          91
+        ]
+      },
+      {
+        "atMs": 720,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          59,
+          370,
+          91
+        ]
+      },
+      {
+        "atMs": 760,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          62,
+          370,
+          92
+        ]
+      },
+      {
+        "atMs": 800,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          61,
+          371,
+          92
+        ]
+      },
+      {
+        "atMs": 840,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          61,
+          372,
+          92
+        ]
+      },
+      {
+        "atMs": 880,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          62,
+          373,
+          93
+        ]
+      },
+      {
+        "atMs": 920,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          63,
+          372,
+          94
+        ]
+      },
+      {
+        "atMs": 960,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          63,
+          373,
+          95
+        ]
+      },
+      {
+        "atMs": 1000,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          63,
+          373,
+          95
+        ]
+      },
+      {
+        "atMs": 1040,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          64,
+          374,
+          96
+        ]
+      },
+      {
+        "atMs": 1080,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          64,
+          375,
+          97
+        ]
+      },
+      {
+        "atMs": 1120,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          64,
+          376,
+          96
+        ]
+      },
+      {
+        "atMs": 1160,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          66,
+          377,
+          97
+        ]
+      },
+      {
+        "atMs": 1200,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          377,
+          98
+        ]
+      },
+      {
+        "atMs": 1240,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          66,
+          377,
+          99
+        ]
+      },
+      {
+        "atMs": 1280,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          66,
+          378,
+          97
+        ]
+      },
+      {
+        "atMs": 1320,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          69,
+          378,
+          98
+        ]
+      },
+      {
+        "atMs": 1360,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          69,
+          379,
+          99
+        ]
+      },
+      {
+        "atMs": 1400,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          69,
+          379,
+          99
+        ]
+      },
+      {
+        "atMs": 1440,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          70,
+          379,
+          100
+        ]
+      },
+      {
+        "atMs": 1480,
+        "durationMs": 40,
+        "alphaBounds": [
+          342,
+          70,
+          380,
+          99
+        ]
+      },
+      {
+        "atMs": 1520,
+        "durationMs": 40,
+        "alphaBounds": [
+          340,
+          70,
+          380,
+          101
+        ]
+      },
+      {
+        "atMs": 1560,
+        "durationMs": 40,
+        "alphaBounds": [
+          341,
+          71,
+          381,
+          102
+        ]
+      },
+      {
+        "atMs": 1600,
+        "durationMs": 40,
+        "alphaBounds": [
+          341,
+          71,
+          381,
+          102
+        ]
+      },
+      {
+        "atMs": 1640,
+        "durationMs": 40,
+        "alphaBounds": [
+          341,
+          72,
+          381,
+          102
+        ]
+      },
+      {
+        "atMs": 1680,
+        "durationMs": 40,
+        "alphaBounds": [
+          342,
+          72,
+          380,
+          101
+        ]
+      },
+      {
+        "atMs": 1720,
+        "durationMs": 40,
+        "alphaBounds": [
+          343,
+          74,
+          381,
+          103
+        ]
+      },
+      {
+        "atMs": 1760,
+        "durationMs": 40,
+        "alphaBounds": [
+          341,
+          74,
+          382,
+          103
+        ]
+      },
+      {
+        "atMs": 1800,
+        "durationMs": 40,
+        "alphaBounds": [
+          342,
+          74,
+          382,
+          103
+        ]
+      },
+      {
+        "atMs": 1840,
+        "durationMs": 40,
+        "alphaBounds": [
+          343,
+          75,
+          382,
+          104
+        ]
+      },
+      {
+        "atMs": 1880,
+        "durationMs": 40,
+        "alphaBounds": [
+          343,
+          75,
+          382,
+          103
+        ]
+      },
+      {
+        "atMs": 1920,
+        "durationMs": 40,
+        "alphaBounds": [
+          343,
+          76,
+          382,
+          104
+        ]
+      },
+      {
+        "atMs": 1960,
+        "durationMs": 40,
+        "alphaBounds": [
+          344,
+          77,
+          383,
+          104
+        ]
+      },
+      {
+        "atMs": 2000,
+        "durationMs": 20,
+        "alphaBounds": [
+          344,
+          78,
+          383,
+          104
+        ]
+      },
+      {
+        "atMs": 2020,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

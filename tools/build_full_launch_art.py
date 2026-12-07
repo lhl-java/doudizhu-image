@@ -59,13 +59,15 @@ def reusable_previews():
 
 
 def context_painters():
+    from launch_art.full_progress import STATE_CONTEXTS as PROGRESSION_CONTEXTS
     from launch_art.full_table import STATE_CONTEXTS
     from launch_art.full_tools import offline_live
 
     extra = {'offline-table': ('单机练习进行中',offline_live),
              'neutral-feedback': ('春节庭院 · 独立反馈画面',full_states.notice_scene)}
-    extra.update((key,(title,fn)) for key,title,fn in STATE_CONTEXTS.values())
-    direct = {key: spec[0] for key,spec in STATE_CONTEXTS.items()}
+    state_contexts = STATE_CONTEXTS | PROGRESSION_CONTEXTS
+    extra.update((key,(title,fn)) for key,title,fn in state_contexts.values())
+    direct = {key: spec[0] for key,spec in state_contexts.items()}
     direct['56-offline.state.1'] = 'offline-table'
     if (ROOT / EXTENDED_RELEASE).is_file():
         direct['13-double.state.3'] = 'table-open-hand-confirmed'

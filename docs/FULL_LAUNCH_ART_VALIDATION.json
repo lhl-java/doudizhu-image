@@ -22,17 +22,17 @@
   "counts": {
     "screens": 60,
     "requiredStates": 223,
-    "sourcePngs": 150,
-    "stateAtlasPages": 28,
+    "sourcePngs": 157,
+    "stateAtlasPages": 27,
     "baseViews": 180,
     "newBaseScreens": 53,
     "priorBaseScreens": 7,
-    "alternateContextViews": 21,
+    "alternateContextViews": 27,
     "baseEquivalentStates": 40,
-    "safeStatePlacements": 531,
-    "stateLayers": 177,
+    "safeStatePlacements": 525,
+    "stateLayers": 175,
     "stateTextRuns": 669,
-    "directContextStates": 6
+    "directContextStates": 8
   },
   "checks": [
     "Canonical 60 screen keys and all 223 state keys",

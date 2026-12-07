@@ -140,11 +140,11 @@ def ranked(a):
     x = round(a_width*.117)
     width = a_width-2*x
     a.patch(a.index["skins"]["item-normal"], (x,204,width,184), "当前段位展示卡")
-    a.sprite(a.index["icons"]["rank-tier-4"], (x+39,232,132,123), "元婴当前段位徽章")
-    a.label("当前道境 · 元婴境", (x+188,230,width-388,52), 34, "选中段位和名称", font="title",align="left")
-    a.label("道境进度  4 / 6", (x+189,299,width-392,41), 25, "道境已获胜场进度",align="left")
-    for i in range(6):
-        a.solid((x+190+i*44,346,35,8),"#397960" if i<4 else "#cdbb84",radius=4)
+    a.sprite(a.index["icons"]["rank-tier-6"], (x+39,232,132,123), "炼虚当前段位徽章")
+    a.label("当前道境 · 炼虚境", (x+188,230,width-388,52), 34, "选中段位和名称", font="title",align="left")
+    a.label("1280 / 1300 分 · 渡劫还差 20 分", (x+189,292,width-392,41), 25, "当前积分与下阶段门槛",align="left")
+    a.solid((x+190,348,256,10),"#cdbb84",radius=5)
+    a.solid((x+190,348,243,10),"#397960",radius=5)
     a.button("开始排位", (a_width-x-235,251,199,73), "进入紫霄排位")
     levels=("炼气境","筑基境","金丹境","元婴境","化神境","炼虚境","渡劫境","大乘仙尊")
     a.label("道境段位图鉴", (x+9,408,width-18,42),30,"道境八阶栏",font="title",align="left")
@@ -152,7 +152,7 @@ def ranked(a):
     tile=(width-7*gap)//8
     for i, title in enumerate(levels):
         xx=x+i*(tile+gap)
-        choice=i==3
+        choice=i==5
         skin="item-selected" if choice else "item-normal"
         a.patch(a.index["skins"][skin],(xx,462,tile,151), title+"段位边框")
         a.sprite(a.index["icons"][f"rank-tier-{i+1}"],(xx+12,483,tile-24,103),title+"真实段位徽章")

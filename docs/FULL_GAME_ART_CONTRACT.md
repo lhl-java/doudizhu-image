@@ -17,7 +17,7 @@
 | UI皮肤 | 16种无字框板/卡槽/肖像框/提示/红点，加既有24控件 | 九宫格边距、min-size、hitbox、alpha |
 | 场景 | 大厅、日间牌局、月夜庆典3张无字无人背景；玉绿/桃花2张透明牌桌层 | 实际原生尺寸、safearea、宽屏与16:9适配 |
 | 牌组与身份 | 54牌、2牌背、选中框、地主农民、牌型语义 | 真实来源、准确点数花色、数据映射 |
-| 特效与动画 | 12 种常规 FX、5 段牌桌专用动效、3 位角色各 5 组动作，6 套道童服装各有适用的姿势图 | [癞子炸弹逐帧审核](../preview/wildcard-bomb-feedback/index.html)、片段时长、透明边界、来源记录 |
+| 特效与动画 | 12 种常规 FX、8 段牌桌专用动效、3 位角色各 5 组动作，6 套道童服装各有适用的姿势图 | [癞子炸弹逐帧审核](../preview/wildcard-bomb-feedback/index.html)、[飞行互动与报牌](../preview/release-extended-motion-20261206/index.html)、片段时长、透明边界、来源记录 |
 | 品牌与活动 | 透明标题标识、应用图标、3节庆活动无字横幅 | 风格一致、无错误品牌、相应透明度与输出 |
 | 整套接入 | 稳定逻辑ID、texture atlas、source/export分辨率、锚点、layer、locale文案、60页原生层绑定 | 全量无缺失引用、可检验的runtime预览 |
 
@@ -44,3 +44,5 @@
 新增候选为癞子金角标底、青龙队徽、朱雀队徽及报单报双警钟。其他摆位沿用相符的纸绢控件、状态文字、牌面、场景与既有图标。残局塔的四阶为 1–5 初窥门径、6–10 精妙破阵、11–15 宗师博弈、16–20 仙尊绝杀。按总控仓 `server-ddz/internal/table/puzzles.go` 的关卡表分组。全部保留人工审核状态。[扩展玩法美术核对](EXTENDED_MODE_ART_SCOPE_20261206.json) · [三比例上线美术成图](../preview/launch-visuals-20261206/index.html)
 
 三张底牌和四人八张底牌共核对 12 种反馈。经典出牌用实际牌面对照了 12 类普通牌型和双王王炸，其中含最宽的 15 张飞机带对示例。两组均提供三个画幅及逐图的图层和来源。[底牌反馈](../preview/release-mode-art/index.html#bottom-cards) · [出牌牌型](../preview/release-mode-art/index.html#card-patterns)
+
+四人两副牌的四至八炸及新手场倍率封顶已用正式规则验证。20 个残局按真实底分和三方牌面逐关制作，另交付提示、非法选牌、悔牌、重开。排位与赛事包括八阶积分、晋级奖励锁定、落袋、保底、前三名决赛奖励以及奖券兑换。[炸弹与封顶](../preview/release-mode-art/index.html#bomb-ladder) · [残局实牌](../preview/release-mode-art/index.html#puzzle-tower) · [赛事结果](../preview/release-mode-art/index.html#tournaments)

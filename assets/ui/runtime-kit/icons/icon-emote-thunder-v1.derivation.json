@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-emote-thunder",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+  "sha256": "7801a204eb879d3523a0df749f50a15ad9482cd7efb11adbd53bc83971543920",
+  "width": 256,
+  "height": 256,
+  "format": "PNG",
+  "mode": "RGBA",
+  "pixelMode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "usage": "对局互动「雷符助兴」的按钮与飞行主体，无数值作用。",
+  "displayLabel": "雷符助兴",
+  "userArtApproval": false,
+  "derivedFrom": {
+    "file": "designs/ui/table-emotes-20261206/thunder-native-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/table-emotes-20261206/thunder-native-v1.png",
+    "sha256": "980602a2eb65119c12a94ecc982f029086754f6aaf72b16fb73d0d34b66aeb84",
+    "purpose": "对局互动「雷符助兴」的按钮与飞行主体，无数值作用。",
+    "record": "designs/ui/table-emotes-20261206/thunder-native-v1.png.generation.json",
+    "recordSha256": "815bbb18d900f47ec865cb9c7c91a3d81c53c9bd4946c18c5ea31925efb3dadc"
+  },
+  "referenceUse": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "项目首要参考的暖色纸绢、玉绿与细金边。"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "项目首要参考的春节色彩、圆润线条和自然柔光。"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "purpose": "同类飞行互动图标的厚度、剪影和小尺寸识别。"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/badge-card-laizi-base-v1.png",
+      "sha256": "d02a783f66031a87e4d2bd1ebff39b0ca1b9fe41c26d527c1480a1f9508c2d6d",
+      "purpose": "只参考无字符牌的暖金纸绢、琢边和云纹。"
+    }
+  ],
+  "operation": "Linearly remap the alpha floor, crop the true alpha envelope, downscale proportionally with Lanczos and center on a transparent canvas.",
+  "alphaFloor": 8,
+  "sourceCropXYXY": [
+    172,
+    118,
+    1004,
+    1075
+  ],
+  "placementXY": [
+    32,
+    18
+  ],
+  "outputAlphaBoundsXYXY": [
+    32,
+    18,
+    223,
+    238
+  ],
+  "outputPixels": [
+    191,
+    220
+  ]
+}

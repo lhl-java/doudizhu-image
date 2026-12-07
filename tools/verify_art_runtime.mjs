@@ -129,7 +129,7 @@ const tableExpectations = [
  ['16-trustee', 20, 0, '系统代为出牌'],
  ['17-reconnect', 20, 0, '本局座位保留'],
  ['22-replay-history', 20, 0, '回放 · 第 4 手'],
- ['31-puzzle-play', 8, 0, '残局挑战'],
+ ['31-puzzle-play', 7, 0, '第8关 · 三带二控尾'],
 ];
 const canvas = ids.get('canvas');
 for(const [id,count,hiddenBottom,marker] of tableExpectations){
@@ -140,6 +140,12 @@ for(const [id,count,hiddenBottom,marker] of tableExpectations){
  notes.push({kind:'table-phase-art',id,count,hiddenBottom,passed});
  if(!passed)failures.push({kind:'table-phase-art',id});
 }
+const puzzleFaces = canvas.querySelectorAll('img').map(img => img.attrs.alt);
+const puzzlePassed = canvas.innerHTML.includes('底分 350　倍数 ×2') && canvas.innerHTML.includes('桃花守擂明牌')
+  && canvas.innerHTML.includes('葫芦守擂明牌') && puzzleFaces.includes('大王') && puzzleFaces.includes('小王')
+  && puzzleFaces.includes('梅花J') && 'disabled' in canvas.querySelector('[data-action="免费悔牌"]').attrs;
+notes.push({kind:'puzzle-setup-art',passed:puzzlePassed});
+if(!puzzlePassed)failures.push({kind:'puzzle-setup-art'});
 API.setPage('14-play-turn');API.render();await settle();
 const choose=canvas.querySelector('[data-card="0"]'),submit=canvas.querySelector('[data-action="出牌"]');
 const initiallyDisabled='disabled' in submit.attrs;

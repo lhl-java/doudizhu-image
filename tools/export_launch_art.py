@@ -251,7 +251,7 @@ def motion_catalog(catalog):
     for entry in read("assets/animations/table-extended/manifest.json")["clips"]:
         raw = read(entry["timeline"])
         props = choose(raw,("durationMs","loop","timeUnit","interpolation","blend","spritePivotNormalized",
-                            "triggers","textSeparate","anchors","baseSizeViewportHeight","path","keyframes","state"))
+                            "triggers","textSeparate","anchors","baseSizeViewportHeight","path","keyframes","state","impact"))
         table[entry["id"]] = {"sourceAsset":catalog.asset_aliases[entry["source"]],"label":entry["label"],**props}
     return {"schemaVersion":1,"actors":actor,"effects":fx,"table":table}
 
@@ -318,6 +318,7 @@ def files_to_archive(route):
         "art/modes.json": mode_catalog(resources),
         "art/locale-zh-CN.json": locale_catalog(resources),
         "art/scenes.json": scene_contract(resources),
+        "art/puzzle-tower.json": read("assets/game/puzzle-tower.json"),
         "art/brand.json": brand,
         "art/fonts.json": {"schemaVersion":1,"roles":fonts,"fixedLanguage":"zh-CN"},
     }
@@ -335,6 +336,7 @@ def files_to_archive(route):
             "spriteIds":len(resources.visuals),"actorClips":len(info["art/motion.json"]["actors"]),
             "fxClips":len(info["art/motion.json"]["effects"]),"tableClips":len(info["art/motion.json"]["table"]),
             "brandIconExports":len(brand["exports"]),
+            "puzzleBoards":len(info["art/puzzle-tower.json"]["puzzles"]),
         },
     }
 
@@ -491,6 +493,13 @@ def verify_archive(path):
         assert len(motion_doc["actors"])==15 and len(motion_doc["effects"])==12
         assert len(motion_doc["table"])==manifest["coverage"]["tableClips"]
         assert all(m["sourceAsset"] in sprites for section in ("effects","table") for m in motion_doc[section].values())
+        assert all(m["impact"]["effectId"] in motion_doc["effects"] for m in motion_doc["table"].values() if "impact" in m)
+        if "puzzleBoards" in manifest["coverage"]:
+            tower = json.loads(archive.read("art/puzzle-tower.json"))
+            puzzles = tower["puzzles"]
+            assert [row["number"] for row in puzzles] == list(range(1, 21))
+            assert len(puzzles) == manifest["coverage"]["puzzleBoards"]
+            assert all(f"puzzle-tower-{row['number']:02}" in layout_doc["extendedStages"] for row in puzzles)
         return {"checkedArchiveEntries":verified,"packedImages":len(textures),"resolvedSprites":len(sprites),
                 "bundledFonts":len(fonts),"textRunsWithPackagedGlyphs":total,"screenViews":len(screens),
                 "stateContextViews":len(contexts),"extendedViews":len(variants),**manifest["coverage"]}

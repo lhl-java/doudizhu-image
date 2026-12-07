@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/31-puzzle-play-desktop.webp",
-  "sha256": "f10852e976fc3619d813a45262c209ae6088bfb12c3376f9daa7207586de2d7d",
+  "sha256": "b5d686defb18a8987af18d7a927324c5c7a043426e2d45e5f06b4f4e83877073",
   "title": "残局挑战",
   "case": "31-puzzle-play",
   "section": "table",
@@ -296,43 +296,6 @@
     },
     {
       "rect": [
-        1076,
-        493,
-        112,
-        45
-      ],
-      "fit": "solid",
-      "fill": [
-        92,
-        46,
-        24,
-        245
-      ],
-      "radiusPx": 21
-    },
-    {
-      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-      "rect": [
-        1080,
-        494,
-        43,
-        41
-      ],
-      "fit": "contain",
-      "purpose": "报双警钟"
-    },
-    {
-      "textIndex": 8,
-      "rect": [
-        1122,
-        499,
-        61,
-        34
-      ],
-      "purpose": "报双提示"
-    },
-    {
-      "rect": [
         53,
         598,
         187,
@@ -381,7 +344,7 @@
       "purpose": "地主身份牌"
     },
     {
-      "textIndex": 9,
+      "textIndex": 8,
       "rect": [
         66,
         692,
@@ -391,7 +354,7 @@
       "purpose": "本方座位角色名"
     },
     {
-      "textIndex": 10,
+      "textIndex": 9,
       "rect": [
         66,
         724,
@@ -402,10 +365,10 @@
     },
     {
       "rect": [
-        430,
-        183,
-        436,
-        62
+        390,
+        151,
+        516,
+        56
       ],
       "fit": "solid",
       "fill": [
@@ -414,23 +377,222 @@
         39,
         236
       ],
-      "radiusPx": 31
+      "radiusPx": 28
+    },
+    {
+      "textIndex": 10,
+      "rect": [
+        400,
+        155,
+        496,
+        48
+      ],
+      "purpose": "正式残局关卡名"
+    },
+    {
+      "rect": [
+        446,
+        209,
+        404,
+        36
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 16
     },
     {
       "textIndex": 11,
       "rect": [
-        440,
-        187,
-        416,
-        54
+        423,
+        210,
+        450,
+        34
       ],
-      "purpose": "当前残局关卡"
+      "purpose": "关卡阶梯和首通奖励"
     },
     {
       "rect": [
-        441,
-        256,
-        414,
+        319,
+        251,
+        310,
+        146
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 22
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        329,
+        261,
+        290,
+        34
+      ],
+      "purpose": "桃花守擂明牌状态"
+    },
+    {
+      "file": "assets/ui/cards/spades-2.png",
+      "rect": [
+        350,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第1张 spades-2"
+    },
+    {
+      "file": "assets/ui/cards/spades-10.png",
+      "rect": [
+        388,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第2张 spades-10"
+    },
+    {
+      "file": "assets/ui/cards/hearts-10.png",
+      "rect": [
+        426,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第3张 hearts-10"
+    },
+    {
+      "file": "assets/ui/cards/clubs-10.png",
+      "rect": [
+        464,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第4张 clubs-10"
+    },
+    {
+      "file": "assets/ui/cards/spades-7.png",
+      "rect": [
+        502,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第5张 spades-7"
+    },
+    {
+      "file": "assets/ui/cards/hearts-7.png",
+      "rect": [
+        540,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "桃花守擂明牌第6张 hearts-7"
+    },
+    {
+      "rect": [
+        667,
+        251,
+        310,
+        146
+      ],
+      "fit": "solid",
+      "fill": [
+        15,
+        47,
+        39,
+        236
+      ],
+      "radiusPx": 22
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        677,
+        261,
+        290,
+        34
+      ],
+      "purpose": "葫芦守擂明牌状态"
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "rect": [
+        716,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "葫芦守擂明牌第1张 joker-small"
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "rect": [
+        754,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "葫芦守擂明牌第2张 spades-A"
+    },
+    {
+      "file": "assets/ui/cards/hearts-A.png",
+      "rect": [
+        792,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "葫芦守擂明牌第3张 hearts-A"
+    },
+    {
+      "file": "assets/ui/cards/spades-K.png",
+      "rect": [
+        830,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "葫芦守擂明牌第4张 spades-K"
+    },
+    {
+      "file": "assets/ui/cards/hearts-K.png",
+      "rect": [
+        868,
+        308,
+        59,
+        77
+      ],
+      "fit": "contain",
+      "purpose": "葫芦守擂明牌第5张 hearts-K"
+    },
+    {
+      "rect": [
+        403,
+        420,
+        490,
         49
       ],
       "fit": "solid",
@@ -443,106 +605,51 @@
       "radiusPx": 24
     },
     {
-      "textIndex": 12,
+      "textIndex": 14,
       "rect": [
-        451,
-        260,
-        394,
+        413,
+        424,
+        470,
         41
       ],
-      "purpose": "残局获胜目标"
+      "purpose": "残局阶段反馈"
     },
     {
-      "file": "assets/ui/cards/hearts-Q.png",
+      "file": "assets/ui/controls/primary-disabled.png",
       "rect": [
-        447,
-        322,
-        86,
-        115
-      ],
-      "fit": "contain",
-      "purpose": "对手已出 3 张 Q 带一对 4第1张 hearts-Q"
-    },
-    {
-      "file": "assets/ui/cards/clubs-Q.png",
-      "rect": [
-        526,
-        322,
-        86,
-        115
-      ],
-      "fit": "contain",
-      "purpose": "对手已出 3 张 Q 带一对 4第2张 clubs-Q"
-    },
-    {
-      "file": "assets/ui/cards/diamonds-Q.png",
-      "rect": [
-        605,
-        322,
-        86,
-        115
-      ],
-      "fit": "contain",
-      "purpose": "对手已出 3 张 Q 带一对 4第3张 diamonds-Q"
-    },
-    {
-      "file": "assets/ui/cards/clubs-4.png",
-      "rect": [
-        684,
-        322,
-        86,
-        115
-      ],
-      "fit": "contain",
-      "purpose": "对手已出 3 张 Q 带一对 4第4张 clubs-4"
-    },
-    {
-      "file": "assets/ui/cards/spades-4.png",
-      "rect": [
-        763,
-        322,
-        86,
-        115
-      ],
-      "fit": "contain",
-      "purpose": "对手已出 3 张 Q 带一对 4第5张 spades-4"
-    },
-    {
-      "file": "assets/ui/controls/secondary-normal.png",
-      "rect": [
-        303,
-        496,
-        159,
-        64
+        269,
+        491,
+        142,
+        60
       ],
       "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "残局操作 · 悔牌一步",
+      "purpose": "残局操作 · 免费悔牌",
       "sourceCrop": [
-        31,
-        11,
-        363,
-        113
+        5,
+        43,
+        334,
+        142
       ],
       "sourceSlice": 72,
-      "displayedSlice": 45
+      "displayedSlice": 44
     },
     {
-      "textIndex": 13,
+      "textIndex": 15,
       "rect": [
-        320,
-        499,
-        125,
-        58
+        286,
+        494,
+        108,
+        54
       ],
-      "purpose": "残局操作 · 悔牌一步文案"
+      "purpose": "残局操作 · 免费悔牌文案"
     },
     {
       "file": "assets/ui/controls/secondary-normal.png",
       "rect": [
-        480,
-        496,
-        159,
-        64
+        423,
+        491,
+        142,
+        60
       ],
       "fit": "alpha-trimmed-horizontal-slice",
       "purpose": "残局操作 · 重开本关",
@@ -553,25 +660,54 @@
         113
       ],
       "sourceSlice": 72,
-      "displayedSlice": 45
+      "displayedSlice": 42
     },
     {
-      "textIndex": 14,
+      "textIndex": 16,
       "rect": [
-        497,
-        499,
-        125,
-        58
+        440,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 重开本关文案"
     },
     {
+      "file": "assets/ui/controls/primary-disabled.png",
+      "rect": [
+        577,
+        491,
+        142,
+        60
+      ],
+      "fit": "alpha-trimmed-horizontal-slice",
+      "purpose": "残局操作 · 不出",
+      "sourceCrop": [
+        5,
+        43,
+        334,
+        142
+      ],
+      "sourceSlice": 72,
+      "displayedSlice": 44
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        594,
+        494,
+        108,
+        54
+      ],
+      "purpose": "残局操作 · 不出文案"
+    },
+    {
       "file": "assets/ui/controls/secondary-normal.png",
       "rect": [
-        657,
-        496,
-        159,
-        64
+        731,
+        491,
+        142,
+        60
       ],
       "fit": "alpha-trimmed-horizontal-slice",
       "purpose": "残局操作 · 提示",
@@ -582,49 +718,49 @@
         113
       ],
       "sourceSlice": 72,
-      "displayedSlice": 45
+      "displayedSlice": 42
     },
     {
-      "textIndex": 15,
+      "textIndex": 18,
       "rect": [
-        674,
-        499,
-        125,
-        58
+        748,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 提示文案"
     },
     {
-      "file": "assets/ui/controls/primary-normal.png",
+      "file": "assets/ui/controls/primary-disabled.png",
       "rect": [
-        834,
-        496,
-        159,
-        64
+        885,
+        491,
+        142,
+        60
       ],
       "fit": "alpha-trimmed-horizontal-slice",
       "purpose": "残局操作 · 出牌",
       "sourceCrop": [
-        31,
-        62,
-        361,
-        161
+        5,
+        43,
+        334,
+        142
       ],
       "sourceSlice": 72,
-      "displayedSlice": 47
+      "displayedSlice": 44
     },
     {
-      "textIndex": 16,
+      "textIndex": 19,
       "rect": [
-        851,
-        499,
-        125,
-        58
+        902,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 出牌文案"
     },
     {
-      "file": "assets/ui/cards/clubs-A.png",
+      "file": "assets/ui/cards/joker-big.png",
       "rect": [
         482,
         615,
@@ -632,10 +768,10 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第1张 clubs-A"
+      "purpose": "玩家初始手牌第1张 joker-big"
     },
     {
-      "file": "assets/ui/cards/hearts-A.png",
+      "file": "assets/ui/cards/spades-J.png",
       "rect": [
         542,
         615,
@@ -643,117 +779,62 @@
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第2张 hearts-A"
+      "purpose": "玩家初始手牌第2张 spades-J"
     },
     {
-      "file": "assets/ui/cards-source/selection.png",
-      "rect": [
-        597,
-        591,
-        118,
-        158
-      ],
-      "fit": "contain",
-      "purpose": "本方手牌第3张选中框"
-    },
-    {
-      "file": "assets/ui/cards/spades-K.png",
+      "file": "assets/ui/cards/hearts-J.png",
       "rect": [
         602,
-        595,
+        615,
         108,
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第3张 spades-K"
+      "purpose": "玩家初始手牌第3张 hearts-J"
     },
     {
-      "file": "assets/ui/cards-source/selection.png",
-      "rect": [
-        657,
-        591,
-        118,
-        158
-      ],
-      "fit": "contain",
-      "purpose": "本方手牌第4张选中框"
-    },
-    {
-      "file": "assets/ui/cards/clubs-K.png",
+      "file": "assets/ui/cards/clubs-J.png",
       "rect": [
         662,
-        595,
+        615,
         108,
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第4张 clubs-K"
+      "purpose": "玩家初始手牌第4张 clubs-J"
     },
     {
-      "file": "assets/ui/cards-source/selection.png",
-      "rect": [
-        717,
-        591,
-        118,
-        158
-      ],
-      "fit": "contain",
-      "purpose": "本方手牌第5张选中框"
-    },
-    {
-      "file": "assets/ui/cards/hearts-K.png",
+      "file": "assets/ui/cards/spades-9.png",
       "rect": [
         722,
-        595,
+        615,
         108,
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第5张 hearts-K"
+      "purpose": "玩家初始手牌第5张 spades-9"
     },
     {
-      "file": "assets/ui/cards-source/selection.png",
-      "rect": [
-        777,
-        591,
-        118,
-        158
-      ],
-      "fit": "contain",
-      "purpose": "本方手牌第6张选中框"
-    },
-    {
-      "file": "assets/ui/cards/clubs-7.png",
+      "file": "assets/ui/cards/spades-5.png",
       "rect": [
         782,
-        595,
+        615,
         108,
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第6张 clubs-7"
+      "purpose": "玩家初始手牌第6张 spades-5"
     },
     {
-      "file": "assets/ui/cards-source/selection.png",
-      "rect": [
-        837,
-        591,
-        118,
-        158
-      ],
-      "fit": "contain",
-      "purpose": "本方手牌第7张选中框"
-    },
-    {
-      "file": "assets/ui/cards/diamonds-7.png",
+      "file": "assets/ui/cards/hearts-5.png",
       "rect": [
         842,
-        595,
+        615,
         108,
         148
       ],
       "fit": "contain",
-      "purpose": "本方手牌第7张 diamonds-7"
+      "purpose": "玩家初始手牌第7张 hearts-5"
     }
   ],
   "typesetText": [
@@ -777,14 +858,14 @@
       "purpose": "退出当前牌桌文案"
     },
     {
-      "text": "残局挑战",
+      "text": "道门残局塔",
       "fontRole": "title",
       "fontPx": 33,
       "color": "#fff5d6",
       "inkRect": [
-        582,
+        565,
         68,
-        714,
+        730,
         99
       ],
       "box": [
@@ -796,14 +877,14 @@
       "purpose": "牌桌玩法名"
     },
     {
-      "text": "底分 0",
+      "text": "底分 350",
       "fontRole": "body",
       "fontPx": 23,
       "color": "#fff5d6",
       "inkRect": [
-        1061,
+        1048,
         64,
-        1127,
+        1140,
         86
       ],
       "box": [
@@ -815,7 +896,7 @@
       "purpose": "当前牌桌底分"
     },
     {
-      "text": "×1",
+      "text": "×2",
       "fontRole": "body",
       "fontPx": 29,
       "color": "#f0c879",
@@ -853,7 +934,7 @@
       "purpose": "left座位角色名"
     },
     {
-      "text": "剩余 5 张",
+      "text": "剩余 6 张",
       "fontRole": "body",
       "fontPx": 21,
       "color": "#f0c879",
@@ -891,7 +972,7 @@
       "purpose": "right座位角色名"
     },
     {
-      "text": "剩余 2 张",
+      "text": "剩余 5 张",
       "fontRole": "body",
       "fontPx": 21,
       "color": "#f0c879",
@@ -908,25 +989,6 @@
         27
       ],
       "purpose": "right座位剩牌数量"
-    },
-    {
-      "text": "报双",
-      "fontRole": "body",
-      "fontPx": 22,
-      "color": "#fff5d6",
-      "inkRect": [
-        1130,
-        505,
-        1174,
-        526
-      ],
-      "box": [
-        1122,
-        499,
-        61,
-        34
-      ],
-      "purpose": "报双提示"
     },
     {
       "text": "玉绿道童",
@@ -967,116 +1029,192 @@
       "purpose": "本方剩牌数量"
     },
     {
-      "text": "第 8 关 · 三带二控尾",
+      "text": "第8关 · 三带二控尾",
       "fontRole": "title",
-      "fontPx": 32,
+      "fontPx": 34,
       "color": "#fff5d6",
       "inkRect": [
-        480,
-        199,
-        816,
-        229
+        486,
+        162,
+        809,
+        195
       ],
       "box": [
-        440,
-        187,
-        416,
-        54
+        400,
+        155,
+        496,
+        48
       ],
-      "purpose": "当前残局关卡"
+      "purpose": "正式残局关卡名"
     },
     {
-      "text": "目标 · 率先出完手牌",
-      "fontRole": "title",
-      "fontPx": 26,
+      "text": "精妙破阵 · 首通 1,600 铜钱",
+      "fontRole": "body",
+      "fontPx": 24,
       "color": "#fff5d6",
       "inkRect": [
-        518,
-        268,
-        778,
-        293
+        504,
+        214,
+        792,
+        239
       ],
       "box": [
-        451,
-        260,
-        394,
+        423,
+        210,
+        450,
+        34
+      ],
+      "purpose": "关卡阶梯和首通奖励"
+    },
+    {
+      "text": "桃花守擂 · 明牌",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#f0c879",
+      "inkRect": [
+        392,
+        266,
+        556,
+        289
+      ],
+      "box": [
+        329,
+        261,
+        290,
+        34
+      ],
+      "purpose": "桃花守擂明牌状态"
+    },
+    {
+      "text": "葫芦守擂 · 明牌",
+      "fontRole": "body",
+      "fontPx": 24,
+      "color": "#f0c879",
+      "inkRect": [
+        740,
+        266,
+        904,
+        289
+      ],
+      "box": [
+        677,
+        261,
+        290,
+        34
+      ],
+      "purpose": "葫芦守擂明牌状态"
+    },
+    {
+      "text": "你先出牌 · 率先出完手牌",
+      "fontRole": "title",
+      "fontPx": 29,
+      "color": "#fff5d6",
+      "inkRect": [
+        473,
+        430,
+        822,
+        458
+      ],
+      "box": [
+        413,
+        424,
+        470,
         41
       ],
-      "purpose": "残局获胜目标"
+      "purpose": "残局阶段反馈"
     },
     {
-      "text": "悔牌一步",
+      "text": "免费悔牌",
       "fontRole": "body",
-      "fontPx": 29,
-      "color": "#284239",
+      "fontPx": 27,
+      "color": "#fff3d2",
       "inkRect": [
-        324,
-        513,
-        440,
-        542
+        286,
+        507,
+        394,
+        534
       ],
       "box": [
-        320,
-        499,
-        125,
-        58
+        286,
+        494,
+        108,
+        54
       ],
-      "purpose": "残局操作 · 悔牌一步文案"
+      "purpose": "残局操作 · 免费悔牌文案"
     },
     {
       "text": "重开本关",
       "fontRole": "body",
-      "fontPx": 29,
+      "fontPx": 27,
       "color": "#284239",
       "inkRect": [
-        501,
-        514,
-        617,
-        542
+        440,
+        508,
+        548,
+        534
       ],
       "box": [
-        497,
-        499,
-        125,
-        58
+        440,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 重开本关文案"
     },
     {
-      "text": "提示",
+      "text": "不出",
       "fontRole": "body",
-      "fontPx": 29,
-      "color": "#284239",
+      "fontPx": 28,
+      "color": "#fff3d2",
       "inkRect": [
-        707,
-        514,
-        765,
-        542
+        620,
+        508,
+        676,
+        534
       ],
       "box": [
-        674,
-        499,
-        125,
-        58
+        594,
+        494,
+        108,
+        54
+      ],
+      "purpose": "残局操作 · 不出文案"
+    },
+    {
+      "text": "提示",
+      "fontRole": "body",
+      "fontPx": 28,
+      "color": "#284239",
+      "inkRect": [
+        774,
+        507,
+        830,
+        534
+      ],
+      "box": [
+        748,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 提示文案"
     },
     {
       "text": "出牌",
       "fontRole": "body",
-      "fontPx": 29,
+      "fontPx": 28,
       "color": "#fff3d2",
       "inkRect": [
-        884,
-        514,
-        942,
-        542
+        928,
+        507,
+        984,
+        534
       ],
       "box": [
-        851,
-        499,
-        125,
-        58
+        902,
+        494,
+        108,
+        54
       ],
       "purpose": "残局操作 · 出牌文案"
     }
@@ -1103,18 +1241,18 @@
     {
       "purpose": "牌桌玩法名",
       "rect": [
-        582,
+        565,
         68,
-        714,
+        730,
         99
       ]
     },
     {
       "purpose": "当前牌桌底分",
       "rect": [
-        1061,
+        1048,
         64,
-        1127,
+        1140,
         86
       ]
     },
@@ -1164,15 +1302,6 @@
       ]
     },
     {
-      "purpose": "报双提示",
-      "rect": [
-        1130,
-        505,
-        1174,
-        526
-      ]
-    },
-    {
       "purpose": "本方座位角色名",
       "rect": [
         98,
@@ -1191,97 +1320,241 @@
       ]
     },
     {
-      "purpose": "当前残局关卡",
+      "purpose": "正式残局关卡名",
       "rect": [
-        480,
-        199,
-        816,
-        229
+        486,
+        162,
+        809,
+        195
       ]
     },
     {
-      "purpose": "残局获胜目标",
+      "purpose": "关卡阶梯和首通奖励",
       "rect": [
-        518,
-        268,
-        778,
-        293
+        504,
+        214,
+        792,
+        239
       ]
     },
     {
-      "purpose": "残局操作 · 悔牌一步",
+      "purpose": "桃花守擂明牌状态",
       "rect": [
-        303,
-        496,
-        462,
-        560
+        392,
+        266,
+        556,
+        289
       ]
     },
     {
-      "purpose": "残局操作 · 悔牌一步文案",
+      "purpose": "桃花守擂明牌第1张无遮挡左上角点数花色 spades-2",
       "rect": [
-        324,
-        513,
-        440,
-        542
+        354,
+        312,
+        385,
+        337
+      ]
+    },
+    {
+      "purpose": "桃花守擂明牌第2张无遮挡左上角点数花色 spades-10",
+      "rect": [
+        392,
+        312,
+        423,
+        337
+      ]
+    },
+    {
+      "purpose": "桃花守擂明牌第3张无遮挡左上角点数花色 hearts-10",
+      "rect": [
+        430,
+        312,
+        461,
+        337
+      ]
+    },
+    {
+      "purpose": "桃花守擂明牌第4张无遮挡左上角点数花色 clubs-10",
+      "rect": [
+        468,
+        312,
+        499,
+        337
+      ]
+    },
+    {
+      "purpose": "桃花守擂明牌第5张无遮挡左上角点数花色 spades-7",
+      "rect": [
+        506,
+        312,
+        537,
+        337
+      ]
+    },
+    {
+      "purpose": "桃花守擂明牌第6张无遮挡左上角点数花色 hearts-7",
+      "rect": [
+        544,
+        312,
+        575,
+        337
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌状态",
+      "rect": [
+        740,
+        266,
+        904,
+        289
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌第1张无遮挡左上角点数花色 joker-small",
+      "rect": [
+        720,
+        312,
+        751,
+        337
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌第2张无遮挡左上角点数花色 spades-A",
+      "rect": [
+        758,
+        312,
+        789,
+        337
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌第3张无遮挡左上角点数花色 hearts-A",
+      "rect": [
+        796,
+        312,
+        827,
+        337
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌第4张无遮挡左上角点数花色 spades-K",
+      "rect": [
+        834,
+        312,
+        865,
+        337
+      ]
+    },
+    {
+      "purpose": "葫芦守擂明牌第5张无遮挡左上角点数花色 hearts-K",
+      "rect": [
+        872,
+        312,
+        903,
+        337
+      ]
+    },
+    {
+      "purpose": "残局阶段反馈",
+      "rect": [
+        473,
+        430,
+        822,
+        458
+      ]
+    },
+    {
+      "purpose": "残局操作 · 免费悔牌",
+      "rect": [
+        269,
+        491,
+        411,
+        551
+      ]
+    },
+    {
+      "purpose": "残局操作 · 免费悔牌文案",
+      "rect": [
+        286,
+        507,
+        394,
+        534
       ]
     },
     {
       "purpose": "残局操作 · 重开本关",
       "rect": [
-        480,
-        496,
-        639,
-        560
+        423,
+        491,
+        565,
+        551
       ]
     },
     {
       "purpose": "残局操作 · 重开本关文案",
       "rect": [
-        501,
-        514,
-        617,
-        542
+        440,
+        508,
+        548,
+        534
+      ]
+    },
+    {
+      "purpose": "残局操作 · 不出",
+      "rect": [
+        577,
+        491,
+        719,
+        551
+      ]
+    },
+    {
+      "purpose": "残局操作 · 不出文案",
+      "rect": [
+        620,
+        508,
+        676,
+        534
       ]
     },
     {
       "purpose": "残局操作 · 提示",
       "rect": [
-        657,
-        496,
-        816,
-        560
+        731,
+        491,
+        873,
+        551
       ]
     },
     {
       "purpose": "残局操作 · 提示文案",
       "rect": [
-        707,
-        514,
-        765,
-        542
+        774,
+        507,
+        830,
+        534
       ]
     },
     {
       "purpose": "残局操作 · 出牌",
       "rect": [
-        834,
-        496,
-        993,
-        560
+        885,
+        491,
+        1027,
+        551
       ]
     },
     {
       "purpose": "残局操作 · 出牌文案",
       "rect": [
-        884,
-        514,
-        942,
-        542
+        928,
+        507,
+        984,
+        534
       ]
     },
     {
-      "purpose": "本方手牌第1张无遮挡左上角点数花色 clubs-A",
+      "purpose": "玩家初始手牌第1张无遮挡左上角点数花色 joker-big",
       "rect": [
         486,
         619,
@@ -1290,7 +1563,7 @@
       ]
     },
     {
-      "purpose": "本方手牌第2张无遮挡左上角点数花色 hearts-A",
+      "purpose": "玩家初始手牌第2张无遮挡左上角点数花色 spades-J",
       "rect": [
         546,
         619,
@@ -1299,48 +1572,48 @@
       ]
     },
     {
-      "purpose": "本方手牌第3张无遮挡左上角点数花色 spades-K",
+      "purpose": "玩家初始手牌第3张无遮挡左上角点数花色 hearts-J",
       "rect": [
         606,
-        599,
+        619,
         646,
-        648
+        668
       ]
     },
     {
-      "purpose": "本方手牌第4张无遮挡左上角点数花色 clubs-K",
+      "purpose": "玩家初始手牌第4张无遮挡左上角点数花色 clubs-J",
       "rect": [
         666,
-        599,
+        619,
         706,
-        648
+        668
       ]
     },
     {
-      "purpose": "本方手牌第5张无遮挡左上角点数花色 hearts-K",
+      "purpose": "玩家初始手牌第5张无遮挡左上角点数花色 spades-9",
       "rect": [
         726,
-        599,
+        619,
         766,
-        648
+        668
       ]
     },
     {
-      "purpose": "本方手牌第6张无遮挡左上角点数花色 clubs-7",
+      "purpose": "玩家初始手牌第6张无遮挡左上角点数花色 spades-5",
       "rect": [
         786,
-        599,
+        619,
         826,
-        648
+        668
       ]
     },
     {
-      "purpose": "本方手牌第7张无遮挡左上角点数花色 diamonds-7",
+      "purpose": "玩家初始手牌第7张无遮挡左上角点数花色 hearts-5",
       "rect": [
         846,
-        599,
+        619,
         886,
-        648
+        668
       ]
     }
   ],
@@ -1394,7 +1667,6 @@
       "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
       "purposes": [
         "退出当前牌桌",
-        "残局操作 · 悔牌一步",
         "残局操作 · 重开本关",
         "残局操作 · 提示"
       ]
@@ -1465,19 +1737,6 @@
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.png",
-      "sha256": "b4e465cda6a448c384004c9f10d778d251d9c88486572ac57685e942c5686972",
-      "nativeSize": [
-        160,
-        160
-      ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/icon-table-card-warning-bell-v1.derivation.json",
-      "purposes": [
-        "报双警钟"
-      ]
-    },
-    {
       "file": "assets/ui/runtime-kit/skins/portrait-selected.png",
       "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/portrait-selected.png",
       "sha256": "97d4eb2b67addd49fc5049063009cbb52158ef5641b689f2d13f536cace96a87",
@@ -1517,94 +1776,107 @@
       ]
     },
     {
-      "file": "assets/ui/cards/hearts-Q.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-Q.png",
-      "sha256": "573c8e85c1175872d7216d11e4da1eae86aae41e630a99289f3231ccfbd6fe7b",
+      "file": "assets/ui/cards/spades-2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-2.png",
+      "sha256": "8608887cdfe8180f2c55ecd390861c54f37ecab05d06595246a2ae2dcfbc81b1",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/hearts-Q.derivation.json",
+      "provenanceRecord": "assets/ui/cards/spades-2.derivation.json",
       "purposes": [
-        "对手已出 3 张 Q 带一对 4第1张 hearts-Q"
+        "桃花守擂明牌第1张 spades-2"
       ]
     },
     {
-      "file": "assets/ui/cards/clubs-Q.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-Q.png",
-      "sha256": "64d8b9c18d639ce15dc9f47a410fdebd23e14739b2dfd991f751b7c45ba402eb",
+      "file": "assets/ui/cards/spades-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-10.png",
+      "sha256": "48a01e6644e7f99c44210dd61daddee68bfc20396dcd809343ea08fdfdd715ca",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/clubs-Q.derivation.json",
+      "provenanceRecord": "assets/ui/cards/spades-10.derivation.json",
       "purposes": [
-        "对手已出 3 张 Q 带一对 4第2张 clubs-Q"
+        "桃花守擂明牌第2张 spades-10"
       ]
     },
     {
-      "file": "assets/ui/cards/diamonds-Q.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-Q.png",
-      "sha256": "a5b4aa94c0538adbed3ae69241e1c9f81fd426c058e20219f77be3bf1cd1e72f",
+      "file": "assets/ui/cards/hearts-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-10.png",
+      "sha256": "265e637c676d1383ee7ca8880d051dcbe6103002005ccb302527e82c6363d712",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/diamonds-Q.derivation.json",
+      "provenanceRecord": "assets/ui/cards/hearts-10.derivation.json",
       "purposes": [
-        "对手已出 3 张 Q 带一对 4第3张 diamonds-Q"
+        "桃花守擂明牌第3张 hearts-10"
       ]
     },
     {
-      "file": "assets/ui/cards/clubs-4.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-4.png",
-      "sha256": "2b05c2c9da5216a8e55c10b8b3c7c4ef34fd91fecf8ee8b14106e95d099941a5",
+      "file": "assets/ui/cards/clubs-10.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-10.png",
+      "sha256": "564dedabee3c00a475fe0a0a4bb53d550f481ff78949d8782a45985cf05fb8df",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/clubs-4.derivation.json",
+      "provenanceRecord": "assets/ui/cards/clubs-10.derivation.json",
       "purposes": [
-        "对手已出 3 张 Q 带一对 4第4张 clubs-4"
+        "桃花守擂明牌第4张 clubs-10"
       ]
     },
     {
-      "file": "assets/ui/cards/spades-4.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-4.png",
-      "sha256": "0d10930522f6c82d54d45bb6324de1d4aa53e5bb101cd402143c3db719f53ec7",
+      "file": "assets/ui/cards/spades-7.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-7.png",
+      "sha256": "e9725f7ba1597cf7b31d3c43d4543d16c61505e25b2f1ad1cf0e7c5b6f912cc2",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/spades-4.derivation.json",
+      "provenanceRecord": "assets/ui/cards/spades-7.derivation.json",
       "purposes": [
-        "对手已出 3 张 Q 带一对 4第5张 spades-4"
+        "桃花守擂明牌第5张 spades-7"
       ]
     },
     {
-      "file": "assets/ui/controls/primary-normal.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-      "nativeSize": [
-        363,
-        182
-      ],
-      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-      "purposes": [
-        "残局操作 · 出牌"
-      ]
-    },
-    {
-      "file": "assets/ui/cards/clubs-A.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-A.png",
-      "sha256": "253c82202cd37c3c667712fad8309ee4c097634abd0ed945929667ad33950bc7",
+      "file": "assets/ui/cards/hearts-7.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-7.png",
+      "sha256": "a1c7f079b24c62474bb6116ccf7f6e2142092cf2c209e194c75a039eeba8be82",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/clubs-A.derivation.json",
+      "provenanceRecord": "assets/ui/cards/hearts-7.derivation.json",
       "purposes": [
-        "本方手牌第1张 clubs-A"
+        "桃花守擂明牌第6张 hearts-7"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/joker-small.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/joker-small.png",
+      "sha256": "e4b34532ab37f0fc92375a5f9b9e3c347010648d633459b1d1a596fc7fba42a2",
+      "nativeSize": [
+        231,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards/joker-small.derivation.json",
+      "purposes": [
+        "葫芦守擂明牌第1张 joker-small"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-A.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-A.png",
+      "sha256": "981605aeb34fe49a9e9bb552f2aee61609f317cbfa1d986203c9350155a444ce",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-A.derivation.json",
+      "purposes": [
+        "葫芦守擂明牌第2张 spades-A"
       ]
     },
     {
@@ -1617,24 +1889,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/hearts-A.derivation.json",
       "purposes": [
-        "本方手牌第2张 hearts-A"
-      ]
-    },
-    {
-      "file": "assets/ui/cards-source/selection.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards-source/selection.png",
-      "sha256": "7202172378ca8f1590a18175b68a168829bdb971bf1d5aec0dfb0e19378c8bd3",
-      "nativeSize": [
-        218,
-        289
-      ],
-      "provenanceRecord": "assets/ui/cards-source/selection.derivation.json",
-      "purposes": [
-        "本方手牌第3张选中框",
-        "本方手牌第4张选中框",
-        "本方手牌第5张选中框",
-        "本方手牌第6张选中框",
-        "本方手牌第7张选中框"
+        "葫芦守擂明牌第3张 hearts-A"
       ]
     },
     {
@@ -1647,20 +1902,7 @@
       ],
       "provenanceRecord": "assets/ui/cards/spades-K.derivation.json",
       "purposes": [
-        "本方手牌第3张 spades-K"
-      ]
-    },
-    {
-      "file": "assets/ui/cards/clubs-K.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-K.png",
-      "sha256": "5bec4838332f10707a11f251ae36b995b3206b73a3125fe51f87fb3f14fd0a53",
-      "nativeSize": [
-        216,
-        282
-      ],
-      "provenanceRecord": "assets/ui/cards/clubs-K.derivation.json",
-      "purposes": [
-        "本方手牌第4张 clubs-K"
+        "葫芦守擂明牌第4张 spades-K"
       ]
     },
     {
@@ -1673,33 +1915,113 @@
       ],
       "provenanceRecord": "assets/ui/cards/hearts-K.derivation.json",
       "purposes": [
-        "本方手牌第5张 hearts-K"
+        "葫芦守擂明牌第5张 hearts-K"
       ]
     },
     {
-      "file": "assets/ui/cards/clubs-7.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-7.png",
-      "sha256": "b2931fa5a207cdc3fa1f7c9d2c13d36eae024e787c90323ad3a3714780cb61d6",
+      "file": "assets/ui/controls/primary-disabled.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-disabled.png",
+      "sha256": "50eefaee2e8cdca171361b6c861eadb2ad1b664b772261f0c68690cb94b36490",
+      "nativeSize": [
+        348,
+        167
+      ],
+      "provenanceRecord": "assets/ui/controls/primary-disabled.derivation.json",
+      "purposes": [
+        "残局操作 · 免费悔牌",
+        "残局操作 · 不出",
+        "残局操作 · 出牌"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/joker-big.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/joker-big.png",
+      "sha256": "34c70cd279d33d5bd127a87cf11eee1a7e6c8ead14f39f6add0225b336bce401",
+      "nativeSize": [
+        229,
+        286
+      ],
+      "provenanceRecord": "assets/ui/cards/joker-big.derivation.json",
+      "purposes": [
+        "玩家初始手牌第1张 joker-big"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-J.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-J.png",
+      "sha256": "e73206bf5db17fb77d55645e16520fd4f5da313179e3e05f623e3df1cc20c5f7",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/clubs-7.derivation.json",
+      "provenanceRecord": "assets/ui/cards/spades-J.derivation.json",
       "purposes": [
-        "本方手牌第6张 clubs-7"
+        "玩家初始手牌第2张 spades-J"
       ]
     },
     {
-      "file": "assets/ui/cards/diamonds-7.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/diamonds-7.png",
-      "sha256": "47b6b77801195c5eed1f315d67b40ff5d777e07b613b4fc5ec4a6d14e2d624ab",
+      "file": "assets/ui/cards/hearts-J.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-J.png",
+      "sha256": "85725f10216fb547e579fe5fa6de0d0df5eecb68cb7f3778bcbc2a2cc741360d",
       "nativeSize": [
         216,
         282
       ],
-      "provenanceRecord": "assets/ui/cards/diamonds-7.derivation.json",
+      "provenanceRecord": "assets/ui/cards/hearts-J.derivation.json",
       "purposes": [
-        "本方手牌第7张 diamonds-7"
+        "玩家初始手牌第3张 hearts-J"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/clubs-J.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/clubs-J.png",
+      "sha256": "dee018718be32458bbea38a0f990dc71aeb52225f9ab85a9bdc8b61961705786",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/clubs-J.derivation.json",
+      "purposes": [
+        "玩家初始手牌第4张 clubs-J"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-9.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-9.png",
+      "sha256": "f972070bc30e3ce972a0f29d5aac3a71d9120e0d2ab5e5f355b137147d5b3901",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-9.derivation.json",
+      "purposes": [
+        "玩家初始手牌第5张 spades-9"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/spades-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/spades-5.png",
+      "sha256": "e890b180516ec511ea4ef971ec44e21839baed1d3c310477759f2434b9f3ddcf",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/spades-5.derivation.json",
+      "purposes": [
+        "玩家初始手牌第6张 spades-5"
+      ]
+    },
+    {
+      "file": "assets/ui/cards/hearts-5.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/cards/hearts-5.png",
+      "sha256": "b9fdf4a64a4e8f52a0f2a914aa9ac2e0b1f99ab1c091d689b79d27505b21f9c3",
+      "nativeSize": [
+        216,
+        282
+      ],
+      "provenanceRecord": "assets/ui/cards/hearts-5.derivation.json",
+      "purposes": [
+        "玩家初始手牌第7张 hearts-5"
       ]
     }
   ],

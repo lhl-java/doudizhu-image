@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updatedAt": "2026-11-27T17:47:16.604249+00:00",
   "source": "runtime/screens.json",
-  "sourceSha256": "01b3c4ff532c25df683d8d77b968d3006508fd2f2f27d885ee8e8090d3beb595",
+  "sourceSha256": "ba0fad7ef325966497dc318df8769aace38889580e51df29354f5e6cf98129ba",
   "scope": "223 native art-state layouts with exact source copy and disabled reasons; local visual feedback only",
   "states": [
     {
@@ -1973,9 +1973,9 @@
       "id": "25-ranked-result.state.0",
       "screen": "25-ranked-result",
       "index": 0,
-      "name": "升星",
-      "title": "升星",
-      "body": "升星",
+      "name": "积分增加",
+      "title": "积分增加",
+      "body": "本局获胜，竞技积分 +30。\n当前炼虚境 1280 分。",
       "layout": "result",
       "scene": "lobby",
       "icon": "trophy",
@@ -1986,16 +1986,16 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "继续排位进入05；三人结果分别按participants[].rankScoreDelta展示。",
+      "interactionSpec": "胜场按基础分、连胜及炸弹累计；示例为首胜且未出炸弹。继续排位进入05。",
       "visualReview": "pending_browser_visual_review"
     },
     {
       "id": "25-ranked-result.state.1",
       "screen": "25-ranked-result",
       "index": 1,
-      "name": "掉星",
-      "title": "掉星",
-      "body": "掉星",
+      "name": "积分减少",
+      "title": "积分减少",
+      "body": "本局失利，竞技积分 −15。\n当前炼虚境 1265 分。",
       "layout": "result",
       "scene": "lobby",
       "icon": "trophy",
@@ -2006,11 +2006,10 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "在不显示原胜利文字的公共结果面板中呈现灰星和原生负号；继续匹配05。",
+      "interactionSpec": "失利时显示真实积分降幅与当前道境；继续排位进入05。",
       "visualReview": "pending_browser_visual_review",
       "visualBinding": {
-        "pose": "lose",
-        "rankDelta": -1
+        "pose": "lose"
       }
     },
     {
@@ -2019,7 +2018,7 @@
       "index": 2,
       "name": "升段",
       "title": "升段",
-      "body": "升段",
+      "body": "本局晋升渡劫境，当前竞技积分 1310 分。",
       "layout": "result",
       "scene": "lobby",
       "icon": "trophy",
@@ -2030,19 +2029,19 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "徽章名与星级来自当前回执，不复用历史晋升数字。",
+      "interactionSpec": "当前道境和积分来自结算回执；展示对应晋升徽章。",
       "visualReview": "pending_browser_visual_review"
     },
     {
       "id": "25-ranked-result.state.3",
       "screen": "25-ranked-result",
       "index": 3,
-      "name": "保护",
-      "title": "保护",
-      "body": "保护",
-      "layout": "progress",
+      "name": "积分保底",
+      "title": "积分保底",
+      "body": "本局失利，积分最低为 0 分。\n当前炼气境 0 分。",
+      "layout": "result",
       "scene": "lobby",
-      "icon": "star",
+      "icon": "trophy",
       "actions": [
         {
           "label": "继续排位",
@@ -2050,8 +2049,11 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "星级保持不变，保护次数仅以回执刷新，规则打开48。",
-      "visualReview": "pending_browser_visual_review"
+      "interactionSpec": "失利后竞技积分最低为0，继续排位进入05。",
+      "visualReview": "pending_browser_visual_review",
+      "visualBinding": {
+        "pose": "lose"
+      }
     },
     {
       "id": "26-tournament-lobby.state.0",
@@ -2427,7 +2429,7 @@
       "index": 0,
       "name": "挑战中",
       "title": "残局对局",
-      "body": "第4关，率先出完手牌。",
+      "body": "第8关 · 三带二控尾。你先出牌，目标是率先出完手牌。",
       "layout": "table",
       "scene": "day",
       "icon": "help",
@@ -2446,7 +2448,7 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "保留8张AAKK9876、QQ待压制牌面与三席身份；可选牌出牌或重来。",
+      "interactionSpec": "按正式开局显示玩家手牌、两名守擂者的明牌、底分 350 和 ×2。未选牌时出牌不可用，无操作记录时免费悔牌不可用。",
       "visualReview": "pending_browser_visual_review"
     },
     {
@@ -2455,7 +2457,7 @@
       "index": 1,
       "name": "提示",
       "title": "出牌提示",
-      "body": "当前待压制牌为一对Q，可参考一对K或一对A。",
+      "body": "首次提示选中一对 5，可确认出牌。",
       "layout": "table",
       "scene": "day",
       "icon": "help",
@@ -2470,7 +2472,7 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "仅为此示例局面提示；确认后关闭，恢复原选择；正式最优解由残局逻辑给出。",
+      "interactionSpec": "显示第8关初始牌面和提示选中的黑桃5、红桃5。可继续切换提示或取消选择。",
       "visualReview": "pending_browser_visual_review"
     },
     {
@@ -2479,7 +2481,7 @@
       "index": 2,
       "name": "无可行出牌",
       "title": "暂无可出的牌",
-      "body": "当前选择无法组成可出的牌型。",
+      "body": "选中的大王与黑桃 5 无法组成有效牌型。",
       "layout": "table",
       "scene": "day",
       "icon": "help",
@@ -2494,7 +2496,7 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "出牌按钮禁用并说明原因；可清除选择、重来或返回关卡，不擅自跳过服务端校验。",
+      "interactionSpec": "显示两张无效选择，出牌按钮禁用。玩家可取消选择，或重开本关。",
       "visualReview": "pending_browser_visual_review"
     },
     {
@@ -2503,7 +2505,7 @@
       "index": 0,
       "name": "成功",
       "title": "挑战成功",
-      "body": "第4关，步数6，使用提示0，铜钱100。",
+      "body": "第8关 · 三带二控尾。首次通关奖励 1,600 铜钱。",
       "layout": "result",
       "scene": "lobby",
       "icon": "trophy",
@@ -2518,7 +2520,7 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "展示三星、结算统计及重玩/下一关；奖励按真实回执更新。",
+      "interactionSpec": "展示通关后的首次奖励、重玩与下一关入口；首通奖励按实际回执更新。",
       "visualReview": "pending_browser_visual_review"
     },
     {
@@ -2551,7 +2553,7 @@
       "index": 2,
       "name": "全部完成",
       "title": "全部关卡已完成",
-      "body": "当前难度的关卡已全部通关。",
+      "body": "道门残局塔 20 关已全部通关。",
       "layout": "result",
       "scene": "lobby",
       "icon": "trophy",
@@ -2566,7 +2568,7 @@
         }
       ],
       "disabledReasons": [],
-      "interactionSpec": "下一关入口替换为返回关卡；已获得奖励不可重复发放。",
+      "interactionSpec": "显示全部关卡完成反馈；可返回关卡或重玩已完成关卡。",
       "visualReview": "pending_browser_visual_review"
     },
     {
@@ -5179,12 +5181,12 @@
       "seats": 6,
       "list": 12,
       "table": 29,
-      "result": 18,
+      "result": 19,
       "confirm": 11,
       "settings": 3,
       "cards": 8,
       "reward": 17,
-      "progress": 6,
+      "progress": 5,
       "costume": 2,
       "profile": 2,
       "mail": 2,

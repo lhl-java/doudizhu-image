@@ -1,9 +1,11 @@
 """Authored screen compositions for competitive play, challenges and appearance."""
 
+from functools import partial
+
 from launch_art.collections import panel_base, ranked
 from launch_art.front_door import character_select, wardrobe
 from launch_art.progression import puzzle, three_rounds
-from launch_art.table import card_row, hand, message, own_seat, seat, table_base
+from launch_art.release_puzzle_tower import STAGES, draw as draw_puzzle
 
 
 INK = '#244438'
@@ -42,22 +44,22 @@ def rank_progress(a):
     panel_base(a,'段位赛季进度','排位赛季道境养成')
     x,w=content(a)
     title(a,'本赛季段位与奖励',(x+23,190,w-46,52),38,left=True)
-    label(a,'紫霄排位  ·  当前积分 1280',(x+26,243,w-52,35),24,left=True)
+    label(a,'紫霄排位 · 当前炼虚境 1280 分',(x+26,243,w-52,35),24,left=True)
     gap=13
     tile=(w-3*gap)//4
     for i,(name, blurb, state, badge) in enumerate((
-        ('元婴境','1000 积分','已达成','rank-tier-4'),
-        ('化神境','1200 积分','奖励可领','rank-tier-5'),
-        ('炼虚境','1500 积分','尚未达成','rank-tier-6'),
-        ('渡劫境','1800 积分','尚未达成','rank-tier-7'),
+        ('元婴境','380 积分','已达成','rank-tier-4'),
+        ('化神境','600 积分','已达成','rank-tier-5'),
+        ('炼虚境','900 积分','当前道境','rank-tier-6'),
+        ('渡劫境','1300 积分','还差 20 分','rank-tier-7'),
     )):
         xx=x+i*(tile+gap)
-        panel(a,(xx,300,tile,248),name+'进度节点',i==1)
+        panel(a,(xx,300,tile,248),name+'进度节点',i==2)
         ico(a,badge,(xx+tile/2-60,322,120,108),name+'道境徽章')
-        color=PAPER if i==1 else INK
+        color=PAPER if i==2 else INK
         label(a,name,(xx+12,436,tile-24,39),26,color=color)
         label(a,blurb,(xx+12,480,tile-24,36),23,color=color)
-        label(a,state,(xx+10,556,tile-20,38),24,color=JADE if i<2 else INK)
+        label(a,state,(xx+10,556,tile-20,38),24,color=JADE if i<=2 else INK)
     a.button('领取奖励',(a.width/2-137,622,274,60),'领取当前道境奖励')
 
 
@@ -66,13 +68,13 @@ def rank_result(a):
     x,w=content(a)
     left=w*.42
     panel(a,(x+12,214,left-23,421),'新排位段位展示')
-    ico(a,'rank-tier-5',(x+left*.5-95,244,190,179),'升入化神境徽章')
-    title(a,'晋升化神境',(x+35,444,left-70,62),39)
+    ico(a,'rank-tier-7',(x+left*.5-95,244,190,179),'升入渡劫境徽章')
+    title(a,'晋升渡劫境',(x+35,444,left-70,62),39)
     label(a,'恭喜晋段',(x+34,522,left-68,51),25,color=JADE)
     rx=x+left+19
     right=w-left-32
     title(a,'紫霄排位 · 获胜',(rx+8,226,right-18,65),38,left=True)
-    for i,(name, value) in enumerate((('竞技积分','+32'),('当前积分','1280'),('星级变化','+1 星'))):
+    for i,(name, value) in enumerate((('竞技积分','+30'),('当前积分','1310'),('连胜','1 场'))):
         y=314+i*85
         ribbon(a,(rx,y,right,73),name+'分数底板')
         label(a,name,(rx+43,y+13,right*.50,47),25,left=True)
@@ -127,32 +129,22 @@ def tour_result(a):
     x,w=content(a)
     hero=w*.39
     ico(a,'trophy',(x+hero/2-114,214,228,209),'冠军奖杯')
-    title(a,'仙门大奖赛冠军',(x+25,426,hero-50,57),37)
-    label(a,'第 1 名',(x+30,501,hero-60,60),38,color=JADE)
+    title(a,'青云免费晋级赛冠军',(x+25,426,hero-50,57),37)
+    label(a,'决赛 ×4 · 奖励已到账',(x+30,501,hero-60,60),28,color=JADE)
     xx=x+hero+20
     right=w-hero-30
-    for i,(key,val,icon) in enumerate((('总积分','2,480','rank'),('大师分','+60','star'),('仙门奖券','+12','icon-tournament-ticket'))):
+    for i,(key,val,icon) in enumerate((('铜钱','+4,000','coin'),('大师分','+120','star'),('仙门奖券','+80','icon-tournament-ticket'))):
         yy=234+i*108
         ribbon(a,(xx,yy,right,88),key+'奖励明细底板')
         ico(a,icon,(xx+36,yy+13,61,62),key+'奖励图标')
         label(a,key,(xx+109,yy+14,right*.41,60),26,left=True)
         label(a,val,(xx+right*.69,yy+14,right*.24,60),31,color=JADE)
-    a.button('返回大厅',(xx,587,(right-16)/2,73),'赛事结算返回',kind='secondary')
-    a.button('领取奖励',(xx+(right+16)/2,587,(right-16)/2,73),'领取冠军奖励')
+    a.button('返回赛事',(xx,587,(right-16)/2,73),'赛事结算后返回赛事',kind='secondary')
+    a.button('返回大厅',(xx+(right+16)/2,587,(right-16)/2,73),'已到账后返回大厅')
 
 
 def puzzle_play(a):
-    cx=a.width/2
-    table_base(a,'残局挑战',0,1)
-    seat(a,'left','桃花女修','农民',5)
-    seat(a,'right','葫芦长者','农民',2,warning=True)
-    own_seat(a,'地主',7)
-    message(a,'第 8 关 · 三带二控尾',(cx-218,183,436,62),'当前残局关卡',32)
-    message(a,'目标 · 率先出完手牌',(cx-207,256,414,49),'残局获胜目标',26)
-    card_row(a,('hearts-Q','clubs-Q','diamonds-Q','clubs-4','spades-4'),cx,322,(86,115),79,'对手已出 3 张 Q 带一对 4')
-    for i,(text,kind) in enumerate((('悔牌一步','secondary'),('重开本关','secondary'),('提示','secondary'),('出牌','primary'))):
-        a.button(text,(cx-345+i*177,496,159,64),'残局操作 · '+text,kind=kind)
-    hand(a,('clubs-A','hearts-A','spades-K','clubs-K','hearts-K','clubs-7','diamonds-7'),picked=(2,3,4,5,6))
+    draw_puzzle(a, 8)
 
 
 def puzzle_result(a):
@@ -164,7 +156,7 @@ def puzzle_result(a):
         ico(a,'star',(cx-109+i*76,450,64,63),f'通关评价第 {i+1} 星')
     ribbon(a,(cx-230,527,460,70),'首次通关奖励条')
     ico(a,'coin',(cx-182,539,48,46),'铜钱奖励图标')
-    label(a,'首通奖励　1,600 铜钱',(cx-121,536,310,48),25)
+    label(a,f"首通奖励　{STAGES[8]['firstClearReward']:,} 铜钱",(cx-121,536,310,48),25)
     a.button('重玩本关',(cx-260,614,241,66),'再次挑战当前残局',kind='secondary')
     a.button('下一关',(cx+19,614,241,66),'进入下一道残局')
 
@@ -328,4 +320,10 @@ SCREENS = {
     '38-wallet': wallet,
     '39-inventory': inventory,
     '40-player-profile': profile,
+}
+
+
+STATE_CONTEXTS = {
+    '31-puzzle-play.state.1': ('puzzle-stage-eight-hint', '第8关 · 提示选中一对 5', partial(draw_puzzle, number=8, phase='hint')),
+    '31-puzzle-play.state.2': ('puzzle-stage-eight-invalid', '第8关 · 所选牌型无效', partial(draw_puzzle, number=8, phase='invalid')),
 }

@@ -3,7 +3,7 @@ import {renderStateArt} from './state-art.mjs';
 import {renderTableArt} from './table-art.mjs';
 const $=s=>document.querySelector(s), E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=p=>'../'+p.split('/').map(encodeURIComponent).join('/'), json=async p=>{const r=await fetch(url(p));if(!r.ok)throw new Error(p+' '+r.status);return r.json();};
-const [S,I,STATE_ART]=await Promise.all([json('runtime/screens.json'),json('assets/game/runtime-index.json'),json('runtime/state-art.json')]);
+const [S,I,STATE_ART,puzzleTower]=await Promise.all([json('runtime/screens.json'),json('assets/game/runtime-index.json'),json('runtime/state-art.json'),json('assets/game/puzzle-tower.json')]);
 const initialView=new URLSearchParams(globalThis.location?.search||'');
 const pages=S.screens;let page=pages.find(p=>p.id===initialView.get('screen'))||pages.find(p=>p.id==='02-lobby'),selected=new Set(),timers=[],anim=null,actorPlayer=null,animationTicket=0,activeSkin='daotong_base',fxTicket=0,fxAnimation=null;
 const actor=id=>I.actors[id||$('#actor').value], icon=id=>I.icons[id], art=(f,attrs='')=>f?'<img src="'+url(f)+'" '+attrs+'>':'';
@@ -26,7 +26,7 @@ function splitPanel(image,content,columns='35% minmax(0,1fr)'){
 }
 const actorImg=(id,pose='master',cl='actor-image')=>art(actor(id)?.[pose]||actor(id)?.master,'class="'+cl+'" data-actor="'+id+'" alt="'+E(actor(id)?.name||id)+'"');
 function table(){
-  return renderTableArt(page, {I, actorId:$('#actor').value, tableSkin:$('#tableSkin').value, art, actorImg, button:b, escape:E});
+  return renderTableArt(page, {I, actorId:$('#actor').value, tableSkin:$('#tableSkin').value, art, actorImg, button:b, escape:E, puzzleTower});
 }
 function updateHand(){
   const cards = [...$('#canvas').querySelectorAll('[data-card]')];
@@ -47,6 +47,7 @@ $('#tableScene').disabled = !tablePage;
 $('#tableSkin').disabled = !tablePage;
 $('#scene').style.backgroundImage = skin(I.scenes[tablePage ? $('#tableScene').value : page.art.scene] || I.scenes.lobby);
 stage.classList.toggle('table-stage', tablePage);
+stage.classList.toggle('puzzle-stage', page.id === '31-puzzle-play');
 stage.classList.toggle('standard-stage', $('#aspect').value === 'standard');
 let h='<div class="game-header">'+b('返回',true,'data-go="02-lobby"')+'<div class="title" style="--title-length:'+page.title.length+'">'+E(page.title)+'</div><span class="badge">铜钱 12,800　玉牌 120</span></div>';
 const type=page.template;let hasBottom=true;if(['login','lobby'].includes(type))h+=art(I.brand.title,'style="position:absolute;left:4%;top:17%;height:13%;width:25%;object-fit:contain" alt="'+E(I.branding?.displayName||'斗地主')+'标识"');

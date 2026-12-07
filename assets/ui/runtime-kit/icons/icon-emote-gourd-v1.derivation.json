@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-emote-gourd",
+  "kind": "icon",
+  "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+  "sha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+  "width": 256,
+  "height": 256,
+  "format": "PNG",
+  "mode": "RGBA",
+  "pixelMode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "usage": "对局互动「葫芦碰杯」的按钮与飞行主体，无数值作用。",
+  "displayLabel": "葫芦碰杯",
+  "userArtApproval": false,
+  "derivedFrom": {
+    "file": "designs/ui/table-emotes-20261206/gourd-native-v1.png",
+    "absolutePath": "E:/work/doudizhu-image/designs/ui/table-emotes-20261206/gourd-native-v1.png",
+    "sha256": "d1f8a4a4b5c3542bd31c870276135105c0369e33518087f33be9e4360a290e8f",
+    "purpose": "对局互动「葫芦碰杯」的按钮与飞行主体，无数值作用。",
+    "record": "designs/ui/table-emotes-20261206/gourd-native-v1.png.generation.json",
+    "recordSha256": "99aaf5f5c53ec7ec2aaaaf9d6345fcd9049adef9d9a7c9ac9eed08afdce8e136"
+  },
+  "referenceUse": [
+    {
+      "file": "references/style/01-mail-event.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "项目首要参考的暖色纸绢、玉绿与细金边。"
+    },
+    {
+      "file": "references/style/team-ui-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/references/style/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "项目首要参考的春节色彩、圆润线条和自然柔光。"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png",
+      "sha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
+      "purpose": "同类飞行互动图标的厚度、剪影和小尺寸识别。"
+    },
+    {
+      "file": "assets/characters/hulu/master.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/master.png",
+      "sha256": "eb4fa72acfcb3e69610b208e46c70428f9aa0127bc014f256ccb6593d93630fe",
+      "purpose": "只参考葫芦长者怀中的双节葫芦、青绳与金属云纹。"
+    }
+  ],
+  "operation": "Linearly remap the alpha floor, crop the true alpha envelope, downscale proportionally with Lanczos and center on a transparent canvas.",
+  "alphaFloor": 8,
+  "sourceCropXYXY": [
+    213,
+    58,
+    1100,
+    1145
+  ],
+  "placementXY": [
+    38,
+    18
+  ],
+  "outputAlphaBoundsXYXY": [
+    38,
+    18,
+    218,
+    238
+  ],
+  "outputPixels": [
+    180,
+    220
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_review",
+  "userArtApproval": false,
+  "file": "assets/animations/table-extended/flying-gourd.webp",
+  "format": "WebP animation",
+  "width": 400,
+  "height": 225,
+  "sha256": "85f81464b66bc889c426af0d85d63e54c3c0173737fe98d42dc3aa9301b8e222",
+  "derivedFrom": [
+    {
+      "file": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+      "record": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.derivation.json",
+      "recordSha256": "95b6e2abd4c0e992897d9fdf094f416207b27b9d6761f31d569e914c25642505",
+      "sha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+      "purpose": "葫芦酒壶和碰杯图标作为独立飞行主体。"
+    },
+    {
+      "file": "assets/fx/play-glow.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/fx/play-glow.png",
+      "record": "assets/fx/play-glow.png.generation.json",
+      "recordSha256": "eab1a7af09155444faa2b03644676a7b21500bc562a6aa668df2eaf99e50f858",
+      "sha256": "3c47be99f1b66cfedbe57522173fb6bf822f5018b8a55df28bfeb4a01bd5f879",
+      "purpose": "到达目标座位后播放葫芦碰杯对应反馈。"
+    }
+  ],
+  "impactTimeline": {
+    "file": "assets/fx/play-glow.timeline.json",
+    "sha256": "2c2defc2c129746a09f991f29d46294d50fc25e02b9000fb4408e26180c62261"
+  },
+  "operations": [
+    "Cubic-eased seat position, sinusoidal lift and scale over the authoritative 520 ms flight.",
+    "At 520 ms start the existing effect timeline from the receiving seat. Render RGBA with Lanczos scale, bicubic rotation and lossless WebP encoding."
+  ],
+  "tool": "assets/animations/table-extended/build_review.py",
+  "timeline": "assets/animations/table-extended/flying-gourd.timeline.json",
+  "timelineSha256": "957238128f3b3951ff7442b2ea104764033b2694b2883f115bd7421aaf1bdf5c",
+  "nativeDurationMs": 1170,
+  "reviewDurationMs": 1330,
+  "loopCount": 1,
+  "visualChecks": {
+    "visibleRGBAndFullAlphaEqualToRenderedSamples": true,
+    "minimumAlphaSafePerimeterPx": 4,
+    "transparentHandoffAndEnd": true,
+    "motionDirectionAndLandingAnchorVerified": true,
+    "frameCount": 31,
+    "frames": [
+      {
+        "atMs": 0,
+        "durationMs": 40,
+        "alphaBounds": [
+          36,
+          150,
+          53,
+          166
+        ]
+      },
+      {
+        "atMs": 40,
+        "durationMs": 40,
+        "alphaBounds": [
+          101,
+          127,
+          120,
+          145
+        ]
+      },
+      {
+        "atMs": 80,
+        "durationMs": 40,
+        "alphaBounds": [
+          157,
+          107,
+          176,
+          127
+        ]
+      },
+      {
+        "atMs": 120,
+        "durationMs": 40,
+        "alphaBounds": [
+          204,
+          90,
+          224,
+          112
+        ]
+      },
+      {
+        "atMs": 160,
+        "durationMs": 40,
+        "alphaBounds": [
+          242,
+          76,
+          263,
+          99
+        ]
+      },
+      {
+        "atMs": 200,
+        "durationMs": 40,
+        "alphaBounds": [
+          272,
+          66,
+          294,
+          90
+        ]
+      },
+      {
+        "atMs": 240,
+        "durationMs": 40,
+        "alphaBounds": [
+          296,
+          59,
+          318,
+          83
+        ]
+      },
+      {
+        "atMs": 280,
+        "durationMs": 40,
+        "alphaBounds": [
+          314,
+          54,
+          336,
+          78
+        ]
+      },
+      {
+        "atMs": 320,
+        "durationMs": 40,
+        "alphaBounds": [
+          327,
+          52,
+          349,
+          76
+        ]
+      },
+      {
+        "atMs": 360,
+        "durationMs": 40,
+        "alphaBounds": [
+          336,
+          53,
+          357,
+          76
+        ]
+      },
+      {
+        "atMs": 400,
+        "durationMs": 40,
+        "alphaBounds": [
+          342,
+          56,
+          362,
+          78
+        ]
+      },
+      {
+        "atMs": 440,
+        "durationMs": 40,
+        "alphaBounds": [
+          345,
+          61,
+          364,
+          81
+        ]
+      },
+      {
+        "atMs": 480,
+        "durationMs": 40,
+        "alphaBounds": [
+          346,
+          67,
+          365,
+          85
+        ]
+      },
+      {
+        "atMs": 520,
+        "durationMs": 40,
+        "alphaBounds": null
+      },
+      {
+        "atMs": 560,
+        "durationMs": 40,
+        "alphaBounds": [
+          341,
+          74,
+          371,
+          88
+        ]
+      },
+      {
+        "atMs": 600,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          73,
+          374,
+          89
+        ]
+      },
+      {
+        "atMs": 640,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          73,
+          374,
+          89
+        ]
+      },
+      {
+        "atMs": 680,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          73,
+          374,
+          90
+        ]
+      },
+      {
+        "atMs": 720,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          73,
+          374,
+          90
+        ]
+      },
+      {
+        "atMs": 760,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          73,
+          374,
+          90
+        ]
+      },
+      {
+        "atMs": 800,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          73,
+          374,
+          90
+        ]
+      },
+      {
+        "atMs": 840,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          72,
+          375,
+          90
+        ]
+      },
+      {
+        "atMs": 880,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          72,
+          375,
+          90
+        ]
+      },
+      {
+        "atMs": 920,
+        "durationMs": 40,
+        "alphaBounds": [
+          337,
+          73,
+          375,
+          89
+        ]
+      },
+      {
+        "atMs": 960,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          72,
+          374,
+          88
+        ]
+      },
+      {
+        "atMs": 1000,
+        "durationMs": 40,
+        "alphaBounds": [
+          339,
+          72,
+          374,
+          88
+        ]
+      },
+      {
+        "atMs": 1040,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          72,
+          374,
+          89
+        ]
+      },
+      {
+        "atMs": 1080,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          73,
+          374,
+          89
+        ]
+      },
+      {
+        "atMs": 1120,
+        "durationMs": 40,
+        "alphaBounds": [
+          338,
+          74,
+          373,
+          89
+        ]
+      },
+      {
+        "atMs": 1160,
+        "durationMs": 10,
+        "alphaBounds": [
+          338,
+          74,
+          373,
+          89
+        ]
+      },
+      {
+        "atMs": 1170,
+        "durationMs": 160,
+        "alphaBounds": null
+      }
+    ]
+  }
+}

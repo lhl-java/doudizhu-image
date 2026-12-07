@@ -38,8 +38,6 @@ COPY = {
     '17-reconnect.state.2': ('已恢复连接', '已回到牌桌，可以继续当前牌局。'),
     '22-replay-history.state.3': ('回放已结束', '可以重新观看，或返回战绩列表。'),
     '26-tournament-lobby.state.3': ('赛事已结束', '本期比赛已结束，可在赛事大厅查看其他赛程。'),
-    '31-puzzle-play.state.0': ('第 8 关 · 三带二控尾', '率先出完手牌。'),
-    '31-puzzle-play.state.1': ('出牌提示', '可用三张 K 带一对 7，压住三张 Q 带一对 4。'),
     '38-wallet.state.3': ('兑换成功', '铜钱 +1,000\n玉牌 −100'),
     '41-friends.state.3': ('好友申请', '青竹客 · 2 分钟前\n申请添加你为好友。'),
     '56-offline.state.1': ('轮到你出牌', '单机练习 · 入门'),
@@ -268,8 +266,16 @@ def modal(a,state,title,copy):
         lines(a,copy,cx-340,386,680,step=40)
     elif layout=='chat' and design.get('chatVariant')=='expressions':
         for i,key in enumerate(('smile','laugh','surprise','sad')):
-            a.sprite(a.index['actors']['daotong']['expressions'][key],(cx-254+i*137,270,96,109),key+'对局快捷表情')
-        icon(a,'icon-emote-ingot',(cx+299,279,56,86),'飞行元宝快捷互动')
+            a.sprite(a.index['actors']['daotong']['expressions'][key],(cx-283+i*165,233,72,82),key+'对局快捷表情')
+        flower = next(row['file'] for row in a.index['fx'] if row['id']=='spring-petals')
+        foils = (('招财元宝',a.index['icons']['icon-emote-ingot']),('桃花祝福',flower),
+                 ('葫芦碰杯',a.index['icons']['icon-emote-gourd']),('雷符',a.index['icons']['icon-emote-thunder']))
+        a.label('飞行互动',(cx-311,328,622,44),27,'飞行互动分组',font='title',align='left')
+        for i,(label,file) in enumerate(foils):
+            x = cx-312+i*160
+            a.patch(a.index['skins']['item-normal'],(x,377,146,144),label+'快捷互动底板')
+            a.sprite(file,(x+30,383,86,84),label+'飞行互动原生图')
+            a.label(label,(x+4,467,138,40),22,label+'快捷互动名称')
     elif layout=='chat':
         for i,name in enumerate(('打得不错！','合作愉快！','稍等一下。')):
             a.patch(a.index['skins']['list-row-normal'],(cx-240,247+i*72,480,61),'对局快捷语底板')

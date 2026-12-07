@@ -25,6 +25,10 @@ FULL_REVIEW = 'preview/full-launch-art/index.html'
 ACTOR_REVIEW = 'preview/native-playback-20261128/index.html'
 PROVENANCE = 'docs/UI_SIX_PROVENANCE_20261206.json'
 PORTAL = 'preview/review-current.html'
+INTERACTION_GENERATIONS = tuple(
+    f'designs/ui/table-emotes-20261206/{name}-native-v1.png.generation.json'
+    for name in ('gourd', 'thunder')
+)
 LEGACY_PAGES = {
     'preview/index.html': 'index.html',
     'preview/review-20261111/index.html': FULL_REVIEW,
@@ -103,6 +107,12 @@ def evidence():
     for row in read(PROVENANCE)['assets']:
         for record in (row['native'], row['prompt'], *row['invocation']['references']):
             references[record['file']] = record['sha256']
+    for name in INTERACTION_GENERATIONS:
+        record = read(name)
+        references[record['file']] = record['sha256']
+        references[record['prompt']] = record['promptSha256']
+        for reference in record['references']:
+            references[reference['file']] = reference['sha256']
     for manifest in (BRAND, PLATFORM_BRAND):
         brand = read(manifest)
         for row in brand['exports']:
@@ -119,7 +129,8 @@ def collect_members():
     refs = evidence()
     platform = read(PLATFORM_BRAND)
     brand_proof = [row['record'] for row in read(BRAND)['exports']]
-    pending = deque(['index.html', BRAND, PLATFORM_BRAND, platform['source']['record'], *brand_proof, *refs])
+    pending = deque(['index.html', BRAND, PLATFORM_BRAND, platform['source']['record'],
+                     *brand_proof, *INTERACTION_GENERATIONS, *refs])
     files = {}
     while pending:
         name = pending.popleft()

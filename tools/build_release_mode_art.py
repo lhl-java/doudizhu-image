@@ -7,7 +7,9 @@ import json
 
 from PIL import Image
 
+from launch_art.release_bomb_ladder import verify_published as verify_bomb_ladder
 from launch_art.release_hand_patterns import verify_published as verify_hand_pattern
+from launch_art.release_puzzle_tower import verify_published as verify_puzzle
 from launch_art.release_results import BOTTOM_OUTCOMES
 from render_launch_art import ROOT, VIEWS, digest, publish
 
@@ -15,7 +17,10 @@ OUT = Path("preview/release-mode-art")
 MODULES = (
     "release_table_states", "release_mode_feedback", "release_results", "release_bombs",
     "release_expert_table", "release_drag", "release_benefits", "release_hand_patterns",
+    "release_bomb_ladder", "release_puzzle_tower", "release_tournament",
 )
+SECTION_GROUPS = {"release_bomb_ladder": "bomb-ladder", "release_puzzle_tower": "puzzle-tower",
+                  "release_tournament": "tournaments", "release_hand_patterns": "card-patterns"}
 
 
 def gallery(compositions):
@@ -32,14 +37,15 @@ def gallery(compositions):
         links=" ".join(f'<a href="{Path(versions[key]["file"]).name}">{label}</a>'
                        for key,label in ratios.items())
         case = standard["case"]
-        group = "bottom-cards" if case.startswith("bottom-") else "card-patterns" if case.startswith("table-play-") else "tables"
+        group = "bottom-cards" if case.startswith("bottom-") else SECTION_GROUPS.get(standard["section"], "tables")
         cards[group].append(f'<figure id="{case}"><a href="{image}"><img src="{image}" width="1440" height="810" alt="{title}" loading="lazy"></a>'
                             f'<figcaption><h3>{title}</h3><div class="links">{links} '
                             f'<a href="{Path(standard["record"]).name}">图层与来源</a></div></figcaption></figure>')
-    groups = {"tables": "牌桌、玩法与结算", "bottom-cards": "底牌与倍率反馈", "card-patterns": "经典出牌牌型"}
+    groups = {"tables": "牌桌、玩法与结算", "bottom-cards": "底牌与倍率反馈", "card-patterns": "经典出牌牌型",
+              "bomb-ladder": "四人炸弹梯级与倍率封顶", "puzzle-tower": "道门残局塔", "tournaments": "赛事结果与奖励"}
     group_links = "".join(f'<a href="#{group}">{title}</a>' for group, title in groups.items())
     content = "\n".join(f'<section id="{group}"><h2>{title}</h2><div class="cards">{"".join(cards[group])}</div></section>'
-                        for group, title in groups.items())
+                        for group, title in groups.items() if cards[group])
     text=f"""<!doctype html>
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -97,6 +103,14 @@ def verify(result):
         if row["section"] == "release_hand_patterns":
             verify_hand_pattern(row["case"].removeprefix("table-play-"), layers, record["typesetText"],
                                 record["checkedBounds"])
+        if row["section"] == "release_bomb_ladder":
+            verify_bomb_ladder(row, record)
+        if row["section"] == "release_puzzle_tower":
+            puzzle = row["case"].rsplit("-", 1)[1]
+            if puzzle.isdigit():
+                verify_puzzle(int(puzzle), record)
+            else:
+                verify_puzzle(8, record, phase=puzzle)
         if row["case"]=="table-public-spectator":
             visible_faces=[layer for layer in layers if layer.get("file", "").startswith("assets/ui/cards/")]
             assert len(visible_faces)==2 and all("公开打出" in layer["purpose"] for layer in visible_faces)

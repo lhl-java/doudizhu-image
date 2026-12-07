@@ -65,6 +65,9 @@ def runtime_contracts(manifest: dict) -> list[dict]:
     if bindings := manifest.get("modeArtBindings"):
         read(bindings)
         paths.append(bindings)
+    if puzzle_tower := manifest.get("puzzleTower"):
+        read(puzzle_tower)
+        paths.append(puzzle_tower)
     if motion := manifest.get("extendedTableMotion"):
         paths.append(motion)
         for clip in read(motion)["clips"]:

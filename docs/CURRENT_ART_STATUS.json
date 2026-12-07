@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:59:36+00:00",
+  "updatedAt": "2026-12-07T04:08:00+00:00",
   "userFacingDate": "2026-12-06",
   "status": "launch_art_delivered_pending_user_visual_review",
   "repository": "https://github.com/lhl-java/doudizhu-image",
@@ -41,7 +41,7 @@
     "computerUseAllowed": false
   },
   "scope": {
-    "adoptedPngFiles": 291,
+    "adoptedPngFiles": 293,
     "screens": 60,
     "states": 223,
     "actors": 3,
@@ -61,7 +61,7 @@
     "newArtGapCandidatePngs": 1,
     "newTransparentMarginExports": 6,
     "recoveredNativePngs": 14,
-    "productionPngFiles": 276,
+    "productionPngFiles": 278,
     "productionAtlasSprites": 236,
     "productionAtlasPages": 6,
     "tableMotionClips": 5
@@ -1579,7 +1579,7 @@
     "motion": "assets/animations/table-extended/manifest.json",
     "destination": "https://github.com/lhl-java/doudizhu-image",
     "destinationConfirmedByUser": true,
-    "indexedPngFiles": 291
+    "indexedPngFiles": 293
   },
   "artVisualCompletion": {
     "candidate": "preview/launch-visuals-20261206/index.html",
@@ -1617,15 +1617,20 @@
     "validation": "docs/ART_HANDOFF_PACKAGE_VALIDATION.json",
     "exportTool": "tools/export_launch_art.py",
     "licensedFontManifest": "assets/fonts/ui-release/manifest.json",
-    "sourceRoute": "276 张独立生产 PNG，可从同一提交导出",
-    "atlasRoute": "6 张共享图集与 40 张独立纹理，解析全部 276 个生产美术 ID",
-    "addedGameStages": 24,
-    "addedGameStageViews": 72,
+    "sourceRoute": "278 张独立生产 PNG，可从同一提交导出",
+    "atlasRoute": "6 张共享图集与 42 张独立纹理，解析全部 278 个生产美术 ID",
+    "addedGameStages": 38,
+    "addedGameStageViews": 114,
     "userArtApproval": false,
-    "totalExtendedStages": 73,
+    "totalExtendedStages": 111,
     "wildcardBombFeedback": "preview/wildcard-bomb-feedback/index.html",
     "bottomCardFeedback": "preview/release-mode-art/index.html#bottom-cards",
     "ordinaryPlayPatternsAndRocket": "preview/release-mode-art/index.html#card-patterns",
+    "fourPlayerBombsAndCap": "preview/release-mode-art/index.html#bomb-ladder",
+    "puzzleLayouts": "preview/release-mode-art/index.html#puzzle-tower",
+    "puzzleDefinitions": "assets/game/puzzle-tower.json",
+    "tournamentOutcomes": "preview/release-mode-art/index.html#tournaments",
+    "flyingEmotes": "preview/release-extended-motion-20261206/index.html",
     "platformIcons": "assets/brand/exports/platform/manifest.json",
     "offlineReview": {"entry": "review-launch-art.html", "exportTool": "tools/export_art_review.py", "validation": "docs/ART_OFFLINE_REVIEW_VALIDATION.json"}
   }

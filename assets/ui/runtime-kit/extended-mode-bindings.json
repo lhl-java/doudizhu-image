@@ -200,8 +200,18 @@
       "icon": "icon-emote-ingot",
       "from": "sendingSeat",
       "to": "targetSeat",
-      "review": "preview/review-extended-table-20261206/index.html#feedback",
-      "motion": "flying-ingot"
+      "review": "preview/release-extended-motion-20261206/index.html",
+      "motion": "flying-ingot",
+      "motions": {
+        "ingot": "flying-ingot",
+        "flower": "flying-flower",
+        "gourd": "flying-gourd",
+        "thunder": "flying-thunder"
+      },
+      "icons": [
+        "icon-emote-gourd",
+        "icon-emote-thunder"
+      ]
     }
   ],
   "supportingScreens": [

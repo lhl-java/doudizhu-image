@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/launch-visuals-20261206/ranked-standard.webp",
-  "sha256": "c2fac97935af042f2d6cfd5cc03cddf96d8f1cc2ac996581f4faf6bc2cfa4804",
+  "sha256": "3d30234edb4684ad68870b374188ad75c12c648163bd801017cea272f5a3eb4e",
   "title": "紫霄排位与八阶道境徽章",
   "case": "ranked",
   "section": "collections",
@@ -127,7 +127,7 @@
       "purpose": "当前段位展示卡"
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
       "rect": [
         207,
         232,
@@ -135,7 +135,7 @@
         123
       ],
       "fit": "contain",
-      "purpose": "元婴当前段位徽章"
+      "purpose": "炼虚当前段位徽章"
     },
     {
       "textIndex": 2,
@@ -151,77 +151,33 @@
       "textIndex": 3,
       "rect": [
         357,
-        299,
+        292,
         712,
         41
       ],
-      "purpose": "道境已获胜场进度"
+      "purpose": "当前积分与下阶段门槛"
     },
     {
       "rect": [
         358,
-        346,
-        35,
-        8
-      ],
-      "fit": "solid",
-      "fill": "#397960",
-      "radiusPx": 4
-    },
-    {
-      "rect": [
-        402,
-        346,
-        35,
-        8
-      ],
-      "fit": "solid",
-      "fill": "#397960",
-      "radiusPx": 4
-    },
-    {
-      "rect": [
-        446,
-        346,
-        35,
-        8
-      ],
-      "fit": "solid",
-      "fill": "#397960",
-      "radiusPx": 4
-    },
-    {
-      "rect": [
-        490,
-        346,
-        35,
-        8
-      ],
-      "fit": "solid",
-      "fill": "#397960",
-      "radiusPx": 4
-    },
-    {
-      "rect": [
-        534,
-        346,
-        35,
-        8
+        348,
+        256,
+        10
       ],
       "fit": "solid",
       "fill": "#cdbb84",
-      "radiusPx": 4
+      "radiusPx": 5
     },
     {
       "rect": [
-        578,
-        346,
-        35,
-        8
+        358,
+        348,
+        243,
+        10
       ],
       "fit": "solid",
-      "fill": "#cdbb84",
-      "radiusPx": 4
+      "fill": "#397960",
+      "radiusPx": 5
     },
     {
       "file": "assets/ui/controls/primary-normal.png",
@@ -359,7 +315,7 @@
       "purpose": "金丹境段位名称"
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "file": "assets/ui/runtime-kit/skins/item-normal.png",
       "rect": [
         585,
         462,
@@ -423,7 +379,7 @@
       "purpose": "化神境段位名称"
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-normal.png",
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
       "rect": [
         863,
         462,
@@ -559,7 +515,7 @@
       "purpose": "道境段位标题"
     },
     {
-      "text": "当前道境 · 元婴境",
+      "text": "当前道境 · 炼虚境",
       "fontRole": "title",
       "fontPx": 34,
       "color": "#234438",
@@ -578,23 +534,23 @@
       "purpose": "选中段位和名称"
     },
     {
-      "text": "道境进度  4 / 6",
+      "text": "1280 / 1300 分 · 渡劫还差 20 分",
       "fontRole": "body",
       "fontPx": 25,
       "color": "#234438",
       "inkRect": [
         357,
-        307,
-        526,
-        331
+        300,
+        723,
+        325
       ],
       "box": [
         357,
-        299,
+        292,
         712,
         41
       ],
-      "purpose": "道境已获胜场进度"
+      "purpose": "当前积分与下阶段门槛"
     },
     {
       "text": "开始排位",
@@ -825,12 +781,12 @@
       ]
     },
     {
-      "purpose": "道境已获胜场进度",
+      "purpose": "当前积分与下阶段门槛",
       "rect": [
         357,
-        307,
-        526,
-        331
+        300,
+        723,
+        325
       ]
     },
     {
@@ -1012,24 +968,24 @@
         "炼气境段位边框",
         "筑基境段位边框",
         "金丹境段位边框",
+        "元婴境段位边框",
         "化神境段位边框",
-        "炼虚境段位边框",
         "渡劫境段位边框",
         "大乘仙尊段位边框"
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
-      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
       "nativeSize": [
         272,
         256
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
       "purposes": [
-        "元婴当前段位徽章",
-        "元婴境真实段位徽章"
+        "炼虚当前段位徽章",
+        "炼虚境真实段位徽章"
       ]
     },
     {
@@ -1085,16 +1041,16 @@
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/skins/item-selected.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
-      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
       "nativeSize": [
-        367,
-        363
+        272,
+        256
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
       "purposes": [
-        "元婴境段位边框"
+        "元婴境真实段位徽章"
       ]
     },
     {
@@ -1111,16 +1067,16 @@
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
-      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
+      "file": "assets/ui/runtime-kit/skins/item-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/item-selected.png",
+      "sha256": "c9c5a05961ecead83ff998f429d0c4643bfd1f87a632ccdd7a9c6a4cc90a6870",
       "nativeSize": [
-        272,
-        256
+        367,
+        363
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/skins/item-selected.derivation.json",
       "purposes": [
-        "炼虚境真实段位徽章"
+        "炼虚境段位边框"
       ]
     },
     {

@@ -112,10 +112,10 @@ def update_indexes(assets,clips):
     game["total"]=len(finished)
     index["assetCount"]=len(finished)
     index["previewAssets"]=[row for row in index["previewAssets"] if row["id"] not in new_ids]+assets
-    index["tableEffects"]={clip["id"]:{
+    index.setdefault("tableEffects", {}).update({clip["id"]:{
         "source":clip["source"],"timeline":clip["timeline"],"durationMs":clip["durationMs"],
         "independentText":clip["playback"]["textSeparate"],
-    } for clip in clips}
+    } for clip in clips})
     mode = read(MODES)
     bomb = next(row for row in mode["additionalStates"] if row["key"]=="wildcard-bombs")
     bomb["review"]=REVIEW.as_posix()

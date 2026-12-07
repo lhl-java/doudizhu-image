@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/25-ranked-result-standard.webp",
-  "sha256": "b12077d778fa664b5e038fae96c08ace0b04a4aa288e0b259a544dfab60309d5",
+  "sha256": "f89adb59f5d7dded9420ee648a88c0a12d20921c45121a80d4f71357e4b2e2d7",
   "title": "排位结算",
   "case": "25-ranked-result",
   "section": "result",
@@ -127,7 +127,7 @@
       "purpose": "新排位段位展示"
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
       "rect": [
         304,
         244,
@@ -135,7 +135,7 @@
         179
       ],
       "fit": "contain",
-      "purpose": "升入化神境徽章"
+      "purpose": "升入渡劫境徽章"
     },
     {
       "textIndex": 2,
@@ -145,7 +145,7 @@
         395,
         62
       ],
-      "purpose": "晋升化神境"
+      "purpose": "晋升渡劫境"
     },
     {
       "textIndex": 3,
@@ -196,7 +196,7 @@
         165,
         48
       ],
-      "purpose": "+32"
+      "purpose": "+30"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -227,7 +227,7 @@
         165,
         48
       ],
-      "purpose": "1280"
+      "purpose": "1310"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
@@ -238,7 +238,7 @@
         73
       ],
       "fit": "nine-slice",
-      "purpose": "星级变化分数底板"
+      "purpose": "连胜分数底板"
     },
     {
       "textIndex": 9,
@@ -248,7 +248,7 @@
         305,
         47
       ],
-      "purpose": "星级变化"
+      "purpose": "连胜"
     },
     {
       "textIndex": 10,
@@ -258,7 +258,7 @@
         165,
         48
       ],
-      "purpose": "+1 星"
+      "purpose": "1 场"
     },
     {
       "file": "assets/ui/controls/secondary-normal.png",
@@ -359,7 +359,7 @@
       "purpose": "紫霄排位获胜标题"
     },
     {
-      "text": "晋升化神境",
+      "text": "晋升渡劫境",
       "fontRole": "title",
       "fontPx": 39,
       "color": "#244438",
@@ -375,7 +375,7 @@
         395,
         62
       ],
-      "purpose": "晋升化神境"
+      "purpose": "晋升渡劫境"
     },
     {
       "text": "恭喜晋段",
@@ -435,7 +435,7 @@
       "purpose": "竞技积分"
     },
     {
-      "text": "+32",
+      "text": "+30",
       "fontRole": "body",
       "fontPx": 29,
       "color": "#287158",
@@ -451,7 +451,7 @@
         165,
         48
       ],
-      "purpose": "+32"
+      "purpose": "+30"
     },
     {
       "text": "当前积分",
@@ -473,7 +473,7 @@
       "purpose": "当前积分"
     },
     {
-      "text": "1280",
+      "text": "1310",
       "fontRole": "body",
       "fontPx": 29,
       "color": "#287158",
@@ -489,18 +489,18 @@
         165,
         48
       ],
-      "purpose": "1280"
+      "purpose": "1310"
     },
     {
-      "text": "星级变化",
+      "text": "连胜",
       "fontRole": "body",
       "fontPx": 25,
       "color": "#244438",
       "inkRect": [
         693,
         508,
-        793,
-        533
+        743,
+        532
       ],
       "box": [
         693,
@@ -508,18 +508,18 @@
         305,
         47
       ],
-      "purpose": "星级变化"
+      "purpose": "连胜"
     },
     {
-      "text": "+1 星",
+      "text": "1 场",
       "fontRole": "body",
       "fontPx": 29,
       "color": "#287158",
       "inkRect": [
-        1055,
+        1066,
         507,
-        1132,
-        532
+        1121,
+        533
       ],
       "box": [
         1011,
@@ -527,7 +527,7 @@
         165,
         48
       ],
-      "purpose": "+1 星"
+      "purpose": "1 场"
     },
     {
       "text": "返回大厅",
@@ -597,7 +597,7 @@
       ]
     },
     {
-      "purpose": "晋升化神境",
+      "purpose": "晋升渡劫境",
       "rect": [
         301,
         456,
@@ -633,7 +633,7 @@
       ]
     },
     {
-      "purpose": "+32",
+      "purpose": "+30",
       "rect": [
         1065,
         339,
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "purpose": "1280",
+      "purpose": "1310",
       "rect": [
         1059,
         424,
@@ -660,21 +660,21 @@
       ]
     },
     {
-      "purpose": "星级变化",
+      "purpose": "连胜",
       "rect": [
         693,
         508,
-        793,
-        533
+        743,
+        532
       ]
     },
     {
-      "purpose": "+1 星",
+      "purpose": "1 场",
       "rect": [
-        1055,
+        1066,
         507,
-        1132,
-        532
+        1121,
+        533
       ]
     },
     {
@@ -794,16 +794,16 @@
       ]
     },
     {
-      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
-      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
       "nativeSize": [
         272,
         256
       ],
-      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
       "purposes": [
-        "升入化神境徽章"
+        "升入渡劫境徽章"
       ]
     },
     {
@@ -818,7 +818,7 @@
       "purposes": [
         "竞技积分分数底板",
         "当前积分分数底板",
-        "星级变化分数底板"
+        "连胜分数底板"
       ]
     },
     {

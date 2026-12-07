@@ -11,7 +11,7 @@
     "images": 69,
     "textRuns": 1119,
     "bounds": 1779,
-    "layers": 3039
+    "layers": 3027
   },
   "views": {
     "wide": [
@@ -94,11 +94,11 @@
   },
   "existingArtPackage": {
     "record": "docs/ART_RELEASE_VALIDATION_20261206.json",
-    "sourcePngs": 288,
-    "productionSourcePngs": 273,
+    "sourcePngs": 291,
+    "productionSourcePngs": 276,
     "reviewPreviewSheets": 15,
     "atlasCoveredSources": 236,
-    "productionStandaloneSources": 37,
+    "productionStandaloneSources": 40,
     "atlasTextures": 6,
     "bakedFxSequences": 12,
     "bakedFxFrames": 192,
@@ -109,7 +109,10 @@
     "characterMotionClips": 15,
     "extendedMotionClips": {
       "flying-ingot": 720,
-      "card-warning-bell": 640
+      "card-warning-bell": 640,
+      "wildcard-bomb-soft": 520,
+      "wildcard-bomb-hard": 640,
+      "wildcard-bomb-pure": 800
     },
     "requiredTextCodepoints": 899
   },

@@ -14,8 +14,8 @@
       "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-ingot-v2.derivation.json",
       "sourceSha256": "6ad1cf9c9a51b7e2b4b60e2869df46bea13e32a1a29b246284bf03c94d06927d",
       "timeline": "assets/animations/table-extended/flying-ingot.timeline.json",
-      "timelineSha256": "9efa033855449df9afb565dc884b0c7b09a3e48ddfb4e1047cd9b23caa8fa9a4",
-      "durationMs": 720,
+      "timelineSha256": "b63e2210bfd7b8bd231226aef65a57dfc6302955c0a44ee04454ac2081ccc3d8",
+      "durationMs": 1320,
       "loop": false,
       "playback": {
         "anchors": [
@@ -23,15 +23,107 @@
           "toSeat"
         ],
         "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
-        "textSeparate": []
+        "textSeparate": [],
+        "flightDurationMs": 520,
+        "impactEffectId": "reward-sparkle"
       },
       "review": {
         "image": "assets/animations/table-extended/flying-ingot.webp",
-        "sha256": "e02aeb64c11ac2e5efdd6d588fd7a8ff05af4a8f739826e90185df6d33832add",
+        "sha256": "7e21cd035c422260a172eefcdbef9145a49e1c8b7a8253d3d2b5666b7942cd5f",
         "record": "assets/animations/table-extended/flying-ingot.webp.derivation.json",
-        "durationMs": 880,
+        "durationMs": 1480,
         "loopCount": 1,
-        "frameCount": 19
+        "frameCount": 34
+      }
+    },
+    {
+      "id": "flying-flower",
+      "label": "桃花点赞",
+      "source": "assets/fx/spring-petals.png",
+      "sourceId": "spring-petals",
+      "sourceRecord": "assets/fx/spring-petals.png.generation.json",
+      "sourceSha256": "91fe910b44c1ca801dcc5399fd2a77ba8060c24078a138bad475884660a7c1e1",
+      "timeline": "assets/animations/table-extended/flying-flower.timeline.json",
+      "timelineSha256": "232c8ed54ce42fd39fd147ea4dbb97784fab91b07e7917e7cf0a8dbae24603af",
+      "durationMs": 2020,
+      "loop": false,
+      "playback": {
+        "anchors": [
+          "fromSeat",
+          "toSeat"
+        ],
+        "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
+        "textSeparate": [],
+        "flightDurationMs": 520,
+        "impactEffectId": "spring-petals"
+      },
+      "review": {
+        "image": "assets/animations/table-extended/flying-flower.webp",
+        "sha256": "2452e3bc156b224d70f9005c3efaff3bd917964445c45f71315a01e81ef225db",
+        "record": "assets/animations/table-extended/flying-flower.webp.derivation.json",
+        "durationMs": 2180,
+        "loopCount": 1,
+        "frameCount": 52
+      }
+    },
+    {
+      "id": "flying-gourd",
+      "label": "葫芦碰杯",
+      "source": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+      "sourceId": "icon-emote-gourd",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.derivation.json",
+      "sourceSha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+      "timeline": "assets/animations/table-extended/flying-gourd.timeline.json",
+      "timelineSha256": "957238128f3b3951ff7442b2ea104764033b2694b2883f115bd7421aaf1bdf5c",
+      "durationMs": 1170,
+      "loop": false,
+      "playback": {
+        "anchors": [
+          "fromSeat",
+          "toSeat"
+        ],
+        "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
+        "textSeparate": [],
+        "flightDurationMs": 520,
+        "impactEffectId": "play-glow"
+      },
+      "review": {
+        "image": "assets/animations/table-extended/flying-gourd.webp",
+        "sha256": "85f81464b66bc889c426af0d85d63e54c3c0173737fe98d42dc3aa9301b8e222",
+        "record": "assets/animations/table-extended/flying-gourd.webp.derivation.json",
+        "durationMs": 1330,
+        "loopCount": 1,
+        "frameCount": 31
+      }
+    },
+    {
+      "id": "flying-thunder",
+      "label": "雷符助兴",
+      "source": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png",
+      "sourceId": "icon-emote-thunder",
+      "sourceRecord": "assets/ui/runtime-kit/icons/icon-emote-thunder-v1.derivation.json",
+      "sourceSha256": "7801a204eb879d3523a0df749f50a15ad9482cd7efb11adbd53bc83971543920",
+      "timeline": "assets/animations/table-extended/flying-thunder.timeline.json",
+      "timelineSha256": "8e49a22777f47e0e5ffe5b390d8c1c5b3961d4045c2a0dc20df168e5577667cd",
+      "durationMs": 1270,
+      "loop": false,
+      "playback": {
+        "anchors": [
+          "fromSeat",
+          "toSeat"
+        ],
+        "anchorsCoordinateSystem": "normalized to the usable table rectangle; x right, y down",
+        "textSeparate": [],
+        "flightDurationMs": 520,
+        "impactEffectId": "bomb-burst"
+      },
+      "review": {
+        "image": "assets/animations/table-extended/flying-thunder.webp",
+        "sha256": "d8ca3159cbbfeb46d8321f5816d61a6c0bd81c3e067ff2532c3dacab09bad74d",
+        "record": "assets/animations/table-extended/flying-thunder.webp.derivation.json",
+        "durationMs": 1430,
+        "loopCount": 1,
+        "frameCount": 33
       }
     },
     {

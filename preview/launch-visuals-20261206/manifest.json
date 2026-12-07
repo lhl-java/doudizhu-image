@@ -869,7 +869,7 @@
     },
     {
       "file": "preview/launch-visuals-20261206/ranked-wide.webp",
-      "sha256": "825ab8a50a8556bee1a4724d1f71641bc3e4cd623d30da2f5c3cfe2a8d1e77bf",
+      "sha256": "e5301a783bd2786d611482411be1fc6abe60981451a3d3018cfba379cd7d2c2a",
       "title": "紫霄排位与八阶道境徽章",
       "case": "ranked",
       "section": "collections",
@@ -880,12 +880,12 @@
       ],
       "record": "preview/launch-visuals-20261206/ranked-wide.derivation.json",
       "actualTextRuns": 14,
-      "actualLayerCount": 44,
+      "actualLayerCount": 40,
       "checkedBounds": 16
     },
     {
       "file": "preview/launch-visuals-20261206/ranked-standard.webp",
-      "sha256": "c2fac97935af042f2d6cfd5cc03cddf96d8f1cc2ac996581f4faf6bc2cfa4804",
+      "sha256": "3d30234edb4684ad68870b374188ad75c12c648163bd801017cea272f5a3eb4e",
       "title": "紫霄排位与八阶道境徽章",
       "case": "ranked",
       "section": "collections",
@@ -896,12 +896,12 @@
       ],
       "record": "preview/launch-visuals-20261206/ranked-standard.derivation.json",
       "actualTextRuns": 14,
-      "actualLayerCount": 44,
+      "actualLayerCount": 40,
       "checkedBounds": 16
     },
     {
       "file": "preview/launch-visuals-20261206/ranked-desktop.webp",
-      "sha256": "3c8106f52b328c7ec41e41d316900ee7578965faab3ef5bc579746112ba51afb",
+      "sha256": "97fe6497eff9bc44b54fc2d9c1843e23235c7ebf33f03eea65d2778864530e38",
       "title": "紫霄排位与八阶道境徽章",
       "case": "ranked",
       "section": "collections",
@@ -912,7 +912,7 @@
       ],
       "record": "preview/launch-visuals-20261206/ranked-desktop.derivation.json",
       "actualTextRuns": 14,
-      "actualLayerCount": 44,
+      "actualLayerCount": 40,
       "checkedBounds": 16
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "preview/full-launch-art/screens/42-leaderboard-desktop.webp",
-  "sha256": "4c564bfccc1125d369e2098543a46edfdaacdc59a9906a395aa1aea85307a9ba",
+  "sha256": "35d9b5c3cdaa4ef7523ff0ce02d17f387de48f787dc0cd0064aee377f454ea0c",
   "title": "排行榜",
   "case": "42-leaderboard",
   "section": "leaderboard",
@@ -92,7 +92,7 @@
         557
       ],
       "fit": "nine-slice",
-      "purpose": "排行榜纸绢台面"
+      "purpose": "仙榜排行纸绢台面"
     },
     {
       "file": "assets/ui/controls/title-primary.png",
@@ -103,7 +103,7 @@
         161
       ],
       "fit": "contain",
-      "purpose": "排行榜玉绿标题牌"
+      "purpose": "仙榜排行玉绿标题牌"
     },
     {
       "textIndex": 1,
@@ -113,249 +113,445 @@
         306,
         72
       ],
-      "purpose": "排行榜标题"
-    },
-    {
-      "file": "assets/ui/controls/primary-normal.png",
-      "rect": [
-        163,
-        211,
-        143,
-        54
-      ],
-      "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "全服排行已选",
-      "sourceCrop": [
-        31,
-        62,
-        361,
-        161
-      ],
-      "sourceSlice": 72,
-      "displayedSlice": 39
+      "purpose": "仙榜排行标题"
     },
     {
       "textIndex": 2,
       "rect": [
-        180,
-        214,
-        109,
-        48
+        174,
+        197,
+        388,
+        43
       ],
-      "purpose": "全服排行已选文案"
-    },
-    {
-      "file": "assets/ui/controls/secondary-normal.png",
-      "rect": [
-        320,
-        211,
-        143,
-        54
-      ],
-      "fit": "alpha-trimmed-horizontal-slice",
-      "purpose": "好友排行",
-      "sourceCrop": [
-        31,
-        11,
-        363,
-        113
-      ],
-      "sourceSlice": 72,
-      "displayedSlice": 38
+      "purpose": "排行榜排序类型"
     },
     {
       "textIndex": 3,
       "rect": [
-        337,
-        214,
-        109,
-        48
+        667,
+        201,
+        455,
+        38
       ],
-      "purpose": "好友排行文案"
+      "purpose": "榜单数据排序"
     },
     {
-      "textIndex": 4,
-      "rect": [
-        939,
-        214,
-        175,
-        48
-      ],
-      "purpose": "排行计分类型"
-    },
-    {
-      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
       "rect": [
         163,
-        281,
+        250,
         969,
-        77
+        67
       ],
       "fit": "nine-slice",
       "purpose": "第1名排行"
     },
     {
-      "file": "assets/characters/daotong/expressions/smile.png",
+      "textIndex": 4,
       "rect": [
-        295,
-        284,
-        71,
-        70
-      ],
-      "fit": "contain",
-      "purpose": "青篱排行头像"
-    },
-    {
-      "textIndex": 5,
-      "rect": [
-        207,
-        297,
-        72,
-        43
+        212,
+        257,
+        59,
+        52
       ],
       "purpose": "青篱名次"
     },
     {
-      "textIndex": 6,
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
       "rect": [
-        390,
-        295,
-        244,
-        47
+        274,
+        256,
+        53,
+        54
+      ],
+      "fit": "contain",
+      "purpose": "青篱真实道境徽章"
+    },
+    {
+      "textIndex": 5,
+      "rect": [
+        342,
+        255,
+        223,
+        54
       ],
       "purpose": "青篱昵称"
     },
     {
+      "textIndex": 6,
+      "rect": [
+        570,
+        255,
+        136,
+        54
+      ],
+      "purpose": "青篱当前道境"
+    },
+    {
       "textIndex": 7,
       "rect": [
-        931,
-        296,
-        157,
-        47
+        696,
+        255,
+        174,
+        54
       ],
-      "purpose": "青篱道境积分"
+      "purpose": "青篱排行铜钱余额"
+    },
+    {
+      "textIndex": 8,
+      "rect": [
+        870,
+        255,
+        136,
+        54
+      ],
+      "purpose": "青篱胜场与对局"
+    },
+    {
+      "textIndex": 9,
+      "rect": [
+        1001,
+        255,
+        73,
+        54
+      ],
+      "purpose": "青篱榜单身份"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
       "rect": [
         163,
-        376,
+        325,
         969,
-        77
+        67
       ],
       "fit": "nine-slice",
       "purpose": "第2名排行"
     },
     {
-      "file": "assets/characters/taohua/expressions/smile.png",
-      "rect": [
-        295,
-        379,
-        71,
-        70
-      ],
-      "fit": "contain",
-      "purpose": "桃花牌友排行头像"
-    },
-    {
-      "textIndex": 8,
-      "rect": [
-        207,
-        392,
-        72,
-        43
-      ],
-      "purpose": "桃花牌友名次"
-    },
-    {
-      "textIndex": 9,
-      "rect": [
-        390,
-        390,
-        244,
-        47
-      ],
-      "purpose": "桃花牌友昵称"
-    },
-    {
       "textIndex": 10,
       "rect": [
-        931,
-        391,
-        157,
-        47
+        212,
+        332,
+        59,
+        52
       ],
-      "purpose": "桃花牌友道境积分"
+      "purpose": "竹露名次"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "rect": [
+        274,
+        331,
+        53,
+        54
+      ],
+      "fit": "contain",
+      "purpose": "竹露真实道境徽章"
+    },
+    {
+      "textIndex": 11,
+      "rect": [
+        342,
+        330,
+        223,
+        54
+      ],
+      "purpose": "竹露昵称"
+    },
+    {
+      "textIndex": 12,
+      "rect": [
+        570,
+        330,
+        136,
+        54
+      ],
+      "purpose": "竹露当前道境"
+    },
+    {
+      "textIndex": 13,
+      "rect": [
+        696,
+        330,
+        174,
+        54
+      ],
+      "purpose": "竹露排行铜钱余额"
+    },
+    {
+      "textIndex": 14,
+      "rect": [
+        870,
+        330,
+        136,
+        54
+      ],
+      "purpose": "竹露胜场与对局"
+    },
+    {
+      "textIndex": 15,
+      "rect": [
+        1001,
+        330,
+        73,
+        54
+      ],
+      "purpose": "竹露榜单身份"
     },
     {
       "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
       "rect": [
         163,
-        471,
+        400,
         969,
-        77
+        67
       ],
       "fit": "nine-slice",
       "purpose": "第3名排行"
     },
     {
-      "file": "assets/characters/hulu/expressions/smile.png",
+      "textIndex": 16,
       "rect": [
-        295,
-        474,
-        71,
-        70
-      ],
-      "fit": "contain",
-      "purpose": "葫芦长者排行头像"
-    },
-    {
-      "textIndex": 11,
-      "rect": [
-        207,
-        487,
-        72,
-        43
+        212,
+        407,
+        59,
+        52
       ],
       "purpose": "葫芦长者名次"
     },
     {
-      "textIndex": 12,
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
       "rect": [
-        390,
-        485,
-        244,
-        47
+        274,
+        406,
+        53,
+        54
+      ],
+      "fit": "contain",
+      "purpose": "葫芦长者真实道境徽章"
+    },
+    {
+      "textIndex": 17,
+      "rect": [
+        342,
+        405,
+        223,
+        54
       ],
       "purpose": "葫芦长者昵称"
     },
     {
-      "textIndex": 13,
+      "textIndex": 18,
       "rect": [
-        931,
-        486,
-        157,
-        47
+        570,
+        405,
+        136,
+        54
       ],
-      "purpose": "葫芦长者道境积分"
+      "purpose": "葫芦长者当前道境"
     },
     {
-      "textIndex": 14,
+      "textIndex": 19,
       "rect": [
-        187,
-        584,
-        679,
-        50
+        696,
+        405,
+        174,
+        54
       ],
-      "purpose": "当前玩家名次"
+      "purpose": "葫芦长者排行铜钱余额"
+    },
+    {
+      "textIndex": 20,
+      "rect": [
+        870,
+        405,
+        136,
+        54
+      ],
+      "purpose": "葫芦长者胜场与对局"
+    },
+    {
+      "textIndex": 21,
+      "rect": [
+        1001,
+        405,
+        73,
+        54
+      ],
+      "purpose": "葫芦长者榜单身份"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-normal.png",
+      "rect": [
+        163,
+        475,
+        969,
+        67
+      ],
+      "fit": "nine-slice",
+      "purpose": "第4名排行"
+    },
+    {
+      "textIndex": 22,
+      "rect": [
+        212,
+        482,
+        59,
+        52
+      ],
+      "purpose": "桃花牌友名次"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "rect": [
+        274,
+        481,
+        53,
+        54
+      ],
+      "fit": "contain",
+      "purpose": "桃花牌友真实道境徽章"
+    },
+    {
+      "textIndex": 23,
+      "rect": [
+        342,
+        480,
+        223,
+        54
+      ],
+      "purpose": "桃花牌友昵称"
+    },
+    {
+      "textIndex": 24,
+      "rect": [
+        570,
+        480,
+        136,
+        54
+      ],
+      "purpose": "桃花牌友当前道境"
+    },
+    {
+      "textIndex": 25,
+      "rect": [
+        696,
+        480,
+        174,
+        54
+      ],
+      "purpose": "桃花牌友排行铜钱余额"
+    },
+    {
+      "textIndex": 26,
+      "rect": [
+        870,
+        480,
+        136,
+        54
+      ],
+      "purpose": "桃花牌友胜场与对局"
+    },
+    {
+      "textIndex": 27,
+      "rect": [
+        1001,
+        480,
+        73,
+        54
+      ],
+      "purpose": "桃花牌友榜单身份"
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "rect": [
+        163,
+        550,
+        969,
+        67
+      ],
+      "fit": "nine-slice",
+      "purpose": "第5名排行"
+    },
+    {
+      "textIndex": 28,
+      "rect": [
+        212,
+        557,
+        59,
+        52
+      ],
+      "purpose": "玉绿道童名次"
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "rect": [
+        274,
+        556,
+        53,
+        54
+      ],
+      "fit": "contain",
+      "purpose": "玉绿道童真实道境徽章"
+    },
+    {
+      "textIndex": 29,
+      "rect": [
+        342,
+        555,
+        223,
+        54
+      ],
+      "purpose": "玉绿道童昵称"
+    },
+    {
+      "textIndex": 30,
+      "rect": [
+        570,
+        555,
+        136,
+        54
+      ],
+      "purpose": "玉绿道童当前道境"
+    },
+    {
+      "textIndex": 31,
+      "rect": [
+        696,
+        555,
+        174,
+        54
+      ],
+      "purpose": "玉绿道童排行铜钱余额"
+    },
+    {
+      "textIndex": 32,
+      "rect": [
+        870,
+        555,
+        136,
+        54
+      ],
+      "purpose": "玉绿道童胜场与对局"
+    },
+    {
+      "textIndex": 33,
+      "rect": [
+        1001,
+        555,
+        73,
+        54
+      ],
+      "purpose": "玉绿道童榜单身份"
     },
     {
       "file": "assets/ui/controls/secondary-normal.png",
       "rect": [
-        911,
-        605,
-        191,
-        69
+        940,
+        627,
+        182,
+        56
       ],
       "fit": "alpha-trimmed-horizontal-slice",
       "purpose": "刷新排行榜",
@@ -366,15 +562,15 @@
         113
       ],
       "sourceSlice": 72,
-      "displayedSlice": 49
+      "displayedSlice": 40
     },
     {
-      "textIndex": 15,
+      "textIndex": 34,
       "rect": [
-        928,
-        608,
-        157,
-        63
+        957,
+        630,
+        148,
+        50
       ],
       "purpose": "刷新排行榜文案"
     }
@@ -400,14 +596,14 @@
       "purpose": "返回大厅文案"
     },
     {
-      "text": "排行榜",
+      "text": "仙榜排行",
       "fontRole": "title",
       "fontPx": 39,
       "color": "#fff4d8",
       "inkRect": [
-        589,
+        570,
         101,
-        706,
+        726,
         137
       ],
       "box": [
@@ -416,271 +612,632 @@
         306,
         72
       ],
-      "purpose": "排行榜标题"
+      "purpose": "仙榜排行标题"
     },
     {
-      "text": "全服",
-      "fontRole": "body",
-      "fontPx": 25,
-      "color": "#fff3d2",
-      "inkRect": [
-        209,
-        226,
-        259,
-        249
-      ],
-      "box": [
-        180,
-        214,
-        109,
-        48
-      ],
-      "purpose": "全服排行已选文案"
-    },
-    {
-      "text": "好友",
-      "fontRole": "body",
-      "fontPx": 25,
-      "color": "#284239",
-      "inkRect": [
-        366,
-        226,
-        416,
-        249
-      ],
-      "box": [
-        337,
-        214,
-        109,
-        48
-      ],
-      "purpose": "好友排行文案"
-    },
-    {
-      "text": "道境积分",
-      "fontRole": "body",
-      "fontPx": 25,
+      "text": "全服铜钱榜",
+      "fontRole": "title",
+      "fontPx": 34,
       "color": "#234438",
       "inkRect": [
-        976,
-        225,
-        1076,
-        250
+        174,
+        203,
+        344,
+        233
       ],
       "box": [
-        939,
-        214,
-        175,
-        48
+        174,
+        197,
+        388,
+        43
       ],
-      "purpose": "排行计分类型"
+      "purpose": "排行榜排序类型"
+    },
+    {
+      "text": "铜钱降序 · 同余额比较胜场",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#57685b",
+      "inkRect": [
+        758,
+        208,
+        1031,
+        232
+      ],
+      "box": [
+        667,
+        201,
+        455,
+        38
+      ],
+      "purpose": "榜单数据排序"
     },
     {
       "text": "01",
       "fontRole": "title",
-      "fontPx": 29,
+      "fontPx": 28,
       "color": "#234438",
       "inkRect": [
-        228,
-        307,
-        258,
-        329
+        227,
+        272,
+        255,
+        293
       ],
       "box": [
-        207,
-        297,
-        72,
-        43
+        212,
+        257,
+        59,
+        52
       ],
       "purpose": "青篱名次"
     },
     {
       "text": "青篱",
       "fontRole": "body",
-      "fontPx": 28,
+      "fontPx": 27,
       "color": "#234438",
       "inkRect": [
-        390,
-        305,
-        446,
-        332
+        342,
+        269,
+        396,
+        294
       ],
       "box": [
-        390,
-        295,
-        244,
-        47
+        342,
+        255,
+        223,
+        54
       ],
       "purpose": "青篱昵称"
     },
     {
-      "text": "1380",
+      "text": "渡劫境",
       "fontRole": "body",
-      "fontPx": 27,
+      "fontPx": 23,
       "color": "#234438",
       "inkRect": [
-        977,
-        309,
-        1041,
-        329
+        603,
+        270,
+        672,
+        293
       ],
       "box": [
-        931,
-        296,
-        157,
-        47
+        570,
+        255,
+        136,
+        54
       ],
-      "purpose": "青篱道境积分"
+      "purpose": "青篱当前道境"
+    },
+    {
+      "text": "52,800 铜钱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        714,
+        270,
+        852,
+        294
+      ],
+      "box": [
+        696,
+        255,
+        174,
+        54
+      ],
+      "purpose": "青篱排行铜钱余额"
+    },
+    {
+      "text": "83胜/120局",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        879,
+        271,
+        997,
+        292
+      ],
+      "box": [
+        870,
+        255,
+        136,
+        54
+      ],
+      "purpose": "青篱胜场与对局"
+    },
+    {
+      "text": "道友",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1015,
+        271,
+        1059,
+        293
+      ],
+      "box": [
+        1001,
+        255,
+        73,
+        54
+      ],
+      "purpose": "青篱榜单身份"
     },
     {
       "text": "02",
       "fontRole": "title",
-      "fontPx": 29,
-      "color": "#234438",
-      "inkRect": [
-        228,
-        402,
-        258,
-        424
-      ],
-      "box": [
-        207,
-        392,
-        72,
-        43
-      ],
-      "purpose": "桃花牌友名次"
-    },
-    {
-      "text": "桃花牌友",
-      "fontRole": "body",
       "fontPx": 28,
       "color": "#234438",
       "inkRect": [
-        390,
-        400,
-        502,
-        427
+        227,
+        347,
+        255,
+        368
       ],
       "box": [
-        390,
-        390,
-        244,
-        47
+        212,
+        332,
+        59,
+        52
       ],
-      "purpose": "桃花牌友昵称"
+      "purpose": "竹露名次"
     },
     {
-      "text": "1240",
+      "text": "竹露",
       "fontRole": "body",
       "fontPx": 27,
       "color": "#234438",
       "inkRect": [
-        977,
-        404,
-        1041,
-        424
+        342,
+        344,
+        396,
+        369
       ],
       "box": [
-        931,
-        391,
-        157,
-        47
+        342,
+        330,
+        223,
+        54
       ],
-      "purpose": "桃花牌友道境积分"
+      "purpose": "竹露昵称"
+    },
+    {
+      "text": "炼虚境",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#234438",
+      "inkRect": [
+        603,
+        345,
+        672,
+        368
+      ],
+      "box": [
+        570,
+        330,
+        136,
+        54
+      ],
+      "purpose": "竹露当前道境"
+    },
+    {
+      "text": "48,100 铜钱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        714,
+        345,
+        852,
+        369
+      ],
+      "box": [
+        696,
+        330,
+        174,
+        54
+      ],
+      "purpose": "竹露排行铜钱余额"
+    },
+    {
+      "text": "76胜/102局",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        879,
+        346,
+        997,
+        367
+      ],
+      "box": [
+        870,
+        330,
+        136,
+        54
+      ],
+      "purpose": "竹露胜场与对局"
+    },
+    {
+      "text": "道友",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1015,
+        346,
+        1059,
+        368
+      ],
+      "box": [
+        1001,
+        330,
+        73,
+        54
+      ],
+      "purpose": "竹露榜单身份"
     },
     {
       "text": "03",
       "fontRole": "title",
-      "fontPx": 29,
+      "fontPx": 28,
       "color": "#234438",
       "inkRect": [
-        228,
-        497,
-        258,
-        519
+        227,
+        422,
+        255,
+        443
       ],
       "box": [
-        207,
-        487,
-        72,
-        43
+        212,
+        407,
+        59,
+        52
       ],
       "purpose": "葫芦长者名次"
     },
     {
       "text": "葫芦长者",
       "fontRole": "body",
-      "fontPx": 28,
+      "fontPx": 27,
       "color": "#234438",
       "inkRect": [
-        390,
-        495,
-        502,
-        522
+        342,
+        419,
+        450,
+        445
       ],
       "box": [
-        390,
-        485,
-        244,
-        47
+        342,
+        405,
+        223,
+        54
       ],
       "purpose": "葫芦长者昵称"
     },
     {
-      "text": "1097",
+      "text": "化神境",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#234438",
+      "inkRect": [
+        603,
+        421,
+        672,
+        443
+      ],
+      "box": [
+        570,
+        405,
+        136,
+        54
+      ],
+      "purpose": "葫芦长者当前道境"
+    },
+    {
+      "text": "48,100 铜钱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        714,
+        420,
+        852,
+        444
+      ],
+      "box": [
+        696,
+        405,
+        174,
+        54
+      ],
+      "purpose": "葫芦长者排行铜钱余额"
+    },
+    {
+      "text": "69胜/104局",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        879,
+        421,
+        997,
+        442
+      ],
+      "box": [
+        870,
+        405,
+        136,
+        54
+      ],
+      "purpose": "葫芦长者胜场与对局"
+    },
+    {
+      "text": "道友",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1015,
+        421,
+        1059,
+        443
+      ],
+      "box": [
+        1001,
+        405,
+        73,
+        54
+      ],
+      "purpose": "葫芦长者榜单身份"
+    },
+    {
+      "text": "04",
+      "fontRole": "title",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        227,
+        497,
+        255,
+        518
+      ],
+      "box": [
+        212,
+        482,
+        59,
+        52
+      ],
+      "purpose": "桃花牌友名次"
+    },
+    {
+      "text": "桃花牌友",
       "fontRole": "body",
       "fontPx": 27,
       "color": "#234438",
       "inkRect": [
-        977,
-        499,
-        1041,
+        342,
+        493,
+        450,
+        520
+      ],
+      "box": [
+        342,
+        480,
+        223,
+        54
+      ],
+      "purpose": "桃花牌友昵称"
+    },
+    {
+      "text": "元婴境",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#234438",
+      "inkRect": [
+        603,
+        496,
+        672,
+        518
+      ],
+      "box": [
+        570,
+        480,
+        136,
+        54
+      ],
+      "purpose": "桃花牌友当前道境"
+    },
+    {
+      "text": "46,000 铜钱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        714,
+        495,
+        852,
         519
       ],
       "box": [
-        931,
-        486,
-        157,
-        47
+        696,
+        480,
+        174,
+        54
       ],
-      "purpose": "葫芦长者道境积分"
+      "purpose": "桃花牌友排行铜钱余额"
     },
     {
-      "text": "我的名次  27",
+      "text": "63胜/94局",
       "fontRole": "body",
-      "fontPx": 24,
+      "fontPx": 22,
       "color": "#234438",
       "inkRect": [
-        187,
-        597,
-        325,
-        620
+        885,
+        496,
+        990,
+        517
       ],
       "box": [
-        187,
-        584,
-        679,
-        50
+        870,
+        480,
+        136,
+        54
       ],
-      "purpose": "当前玩家名次"
+      "purpose": "桃花牌友胜场与对局"
+    },
+    {
+      "text": "道友",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1015,
+        496,
+        1059,
+        518
+      ],
+      "box": [
+        1001,
+        480,
+        73,
+        54
+      ],
+      "purpose": "桃花牌友榜单身份"
+    },
+    {
+      "text": "05",
+      "fontRole": "title",
+      "fontPx": 28,
+      "color": "#234438",
+      "inkRect": [
+        227,
+        572,
+        255,
+        593
+      ],
+      "box": [
+        212,
+        557,
+        59,
+        52
+      ],
+      "purpose": "玉绿道童名次"
+    },
+    {
+      "text": "玉绿道童",
+      "fontRole": "body",
+      "fontPx": 27,
+      "color": "#234438",
+      "inkRect": [
+        342,
+        568,
+        450,
+        595
+      ],
+      "box": [
+        342,
+        555,
+        223,
+        54
+      ],
+      "purpose": "玉绿道童昵称"
+    },
+    {
+      "text": "炼虚境",
+      "fontRole": "body",
+      "fontPx": 23,
+      "color": "#234438",
+      "inkRect": [
+        603,
+        570,
+        672,
+        593
+      ],
+      "box": [
+        570,
+        555,
+        136,
+        54
+      ],
+      "purpose": "玉绿道童当前道境"
+    },
+    {
+      "text": "42,200 铜钱",
+      "fontRole": "body",
+      "fontPx": 25,
+      "color": "#234438",
+      "inkRect": [
+        714,
+        570,
+        852,
+        594
+      ],
+      "box": [
+        696,
+        555,
+        174,
+        54
+      ],
+      "purpose": "玉绿道童排行铜钱余额"
+    },
+    {
+      "text": "56胜/86局",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        885,
+        571,
+        990,
+        592
+      ],
+      "box": [
+        870,
+        555,
+        136,
+        54
+      ],
+      "purpose": "玉绿道童胜场与对局"
+    },
+    {
+      "text": "我",
+      "fontRole": "body",
+      "fontPx": 22,
+      "color": "#234438",
+      "inkRect": [
+        1026,
+        572,
+        1048,
+        592
+      ],
+      "box": [
+        1001,
+        555,
+        73,
+        54
+      ],
+      "purpose": "玉绿道童榜单身份"
     },
     {
       "text": "刷新",
       "fontRole": "body",
-      "fontPx": 31,
+      "fontPx": 26,
       "color": "#284239",
       "inkRect": [
-        975,
-        624,
-        1037,
-        654
+        1005,
+        642,
+        1057,
+        668
       ],
       "box": [
-        928,
-        608,
-        157,
-        63
+        957,
+        630,
+        148,
+        50
       ],
       "purpose": "刷新排行榜文案"
     }
@@ -705,165 +1262,318 @@
       ]
     },
     {
-      "purpose": "排行榜标题",
+      "purpose": "仙榜排行标题",
       "rect": [
-        589,
+        570,
         101,
-        706,
+        726,
         137
       ]
     },
     {
-      "purpose": "全服排行已选",
+      "purpose": "排行榜排序类型",
       "rect": [
-        163,
-        211,
-        306,
-        265
+        174,
+        203,
+        344,
+        233
       ]
     },
     {
-      "purpose": "全服排行已选文案",
+      "purpose": "榜单数据排序",
       "rect": [
-        209,
-        226,
-        259,
-        249
-      ]
-    },
-    {
-      "purpose": "好友排行",
-      "rect": [
-        320,
-        211,
-        463,
-        265
-      ]
-    },
-    {
-      "purpose": "好友排行文案",
-      "rect": [
-        366,
-        226,
-        416,
-        249
-      ]
-    },
-    {
-      "purpose": "排行计分类型",
-      "rect": [
-        976,
-        225,
-        1076,
-        250
+        758,
+        208,
+        1031,
+        232
       ]
     },
     {
       "purpose": "青篱名次",
       "rect": [
-        228,
-        307,
-        258,
-        329
+        227,
+        272,
+        255,
+        293
       ]
     },
     {
       "purpose": "青篱昵称",
       "rect": [
-        390,
-        305,
-        446,
-        332
+        342,
+        269,
+        396,
+        294
       ]
     },
     {
-      "purpose": "青篱道境积分",
+      "purpose": "青篱当前道境",
       "rect": [
-        977,
-        309,
-        1041,
-        329
+        603,
+        270,
+        672,
+        293
       ]
     },
     {
-      "purpose": "桃花牌友名次",
+      "purpose": "青篱排行铜钱余额",
       "rect": [
-        228,
-        402,
-        258,
-        424
+        714,
+        270,
+        852,
+        294
       ]
     },
     {
-      "purpose": "桃花牌友昵称",
+      "purpose": "青篱胜场与对局",
       "rect": [
-        390,
-        400,
-        502,
-        427
+        879,
+        271,
+        997,
+        292
       ]
     },
     {
-      "purpose": "桃花牌友道境积分",
+      "purpose": "青篱榜单身份",
       "rect": [
-        977,
-        404,
-        1041,
-        424
+        1015,
+        271,
+        1059,
+        293
+      ]
+    },
+    {
+      "purpose": "竹露名次",
+      "rect": [
+        227,
+        347,
+        255,
+        368
+      ]
+    },
+    {
+      "purpose": "竹露昵称",
+      "rect": [
+        342,
+        344,
+        396,
+        369
+      ]
+    },
+    {
+      "purpose": "竹露当前道境",
+      "rect": [
+        603,
+        345,
+        672,
+        368
+      ]
+    },
+    {
+      "purpose": "竹露排行铜钱余额",
+      "rect": [
+        714,
+        345,
+        852,
+        369
+      ]
+    },
+    {
+      "purpose": "竹露胜场与对局",
+      "rect": [
+        879,
+        346,
+        997,
+        367
+      ]
+    },
+    {
+      "purpose": "竹露榜单身份",
+      "rect": [
+        1015,
+        346,
+        1059,
+        368
       ]
     },
     {
       "purpose": "葫芦长者名次",
       "rect": [
-        228,
-        497,
-        258,
-        519
+        227,
+        422,
+        255,
+        443
       ]
     },
     {
       "purpose": "葫芦长者昵称",
       "rect": [
-        390,
-        495,
-        502,
-        522
+        342,
+        419,
+        450,
+        445
       ]
     },
     {
-      "purpose": "葫芦长者道境积分",
+      "purpose": "葫芦长者当前道境",
       "rect": [
-        977,
-        499,
-        1041,
+        603,
+        421,
+        672,
+        443
+      ]
+    },
+    {
+      "purpose": "葫芦长者排行铜钱余额",
+      "rect": [
+        714,
+        420,
+        852,
+        444
+      ]
+    },
+    {
+      "purpose": "葫芦长者胜场与对局",
+      "rect": [
+        879,
+        421,
+        997,
+        442
+      ]
+    },
+    {
+      "purpose": "葫芦长者榜单身份",
+      "rect": [
+        1015,
+        421,
+        1059,
+        443
+      ]
+    },
+    {
+      "purpose": "桃花牌友名次",
+      "rect": [
+        227,
+        497,
+        255,
+        518
+      ]
+    },
+    {
+      "purpose": "桃花牌友昵称",
+      "rect": [
+        342,
+        493,
+        450,
+        520
+      ]
+    },
+    {
+      "purpose": "桃花牌友当前道境",
+      "rect": [
+        603,
+        496,
+        672,
+        518
+      ]
+    },
+    {
+      "purpose": "桃花牌友排行铜钱余额",
+      "rect": [
+        714,
+        495,
+        852,
         519
       ]
     },
     {
-      "purpose": "当前玩家名次",
+      "purpose": "桃花牌友胜场与对局",
       "rect": [
-        187,
-        597,
-        325,
-        620
+        885,
+        496,
+        990,
+        517
+      ]
+    },
+    {
+      "purpose": "桃花牌友榜单身份",
+      "rect": [
+        1015,
+        496,
+        1059,
+        518
+      ]
+    },
+    {
+      "purpose": "玉绿道童名次",
+      "rect": [
+        227,
+        572,
+        255,
+        593
+      ]
+    },
+    {
+      "purpose": "玉绿道童昵称",
+      "rect": [
+        342,
+        568,
+        450,
+        595
+      ]
+    },
+    {
+      "purpose": "玉绿道童当前道境",
+      "rect": [
+        603,
+        570,
+        672,
+        593
+      ]
+    },
+    {
+      "purpose": "玉绿道童排行铜钱余额",
+      "rect": [
+        714,
+        570,
+        852,
+        594
+      ]
+    },
+    {
+      "purpose": "玉绿道童胜场与对局",
+      "rect": [
+        885,
+        571,
+        990,
+        592
+      ]
+    },
+    {
+      "purpose": "玉绿道童榜单身份",
+      "rect": [
+        1026,
+        572,
+        1048,
+        592
       ]
     },
     {
       "purpose": "刷新排行榜",
       "rect": [
-        911,
-        605,
-        1102,
-        674
+        940,
+        627,
+        1122,
+        683
       ]
     },
     {
       "purpose": "刷新排行榜文案",
       "rect": [
-        975,
-        624,
-        1037,
-        654
+        1005,
+        642,
+        1057,
+        668
       ]
     }
   ],
@@ -904,7 +1614,6 @@
       "provenanceRecord": "assets/ui/controls/secondary-normal.derivation.json",
       "purposes": [
         "返回大厅",
-        "好友排行",
         "刷新排行榜"
       ]
     },
@@ -918,7 +1627,7 @@
       ],
       "provenanceRecord": "assets/ui/controls/panel.derivation.json",
       "purposes": [
-        "排行榜纸绢台面"
+        "仙榜排行纸绢台面"
       ]
     },
     {
@@ -931,46 +1640,7 @@
       ],
       "provenanceRecord": "assets/ui/controls/title-primary.derivation.json",
       "purposes": [
-        "排行榜玉绿标题牌"
-      ]
-    },
-    {
-      "file": "assets/ui/controls/primary-normal.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/controls/primary-normal.png",
-      "sha256": "a2aa9afff3b9ef559a23ddef8d1b991691c09a609b7ea96b453c56c586b5f021",
-      "nativeSize": [
-        363,
-        182
-      ],
-      "provenanceRecord": "assets/ui/controls/primary-normal.derivation.json",
-      "purposes": [
-        "全服排行已选"
-      ]
-    },
-    {
-      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-selected.png",
-      "sha256": "104310e2e9a32a013f3f99aab5ef12554213fd2e71242a784d49aec5df952c96",
-      "nativeSize": [
-        655,
-        113
-      ],
-      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-selected.derivation.json",
-      "purposes": [
-        "第1名排行"
-      ]
-    },
-    {
-      "file": "assets/characters/daotong/expressions/smile.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/characters/daotong/expressions/smile.png",
-      "sha256": "613d2dbb615ff1ecc5a7cb76725b611e0ad1be0fda3cccf5487c9d8139f949cc",
-      "nativeSize": [
-        256,
-        256
-      ],
-      "provenanceRecord": "assets/characters/daotong/expressions/smile.derivation.json",
-      "purposes": [
-        "青篱排行头像"
+        "仙榜排行玉绿标题牌"
       ]
     },
     {
@@ -983,34 +1653,76 @@
       ],
       "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-normal.derivation.json",
       "purposes": [
+        "第1名排行",
         "第2名排行",
-        "第3名排行"
+        "第3名排行",
+        "第4名排行"
       ]
     },
     {
-      "file": "assets/characters/taohua/expressions/smile.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/characters/taohua/expressions/smile.png",
-      "sha256": "60717fdd3163e9e372e3c62ccf0b168d7834fe4f2879ba7c0dc1250b2d1d6695",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-7-v1.png",
+      "sha256": "74dde8121e3ce3006ebd71508b7551a5dc410d3e6c8a3e96be73f72c0582f20f",
       "nativeSize": [
-        256,
+        272,
         256
       ],
-      "provenanceRecord": "assets/characters/taohua/expressions/smile.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-7-v1.derivation.json",
       "purposes": [
-        "桃花牌友排行头像"
+        "青篱真实道境徽章"
       ]
     },
     {
-      "file": "assets/characters/hulu/expressions/smile.png",
-      "absolutePath": "E:/work/doudizhu-image/assets/characters/hulu/expressions/smile.png",
-      "sha256": "df8b54b85a9a468bb599cf18d22d08e76bc340ffeda75b2c1b6c893e89309a2f",
+      "file": "assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-6-v1.png",
+      "sha256": "9203e9eebead2d2cd2259895e2a0de41f5d0a4cbcb1a0c8d0b5aeba496208246",
       "nativeSize": [
-        256,
+        272,
         256
       ],
-      "provenanceRecord": "assets/characters/hulu/expressions/smile.derivation.json",
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-6-v1.derivation.json",
       "purposes": [
-        "葫芦长者排行头像"
+        "竹露真实道境徽章",
+        "玉绿道童真实道境徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-5-v1.png",
+      "sha256": "32cb3b6dfba5ec5850b6602b055066dd8829fb426d8a2731501f31d42e44d4ca",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-5-v1.derivation.json",
+      "purposes": [
+        "葫芦长者真实道境徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/icons/rank-tier-4-v1.png",
+      "sha256": "935fec8014f7b70a4235c58859ffff9e3636b845dce9357b2087c99fbe31c389",
+      "nativeSize": [
+        272,
+        256
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/icons/rank-tier-4-v1.derivation.json",
+      "purposes": [
+        "桃花牌友真实道境徽章"
+      ]
+    },
+    {
+      "file": "assets/ui/runtime-kit/skins/list-row-selected.png",
+      "absolutePath": "E:/work/doudizhu-image/assets/ui/runtime-kit/skins/list-row-selected.png",
+      "sha256": "104310e2e9a32a013f3f99aab5ef12554213fd2e71242a784d49aec5df952c96",
+      "nativeSize": [
+        655,
+        113
+      ],
+      "provenanceRecord": "assets/ui/runtime-kit/skins/list-row-selected.derivation.json",
+      "purposes": [
+        "第5名排行"
       ]
     }
   ],

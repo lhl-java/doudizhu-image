@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "flying-gourd",
+  "status": "candidate_pending_user_review",
+  "durationMs": 1170,
+  "loop": false,
+  "timeUnit": "ms",
+  "interpolation": "analytic_flight_then_effect",
+  "blend": "normal",
+  "spritePivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": "assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png",
+  "sourceId": "icon-emote-gourd",
+  "sourceSha256": "bf6c39c0f15e5ee5daec53fea61849bf3a93637322628da654338941d27fbd0e",
+  "triggers": {
+    "type": "emote",
+    "id": "gourd",
+    "changesGameValues": false
+  },
+  "textSeparate": [],
+  "anchors": {
+    "coordinates": "normalized to the usable table rectangle; x right, y down",
+    "keys": [
+      "fromSeat",
+      "toSeat"
+    ],
+    "previewDefaults": {
+      "fromSeat": [
+        0.11,
+        0.7
+      ],
+      "toSeat": [
+        0.89,
+        0.36
+      ]
+    },
+    "safeInset": "Reduce sprite size to keep both anchors and the upper flight arc clear of surrounding overlays."
+  },
+  "baseSizeViewportHeight": 0.08888888888888889,
+  "path": {
+    "basis": "cubic_ease_out_sine_lift",
+    "durationMs": 520,
+    "liftViewportHeight": 0.1,
+    "baseScale": 0.85,
+    "scalePulse": 0.35,
+    "formula": "u = elapsed / durationMs; p = 1-(1-u)^3; center = lerp(fromSeat,toSeat,p); center.y -= liftViewportHeight*sin(pi*u); scale = baseScale+scalePulse*sin(pi*u)"
+  },
+  "impact": {
+    "effectId": "play-glow",
+    "anchor": "toSeat",
+    "atMs": 520,
+    "baseSizeViewportHeight": 0.2222222222222222
+  }
+}

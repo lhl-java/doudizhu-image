@@ -32,8 +32,8 @@
   .stage img.still { max-width: 38%; max-height: 57%; width: auto; height: auto; }
   .stage.is-playing img.still { visibility: hidden; }
   .anchor { position: absolute; display: grid; place-items: center; min-width: 22px; aspect-ratio: 1; transform: translate(-50%,-50%); border: 1px dashed #ecd09b; border-radius: 50%; color: #f6dfa9; font-size: 11px; }
-  .from { left: 18%; top: 66%; }
-  .to { left: 82%; top: 36%; }
+  .from { left: 11%; top: 70%; }
+  .to { left: 89%; top: 36%; }
   .warning-copy { position: absolute; inset: auto 0 8% 0; text-align: center; color: #ffe4a6; font-weight: 700; }
   .clip-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
   button { min-height: 43px; cursor: pointer; padding: 6px 18px; font: inherit; border: 1px solid #ebcb80; border-radius: 6px; color: #16392e; background: #ecd092; }
@@ -47,24 +47,81 @@
   <header>
     <a href="../review-current.html">返回美术审核</a>
     <h1>牌桌动效审核</h1>
-    <p>点击播放后，每段只播一次。请看元宝是否沿两座之间清楚移动，警钟轻摆时旁边的报单、报双文字是否易读。</p>
+    <p>点击播放查看四种牌桌互动的飞行和落点反馈。每种互动飞行 520 毫秒，仅作表情反馈。报单和报双共用警钟动效。</p>
   </header>
   <section class="cards" aria-label="动效样例">
     <article class="clip" id="flying-ingot">
       <h2>飞行元宝表情</h2>
-      <p>720 毫秒，越过桌面后在目标座位短暂停留。</p>
+      <p>元宝飞到目标座位，落点出现暖金星光。</p>
       <figure class="stage" aria-label="飞行路线样例">
         <span class="anchor from" aria-label="起点">起</span><span class="anchor to" aria-label="终点">终</span>
         <img class="still" src="../../assets/ui/runtime-kit/icons/icon-emote-ingot-v2.png" alt="招财元宝表情" width="247" height="250">
       </figure>
       <div class="clip-controls">
-        <button type="button" data-review="../../assets/animations/table-extended/flying-ingot.webp" data-duration="880">播放一次</button>
+        <button type="button" data-review="../../assets/animations/table-extended/flying-ingot.webp" data-duration="1480">播放一次</button>
         <output aria-live="polite">待播放</output>
       </div>
       <p class="links">
         <a href="../../assets/animations/table-extended/flying-ingot.webp">直接打开动图</a>
         <a href="../../assets/animations/table-extended/flying-ingot.timeline.json">动效数据</a>
         <a href="../../assets/animations/table-extended/flying-ingot.webp.derivation.json">来源与像素验证</a>
+      </p>
+    </article>
+    <article class="clip" id="flying-flower">
+      <h2>桃花点赞</h2>
+      <p>桃花越过牌桌，在目标座位散开。</p>
+      <figure class="stage" aria-label="桃花点赞的飞行路线">
+        <span class="anchor from" aria-label="起点">起</span><span class="anchor to" aria-label="终点">终</span>
+        <img class="still" src="../../assets/fx/spring-petals.png" alt="粉色桃花花簇" width="512" height="512">
+      </figure>
+      <div class="clip-controls">
+        <button type="button" data-review="../../assets/animations/table-extended/flying-flower.webp" data-duration="2180">播放一次</button>
+        <output aria-live="polite">待播放</output>
+      </div>
+      <p class="links">
+        <a href="../../assets/animations/table-extended/flying-flower.webp">直接打开动图</a>
+        <a href="../../assets/animations/table-extended/flying-flower.timeline.json">动效数据</a>
+        <a href="../../assets/animations/table-extended/flying-flower.webp.derivation.json">来源与像素验证</a>
+      </p>
+    </article>
+    <article class="clip" id="flying-gourd">
+      <h2>葫芦碰杯</h2>
+      <p>葫芦酒壶与青白两杯飞到对方座位，落点泛起玉绿光环。</p>
+      <figure class="stage" aria-label="葫芦碰杯的飞行路线">
+        <span class="anchor from" aria-label="起点">起</span><span class="anchor to" aria-label="终点">终</span>
+        <img class="still" src="../../assets/ui/runtime-kit/icons/icon-emote-gourd-v1.png" alt="暖金葫芦酒壶与相碰的青白两只杯子" width="256" height="256">
+      </figure>
+      <div class="clip-controls">
+        <button type="button" data-review="../../assets/animations/table-extended/flying-gourd.webp" data-duration="1330">播放一次</button>
+        <output aria-live="polite">待播放</output>
+      </div>
+      <p class="links">
+        <a href="../../assets/animations/table-extended/flying-gourd.webp">直接打开动图</a>
+        <a href="../../assets/animations/table-extended/flying-gourd.timeline.json">动效数据</a>
+        <a href="../../assets/animations/table-extended/flying-gourd.webp.derivation.json">来源与像素验证</a>
+        <a href="../../designs/ui/table-emotes-20261206/gourd-native-v1.png">原图</a>
+        <a href="../../prompts/ui/table-emotes-20261206/gourd-v1.txt">提示词</a>
+        <a href="../../designs/ui/table-emotes-20261206/gourd-native-v1.png.generation.json">生成与参考</a>
+      </p>
+    </article>
+    <article class="clip" id="flying-thunder">
+      <h2>雷符助兴</h2>
+      <p>暖金雷纹符纸飞到目标座位，随后出现短促的暖金云光。</p>
+      <figure class="stage" aria-label="雷符助兴的飞行路线">
+        <span class="anchor from" aria-label="起点">起</span><span class="anchor to" aria-label="终点">终</span>
+        <img class="still" src="../../assets/ui/runtime-kit/icons/icon-emote-thunder-v1.png" alt="朱砂结与暖金闪电纹的米白符纸" width="256" height="256">
+      </figure>
+      <div class="clip-controls">
+        <button type="button" data-review="../../assets/animations/table-extended/flying-thunder.webp" data-duration="1430">播放一次</button>
+        <output aria-live="polite">待播放</output>
+      </div>
+      <p class="links">
+        <a href="../../assets/animations/table-extended/flying-thunder.webp">直接打开动图</a>
+        <a href="../../assets/animations/table-extended/flying-thunder.timeline.json">动效数据</a>
+        <a href="../../assets/animations/table-extended/flying-thunder.webp.derivation.json">来源与像素验证</a>
+        <a href="../../designs/ui/table-emotes-20261206/thunder-native-v1.png">原图</a>
+        <a href="../../prompts/ui/table-emotes-20261206/thunder-v1.txt">提示词</a>
+        <a href="../../designs/ui/table-emotes-20261206/thunder-native-v1.png.generation.json">生成与参考</a>
       </p>
     </article>
     <article class="clip" id="card-warning-bell">
